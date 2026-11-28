@@ -1,0 +1,53 @@
+{
+  "id": "20261129-0801",
+  "created_at": "2026-11-29T08:01:09.997156+09:00",
+  "publish_at": "2026-11-29T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 냉장고 문칸에 우유·계란 꽂아두는 습관 (세탁기 온도 글 후속편, 보관 자리 각도)",
+  "angle": "냉장고 문칸은 문 열 때마다 온도가 가장 크게 오르내리는 자리라 상하기 쉬운 우유를 두면 손해라는 점",
+  "category": "주방",
+  "subject": "냉장고 문칸",
+  "hooks": [
+    "냉장고 문칸 30년 동안 이렇게 썼어... (9/10)",
+    "냉장고 문칸 정리하다가 나 뭐 한 거지? (8/10)",
+    "얘들아 냉장고 문칸이 이런 자리였어? (7/10)",
+    "냉장고 문칸 원래 우유 자리인 줄 알았는데..? (8/10)",
+    "우유 빨리 쉬는 거 냉장고 문칸 탓이었나... (6/10)"
+  ],
+  "text": "냉장고 문칸 30년 동안 이렇게 썼어...\n우유는 무조건 문에 쏙 꽂았지ㅋㅋ 자리가 딱 맞잖아\n근데 문칸은 열 때마다 온도가 제일 크게 오르내리는 자리래\n난 이제 우유는 안쪽 칸, 문칸엔 소스·물만 둬\n너네 우유 어디 둬..?",
+  "subject_en": "refrigerator door shelf (inner door bins of a home fridge holding milk carton and sauce bottles)",
+  "image_prompt": "An open home refrigerator door shelf is clearly visible in the center of the frame, its inner door bins holding a milk carton, sauce bottles and a water bottle. Casual phone snapshot taken in an ordinary Korean apartment kitchen, slightly tilted angle, plain fridge interior light, a bit cluttered, no people faces, no text, no logos.",
+  "photo_query": "refrigerator door shelf milk",
+  "product_keyword": "냉장고 정리 트레이",
+  "benchmark_note": "내 최고 글의 '[물건] 30년 동안 이렇게 ~었어...' 셀프 디스 첫 줄+ㅋㅋ 둘째 줄+'난 이제' 경험 말투+각자 답이 다른 질문 마무리 형식을 가져옴",
+  "products": [
+    {
+      "name": "하코리 냉장고 정리 대형 다용도 트레이, 4개, 투명",
+      "price": 18900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8819129406&itemId=28548294711&vendorItemId=95493092119&traceid=V0-153-545c5fa08a441d7a&clickBeacon=a85b3680-eb7f-11f1-9a94-af297766365f%7E3&requestid=20261129080134244142993336&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/VGEmlVI4f5qWs7L3VFxdlR3RONJqTjf7_70FJM9NT0TWopDxEXuBvtJoZBBXOD9h8vk7HVWRCm6nk4cUbjKyQzn1NOA6-yJDO0X_Zgjt5wlbMXQFt5SDwoExnShxt60dFnRV0KTBT0UB6P-X3Yo2H6rfdZerYkd82ZTQrLb1pfR0mCULFC1JGrvCkYTwQFQLUx8e3nYsXJvZUhAXgwzjcJvD7-OaHSe-r5A9tOzC3kmzoweO_Apv6hTSRFVkvjnC4h3t75-tUNQam8Y1FGn21i8OonBf4Jv9i0nnD5PSdSfCAmZRRIdDwKeOOrFIhIflQubBz0xbVUYi-mXaWQrbOKQt6abuPLanxVvQdMl-h8Ez_q01Tca0i4TN6yMZCv-HR9Dg0RQI2A-TLPp5OexYO5y5k_na083YInNTcHkG67D2YRkpfpmJGv38uI9ZtOyfJBhhQbfeaZCT-vjA8wzp8vkEqrMby4NSVGgUrfXeYTV9xztLaKsAemJiM1x7I5qDYlqXjtsczYOg1aV1n0sQgwvvv7DZ6LQ="
+    },
+    {
+      "name": "러빈홈 냉장고 슬라이딩 정리 트레이 냉장고 수납 정리함 투명 야채 과일 보관함, 2개, 투명",
+      "price": 31900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9414308132&itemId=27973842933&vendorItemId=95126179149&traceid=V0-153-d464f3c761203a9d&clickBeacon=a85b3680-eb7f-11f1-ad61-33d8c8946c10%7E3&requestid=20261129080134244142993336&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/GHQjSFPwuaAK3TLBGPW8VrkSs0R-pbbN-dK0LJYt_EB4dqj_UBzo5jy6_dmE2D_E6L1FfAFQ53pwQ1W866Q8ZeZzdGvUoEJXfqYMbYve1PpSXXJOqI84IbEPBC5FmR618q1z3tMSx1TzKMGMoYq5LIMAPjRMy_ZhVXLj3BdPEoAm-ySpna0O2RS9r9zm58TLsslZ5X9QUYyAOTTUDyBE-DgmUZKTbUc4z2na43L3NBZflMQkQZyC0JVYmo1QeQED_52w3yW95_vySqqFZxOWcW6JbbwsNys57Bf9-YuBBJl6reZXhC72w1jaRpJP_4sQLD2i862qWcQELFXJpQlZMVMsoyupn-dVfKAb8wgvQLAwesamrcLhz6KT4xs6P0XuvS-QsaCv-zeMpjaRFJKFQReXLQltcWKdywa2unnFTsNbYG_gNcTsPxMCZlqninM-tlAeGZxN0PjSjug-BH7MRdCR_Jlx8W1CR3mdBrofkCoqkCRYp1gQp6s0zmyTjw2Znx6abspEwYyF4DbMn0LPDORFjJmx2GU2Mg=="
+    },
+    {
+      "name": "한누네 국내생산 다용도 냉장고 정리함",
+      "price": 8900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9472473568&itemId=28195520033&vendorItemId=95149932700&traceid=V0-153-ea6b9b52d214a290&requestid=20261129080134244142993336&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/HXlmaNhZjDfpDyq9HTMXRu2Tw_M2CRDyaHEeLm8Jd7CU2zcgbKLtsZv_XxwicE6BPcCUFjoCPv734JgrG5JeAHl86fHpWEpQ3AsSaumjYxvSwGgxMhGT-E5u-9GaL_Lnxdldau7EhHFG1yQmjjZCqN1GAyDwVtH1o4_4yAreirVWmay-HvSlCLL42YWCeB3r1zQ-X8CP40wWYEn_Lhid3qUVJObIEUMr-ejfzPYbG9yyBI-a_Alpe-__D1bwPQGMw9DRUwR0CSpI6FqlLUiRrX7-77iMZ6ZdhkBVOaWxxEd67dccfWi6StEqPLliZsRCCUMgeAA6K_E6FTeUN1q0mbsyBeXhgueTNxj9XJoK2097fpEyWioL_Ynl6UUJHixVmMGN5a7y_hTEbCiBHQ0WX4_fprSh3A9X-pUoewvNkAhF0PDi966kwfKb0yY0t6YwS7cuoCLNc_dhkXPO1FTY7J_WfJCP1SltJTc9geJle-EGSpv55tQyhGfDIPiky_NzWwFvALeoH01zz8J9eIo4mEXdqphWDSFl5GZYS0rHhzFZetI6"
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: thAnh nguyễn) · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 419,
+    "has_photo": true
+  }
+}
