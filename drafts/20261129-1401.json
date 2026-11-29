@@ -1,0 +1,53 @@
+{
+  "id": "20261129-1401",
+  "created_at": "2026-11-29T14:01:27.085277+09:00",
+  "publish_at": "2026-11-29T18:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전자레인지 회전판 빼고 돌리면 안 되는 이유 말고 — 식기세척기 아닌 '세탁기' 아닌 → 냉장고 계란 트레이 아닌 '김치냉장고' 아닌 → 렌지 후드(주방 후드) 조명·환기 버튼, 요리 끝나고 바로 끄는 습관",
+  "angle": "요리 끝나자마자 후드 끄면 남은 연기·냄새가 집에 퍼져서, 10~15분 더 돌리는 게 낫다는 걸 모르는 습관",
+  "category": "주방",
+  "subject": "주방 후드",
+  "hooks": [
+    "주방 후드 30년 동안 이렇게 끄고 있었어... (9/10)",
+    "주방 후드 끄다가 나 뭐 한 거지? (8/10)",
+    "얘들아, 주방 후드 버튼 이렇게 쓰는 거였어? (7/10)",
+    "주방 후드 소리 시끄러워서 맨날 이랬는데..? (7/10)",
+    "주방 후드 그냥 연기 빨아들이는 줄만 알았는데..? (6/10)"
+  ],
+  "text": "주방 후드 30년 동안 이렇게 끄고 있었어...\n불 끄자마자 같이 탁ㅋㅋ 시끄럽잖아\n근데 냄새·기름 연기는 요리 끝나고도 한참 떠 있대\n난 이제 불 끄고 10~15분은 더 돌리고 꺼\n너네 후드 언제 꺼..?",
+  "subject_en": "kitchen range hood (wall-mounted stainless steel cooker hood above a gas stove), not a microwave or ventilation fan in bathroom",
+  "image_prompt": "A stainless steel kitchen range hood mounted above a gas stove is clearly visible in the center of the frame. Ordinary Korean apartment kitchen at evening, a frying pan just used sitting on the burner with faint lingering steam, hood light on, slightly cluttered counter with a bottle of cooking oil and a dish towel. Casual phone snapshot, slightly tilted angle, warm uneven indoor lighting, realistic and plain, not an advertisement. No people, no text, no logos.",
+  "photo_query": "kitchen range hood",
+  "product_keyword": "주방 후드 필터",
+  "benchmark_note": "내 글 1위 '○○ 30년 동안 이렇게 ~있었어...' 첫 줄+셀프디스 ㅋㅋ+난 이제+'너네 ~해..?' 질문 끝맺음 형식을 가져옴",
+  "products": [
+    {
+      "name": "리메아 주방 후드 필터 청소해방 렌지 환풍기 대용량 후드커버 초강력 자석, 1세트",
+      "price": 13500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9812912197&itemId=29388158046&vendorItemId=96299614767&traceid=V0-153-d45a475f29e81dbb&clickBeacon=05339a50-ebb2-11f1-b233-a8bffaf2e627%7E3&requestid=20261129140204826033553413&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/uomBNZbHlQnc9gybujQyTYYXZI3Qf2B8yp8JpTxlewtcHK0Ua-KCL6JA8L4NDrjElOUjP3kMIxdaCoSrMhAn9P3cQgqpfKZYqX34I-t63cE_HTa3bIM2IpZgMk4MrB7wamRvnpFKG_Kx7siGlck2Kcd6Ovovie7SMFHptsv1ASBMlk93MOK8x92ZFOtoVAzblGtk73AiXijQV6UdcVBYP-g3vOMW1gDtUtQt4Z5CNvav0KWtN_RSduWcv7mY6CACyOuc6f9VYyVxnHYs7lT-1rHXyATXhHCBheCSjgD2EsdNw-ENbOdykEhwgguQNuaYvVdzvKj2a9Ym2Gq1LiI3Y7xROrsJHUSmOCO7S2Mb7AizWM5iEfObTHFwyzAsT7_gyflwxvO6efWClH8rKgzoRiRZXqQqI6vLoQAckXjgq7sPz_JgFgpIu2d9v2ilwDNOhnjsqe7FprhXOZD3sSAc9-qxLtRTN3tLuPd4vRVw3tKldd2rsdqxcv-a9XQF1EF-3e-kSlD60iKV3GqxwkGhPeYavADOMwy-tA=="
+    },
+    {
+      "name": "하츠G60-AL BL 레인지후드 호환필터 2개 후드필터, 2개",
+      "price": 25800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9668654893&itemId=28907514894&vendorItemId=75629432524&traceid=V0-153-e33a18dd9e534d81&clickBeacon=05339a50-ebb2-11f1-bf88-7c148336e8fe%7E3&requestid=20261129140204826033553413&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/haIOEH0mFQYlntY0hW6DKrnwQ8_uAyIUOkcJmojx7BwZj7U2sQChobPwnxDRru3sCPl0l2zOLlth07en-5re6juVQf4ftqrAzgETXpGnMIlfRuHxzrTXKGb7s80kz5q3tcpZ_QnuF6lnv8ORxuuBv3AgDX8aZdGjM3eUgFxhNVc1FHQ1wI8HM8RuM7iAtYwLmDUXVZY8CfrJAMlYtRFn5igeuxniQgDTcEteJTK0sBYR2CViaWGuEMtLwQ0WXP1ffzt8bF1A1iUyqp2b5XjOaeglt6WcB6GwCdMJfopDshc55-q3-Ey0P5UqRp97ol58jzzfZQMVWSpAO5hWA9G7i0TrWW-ZqfQJ-lJd3biCLS-skXsjf7_N4R6mBP2Me0-CJHbztoxnQys1eG-cUy9v-M9aJRtDh85o3MtGdemajotWh19Olh8ZBkT7OFdfpTUyyTwHsjpEXfGMHArQX-CLXw4RnJhVfpznXhSwuBSqx7oRN-Lo-BUfN0rWm_iu9g50yVw7vg6lU4Wc_fUTTyvoOrjDJhcgLXpOysyw1IYMqg=="
+    },
+    {
+      "name": "뉴비아 홈앤케어 후드커버 + 자석 8p + 벨크로 10p",
+      "price": 3900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8514021564&itemId=24160352902&vendorItemId=91178949831&traceid=V0-153-7d777b4871c019f2&requestid=20261129140204826033553413&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/zq7sknrl_RdHbECczvtiUqKv_NcTZ_rjH211HmmgboMYQOzjNAJ4u8TLlyU0oCfAOMcLtoShugJ4kbWxOgHCJ9j9g8IMEcnjU_kV8B-4LK-U4-c3Ukf6CbE5bqhPjS6GIhx4YRGdbz-iNxh1Bxw5LiqIILLoOzAn60nNsbhp6JeZRlmIe1vz5znAy4ktnFWRYBlt6iGAynotEB1L0vi6MMxtaLts7VDc849ZuF9pa4ihrBnkbHYc6dOKEseUSKJHcQ-iQcXbfib3nTGeXyHlZvkQaT1DB45IMstmXCzFo9-7r5l4mtKqEVE2fzHiPi2Bi8YU8vgmmSd3Q_Z9KnozYLyQJ-eR0TDmZzJGaxdhU7ouww_3tImGn7jmKPerJHTklNNpC393d_uIjAuHVXsPF22mIwEADe3L_E2ifQyqF5reuRTb6G2VGjlDmT45FVYKyG2-yYF4brvhCOnfXVgKV2tOKsVaOIjtrloWrpEDMGlSmEnl9GO55XweHrIPvULc25-ub9Wxfch-nuQ6_1WUCG5M"
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Zechen Li) · ⚠️ 검수 불일치: 사진에 '주방 벽에 달린 후드 아래 놓인 휴대용 가스버너와 냄비'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 420,
+    "has_photo": true
+  }
+}
