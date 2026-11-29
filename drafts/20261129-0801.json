@@ -2,7 +2,7 @@
   "id": "20261129-0801",
   "created_at": "2026-11-29T08:01:09.997156+09:00",
   "publish_at": "2026-11-29T11:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": true,
   "issue": "오늘의 대박 공식 글: 냉장고 문칸에 우유·계란 꽂아두는 습관 (세탁기 온도 글 후속편, 보관 자리 각도)",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 419,
     "has_photo": true
-  }
+  },
+  "threads_id": "17932329390186105",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgTtXvYjMUC",
+  "reply_id": "18111810242193181",
+  "published_at": "2026-11-29T11:01:52.858880+09:00"
 }
