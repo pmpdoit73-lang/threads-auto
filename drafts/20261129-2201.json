@@ -1,0 +1,53 @@
+{
+  "id": "20261129-2201",
+  "created_at": "2026-11-29T22:01:00.080767+09:00",
+  "publish_at": "2026-11-30T07:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 줄자 끝 금속 고리 흔들리는 이유(고장 오해)",
+  "angle": "줄자 끝 쇠고리가 덜렁거려서 고장인 줄 알았는데, 고리 두께만큼 움직이게 일부러 만든 거라는 고장 오해",
+  "category": "청소·세탁·정리",
+  "subject": "줄자",
+  "hooks": [
+    "줄자 끝 쇠고리 30년 동안 이렇게 생각했어... (9/10)",
+    "줄자 끝 덜렁거리는 거 고친다고 펜치 든 나 뭐 한 거지? (8/10)",
+    "얘들아 줄자 끝 쇠고리 흔들리는 거 이유가 있었어? (7/10)",
+    "줄자 끝 고리 헐거운 거 원래 싸구려라 그런 줄 알았는데..? (7/10)",
+    "다이소 줄자 샀는데 끝이 덜렁덜렁... 이거 불량이야? (6/10)"
+  ],
+  "text": "줄자 끝 쇠고리 30년 동안 이렇게 생각했어...\n덜렁거려서 불량인 줄 알고 펜치로 꽉 눌렀지ㅋㅋ\n근데 고리 두께만큼(1mm 남짓) 일부러 움직이게 만든 거래\n걸고 잴 때, 대고 잴 때 둘 다 정확하라고\n이거 헐거운 거 고장인 줄 안 거 나만이야?",
+  "subject_en": "retractable steel measuring tape with metal end hook (tape measure, not a sewing tape)",
+  "image_prompt": "A retractable steel measuring tape with its metal end hook clearly visible in the center of the frame, tape pulled out a little on a wooden living room floor, slightly loose hook visible, casual phone snapshot at home, slightly tilted angle, ordinary indoor lighting, no people faces, no text, no logos",
+  "photo_query": "tape measure hook",
+  "product_keyword": "줄자 5m",
+  "benchmark_note": "내 글 '돌돌이 30년 동안 이렇게…' 첫 줄 형식과 '무늬인 줄 안 거 나만이야?'식 틀린 추측 마무리, 다이소 질문형의 '이거 불량이야?' 공감 느낌을 가져옴",
+  "products": [
+    {
+      "name": "탐사 고급 오토락 자동 줄자 5m",
+      "price": 5130,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6552631041&itemId=14634776233&vendorItemId=81876309717&traceid=V0-153-c1f322188be84b8c&requestid=20261129220131271095850568&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/zYKB2zl5s4XckI5BzdfK7Qijao7Hm2FuGpvOZ5pbc4b5cTnwscPzuqckjhRlJuazydh8QnuSwLBcARfKSNB82toVIgdnwzHEKu0hYlFtB7vPYpKi1bl5m-M1A-vRWCK7sfurdLsMBOr1bIVzrbum2KdmONrwP0stpGijGxMEiRFFb28dxcx9fzgk-XK5-ZsP9iUePP0XHICrCPtB11QwYHJu5bqg_85qO2ZaivooBQ8iZRYH61ekWMa-nclBhd12VpOfmbmk81ZyGRt2tPSL_fkd2PKW6nHzKgnegmA9CkVzJdg7U4iyyZy9hPcsP7HpbrgJ_HkfJD3ZaonGES0Fl6qgsFfmQk4MqjWkCbSPNT1Ak_dOUjGpTHxVjB9TBBUZ_sIYcF1vv7jBemM3N5aG5ROv5MOxILHnaNPlMLuFz_6MYyGHKeeMQTBuCsLZrpxrgRwXYwclrTN3jwqJOEhSHvIwnHKpuuCuuzlY_XPgFA-lvpRj5IF2LhSo-1QW9hoQ3_vtJkhHoSclwutGPcKuh9A="
+    },
+    {
+      "name": "핸디맨 셀프락 줄자 5m, 1개",
+      "price": 5190,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6553202070&itemId=19242666891&vendorItemId=3477295638&traceid=V0-153-7c5e30f0679b8804&clickBeacon=ff5da1f0-ebf4-11f1-932f-e41cc386731d%7E3&requestid=20261129220131271095850568&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/sH8QnGvK880jRe7ssOnU69zRLbld_8QcEZ31GdHGee8dkCvg5u_OSjOo-6NZMLhfE_gx8een7LcwHF6ScsOF8RQYyW4FZ5MPx2bX1Qs-IDjh8EWiodxqOOUYxFo69f-Y33MiNTomJfqAyGtTMxVm2F1RvsOQldU2lt7nA2IdWuqEuts9uC3O4VfuS_S0WhWV_5yzzUq1GOeWsRpANq8-7n6Dwgi8bHX9K_k8lUNTDxg0HfjZmVS4NUQu4MjKgHdU3N8OZsZAjNbmdx51gg0o4PtYYmJAycjJ2nOGThjuLEOhOSKI_fK1Yi1Zjs2gSVNcTm7o5NKyuYeybdF-_HB654GmZ-L6M06_epBYi5XWU1cL18WeLOQegUFbGkJINEU3czGkIzqkRqiZWd7gG5HjtitY7dnIn0vmzg3roUd19CY4fWzM6cMEqn-6MNYjk0_czlcdEWCNAbbtrDkqxZaka5yjX99j5PUCISx2J65GZEc-c700WG80xxCHo-DkkuVR6P2Cuhx7VOE="
+    },
+    {
+      "name": "루메르 부드러운 정밀 고강도 5m 자동줄자, 1개",
+      "price": 8500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9544094260&itemId=28471789461&vendorItemId=95328368095&traceid=V0-153-b508251e4d19cb71&clickBeacon=ff5da1f0-ebf4-11f1-8e32-6d68883ed8da%7E3&requestid=20261129220131271095850568&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/9hMpdmSusS9q43JH9qo7AZgsM_NJE5IZzx_t0BcEc8GONMv7W8wR2lZ3fBY-Z_fQywZacPj9DTqFoIlrll5DP1827iHO2JaqxTKWFj4oK5sDIzaia4o2znWBT46Ugw38BifaGvjPW5E2Wb8WGWntEKSSx9xJXcFVfic9azPsCXn2vm6YHG8zvOgCqLIWLoUyQ6Tf1VJpRuoMs0G6-BFp44bk65OfLgoxOtdCIr1W6-8VVjgEHUWJ956KmgrxUlWinpwbVX2cZTuOg_6r-RkH16nUE9i7k9r8Ln3my_dwrQLkJ1-X67HDlPfbMsf3sq17YDm3PKbO7X0lvkHLEQFdktcDvygytGb_yrxgMK2P92TqnZJcO_NRQfwsSWMVfRZUKmTr8Owpnm9spfUfnyBWK89rxx6tPGcXgrqVnCqru-sIL6X866M2_rJnygEqOaZ3lp5-4HMRP1i4HCW9XSeKlLpK6NfdB3gqvJ3c1xzJU4w_PZLBOGHJFmlAxWRCyxjsUlKE14VZyEL1yMVbOCp3aGgRBvQZHPg="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Pixabay) · ⚠️ 검수 불일치: 사진에 '빨간 천 위에 놓인 흰색 천 재단용 줄자(소잉 테이프 메저)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 422,
+    "has_photo": true
+  }
+}
