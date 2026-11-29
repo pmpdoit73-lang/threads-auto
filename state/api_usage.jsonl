@@ -86,3 +86,9 @@
 {"t": "2026-11-29 22:01", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1840, "out": 195, "cache_r": 0}
 {"t": "2026-11-29 22:01", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1840, "out": 199, "cache_r": 0}
 {"t": "2026-11-30 07:40", "task": "댓글 답글", "model": "claude-sonnet-5-5", "in": 6037, "out": 116, "cache_r": 0}
+{"t": "2026-11-30 08:02", "task": "글쓰기", "model": "claude-opus-5-5", "in": 29327, "out": 1676, "cache_r": 0}
+{"t": "2026-11-30 08:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1825, "out": 180, "cache_r": 0}
+{"t": "2026-11-30 08:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1825, "out": 256, "cache_r": 0}
+{"t": "2026-11-30 08:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1825, "out": 203, "cache_r": 0}
+{"t": "2026-11-30 08:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1825, "out": 160, "cache_r": 0}
+{"t": "2026-11-30 08:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1825, "out": 203, "cache_r": 0}

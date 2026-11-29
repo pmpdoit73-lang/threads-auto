@@ -1,0 +1,53 @@
+{
+  "id": "20261130-0801",
+  "created_at": "2026-11-30T08:01:39.727516+09:00",
+  "publish_at": "2026-11-30T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 건조기를 늘 '시간 건조' 90분으로 맞춰 돌리는 습관 (세탁기 온도 글 후속편, 건조 코스 설정 각도)",
+  "angle": "센서가 습도 보고 멈추는 자동 코스를 두고 시간 코스로 오래 돌려 전기 쓰고 옷 줄어드는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "건조기",
+  "hooks": [
+    "건조기 산 날부터 이렇게 돌리고 있었어... (9/10)",
+    "건조기 버튼 하나 잘못 눌러서 니트만 줄였네..? (8/10)",
+    "얘들아 건조기 코스 중에 이런 게 있었어? (7/10)",
+    "건조기 돌리다가 나 뭐 한 거지? (7/10)",
+    "건조기 시간 버튼 원래 이렇게 쓰는 거 아니었어..? (6/10)"
+  ],
+  "text": "건조기 산 날부터 이렇게 돌리고 있었어...\n덜 마를까 봐 무조건 시간 코스 90분ㅋㅋ\n근데 자동 코스는 센서가 습도 보고 알아서 멈춘대\n난 이제 자동으로 돌리고 덜 마른 것만 30분 더\n너넨 건조기 자동 돌려, 시간 맞춰 돌려..?",
+  "subject_en": "front-loading household clothes dryer (tumble dryer) with control dial panel, not a washing machine",
+  "image_prompt": "A front-loading household tumble clothes dryer clearly visible in the center of the frame, its control dial and course buttons in view, door slightly open with a few towels inside. Plain Korean apartment utility room (veranda) with a laundry basket on the floor, shot casually on a phone at a slightly tilted angle, ordinary daylight, slightly cluttered, not staged. No people, no faces, no text, no logos.",
+  "photo_query": "clothes dryer control panel",
+  "product_keyword": "건조기 양모볼",
+  "benchmark_note": "내 계정 최고 글의 '[물건] 이렇게 돌리고 있었어...' 셀프디스 첫 줄 + 사람마다 답 다른 양자택일 질문 끝맺음, 5줄 구성을 가져옴",
+  "products": [
+    {
+      "name": "에테르나 건조기 양모볼 6p+건조기 오일15ml 세트, 아이보리, 1세트",
+      "price": 19900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9584887631&itemId=28611685020&vendorItemId=95475150106&traceid=V0-153-af5f561684fb912a&clickBeacon=ee821920-ec48-11f1-b17b-b5d9a027cd56%7E3&requestid=20261130080220784321367287&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/RMJdYcLoZDUWneAeRGvqNYxAMypHbkR4tgUXyYj8fflTfSWBhrbBPsQy_JBreQ2D5WfKU7N8KHb1pwF_zI9LAPT_N9XXFIpohxOGTLC6Al_cm8OYP_8xxCUGNvn3YbB_zF5B8rXh9C_fSpflKwP_xt-um-PGFr4_1RflsBMEdnSfPXYv4l7DkaXfQoMOiXIL4bNgokkX9uo0gxLZ5fIXHcVb6MRUpLRQPapXBCXTjMSaEa-2UUomnpGs22RlTPA7pL9qVwkQyGqNmkq6wXLwaxAjVY_fhRHw11dyG9WQjnKuzn81ipAAL1ABU--tFn1E-mm4SQSZ0l9BBc_jaT7wBmtaF7gDRFaZKJQKcIhk3fCcFl5-A-EuzAXnqBGlJp-4mShgucTFBk1-P1fnkvNfoRXF405OkCPGBI2rqCkpgZSiX_fZtKAXdhXJsJGJvvSiP918wpncLfLoPADAKJ6gLyA-GnAVC4SS4utT9_0onbDq82ORdzx29cF4UbVNGkToV45rAWqGMqoiKek1fhPG2PTPxvspamaDfQ=="
+    },
+    {
+      "name": "에테르나 건조기 양모볼 6p+건조기 오일15ml 세트, 아이보리, 1세트",
+      "price": 19900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9584887631&itemId=28611685019&vendorItemId=95475150098&traceid=V0-153-af5f561684fb912a&clickBeacon=ee821920-ec48-11f1-9dce-57195c51b6de%7E3&requestid=20261130080220784321367287&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Ybnok6Pye5qpEvWtYb1N6kaDHDjcJhkFXFmjcB9verj4zIV1UISyEZyVfbTMuv-86G8RNyfVxBTUwVGtIhMSvXyzIrOKBqnLdSe6d7OjDCfFp2r2j_YQHf16XtnEVTtdqZqca8-33BNDn9FJkn_fbadf77hIwON4ATUcIhR0r2D0cWk0pMEMTlo7QfymTq6SECVwutotMUSDcdBMFOE0ruKFvs9e57AnLvC9tYuhZj39VB0-1L-uElc86c1nEdkUWiU90Fk9amilSXcmr16b6Gc0NsMMj0XrisfyOe_5KEreOrEALSeFqij-902TpWjSt3kU8SEQaXxek1Y3ojRTBlqWW2ILS4x6mc8T9ir2HATam3TOFpJ_9QctsSc0uXHH9Tbzk-DdmRYyPQukS7q6bE7oMmuczwUrxM2NxZ2LrcRXAnVt8qjc3NRanu1gX___px91kTefC0ByjPhSNzsWM1UO97RA8MwQgC8qrox7UpXlIZauU75tS5gE8b9eUonM4qPd-JPRldrTJNIVd9ZRJQa9oG9eYWZp"
+    },
+    {
+      "name": "코멧 홈 건조기 양모 울드라이어볼 6p 세트 파우치 포함",
+      "price": 7450,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7871746353&itemId=21505796318&vendorItemId=88559345524&traceid=V0-153-fe4c705081fbf466&requestid=20261130080220784321367287&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/-wUIOX2Y7Ax6YzUm-wHGluQOWg0CP4QX0yozPK8SQ-DeWLVDMkz1aKU1s_zL8Rhwxd3blicRCVJDCfPk9KEEIEGYpcF-8uclxbnCyJvdorogabwIJmFuKd4yD_NkHcAM71DoN0XSDFLBCqcPxW0_eeptoTQJN4MoIteSht2B-F7u2TxKJ-VATHEvOfH4ew_tQJTHm_LuuE4rmcDP-iEK_ydRljkvec5mdkLIk7un7uHwg3NZ07zLnZTsfqays3x2THewUzsdUtR79kefM7YXBBRXAeNFOXTQbRFa7Y2KokdVp9DtEAruX6TVF20bw5B6tSTzdbruog-CnGQvm8ToV0nCZk6BjSaqRD9cSjOyZcBZsg3j6gC3BqPhYJXrjXzxLDHEtQSPBHRjQQUXRn8ixaRGscdDe-TM58SPBokvZRjjzY6DAx55SDLuo3xN_15QaZ8O0qCbTPIg5mWpdUbqmwEvml0zts-qdlLtwj99QPhgq3J-6JjYHVwC3lDQsn7cYU8a4GXCexGuHocbBZBPovm9De-HYVYegpcUV7nJS1Osd1GXpr1qQHsmIps="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Ellie Burgin) · ⚠️ 검수 불일치: 사진에 '빨래방에 줄지어 놓인 업소용 프론트로딩 세탁기들'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 424,
+    "has_photo": true
+  }
+}
