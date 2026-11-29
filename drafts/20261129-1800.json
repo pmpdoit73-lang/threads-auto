@@ -1,0 +1,53 @@
+{
+  "id": "20261129-1800",
+  "created_at": "2026-11-29T18:00:58.447276+09:00",
+  "publish_at": "2026-11-29T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 수세미·고무장갑 말고 — 지퍼백 아닌 → 페트병 아닌 '빨래집게' 아닌 → 전자레인지 '+30초' 버튼 용도",
+  "angle": "전자레인지 시작 버튼을 누를 때마다 30초씩 바로 돌아가는 기능을 모르고 시간 다이얼·숫자 버튼 일일이 누르던 실수",
+  "category": "살림템·가전",
+  "subject": "전자레인지 시작 버튼",
+  "hooks": [
+    "전자레인지 시작 버튼 30년 동안 이렇게 눌렀어... (9/10)",
+    "전자레인지 버튼 누르다가 나 뭐 한 거지? (8/10)",
+    "얘들아 전자레인지 시작 버튼에 이런 기능이 있었어? (7/10)",
+    "전자레인지 시작 버튼 그냥 시작만 하는 줄 알았는데..? (7/10)",
+    "전자레인지 데울 때마다 버튼 몇 번 눌러? (5/10)"
+  ],
+  "text": "전자레인지 시작 버튼 30년 동안 이렇게 눌렀어...\n시간 맞추고 확인 누르고 시작 누르고ㅋㅋ\n근데 대부분 시작 버튼만 누르면 바로 30초씩 돌아간대\n난 이제 국 데울 땐 시작 두 번 톡톡, 1분 끝\n너네 렌지도 이거 되는지 눌러봐..?",
+  "subject_en": "countertop microwave oven control panel with a start button (kitchen microwave, not a toaster oven)",
+  "image_prompt": "A white countertop microwave oven is clearly visible in the center of the frame, its door closed and the control panel buttons facing the camera, with a bowl of soup visible through the door window. Casual phone snapshot in an ordinary Korean apartment kitchen, slightly tilted angle, cluttered counter with a rice cooker edge and a dish towel nearby, plain indoor lighting, no people, no readable text or logos.",
+  "photo_query": "microwave oven control panel",
+  "product_keyword": "전자레인지",
+  "benchmark_note": "내 글 최고 조회 형식('○○ 30년 동안 이렇게 ~했어...' 셀프 디스 첫 줄 → ㅋㅋ 실수 → 이유 → 난 이제 → 질문)과 '이거 뭔지 아는 사람?'식 직접 확인 유도 질문을 가져옴",
+  "products": [
+    {
+      "name": "LG전자 디오스 오브제 컬렉션 전자레인지 판넬터치식 20L, MWJ20EDN",
+      "price": 152000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8266941078&itemId=17594509193&vendorItemId=84760891612&traceid=V0-153-93a515399b1d1bcb&clickBeacon=7607b740-ebd3-11f1-ac84-860ded1f4cae%7E3&requestid=20261129180127533032278468&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/dqIByZ7uZq_8997VdmBtvKoYAHxkz47jBXIWAXK4fmVQOW48gRSFZd84LzCotZEoCC2Z6lvJKwxGIvxuS4bafBz5sLNFRq1rWQ7HWqMHY4bRkmP1n2UTdCug_L_nyRlczyOxYeZ5tLOHqEVfJ9jS_SGNOPPkPsMrdjpK2-tiWl13W6DeKbo1l5NiLxmGjp3AWBZVqLxNlj-_Shk62kXBxX-fDKTkUtJ2obWaIizgvvzJPSf90ktzks-CQTsiN9AkRUE1a_jwefNyI7tihkaUVcfzTDF4Yig8y-YD7EjGWjjkXuIPGDWvkrThau0alY_cS99OUrBj0TRJLa52CMF0RRxwSAHpz-7JlPcH7e_R-SNU5RFEaxOtNbp25A4g2dqe6Vv-R9Ud9o4Fx4-TLksCkGoWocLN3_BZls_wvzDewLF5jtpwrK0npmlpUAbJYpaaNltXa8hVCplwMGtaKWoys5Mm8SGQotGEsHIgJBDGX_BZidpm90IjHZzS67PHeKbV0_ijSCK3"
+    },
+    {
+      "name": "LG전자 DIOS 오브제컬렉션 전자레인지 23L, MWJ23PI",
+      "price": 168940,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9710532641&itemId=27966067742&vendorItemId=94924041801&traceid=V0-153-da05bd37763742ea&clickBeacon=7607b740-ebd3-11f1-b178-269d3787a993%7E3&requestid=20261129180127533032278468&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/E8_mXRixOuW5g-f8EyzTK9b2DwzM1eH9C6zuFYCeYI5q9ZUHCxUknYE86g3BfPOiya6xOI3uxJ-X4-sOlRCUCdrdYnqIIcF6rfkw2RBz-VqyRJWHRLM_SxaFuZqTOlTVQ9CdSj29dB5zaBG_uufeBruQnB_STO6Fau1PnAFrPrkg5hgqIc4pIr8EllosYYuUYQoBr6fnUdqNCGWhUR2N6WuPhCFvwpB7louEAzetATeuVlt8ZuTiS2_EEoA9-S0fdTUsmSnopSzUywf_sCXnYbrLyZrfvMRLB1ONGCDHNetlAuIXXUK0nocNCBaB07_H6j6TBAJqF8TI0KmElzVCxRSucvZhzSFw_SKM0MVque1csI_r8FmgwSXIxdr_azqvWEeAr-BfqwZJSonLa_m7_Il0LCeCvm7L3j5FKxj4L6Ml5-h3P6jN_b7vPyeOw53R0rzZ2Kv0CD86YIgmuAzdBeBKCf7OktXhat26zKatbJo3_S0fjrkPcyk5PEOTXkgMQun7uHggOvfi"
+    },
+    {
+      "name": "쿠쿠 전자레인지 다이얼식 20L",
+      "price": 57000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6784715012&itemId=15967393537&vendorItemId=5493101444&traceid=V0-153-70e181a43b411328&requestid=20261129180127533032278468&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/6gfDuvf2UJiB0ERn6ha3lGWWHt04fBCS6RbF7qKREY1gtn80TA1-bgF2U270iuXx0eliv_s5qsQCPPEctvdtKkR5T746Or1EGCdFLTUiBZWmS8NEHEWOCuWEwAHvN0XBgQt0rRgn8YYhZ0YG9EiijU8YrL3mkMkzELJw0ZkWC4oLoYyTDbJJQ4Jg4r8h7qpPOhOD51C0Wd9WYeK3DgWZnwenx25tG2XdE2d53_FrAjAq3Uk97-0y46PcbEwQtpMcLT67Do4Z2boV_UJfkGIWtFx0rYWfos9kc7ZI_orsM0tFqc8rR9OmGhYuLzXyui_YD5jsPMwT_rZWg7eEwZSCfobGmDGX2et4ORjrgu-Q0dRk4-pnAiXpyhOrsdMqjm_7OKkGzTkCEENssHbef231Sk236w_i4-MtOyrxmEiEs-PIXjjOuVHBeSRw-IpB5Qs4f5kaaU8j97DAcwcDWJE5dJqqY_RryhXt_DQCjRuxju-rLZOHevAGXQWj9dSBXSRQTOJOevqUB7rKEzEf3U_jog5RyQ=="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Hakim  Santoso) · ⚠️ 검수 불일치: 사진에 '주방 전경 (수납장, 헥사곤 타일 벽, 가스레인지, 냉장고)과 선반에 들어간 작은 전자레인지'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 421,
+    "has_photo": true
+  }
+}
