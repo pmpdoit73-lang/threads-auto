@@ -1,0 +1,53 @@
+{
+  "id": "20261130-1401",
+  "created_at": "2026-11-30T14:01:17.539860+09:00",
+  "publish_at": "2026-11-30T18:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 가위(주방가위) 손잡이 안쪽 톱니 홈 용도",
+  "angle": "주방가위 손잡이 사이 톱니 모양 홈이 병뚜껑 따는 용도라는 걸 몰라 고무장갑 끼고 낑낑대던 습관",
+  "category": "주방",
+  "subject": "주방가위",
+  "hooks": [
+    "주방가위 30년 썼는데 여기 홈 뭔지 몰랐어... (8/10)",
+    "주방가위 손잡이 보다가 나 뭐 한 거지? (7/10)",
+    "얘들아 와, 주방가위에 이런 게 숨어 있었어? (7/10)",
+    "주방가위 이 톱니 그냥 미끄럼 방지인 줄..? (8/10)",
+    "주방가위 30년 동안 반만 쓰고 있었어... (9/10)"
+  ],
+  "text": "주방가위 30년 동안 반만 쓰고 있었어...\n자르는 데만 썼지 손잡이 쪽은 쳐다도 안 봤ㅋㅋ\n근데 날 사이 톱니 홈이 병뚜껑 물고 돌리는 용도래\n이제 안 열리는 잼 뚜껑도 홈에 끼워 반 바퀴면 끝\n이 톱니 미끄럼 방지인 줄 안 거 나만이야?",
+  "subject_en": "stainless steel kitchen scissors with serrated bottle-opener grip notch between the handles",
+  "image_prompt": "Stainless steel kitchen scissors with a serrated grip notch between the handles clearly visible in the center of the frame, lying on a slightly cluttered home kitchen counter next to a small glass jam jar with a metal lid, casual smartphone snapshot taken at home, slightly tilted angle, ordinary indoor lighting, a bit of clutter in background, no people, no faces, no text, no logos",
+  "photo_query": "kitchen scissors",
+  "product_keyword": "주방가위",
+  "benchmark_note": "내 상위 글의 'OO 30년 동안 ~하고 있었어...' 첫 줄+ㅋㅋ 셀프디스, 골목 사진 글의 일부러 틀린 추측('미끄럼 방지인 줄') 마무리로 정정 댓글 유도",
+  "products": [
+    {
+      "name": "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지",
+      "price": 21500.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8261290138&itemId=23799287068&vendorItemId=3008436205&traceid=V0-153-52a81dcb33d04497&pt=0&requestid=20261130140151769074999206&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/oiVObKRi2xDaH_upoupB8wtFl4Uc0BNqY2RfB_eSJKn6oSQRRmWknXkI509fdP9YqLdIBdLB1xWs7ddn2Uy8vh_n8jKAymoI0l9SRigVvJXGdmecha0SFRin_x5sBtuzTZUJQANAz8FKADpRlIifnVOk5o27hk-BFfWoZvrvTHbzZRjOAjGBPbuSqkLdgvRoYSVYhfndJ3YqfgnCaeVCHVQH2MqIr77prbJKNKSzOZy_Yxr7BN85A4IWS5s7ejhpyjnLsntSjjwq5faEFy17QZf-pQHNqp4XkUoYqsCinpIS7CSKhOnlVr7YpiNDG5FJUKSOyKZj6Cv8RYdZkFBC5wOFDa-ayQRaXSuXP1Y2Va4x5WQQxxj5TNCHQSKOntlPpx6ADnDDWGDoy2PbU8jzfUISeZWTT-Ox4iPXlE0oVY4Y5apy8qOO9mZNWzFVkZLNL3fHKYr8Bcxd-OeBiFkDm1cE2jk7mgzxzi41B2kpDNAEmY1SMWMiYf4MbA9rZDBHtmiztEW6Lzlhy8pONRGcoTFHFELsPUzFP65V3aLT9VPdGElYlcbREm6sq0Okzfh6zld6BclReqMRVqPm"
+    },
+    {
+      "name": "에이지투웨니스 샤이닝 드롭 에디션 뉴오리지널 에센스 커버 팩트 케이스 + 리필 12.5g x 3p",
+      "price": 30630.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9310222939&itemId=15924606563&vendorItemId=70822558370&traceid=V0-153-fdeb939c045344e4&pt=0&requestid=20261130140151769074999206&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Ak-VbAvP7yj-PE4CAoiKaFtZnDGQ8W2WrdVPS266l_8FvLp8jDAAW2aw6ZhsNPAfoCpdnyWHjrjM_zdc2457MeerqHoRUK2c49v2fj3j9NHyL-nF6iHRg65WcsOcN1oT6_rYTkDsmbD6jy6CVihXFbWm90RsNmGFF82LG98QrW08Hgmu_h_bh8ZhxooecoaP4xoAjc5EEPW2Gbfnx10iSSEEn49GOWFi_Kx0F4mV78xQnkVTWW_nftmIt1jfu1GqHYE1_I3tL_szaqQiXKX6sSm3r-eGRZRZYGJnd5xd0v5DAWlOxjOGzL9JxwK0B7b7m2fCsKj-36uA4SutIUG3EHR1RpBUiQXff9wa_xesJpU1ddOhPpEa3NlRc1VmAQ29YTwfEOgLRHvi4tEroPS5mggYw9VoqeCZLGoL7ooonldTP3MRwSPbVa3xUZyh_JpZjlJJvnZ5i1-Rng9rIe838emlMWb-u70bFAwwiEJIZpoLXP8UdbHhfIHjuAax7HEAx_vobEkpQhCrbFIsPyxeaVXqp88T7VnG6Mzwy6MKG5Jq1rS97AfEcJGoqWO-dkvl1YtpZF04xupmtjMR"
+    },
+    {
+      "name": "키루에 대용량 화장품 정리함 화장대 정리함 투명 방진 커버 3단 수납함",
+      "price": 21000.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9587922752&itemId=28173382872&vendorItemId=96278249956&traceid=V0-153-ab471a0aa75f119f&pt=0&requestid=20261130140151769074999206&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/TsVe0wbKRviINttgTi3Dp_T68ATbAFm-MXaHimKMow2kKv2ptqLYWN9YdlcBwqvxNQ6sstegCaPjjDFFsWIp0t1P2XUgGocqp3dV6kOsdflGmHJiJaA9mm3tF81RrlB--hYi44hrIsYTPhxuUp7_RY7jiUokzkKrR7mpoSJQ9rIhWpmpzBdLZLHoW7ZlQqhh8nW1UAsFoa_5V74fVm5kgVB9DeSocnL6GRCp9i_Hm-wuWllBsW95Corgh89WyxUU98CMsOevQRmx0WiXEWgNizwX8OW4rlpNff-L4r73eStBgaSzvM2ZHuHBrI_bAb-aM31knK27Zxe5gJYTqTtoVFqr8krlkKPjaF2kk3dm5X_kqb9ZP1suxxcMsQmHOw8mfWfvbV5VxQvD0lATX3qITZ0r8ew99wJjw0WUZ5pLRISNzskg3g5ByT0rr7dAMJZ2HJardv193yK-47EsKjt9Phs7222CqkzmRSf-pomEC-PkgQPs7cJF51xDlXsGV_rFf52j1bfp_F500nmSzvGVp-g_OWqFVfPKjvPHMxxS28Wmm1BihKaUOI-kJe7amPv04oA8bPdcxuTvqP60UM9lZ7OZYtB3_Qy3_uFg6XQ="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Ulises León) · ⚠️ 검수 불일치: 사진에 '검은 가죽 케이스 포켓에 꽂혀 있는 미용용(헤어 시저) 가위 여러 자루'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 425,
+    "has_photo": true
+  }
+}
