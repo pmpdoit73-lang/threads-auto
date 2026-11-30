@@ -1,0 +1,53 @@
+{
+  "id": "20261130-1801",
+  "created_at": "2026-11-30T18:01:06.937796+09:00",
+  "publish_at": "2026-11-30T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 실리콘 랩·냄비 말고 — 지퍼백 위쪽 지퍼 옆 '열림 표시 탭' 아닌 → 전자레인지 아닌 → 스테인리스 채반 아닌 '빨래 건조대 양말 집게' 아닌 → 세탁기 세제함 '액체세제 칸 칸막이' 용도",
+  "angle": "드럼세탁기 세제함 안 작은 칸막이를 빼고 쓰는지 끼우고 쓰는지 몰라 가루·액체세제 넣는 법을 잘못 쓰던 실수",
+  "category": "청소·세탁·정리",
+  "subject": "세탁기 세제함 칸막이",
+  "hooks": [
+    "세탁기 세제함 칸막이 30년 동안 이렇게 뒀어... (9/10)",
+    "세탁기 세제함 안 작은 판, 원래 장식인 줄 알았는데..? (8/10)",
+    "얘들아 와, 세탁기 세제함에 이런 게 숨어 있었어? (7/10)",
+    "세탁기 세제함 닦다가 나 뭐 한 거지? (7/10)",
+    "세탁기 세제함 칸막이 빼고 써 끼우고 써? (6/10)"
+  ],
+  "text": "세탁기 세제함 칸막이 30년 동안 이렇게 뒀어...\n빠지는 판이길래 귀찮아서 그냥 끼워둔 채ㅋㅋ\n근데 그거 액체세제 쓸 때 끼우고 가루 쓸 땐 빼는 거래\n난 이제 가루 넣는 날엔 빼고 돌려, 찌꺼기 덜 남아\n이 판 고장 난 부품인 줄 안 거 나만이야?",
+  "subject_en": "removable liquid detergent divider insert inside a front-load washing machine detergent drawer (pull-out dispenser tray)",
+  "image_prompt": "A pulled-out front-load washing machine detergent drawer with its small removable plastic liquid detergent divider insert clearly visible in the center of the frame. Casual phone snapshot taken at home in a small laundry corner, slightly tilted angle, some dried powder residue in the compartment, ordinary indoor light, white washer front partly visible, no people, no text, no logos.",
+  "photo_query": "washing machine detergent drawer",
+  "product_keyword": "드럼세탁기 세제함 액체세제 칸막이",
+  "benchmark_note": "내 조회수 1·2위 글의 '○○ 30년 동안 이렇게 뒀어...' 첫 줄+셀프디스+'나만이야?' 틀린 추측 마무리 형식을 가져옴",
+  "products": [
+    {
+      "name": "마더리빙 원터치 캡슐세제 보관함 계량스푼 집게 포함, 1개, 투명",
+      "price": 12100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9730396494&itemId=29117887505&vendorItemId=96042345056&traceid=V0-153-4f05ba2e3c970119&clickBeacon=a2bf37d0-ec9c-11f1-bb42-799cb8055df6%7E3&requestid=20261130180131403162191408&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/M-8C_wYIAJjcRqLoM5oHqA0WMvjdiVA_tAaBC2JpdSpkxgCD864ifms79YiuSTt-3mQrzSrLKi280HLBN7bFCgmQQn5GbOkQ2ML7saNIvJCREDXHPvAXh6hw-_gZSB06zn85Tmz_nbkzBpFOxP8W2g4Kw6TRuIf-TExYjmW23ZmfcS5oGu_LFOwa-6jTE2oUZDZqmA7WKSTWr6u2_ODRgEt4Rpbk1R5mYAgxb0EiRfHKfTiP1T0CmzEknVHswalWdwrz7tPcJ3qhltaU8CuAV8-7IOw7Mx0fT1R1F5vFW0VbzjVvUk5f_ZT4STtyx3i728Pb5Y5eLxaa7KsjHxwIvaEr-I1S3YNCg9rkSAH8rUNL13u53MdQxr0MsMq4xnDYGUhipQ8b9y-fC3AcnfS8ZwlQ6cFlzj3a7XMd6hKVJFoaCpvIDHd12mRmnny7QAWNYhlvSquBLQMKbqpqkmtLlTlHlnAGOxaKuvxBqWdeJ3E3b439POssQfP_bEFMZYC48tTJ3Z3MGWnw9ItWZ1UzzmfB1u9u8eQZ1-HJkfOM9w=="
+    },
+    {
+      "name": "알루이 세제소분용기 3P + 방수라벨스티커 8종 세트, 화이트, 1세트",
+      "price": 13900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6395591281&itemId=18216611427&vendorItemId=80908001543&traceid=V0-153-762033b86c3dd29b&clickBeacon=a2bf37d0-ec9c-11f1-a69a-016b66111593%7E3&requestid=20261130180131403162191408&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Yrfn1ZTFC8EmgUBlYuGa0ie9uSFPv2tvyEQYGYUr1AjEH5pHpKoNwyf5HGVGa3fvSUXLGeNIoKykquudWyyI6TbCV9cxWoGCHj0-HlGM9c_nBzzmgIWv6TetDkpn5KHTS3DetYII7qjKjK3ZeQFzK2joKA7841nuOugbP3DNn3E6DGGYO_1R9kBggK-igEuQCEdJEF07ne9zoTWDmbetyHzWzbxiWtI1a4MIriPCYW9w6I-A9i-1FURhTuFSB9WBo0R58V9NkZ0v12n7rXQwETnZKDQmib1DGxcc4EqDtfR81wNM3SsbleKnUOAkWaWEj2nT0sRpZjnNC2LAKrGVF08ppUYiDE5KGjXlsktLt5HrLnwz7dJzZcUfk0RVQE4vXiKq3KthwtP_ZN2bwiq8kjXfFgOpO57fqApslBGs1joo_E4-VBrVeH-XXW3oERMcAiOtIkHczE1sgWeUmZTrWRJLWdxt9O4Y7dPw9ajmlCpzI9Apb9PpaoAvdw6MsYyE1FU7y7oDId3656cCMABJquo="
+    },
+    {
+      "name": "샤프란 섬유유연제 코튼 베이비파우더 리필",
+      "price": 3700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=2981242&itemId=6068113152&vendorItemId=88378439673&traceid=V0-153-aa9130199d0d06dc&requestid=20261130180131403162191408&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/HJklZKUXkKhHubi-HE_jLICWTSjaR9f0_L-QR95uAWQu6KBXBgmh37r4BLpz2I5k-AHB7PUtjLj-Mh2ihXMeVnFjGwUNFeCllv6XhRE8ehXE_GdD8vinm7njCz9KtAR7g15rnAYlBVdu4sddcrNixkNYsaIUtEXCMUIm9sj2BSLxUC7-vT8p1J9IWQSx6Sgp3UrnNrnOeOTblBsn0mNSFK7WvsxqrJ6m31nyb89opaUK3pwFFKrSRVk4qxDH7mebPDymFcFMcXdIkJWtsB7o-iKYqI-cnb9Rc2ZJtvLhfTNREgLHos_fd6glOaufJ_ewAGXSnyy8rmLLeTDBv_uSMK8_dbyRGGhzCPULlkAZ2dHjFhO8REcN2VCzAZzO530-Dy80NnxFiVemutoURkCbTVUjt7h5dC0CXeT98Vy_3_4iAeE3kyqz1DNPcogcjx4MYbh_17mpxo8cW8x-42kPVAhNUiM6uA5UECl_bJe4rErW3TKYU21hACaENIkjl9aB2YC09bJbTsNtwUVH4GQTWw=="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Ellie Burgin) · ⚠️ 검수 불일치: 사진에 '공용 빨래방에 줄지어 있는 업소용 전면 도어 세탁기와 건조기'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 428,
+    "has_photo": true
+  }
+}
