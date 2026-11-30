@@ -2,7 +2,7 @@
   "id": "20261130-1801",
   "created_at": "2026-11-30T18:01:06.937796+09:00",
   "publish_at": "2026-11-30T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 실리콘 랩·냄비 말고 — 지퍼백 위쪽 지퍼 옆 '열림 표시 탭' 아닌 → 전자레인지 아닌 → 스테인리스 채반 아닌 '빨래 건조대 양말 집게' 아닌 → 세탁기 세제함 '액체세제 칸 칸막이' 용도",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 428,
     "has_photo": true
-  }
+  },
+  "threads_id": "18125857273931848",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgXWz57kWNx",
+  "reply_id": "18114419537238820",
+  "published_at": "2026-11-30T21:01:44.481709+09:00"
 }
