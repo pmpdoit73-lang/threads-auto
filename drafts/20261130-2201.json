@@ -1,0 +1,53 @@
+{
+  "id": "20261130-2201",
+  "created_at": "2026-11-30T22:01:02.888059+09:00",
+  "publish_at": "2026-12-01T07:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 샤워기 헤드를 물때 낀 채 몇 년씩 그대로 쓰는 습관 말고 — 전기밥솥·세탁기 아닌, 세면대 배수구 머리카락 거름망 아닌 → 칫솔을 욕실 칫솔꽂이에 젖은 채 뚜껑 씌워 두는 습관",
+  "angle": "칫솔캡 씌워 위생적이라 믿었는데 젖은 채 덮으면 오히려 안 마르는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "칫솔캡",
+  "hooks": [
+    "칫솔캡 30년 동안 이렇게 쓰고 있었어... (9/10)",
+    "칫솔캡 씌우다가 나 뭐 한 거지? (8/10)",
+    "얘들아 칫솔캡 이거 언제 씌우는 거였어..? (7/10)",
+    "칫솔캡 씌우면 깨끗한 줄 알았는데..? (6/10)",
+    "다들 칫솔캡 있길래 나도 샀는데... (7/10)"
+  ],
+  "text": "칫솔캡 30년 동안 이렇게 쓰고 있었어...\n양치하자마자 깨끗하라고 바로 탁 씌웠지ㅋㅋ\n근데 젖은 채 덮으면 안 말라서 세균 늘기 쉽대\n난 이제 세워서 2~3시간 말리고 들고 나갈 때만 씌워\n너네 칫솔캡 언제 씌워..?",
+  "subject_en": "plastic toothbrush cover cap clipped on the head of a manual toothbrush",
+  "image_prompt": "A manual toothbrush with a small plastic toothbrush cover cap on its head is clearly visible in the center of the frame, standing in a plain cup on an ordinary bathroom sink counter. Casual smartphone snapshot taken at home, slightly tilted angle, water droplets on the counter, a soap dish and towel edge in the background, flat bathroom ceiling light, everyday unpolished look, no people, no faces, no text, no logos.",
+  "photo_query": "toothbrush cover cap",
+  "product_keyword": "칫솔캡",
+  "benchmark_note": "내 글 상위작의 '○○ 30년 동안 이렇게 ~있었어...' 첫 줄+셀프디스 ㅋㅋ+'난 이제'+'너네 ~해..?' 질문 끝맺음 형식을 가져옴, 낮은 글의 '나만이야?' 고장 오해형 마무리는 피함",
+  "products": [
+    {
+      "name": "휴대용 칫솔 케이스, 보호 케이스 클립, 여행용 플라스틱 칫솔모, 보호 클립, 칫솔 케이스, 어린이 칫솔 캡, 욕실 여행용품, 6개, 혼합 색상",
+      "price": 4810,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9715093581&itemId=29069618935&vendorItemId=95995857710&traceid=V0-153-8995b5f0b2e8a931&clickBeacon=28e56660-ecbe-11f1-a87b-ec9cabbd4d5e%7E3&requestid=20261130220129875101569583&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Cg-563pG4VR-T0cUCu0rIJgny3rQWPMhp1nCQ8QCEb-EW2q9tkJxK5n6LbQK0BJCE9etYkEgWXVDkAArf08xdExmgfXYIwqVCFHncsHBG4NYiy8VhO92GK9T-euZ3yNMXYrJBjB7eRlEIy2AWpmwIyPRrf0fO8sXIlJ3tT_ntpyDeHJXSP7WDMv6UdfjfaY5jQZB0_V5IBWeIZ-pLUFGH0L7hPpKkke3VnGa7RlmHcw6XGP1VcQO0JUdCChn3IYYZsn3slfEUqeQY7NeLsVT9BfAaxC92KPATOq_9_dLQMdK4Vjd4-Z84pH2dpd0GmYHyg1CCWME8cZzFIqGPRt4ExDHeZTxA5nGAO0YlSeQiwWpkmlY4sx6xub5R_Eq3NcURKSm0fMINAUk7xScLg1rZbh_1dbcua6KihBkYcc_1nbu3yGr95wK7vNVkM8TS_CDKxUmco86fLco9Po9RbElTtvC-Xys5zyBuDbhmwv0eCRKBMGs2cpmJJwPwgkZI7X0g3gyN5hXm5q5QOThfcN7riOVQFd4Qfw="
+    },
+    {
+      "name": "마루오피스 흡착 스마일 칫솔캡 칫솔뚜껑 칫솔케이스 칫솔홀더, 페이지참조(혼합), 5개",
+      "price": 4500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9677548221&itemId=28937461991&vendorItemId=95868135131&traceid=V0-153-abb86635e8fe7779&clickBeacon=28e56660-ecbe-11f1-bcd6-f26a48f12882%7E3&requestid=20261130220129875101569583&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/oonEWJqr3-jetnKqov8fAfgXE9S8zNx8hlzWNjeFj0uyeJJdQ2KmMi8VnB6f5mq8P8TyERXFny6hA11rJnBWwszFfx0bN-0DWmeUndBzkLlclXPXmhLfVlXiczJgedVdC50WKbqk_UOuRYjzR4vAEbxiyv2_7uvg3ra9RNX2lgY2PoiovO9TnGnA97i2R_mmh1MQUblC2Hrd9cKJ2TV3mOcXNAvdXRMF2cJCm8HilKY4hQdvDmjPc4xF-J_D6Ppu3WTY9Nmvi49K402SJAAz9ZkpZKPQw4cp7nJxnCmXLbVLiYY-YnJgNOklV9rP2hu4Qx6g69iXf1z0KUV9F1CDZysizSyOmgGE_KWaJuKYXGj2saSChD6rv6r0LrPIDvLTuC24kqMmgL0d9v5PJ2Rv4IafY3GcljClbyFc2DpCK9G-vCi50ZMAec7icn9Ixbtm6Jf8p9zviKKweFnJMJ74vcn3yKLaDzAqOOkJJ2bI_60vY7PBUFdI7e3d7ApELZS-05ZO-ngrY5qU7FCKNaRFZnQC8NVY_8w="
+    },
+    {
+      "name": "닥터프레쉬 휴대용 칫솔 살균캡 민트",
+      "price": 12900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9025523139&itemId=26469296006&vendorItemId=93444471077&traceid=V0-153-bbebdd12df2a8cae&requestid=20261130220129875101569583&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/PXbSFj-LRyq6w7lxPYwE8FyExtRibB47R1fwwkORNB4FyCUMiJ4FicqeCeLZWyscXkqMnMeLHm7UNLnDLqesmAFgKLDKh2reFdbhfvmmZ0vgR5ChxvDF7qaTH8_2p2kT-nGFfnW4VZsaLScliY5Nj_IpDf7UUJjLTkUtFYIKRPoSYFGwwpYgqRV2txG9xZa3kIMK8H8Yz8VuD_v7R_NbIDwbe7fFWvYVW7wV6aklFkdePKcFj7Cnz36OHhEAMAUasl3A-H_qy2mZoHIIPa1FetFPiaI3sO0cwD7-MHDCXatq0UdT9kAjxBC6jtPab_s9HZOU_U6YTZt_FErsjTUsltkTYKpd5IpQjQ7eta7xz3TAE6F7B5etGV40-IB8FgzcbHnZadDqEVNYaAXZF5X1FpYGBf0--hrkUfT1NaK990CxK1BUYzJqZOMMzUBndsGV36_wjXuMaXNRHdyy5Pl78QsVpawaI8BjJRULtmUx5dPT_-scpFYN8wZd-rlkgmWJ8HcpsWsRO8TjutTHGnRKse5nN5_Q8sdJKBQbLlGPIY5B"
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Lark  Oral Care) · ⚠️ 검수 불일치: 사진에 '천 위에 놓인 대나무 칫솔 4개 (칫솔캡 없이 칫솔모가 드러나 있음)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 429,
+    "has_photo": true
+  }
+}
