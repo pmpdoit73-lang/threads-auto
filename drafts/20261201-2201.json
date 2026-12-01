@@ -1,0 +1,53 @@
+{
+  "id": "20261201-2201",
+  "created_at": "2026-12-01T22:01:40.995292+09:00",
+  "publish_at": "2026-12-02T07:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기밥솥·세탁기·냉장고 말고 — 청소기 아닌 → 커튼 대신 '샤워커튼 링' 아닌 → 국자 손잡이 끝 고리(냄비 가장자리 걸이 홈) 용도",
+  "angle": "국자 손잡이 옆 작은 홈·꺾임을 장식인 줄 알았는데 냄비 가장자리에 걸쳐 두는 용도라 국물 안 흘리고 받침 설거지도 줄어든다는 점",
+  "category": "주방",
+  "subject": "국자",
+  "hooks": [
+    "국자 30년 썼는데 이 홈을 장식인 줄 알았어...(9/10)",
+    "국자 들고 한참 쳐다봤네.. 나 뭐 한 거지?(8/10)",
+    "얘들아 국자 손잡이에 이런 게 있었어?(7/10)",
+    "국자 손잡이 끝 꺾인 거 왜 있는지 아는 사람?(7/10)",
+    "국자 둘 데 없어서 30년 헤맸는데...(6/10)"
+  ],
+  "text": "국자 30년 썼는데 이 홈을 장식인 줄 알았어...\n국 끓일 때마다 국자 둘 데 없어서 접시 꺼냈지ㅋㅋ\n근데 손잡이 쪽 걸쇠·홈이 냄비 테두리에 걸치라고 있는 거래\n난 이제 걸쳐 두니까 국물도 냄비로 똑똑, 접시 1개 설거지 줄었어\n너네 국자 어디다 둬..?",
+  "subject_en": "stainless steel soup ladle with a small hook notch on the handle, hooked on the rim of a cooking pot",
+  "image_prompt": "A stainless steel soup ladle with a hook notch on its handle is clearly visible in the center of the frame, hooked onto the rim of a dented home cooking pot of soup on a gas stove. Casual smartphone snapshot taken at home, slightly tilted angle, ordinary kitchen with a few spice jars and a dish towel in the background, warm indoor lighting, a bit of steam, unpolished everyday look. No people's faces, no text, no logos.",
+  "photo_query": "ladle on pot rim",
+  "product_keyword": "냄비걸이 스텐 국자",
+  "benchmark_note": "내 글 상위권의 '물건 30년 동안 이렇게 ~었어...' 첫 줄+ㅋㅋ 셀프 디스+'난 이제'+'너네 ~..?' 질문 구조와, 843좋아요 글의 '장식인 줄 알았다'는 틀린 추측 방식을 가져옴",
+  "products": [
+    {
+      "name": "Toruva 주방 스테인리스 조리도구 거치대 국자 뒤집개 수납 정리대, 1개, 사진색",
+      "price": 17410,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9710620446&itemId=29053769954&vendorItemId=95996018017&traceid=V0-153-6901c498f0631543&clickBeacon=761ac5f0-ed87-11f1-aeea-b7ef7b0660f5%7E3&requestid=20261201220228234049719347&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/YZQxqmIKEtDOSeUeYYv-hSB-dNB8bk7gFGmGWCTn5j69eR7bpGEv3sXwrldYgGBFT8DYxbc9LNuOVXShgA4e3e-cQ1bq8JKWGQHAPaTFbmdbcXe9IM-Vv5NfsC7ibYKh2ePyErQXlVv_jOnBGQxjNPxeN_ecY8od0Kf03oCwy2lx0GjAKoP6WzBHFoEsWvuVfXFzRoJUbus42pzAZWUxlabQ7IRFAA1RcDbtQ9zKhLMMp_-sfVG-Ao5AIj2bFseDR1OfcqninUEfIfWg-T3HR9lSVMfbqvy78ZfosFwGBOLjMwX_5pqObnsL0iiXpTg08m9UK_oxXUWYqF4_KrMP99U3XO_oImuJgxzsztC90U81Uw8br9vp1Emnjn1Cd7xD8XnLSlBt6_ouS-SLCKJYMRVp39FCLUThOjFa5-YOOwPyJkQBhTg3rV6h2WJr_4LFc399RxzuVPkBzHRhLuj3GEbIQjBjdZ4hOb36U4BFyjXCyeKpCZ-bxZTZkmFncxVcgFyQwZMUrjQh37sNCgGMC2N2HsgLnGPZ"
+    },
+    {
+      "name": "쇼쿠리 스테인리스 냄비뚜껑 조리도구 거치대, 1개, 실버",
+      "price": 13890,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9383706741&itemId=27860270940&vendorItemId=94836439022&traceid=V0-153-909a6325b46ebbb5&clickBeacon=761ac5f0-ed87-11f1-80e4-63c183716f7d%7E3&requestid=20261201220228234049719347&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/TFVQE7z8cCrSy5qWTE8zjufKF__UDREjrX5LjVnHzy8KtLzaZ6ZJSxJ9xHhCLJs8hlkJLPB5IeQkghb2YQTSG2FTXE8g0Z97Icg0KJ9fokzeVkWX5P4luWffLW5K7lFch5Yt9X4Mkmvr4GLIeXUl_u3tU_A_UxkZdp0PvXco7poyHzUpC4uMPtKrf2M5uezHY_4Re64jSlQ78i2DUv14bXps8SmSkM9wvREBssHUKDmjw0OTcuawIFvyPWdwVY0cJaNzFGHcuhwPAGK-jJzcO_GQ56vO-mvRVz_XdchSBiQbj8unQuv0L_BDKQLdDsa3bcSRVG_pKyoqf5lzIRU2FfSCbPULdzwfC595ZqrsfrQN9tIS7EyxPcA35XPMZiJ46_btjz3yFuuMHUPFLotcUlpiEeQeRhmGNs6ML5ea-6hQvvGw_n568egdnpCaC6GvW_aEyo5hIiYhn0dGbOQ7Ngew44eHVtdJVNDMH2BngY5H9IEKYa1WFv1irageJfc-mYPxYfZhUxOt30yDGSyUqtFJSpVpCn3IwZrbvNFgTXfomO0KH3XpN1KTsVTPaswWInx-R8zEpzFgsnU="
+    },
+    {
+      "name": "코멧 키친 스텐 치즈 그레이터",
+      "price": 4920,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7187913119&itemId=18141917765&vendorItemId=85292404398&traceid=V0-153-ecf61652782dcfb4&requestid=20261201220228234049719347&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/a92B6XHXADi18wSua6K1Avq3690bShIgrvbM9NoHCr_ODrHazDcmMT6GMUpPRGMsl0mO3oUuURFTL0bTsWe6cShJfBjKMwvfWwHZ45pwjMo59ELICGQ2PApQw3DH__v-eElniT18LD-jhJBwhBS05Yn_oSfl2zm_H_4pc4QcUtWsa5WB4HzMAxvdVkrLowJwKH3dTkASpi_wOGv3Co2kcQRbWo-5ri5lghVZ-YEuxsSLs3-DgrAbyIi47A8z4X7d5ZIa8lpNkPwngE1ldFRuyDxfpigEXkxb5t7cW4FfPT-eNms5DRVqgwfQJNpOrcvgpFTYZDPk-UxXJaPGJBe8khRIrCYiwiUIxP1ZAgOS1tsmVyt5vnpnhJfI-J3aNX1DqldNC8qfKZAEkygItao99Q85PhkA2OLxPS7k-oemOAnKFsTX3WYGCnOO6T78ZrFD3aPNJiHkSkzvPu2LlumQJqJI4MW3jqzW20CXd5rn-5wySXvJVw5CZdM2Q8QAtj9rZgVODjWTGpvTT9eZEcYt8eHHkWoK9QooSKYFfLRDFt-D6UXh3gvk8CxTAA=="
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 438,
+    "has_photo": true
+  }
+}
