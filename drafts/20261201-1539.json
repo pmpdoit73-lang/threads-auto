@@ -2,7 +2,7 @@
   "id": "20261201-1539",
   "created_at": "2026-12-01T15:39:56.858530+09:00",
   "publish_at": "2026-12-01T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 설거지할 때 물을 틀어놓고 헹구는 습관 말고 — 싱크대 배수구 아닌, 행주 아닌 → 도마 아닌 '계량스푼' 아닌 → 전자레인지 아닌 '실리콘 주걱' 아닌 → 빨래 개기 아닌 '옷장 정리'… → 수건 개는 법 아닌 '옷걸이' 아닌 → 냉동실 정리: 냉동실 음식 날짜 안 적고 넣는 습관",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 436,
     "has_photo": true
-  }
+  },
+  "threads_id": "18033944252919587",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgZ7m3sHIsA",
+  "reply_id": "18106334816370186",
+  "published_at": "2026-12-01T21:01:39.712531+09:00"
 }
