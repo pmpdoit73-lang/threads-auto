@@ -89,10 +89,15 @@ def cloudflare_image(prompt, must_show=""):
     account, token = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
     if not account or not token:
         raise RuntimeError("CF_ACCOUNT_ID/CF_API_TOKEN 없음")
-    url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{CF_IMAGE_MODEL}"
+    url = f"https://api.cloudflare.com/client/v4/accounts/{account.strip()}/ai/run/{CF_IMAGE_MODEL}"
     body = {"prompt": _cf_prompt(prompt, must_show), "steps": CF_STEPS}
-    resp = requests.post(url, headers={"Authorization": f"Bearer {token}"}, json=body, timeout=TIMEOUT)
-    resp.raise_for_status()
+    resp = requests.post(url, headers={"Authorization": f"Bearer {token.strip()}"}, json=body, timeout=TIMEOUT)
+    if resp.status_code >= 400:  # 401 등: Cloudflare가 알려 준 이유(코드·문구)까지 남긴다
+        try:
+            errs = [(e.get("code"), e.get("message")) for e in resp.json().get("errors", [])]
+        except ValueError:
+            errs = resp.text[:200]
+        raise RuntimeError(f"Cloudflare HTTP {resp.status_code}: {errs}")
     payload = resp.json()
     if payload.get("success") is False:
         raise RuntimeError(f"Cloudflare 실패: {payload.get('errors')}")
