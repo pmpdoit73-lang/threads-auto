@@ -1,7 +1,10 @@
-"""사진 준비: Gemini 생성 → 실패하면 Pexels 무료 사진.
+"""사진 준비: Gemini 생성 → Cloudflare Workers AI(FLUX.1 schnell) → Pexels 무료 사진.
 
 get_checked_image는 사진마다 Claude가 '글의 물건과 맞는지' 검수하고,
 안 맞으면 더 구체적인 프롬프트로 다시 만들거나 다른 무료 사진을 찾는다.
+Gemini가 한도(429)·키 없음으로 막히면 Cloudflare Workers AI의 무료 이미지 생성을
+먼저 거쳐 보고, 그것도 안 되면 Pexels 무료 사진으로 넘어간다.
+CF_ACCOUNT_ID·CF_API_TOKEN이 비어 있으면 Cloudflare는 조용히 건너뛴다.
 """
 
 import base64
@@ -10,7 +13,46 @@ import os
 import requests
 
 GEMINI_IMAGE_MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
+# Cloudflare Workers AI: 무료 사용량이 넉넉한 FLUX.1 schnell
+CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell"
+CF_STEPS = 4           # FLUX.1 schnell 기본값 (최대 8)
+CF_PROMPT_MAX = 2048   # 모델이 받는 프롬프트 최대 길이 (넘으면 잘라서 보냄)
 TIMEOUT = 90
+
+
+# 사진처럼 보이게 하는 고정 규칙 (Gemini·Cloudflare 공통)
+STYLE = (
+    "A candid, unedited smartphone snapshot taken by an ordinary Korean person at home "
+    "(shot on a Galaxy/iPhone main camera). Must look like a real photo, NOT AI art, NOT a render, "
+    "NOT an illustration, NOT a stock or studio product photo. "
+    "Natural everyday indoor light or window light. Careless one-handed framing: "
+    "the camera is visibly tilted about 5-15 degrees, the subject is off-center and partly cropped at an edge, "
+    "shot from a casual high angle as if looking down while standing, mild phone-camera noise and true-to-life colors, real lived-in clutter "
+    "in an ordinary Korean apartment, realistic textures and small imperfections. "
+    "No dramatic lighting, no bokeh-heavy look, no oversaturation, no perfect symmetry. "
+    "Square 1:1, no text, no logos, no watermarks, no human faces. "
+)
+
+
+def _must_clause(must_show):
+    if not must_show:
+        return ""
+    return (f"THE MAIN OBJECT, clearly visible and easy to recognize, MUST be exactly: {must_show}. "
+            "Do NOT replace it with a similar-looking but different object. ")
+
+
+def _photo_prompt(prompt, must_show=""):
+    """Gemini·Cloudflare가 함께 쓰는 지시문 — AI 티가 나지 않는 생활 사진으로 만든다."""
+    return STYLE + _must_clause(must_show) + "Subject: " + prompt
+
+
+def _cf_prompt(prompt, must_show=""):
+    """FLUX.1 schnell이 받는 2048자 안으로 — 규칙과 '찍어야 할 물건'은 두고 주제 설명 끝만 줄인다."""
+    head = STYLE + _must_clause(must_show) + "Subject: "
+    text = head + prompt
+    if len(text) <= CF_PROMPT_MAX:
+        return text
+    return (head + prompt[:max(0, CF_PROMPT_MAX - len(head))])[:CF_PROMPT_MAX]
 
 
 def gemini_image(prompt, must_show=""):
@@ -19,20 +61,7 @@ def gemini_image(prompt, must_show=""):
         raise RuntimeError("GEMINI_API_KEY 없음")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_IMAGE_MODEL}:generateContent"
     body = {
-        "contents": [{"parts": [{"text": (
-            "A candid, unedited smartphone snapshot taken by an ordinary Korean person at home "
-            "(shot on a Galaxy/iPhone main camera). Must look like a real photo, NOT AI art, NOT a render, "
-            "NOT an illustration, NOT a stock or studio product photo. "
-            "Natural everyday indoor light or window light. Careless one-handed framing: "
-            "the camera is visibly tilted about 5-15 degrees, the subject is off-center and partly cropped at an edge, "
-            "shot from a casual high angle as if looking down while standing, mild phone-camera noise and true-to-life colors, real lived-in clutter "
-            "in an ordinary Korean apartment, realistic textures and small imperfections. "
-            "No dramatic lighting, no bokeh-heavy look, no oversaturation, no perfect symmetry. "
-            "Square 1:1, no text, no logos, no watermarks, no human faces. "
-            + (f"THE MAIN OBJECT, clearly visible and easy to recognize, MUST be exactly: {must_show}. "
-               "Do NOT replace it with a similar-looking but different object. " if must_show else "")
-            + "Subject: " + prompt
-        )}]}],
+        "contents": [{"parts": [{"text": _photo_prompt(prompt, must_show)}]}],
     }
     resp = requests.post(url, params={"key": key}, json=body, timeout=TIMEOUT)
     resp.raise_for_status()
@@ -42,6 +71,35 @@ def gemini_image(prompt, must_show=""):
             if data and data.get("data"):
                 return base64.b64decode(data["data"])
     raise RuntimeError("Gemini 응답에 이미지가 없음")
+
+
+def cloudflare_ready():
+    """Cloudflare Workers AI를 쓸 설정(계정 ID·토큰)이 있는지."""
+    return bool(os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"))
+
+
+def cloudflare_image(prompt, must_show=""):
+    """Cloudflare Workers AI FLUX.1 schnell로 사진을 만든다 (PNG/JPEG 바이트).
+
+    요청: POST /accounts/{account_id}/ai/run/@cf/black-forest-labs/flux-1-schnell
+          Authorization: Bearer {CF_API_TOKEN}
+          {"prompt": ..., "steps": 4}   ← 이 모델이 받는 건 prompt·steps 둘뿐(seed는 400)
+    응답: {"result": {"image": "<base64>"}, "success": true, ...}
+    """
+    account, token = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
+    if not account or not token:
+        raise RuntimeError("CF_ACCOUNT_ID/CF_API_TOKEN 없음")
+    url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{CF_IMAGE_MODEL}"
+    body = {"prompt": _cf_prompt(prompt, must_show), "steps": CF_STEPS}
+    resp = requests.post(url, headers={"Authorization": f"Bearer {token}"}, json=body, timeout=TIMEOUT)
+    resp.raise_for_status()
+    payload = resp.json()
+    if payload.get("success") is False:
+        raise RuntimeError(f"Cloudflare 실패: {payload.get('errors')}")
+    data = (payload.get("result") or {}).get("image")
+    if not data:
+        raise RuntimeError("Cloudflare 응답에 이미지가 없음")
+    return base64.b64decode(data)
 
 
 def pexels_photos(query, count=5):
@@ -101,6 +159,7 @@ def get_image(image_prompt, photo_query):
 # ---------- 글과 사진이 맞는지 검수 ----------
 
 GEMINI_TRIES = 3   # 제미나이: 처음 + 고쳐서 다시 2번
+CF_TRIES = 2       # Cloudflare: 처음 + 고쳐서 다시 1번 (무료 한도를 아끼려고 적게)
 PEXELS_CHECKS = 5  # 무료 사진: 최대 5장까지 검수
 
 
@@ -118,6 +177,12 @@ def _verify(data, subject, subject_en, text):
         return None
 
 
+def _retry_prompt(d, v, must):
+    """검수에서 틀린 사진을 받았을 때: 무엇이 잘못 나왔는지 알려 주고 더 구체적으로 다시."""
+    return (f"{d['image_prompt']} IMPORTANT: a previous attempt wrongly showed {v['seen']}. "
+            f"{v['fix']} The photo must clearly show {must}.")
+
+
 def _try_gemini(d, tries):
     prompt, must = d["image_prompt"], d.get("subject_en") or d.get("subject", "")
     for i in range(tries):
@@ -130,8 +195,24 @@ def _try_gemini(d, tries):
         if not v:
             return
         # 안 맞으면 무엇이 잘못 나왔는지 알려 주고 더 구체적으로 다시
-        prompt = (f"{d['image_prompt']} IMPORTANT: a previous attempt wrongly showed {v['seen']}. "
-                  f"{v['fix']} The photo must clearly show {must}.")
+        prompt = _retry_prompt(d, v, must)
+
+
+def _try_cloudflare(d, tries):
+    """Gemini 다음 순서: Cloudflare Workers AI. 설정이 없으면 소리 없이 건너뛰고 Pexels로."""
+    if not cloudflare_ready():
+        return
+    prompt, must = d["image_prompt"], d.get("subject_en") or d.get("subject", "")
+    for i in range(tries):
+        try:
+            data = cloudflare_image(prompt, must_show=must)
+        except Exception as e:
+            print(f"[images] Cloudflare 실패: {e}")
+            return
+        v = yield data, "Cloudflare FLUX.1 schnell 생성"
+        if not v:
+            return
+        prompt = _retry_prompt(d, v, must)
 
 
 def _try_pexels(d, limit):
@@ -158,11 +239,12 @@ def get_checked_image(d, prefer_free=False):
     """(사진, 설명, 검수결과). 검수결과: True 일치 / False 끝내 불일치 / None 검수 못 함.
 
     d는 초안 dict (subject, subject_en, text, image_prompt, photo_query 사용).
+    순서: Gemini → Cloudflare Workers AI → Pexels. prefer_free면 반대로 Pexels부터.
     """
     subject, subject_en, text = d.get("subject", ""), d.get("subject_en", ""), d.get("text", "")
-    sources = [_try_pexels(d, PEXELS_CHECKS), _try_gemini(d, GEMINI_TRIES)]
+    sources = [_try_pexels(d, PEXELS_CHECKS), _try_cloudflare(d, CF_TRIES), _try_gemini(d, GEMINI_TRIES)]
     if not prefer_free:
-        sources.reverse()
+        sources.reverse()  # Gemini → Cloudflare → Pexels
     first = None  # 끝내 맞는 사진이 없을 때 쓸 첫 사진
     for source in sources:
         try:
