@@ -2,7 +2,7 @@
   "id": "20261201-0801",
   "created_at": "2026-12-01T08:01:05.565030+09:00",
   "publish_at": "2026-12-01T11:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": true,
   "issue": "오늘의 대박 공식 글: 세탁기 빨래에 세제를 바로 빨래 위에 붓는 습관 대신 — 청소기 먼지통을 꽉 찰 때까지 두는 습관 말고 → 수건 빨 때 섬유유연제 아닌, 세탁기 '예약' 버튼 활용 (밤 경부하 시간대 아닌 '빨래 끝나는 시간' 맞추기)",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 430,
     "has_photo": true
-  }
+  },
+  "threads_id": "18442654903179015",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgY26wLFr-h",
+  "reply_id": "18660129703029707",
+  "published_at": "2026-12-01T11:01:19.681609+09:00"
 }
