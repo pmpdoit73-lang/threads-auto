@@ -42,12 +42,12 @@
       "image": "https://ads-partners.coupang.com/image1/8ZcobIWb4meX_jSF8VEpC9qGfvBxOs1OvWM3Mp7nzzPwxZ18AksSfcJp3QaR_5TYO_3J19Dl8OdwxzEpMW-8LqStyqN5gDD9RZkjmDBsg9WV9HXzKJk3orsTPPUQNFK4y5w26sX6SPEy9FzsO63RraX2CUvQcJ4dAuBJzsK7wz5wrNiMB_SHAipMKlDh4VqhFmwKJHCP9NOchLBZlPuInjWnapR5Nm2f6IxtCT2eNTKlmM5Gkwo479OOoeA1iiXXjbNVNyJnht8o1Qx0sAEys1iBgb-RiPAOW3tfJACb1eMFkKRV7a6qpNKIB5VReJVC6E7oUMyiypUKbCceTOiGDbr561HRfPhlD2ErxfoH2lTKZswgA1xMawnb7NO69wyz2NCMr9DOSEPCCydtDsUKVirOZwhLlpv65Yru0T4g3vLe9fCDFIPMtoDjBuEM5XqeOGz2lJXi47a6dIEbH68E8cJEmU_4xai_Dh828jPqjSP8pv-WIKwtpVjh60zArcLxJhInTqEIn_EDX95qXzVBL8rmGuudMvOLXNV2X6Dxx90V-ers4b8eBJwy"
     }
   ],
-  "image_note": "Pexels 무료 사진 (작가: thAnh nguyễn) · ⚠️ 검수 불일치: 사진에 '냉동실 안에 흰색 이유식/식재료 보관 용기와 민트색 실리콘 트레이를 정리해 쌓아둔 모습'이(가) 보여요",
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
   "has_photo": true,
-  "photo_ok": false,
-  "format": "coupang",
+  "photo_ok": true,
+  "format": "both",
   "message": {
-    "message_id": 435,
+    "message_id": 436,
     "has_photo": true
   }
 }
