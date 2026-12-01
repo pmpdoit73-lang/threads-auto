@@ -449,7 +449,8 @@ def final_text(d):
 
 def new_photo(d):
     was_bad = photo_mismatch(d)
-    _fill_photo(d, prefer_free=d.get("image_note", "").startswith("제미나이"))
+    # 앞서 AI로 만든 사진(제미나이·Cloudflare)이었으면 이번엔 무료 사진부터 찾는다
+    _fill_photo(d, prefer_free="생성" in d.get("image_note", ""))
     if was_bad and not photo_mismatch(d):  # 맞는 사진이 나왔으면 사진 넣는 형태로 되돌림
         d["format"] = default_format(d)
     save(d)

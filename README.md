@@ -38,7 +38,7 @@
 | `prompts/persona.md` | 캐릭터·말투·금지 주제 (여기만 고치면 글 성격이 바뀜) |
 | `src/trends.py` | 구글 트렌드·구글 뉴스 (+ 네이버·유튜브는 키가 있을 때만) |
 | `src/writer.py` | Claude가 이슈 선택 + 글 작성 |
-| `src/images.py` | 제미나이 사진 생성, 실패 시 Pexels |
+| `src/images.py` | 제미나이 사진 생성 → Cloudflare Workers AI(FLUX.1 schnell) → Pexels |
 | `src/coupang.py` | 쿠팡 파트너스 상품 후보 3개 검색 |
 | `src/draft.py` | 초안 저장, 텔레그램 메시지·버튼 모양 |
 | `src/telegram.py` | 텔레그램 전송, 버튼 눌림 확인 |
@@ -55,6 +55,10 @@
 `THREADS_ACCESS_TOKEN` (2단계 추가)
 
 (선택) `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`, `YOUTUBE_API_KEY`
+
+(선택) `CF_ACCOUNT_ID`, `CF_API_TOKEN` — Cloudflare Workers AI(FLUX.1 schnell) 무료 이미지 생성.
+제미나이가 한도(429)에 걸렸을 때 한 번 더 시도해 보는 자리로, 넣지 않으면 지금처럼 바로 Pexels로 넘어갑니다.
+토큰은 Cloudflare 대시보드 → My Profile → API Tokens → Create Token → **Workers AI** 템플릿(계정 읽기 + Workers AI 실행)으로 만듭니다.
 
 ## 바로 시험해 보기
 Actions 탭 → **초안 만들기** → Run workflow → 텔레그램에서 `🚀 지금 게시`
