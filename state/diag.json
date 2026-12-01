@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T07:38:37.678616+00:00",
+ "checked_at": "2026-12-01T07:40:27.190629+00:00",
  "token_shape": {
   "length": 46,
   "stripped_length": 46,
@@ -474,6 +474,52 @@
    ]
   }
  ],
+ "cloudflare": {
+  "account_id_shape": {
+   "length": 32,
+   "stripped_length": 32,
+   "is_32_hex": true,
+   "has_at_sign": false,
+   "has_space_inside": false
+  },
+  "token_shape": {
+   "length": 16,
+   "stripped_length": 16,
+   "has_space_inside": false,
+   "has_newline": false,
+   "is_hex_only": false
+  },
+  "user_token_verify": {
+   "http": 400,
+   "status": null,
+   "errors": [
+    6003
+   ]
+  },
+  "account_token_verify": {
+   "http": 400,
+   "status": null,
+   "errors": [
+    6003
+   ]
+  },
+  "accounts_visible": {
+   "http": 400,
+   "count": 0,
+   "account_id_matches": false
+  },
+  "ai_run": {
+   "http": 401,
+   "success": false,
+   "errors": [
+    {
+     "code": 10000,
+     "message": "Authentication error"
+    }
+   ],
+   "has_image": false
+  }
+ },
  "webhook_set": false,
  "pending_update_count": 0,
  "last_error_message": null,
