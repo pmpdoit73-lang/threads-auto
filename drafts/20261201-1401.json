@@ -1,0 +1,53 @@
+{
+  "id": "20261201-1401",
+  "created_at": "2026-12-01T14:01:40.595261+09:00",
+  "publish_at": "2026-12-01T18:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기밥솥 뚜껑 안쪽 분리형 내부 커버(증기판) 떼어 씻는 줄 모른 습관",
+  "angle": "밥솥 뚜껑 안쪽 커버가 분리되는 줄 모르고 겉만 닦아 냄새 원인을 방치한 손해",
+  "category": "주방",
+  "subject": "밥솥 내부 뚜껑",
+  "hooks": [
+    "밥솥 내부 뚜껑 30년 동안 이렇게 두고 있었어... (9/10)",
+    "밥솥 뚜껑 안쪽에 이게 빠지는 거였어?? (8/10)",
+    "밥솥 냄새 원인 찾다가 나 뭐 한 거지? (8/10)",
+    "얘들아 밥솥 뚜껑 안쪽 철판 이거 장식인 줄 알았는데..? (7/10)",
+    "밥 냄새가 왜 이상한가 했더니... (5/10)"
+  ],
+  "text": "밥솥 내부 뚜껑 30년 동안 이렇게 두고 있었어...\n밥 냄새 이상하면 내솥만 박박 닦았지ㅋㅋ\n근데 뚜껑 안쪽 둥근 판이 쏙 빠지는 거래\n난 이제 주 1회 빼서 패킹까지 미지근한 물로 씻어\n너네 이거 빠지는 거 알았어..?",
+  "subject_en": "removable inner lid plate (steam plate with rubber gasket) detached from a Korean electric rice cooker lid",
+  "image_prompt": "A removable round inner lid plate with a rubber gasket from an electric rice cooker is clearly visible in the center of the frame, lying in a kitchen sink next to the open rice cooker whose lid shows where the plate was detached. Casual smartphone snapshot taken at home, slightly tilted angle, ordinary kitchen lighting, some water droplets, everyday clutter like a sponge nearby. No people, no faces, no text, no logos.",
+  "photo_query": "rice cooker inner lid",
+  "product_keyword": "전기밥솥 내부커버 패킹",
+  "benchmark_note": "내 글 1위 '30년 동안 이렇게 ~있었어...' 첫 줄+ㅋㅋ 셀프디스+'난 이제' 숫자+'너네 ~알았어..?' 질문 형식을 가져옴",
+  "products": [
+    {
+      "name": "쿠쿠 6인용 압력밥솥 패킹세트 압력패킹+분리형패킹+고무손잡이 CRP-P0620FDM, 1개, P067FRDH06SET",
+      "price": 32000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=4366777862&itemId=5142558126&vendorItemId=72451970236&traceid=V0-153-d8b3faf64b881945&clickBeacon=5dfa7490-ed44-11f1-9b88-72a956086c39%7E3&requestid=20261201140211471132388284&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/uN1RrnC0n518k9NZuN24KDj7ozE4acbYDmeGaRDItuf-71rgh7ivSxi2UaWBDMnnRjAxrqjjFg6YuP9w9-NomxkzPeaMlB2M-RQlWWp9pZHYkMehfVrOX21Vpkyu6UopvEKiyx2702vmrartMGgafktLuC4aMosd0WrE8NNl8raLS7PvNmPDGhlJXkyx9dumo7caVzY4s_1_3-u8gbl_wPhhKUvvk7zQm-ORsZGN9AwSnIQiGdfLvRYWCYSpaxtjbXMWZC9oCKGeh-SvJrwI_ig8nvJI3pfNAs3u_IRM_ozHd-jggPWgldvF4WudcTb47UIB-tIVaSikMylmTotxrL_nsdUnP8GYEh1LkXILbDqO87XHJHIUuFnaAF0gFQXBxWtGwLz-ZJGjDpZzfLMw0r53nlfG-JhxfSqqx4uBb6o6uhGkESes-TNvjwHD6Ej_6OAFVKvLvQW2MKrXnFS60aFZbfz6IJm4ykcfz9MUIuuKgGKMyWcN-08ICS8L4vVPeIVhesjyMAhGDxM0N1WUBlwE6D7ReY8w"
+    },
+    {
+      "name": "WHA-VE0610G 쿠첸고무패킹 교체 끼우기 파는곳 교체방법 교체하는법 6인용, 1개, WHA-VE0610G",
+      "price": 19600,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9768145282&itemId=29237421321&vendorItemId=93485216697&traceid=V0-153-4bce935b83273b19&clickBeacon=5dfa7490-ed44-11f1-9a1c-dfdaffaf6bf5%7E3&requestid=20261201140211471132388284&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/rGF6Zgmcq1W9vZOBrJYWW10sI8SkP8t8mfS96yUYyXGMNcygXoPPWZXZiN5dPDk6xqv8R_0gqouO9qSkkveEulOS8ZLqVXvSM1iqBwwmIi8g2vl_enQALG1zIv01AVW1mxLOw_0mOlxGkCG4TfQfFpi3-ts-v1pm3okdoybcDqnIlvnimiz72FiolATsfqkiyuwjQMUloOaf89Hvmu3giRJuXk5_TPiemn9noLcynB5rK-dI-0REN_HM_PcLHISiHJQOpAFafLw9e_r5jNxEJVtki_j-hfAAjxo43EiCXN4jDpUZ2eTsgkq3ZTTYjL0IY8zPtiQoWJ232VUr-8CZpGPfuNrDGUkXAdp_Vfr__ZOgGKV7ESRMVnQVmrZUDTHobmD5P-Hq0GxVzltBTUGPyPMd_8K2CS4F33Vc4-jQ0XwH4Dk9wc-Vl7_W70G_PjR5au8g-x0Gp45fKhngaYo7C7J27Is0jmCN_Npzio40jhF8ZPK8BEB_FjQrB8V0Jezu5d12rZf7jqNNbrjjK4D3dhlrc40Bw914"
+    },
+    {
+      "name": "쿠쿠 10인용 CRP-QS1020FGM CRP-QS1020FSM 분리형 패킹",
+      "price": 15990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7739578208&itemId=20819438219&vendorItemId=87887954202&traceid=V0-153-885de20f6dc7368e&requestid=20261201140211471132388284&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/0Bt-SmrDcV02vfv90DFUU6eHn0nxW9oAl492TBupbFBQluu_e-tTxGfTpT3w38ZfNVD5pfvW0iAby5mdFP0cuVU9rBoD_ixq6QqxROJ5W0FY48fgP5lG3_HbEWVbGONG35TEAhO1F-iMxg12y9kyXL5NwD3s9kswyzejPtmCP19jxrXzaLYbzEvcRlKF9CAynJSv2e96oLSH1S51MSD9xBKxLggLdZ8gdS1RMHz0oiMpoSiJ6vWv-j2AkG-dp2pPjD_C7jec7JWPx7TtHmzGab97mQv2mfkdZm4fcZLLrWwgJl88t5K3EpdqpelpXSllZxTeG3eARE38dQ4W-h-rS0qyToXbiZm-r_SpovJl5KqxtUyeXsNKH5nFA3xeOVBZYBphJ63ZNBWGmAUgCp0QzqrWyEZKJLH0RvIBl6vkCrENi27m2ZTqY4YkJ27bpkUfsjoqyafUzvvEhM7364IkZ4MpagOUOB23KYYOyvY8L4Ad8ToAcpMntgPZ9jF73E4M4-CMLbw0R26qk6NbdsBLlOZelPIGxwhTax27-wQDTyQo_Vk="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Ibrahim Plastic Industry ( IPI )) · ⚠️ 검수 불일치: 사진에 '투명한 플라스틱 밀폐 용기와 분홍색 투명 뚜껑'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 431,
+    "has_photo": true
+  }
+}
