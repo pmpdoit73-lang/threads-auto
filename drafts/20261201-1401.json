@@ -2,7 +2,7 @@
   "id": "20261201-1401",
   "created_at": "2026-12-01T14:01:40.595261+09:00",
   "publish_at": "2026-12-01T18:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기밥솥 뚜껑 안쪽 분리형 내부 커버(증기판) 떼어 씻는 줄 모른 습관",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 431,
     "has_photo": true
-  }
+  },
+  "threads_id": "18032788598922221",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgZm_pTm6ga",
+  "reply_id": "18121607893995657",
+  "published_at": "2026-12-01T18:01:20.857280+09:00"
 }
