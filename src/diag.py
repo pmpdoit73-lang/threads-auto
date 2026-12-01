@@ -45,6 +45,58 @@ if _th:
     except Exception as e:
         out["read_replies_ok"] = False
         out["read_replies_error"] = str(e)[:300]
+def _cf_check():
+    """Cloudflare Workers AI 열쇠 점검: 값은 남기지 않고 모양과 '맞는지'만 기록한다."""
+    import requests
+    acc = os.environ.get("CF_ACCOUNT_ID", "")
+    tok = os.environ.get("CF_API_TOKEN", "")
+    a, t = acc.strip(), tok.strip()
+    res = {
+        "account_id_shape": {"length": len(acc), "stripped_length": len(a), "is_32_hex": len(a) == 32 and all(c in "0123456789abcdefABCDEF" for c in a),
+                             "has_at_sign": "@" in a, "has_space_inside": " " in a},
+        "token_shape": {"length": len(tok), "stripped_length": len(t), "has_space_inside": " " in t,
+                        "has_newline": "\n" in tok, "is_hex_only": bool(t) and all(c in "0123456789abcdef" for c in t)},
+    }
+    if not (a and t):
+        res["ready"] = False
+        return res
+    h = {"Authorization": f"Bearer {t}"}
+    base = "https://api.cloudflare.com/client/v4"
+    try:  # 사용자 토큰 확인
+        r = requests.get(f"{base}/user/tokens/verify", headers=h, timeout=30)
+        res["user_token_verify"] = {"http": r.status_code, "status": (r.json().get("result") or {}).get("status"),
+                                    "errors": [e.get("code") for e in r.json().get("errors", [])]}
+    except Exception as e:
+        res["user_token_verify_error"] = str(e)[:200]
+    try:  # 계정 소유 토큰 확인 (이 계정 ID로)
+        r = requests.get(f"{base}/accounts/{a}/tokens/verify", headers=h, timeout=30)
+        res["account_token_verify"] = {"http": r.status_code, "status": (r.json().get("result") or {}).get("status"),
+                                       "errors": [e.get("code") for e in r.json().get("errors", [])]}
+    except Exception as e:
+        res["account_token_verify_error"] = str(e)[:200]
+    try:  # 토큰으로 볼 수 있는 계정 중에 CF_ACCOUNT_ID가 있는지 (ID 자체는 기록 안 함)
+        r = requests.get(f"{base}/accounts", headers=h, timeout=30)
+        ids = [x.get("id") for x in (r.json().get("result") or [])]
+        res["accounts_visible"] = {"http": r.status_code, "count": len(ids), "account_id_matches": a in ids}
+    except Exception as e:
+        res["accounts_error"] = str(e)[:200]
+    try:  # 실제 그림 한 장 시험 (아주 짧은 프롬프트)
+        r = requests.post(f"{base}/accounts/{a}/ai/run/@cf/black-forest-labs/flux-1-schnell", headers=h,
+                          json={"prompt": "a white mug on a kitchen table", "steps": 1}, timeout=90)
+        body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
+        res["ai_run"] = {"http": r.status_code, "success": body.get("success"),
+                         "errors": [{"code": e.get("code"), "message": (e.get("message") or "")[:120]} for e in body.get("errors", [])],
+                         "has_image": bool((body.get("result") or {}).get("image"))}
+    except Exception as e:
+        res["ai_run_error"] = str(e)[:200]
+    return res
+
+
+try:
+    out["cloudflare"] = _cf_check()
+except Exception as e:
+    out["cloudflare_error"] = str(e)[:200]
+
 try:
     info = telegram._call("getWebhookInfo")
     out["webhook_set"] = bool(info.get("url"))
