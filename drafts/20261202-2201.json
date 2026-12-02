@@ -2,7 +2,7 @@
   "id": "20261202-2201",
   "created_at": "2026-12-02T22:01:06.146173+09:00",
   "publish_at": "2026-12-03T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 냉장고 계란칸·전기밥솥 말고 — 쿠킹호일·랩 아닌 → 고무장갑 아닌 → 에어프라이어·세탁기 아닌, '전기밥솥' 아닌 → 페트병 아닌 '빨래집게' 아닌 → 커피포트 아닌 → 머리끈 아닌 '집게' 아닌 → 수건걸이 아닌 → 무선청소기 아닌 → 식빵 봉지 묶는 클립(빵끈) 대신 '봉지 접어 묶기'",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 443,
     "has_photo": true
-  }
+  },
+  "threads_id": "18294158620293968",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgdlDtgAfc8",
+  "reply_id": "18034635485918695",
+  "published_at": "2026-12-03T07:01:24.632522+09:00"
 }
