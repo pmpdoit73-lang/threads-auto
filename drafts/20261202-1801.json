@@ -1,0 +1,53 @@
+{
+  "id": "20261202-1801",
+  "created_at": "2026-12-02T18:01:01.227657+09:00",
+  "publish_at": "2026-12-02T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 지퍼백 바닥 접힌 부분(스탠딩 거셋) 펴서 세워 담기",
+  "angle": "지퍼백 바닥 접힌 주름을 그냥 둔 채 눕혀서 담느라 국물 흘리던 실수 — 바닥을 펴면 혼자 서는 걸 몰랐던 점",
+  "category": "주방",
+  "subject": "지퍼백",
+  "hooks": [
+    "지퍼백 30년 썼는데 바닥을 이렇게 쓰고 있었어... (9/10)",
+    "지퍼백에 국 담다가 나 뭐 한 거지? (8/10)",
+    "얘들아 와, 지퍼백 바닥에 이런 게 있었어? (7/10)",
+    "지퍼백 아래 접힌 주름, 불량인 줄 알았는데..? (8/10)",
+    "지퍼백 바닥 펴면 세워진다는 거 나만 몰랐어? (0/10)"
+  ],
+  "text": "지퍼백 30년 썼는데 바닥을 이렇게 쓰고 있었어...\n국 담을 때마다 눕혀 놓고 질질 흘렸지ㅋㅋ\n근데 아래 접힌 주름이 펴지라고 있는 거래\n난 이제 손가락 넣어 바닥 펴고 세워서 담아, 손 2개 다 자유야\n너네 지퍼백 세워서 써..?",
+  "subject_en": "clear plastic zipper storage bag (resealable ziplock food bag) with an expanded flat bottom gusset, standing upright by itself",
+  "image_prompt": "A clear plastic resealable zipper food bag with its bottom gusset unfolded stands upright by itself in the center of the frame, clearly visible, half filled with leftover soup. Casual phone snapshot on a slightly cluttered Korean home kitchen counter, a ladle and a pot nearby, ordinary overhead fluorescent light, slightly tilted framing, a few water drops on the counter. No people, no faces, no text, no logos.",
+  "photo_query": "standing zipper bag",
+  "product_keyword": "스탠딩 지퍼백",
+  "benchmark_note": "내 조회수 1위 글의 '물건+30년 동안 이렇게…' 셀프디스 첫 줄, ㅋㅋ 고백→이유→'난 이제'→'너네 ~해..?' 5줄 구조를 가져옴",
+  "products": [
+    {
+      "name": "눈금 스탠드 투명 육수 저장 소분 지퍼백",
+      "price": 9600,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8322446364&itemId=24022703788&vendorItemId=89549771247&traceid=V0-153-264be92144e62366&requestid=20261202180136919161561360&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/eGc3QoAMNMV6Kn3feIr9ZH1dW-tbWiwTBRTmctXxBxWul7Q-TeF1uvDsprMHQvRuO9Uxf2Rr-Jizu4Q5WUu2U77-L2ffaFeHyJ_VRGJsLnvLtXa6WYZWOL0snnxT6PF6jF3NFl450chrUTWF1ddF3bfld3G2llIFxoDU-4S0m-3lRPR9nP5lbHaTBMJALQQezs6EW56lVII3XlpWmMTjrj3ySAaeef6pzR1bbb4f_mQzlJTe3-6pYFhMaBmfid-kP7l_mSUN4pjR0M0lHsboa8hZFwMFLnvNc-Mzm5irqm5SPmgPT7fS3Co5Yl3awyZCZOIDsdo3MiHVSFKRLmJlO4i3pHDpxnt8Tm1WMj4gwIUqj5pNvLZc8IodvbnYYCvSMoDbeJNfrqwQdYuD7ewBCz_nIRePBK7K3qHiUfJL-S4p15743UvOWO30eMeEqwGTOQKKsOMEuPRuJ9LBXejgrjNq7dStCzaI_xlbd1mSTfGq7GRp9aJVcRm8a6jNc--cq7fc3zj8RnVicn3r5ob8xFSHybJLDAJq970pul225A=="
+    },
+    {
+      "name": "코멧 슬라이더 지퍼백 스탠딩 중형 60매",
+      "price": 5690,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=170016367&itemId=486458413&vendorItemId=4226718367&traceid=V0-153-09b56fe72b649567&requestid=20261202180136919161561360&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/nLARJ8ADzCRcQXuZnOgJAwgyA9dTXOS8S7Fzvt7fzaYDGY3wsz5m7_Bupo0Ew8G0lrJfARnGXsREEzPyANFm67wtIouN7lAc8lW3TU8Ly6iQyUEZQ2h5zxpMHMuLDQsENKBf49JEND00vWCsmZVTndew09UrFyP6PIV4u68RGmCnd2Bl5ouoIdjhzpE_FyQ-KOtGrB0332T28DQRfE802VXNZx7YlL3-nTt8GuUc5HQed70vBFVP6TzHsYvZnh4EhJeAzoBhMcjJI2_Agps8-HReurSuZe1vl_hs2WYpxurW9No9BYBY2ksMclMblzJCEvd_VGb50v3wjEA6sRNL9bWfdvG181Mj0seMXYczK5yHSoFTMId-ELHu_vaOUrNYVEdJJcC3RTnQrvKeNAnQ-JiEtY_sq9xRaguBX0eX7P0nqtIGKAOttNwOkt0h2csuwpcsslGw6yrTtsScVjbYwo2E72jlFHuPKCi6bErgtO8hfifVf775dRj19c-ONpBRhQMpenwNCWQZ7eBbkfM22w=="
+    },
+    {
+      "name": "덴라이프 국내제조 스탠딩지퍼백 Basic",
+      "price": 15880,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7534848753&itemId=19793207234&vendorItemId=86895737938&traceid=V0-153-fc398fa0afdb4f8f&requestid=20261202180136919161561360&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/q_2KOl44ZXXgCGdJqz68AldOdMGbFpqA_S2r9EOKRLJhLpvMr2iQm8mxMI5sAf36GRvuXpFLf0k1n_dXoEdhEakZJtBOyBC4cLFeq7QRULB3Du7CKhi49wDgFuFDSdtyEsfEqm33GLPslQLcXza6CWVSS43Dj8onpap11OzqPEiLzIBQouCMV3fImDMnbIOH8UMiEWiy6mBRUHiX8q8v0a1Fo90l1AfBcEX8yQgV8zH-5BG6xU5cJv128SizTt5MfWy3yFBdCMePGv3SsbdT3zvZkoOQMT63d5LaQbxZWrddiz1BrVAViBKSxv0Z3OhVwZKqQxQ0wmTcGr_ekuAYtlR_JBi8phoA24o_WgjiSHXvA6RvGMq0YLrukw3dU7w8V3uLG4iBBWd6P2YddteShXiaa5JOSSDBeoTAYfXcjPsg7haKY0xBDPD9EZmA7ylnja0RCLt_WxidNLnyiwyyAluknyrlERYiIrvxnQp36---MBbRaEZMeZhr1nYltoA4ps3KWmSFZCqH6aHHIX4="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 442,
+    "has_photo": true
+  }
+}
