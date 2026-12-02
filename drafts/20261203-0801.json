@@ -1,0 +1,53 @@
+{
+  "id": "20261203-0801",
+  "created_at": "2026-12-03T08:01:06.769544+09:00",
+  "publish_at": "2026-12-03T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 냉장고 냉장실 온도를 늘 제일 낮게 두는 습관 (세탁기 온도 글 후속편, 냉장실 온도 설정 각도)",
+  "angle": "차가울수록 좋다고 냉장실을 최저로 두면 채소가 얼고 전기만 더 먹는 손해",
+  "category": "주방",
+  "subject": "냉장고 냉장실",
+  "hooks": [
+    "냉장고 냉장실 온도 30년 동안 이렇게 뒀어... (9/10)",
+    "냉장고 온도 버튼 보다가 나 뭐 한 거지? (8/10)",
+    "얘들아 냉장고 냉장실 숫자 몇으로 돼 있어..? (7/10)",
+    "냉장고 채소칸 상추가 왜 자꾸 얼었나 했더니... (8/10)",
+    "냉장실 온도 낮을수록 좋은 거 아니었어..? (6/10)"
+  ],
+  "text": "냉장고 냉장실 온도 30년 동안 이렇게 뒀어...\n차가울수록 오래 간다고 제일 낮게 내렸지ㅋㅋ\n근데 안쪽 채소는 얼고 전기만 더 먹는대\n난 이제 냉장실은 3도에 맞춰 둬\n너넨 냉장실 몇 도로 해 놨어..?",
+  "subject_en": "home refrigerator fridge-compartment temperature control panel (digital display showing refrigerator temperature setting on a household two-door fridge)",
+  "image_prompt": "A household refrigerator's fridge-compartment temperature control panel is clearly visible in the center of the frame, a small digital display with plus and minus buttons on the door of an ordinary two-door fridge. Casual phone snapshot taken in a Korean apartment kitchen, slightly tilted angle, ordinary indoor lighting, a few magnets and a lived-in kitchen corner around it, not staged. No people, no faces, no readable text or brand logos.",
+  "photo_query": "refrigerator temperature control panel",
+  "product_keyword": "냉장고 온도계",
+  "benchmark_note": "내 최고 글 '세탁기 온도 버튼 30년 동안 이렇게 눌렀어...' 첫 줄 실수담 공식 + 각자 숫자를 답하게 하는 '몇 도로 해 놨어..?' 질문 끝맺음 형식을 가져옴",
+  "products": [
+    {
+      "name": "디지털 냉장고온도계 DTA-5070 냉동고온도 수온계 -50도+70도, 혼합색상, 1개",
+      "price": 8800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6057723192&itemId=11126138480&vendorItemId=78404792897&traceid=V0-153-efee3a7912d347b0&clickBeacon=5a5d57b0-eea4-11f1-81e9-48891c69fee2%7E3&requestid=20261203080148227307530231&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/bsLDqOu3dLJT9ghjbnRdWo1rlE6fMW_xdR5nfY2cVK2IpxY5Vn7euyQlgR0J09cLuYvFZ5LqOah7oSqkEDrkv_9Bl7pH2Vf4KW0h2vAYJtU1cKzgFXYNkzFoQLzg3oeKMSIA2fx2nLz8w2aXeXAeweUU_BpNgIVVX-x1kDcSwvBr11ZwOt_wikObPjf-iGeHiyRqXBmVby2sXTc0q7C5eo3UrzIAqxbVWEWwnhvEBf19cTQlbif9JKtvfRFdnbhSB0tsN9GHznFNFMFVfVvyoCqxWBJN0j5rj_7s2UAqjWnZWFjT97vB1Qg-_fYwH_Ml8ktsuvuN7QekOGucL-euTYEyHAHALC8n5wOM2KMwo4CMwIIIPj8FVroLi8RpiDqKGL1B-5DBs0zIM8oOZb6p5aT5G034dfEc_vYgYXWSKvPYSNbQf6KRx7LmZMRfopJ6lRcPRsWp4PiNrqQdtm2BoxXuYra9MnzUR3GjK2ulbWamMfhCUF835_HJu1Y4l_E-xZA0xdPtDt_px1aGXcwCkCwYx8TfLnjv-C5POM2MAMc="
+    },
+    {
+      "name": "아날로그 온습도계, 단일 상품, 10개, 1개",
+      "price": 9560,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8410984432&itemId=27156639828&vendorItemId=94124412859&traceid=V0-153-f9eaab1a3f3aed67&clickBeacon=5a5d57b0-eea4-11f1-ad0b-076e9617ced8%7E3&requestid=20261203080148227307530231&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/EoYJbYUb_PixkQ1zEvd-BghSW82U_0kOG0RrbxqLs4-cY9WWobKlHgnjUpDL-lVb-0dkXul1mm3Ld2XQvGOQ91_PHIhCyYVxxcQPhzkZW-DjkPIqVWoGsYg5HKWYftdqXAiRMhJ0oGUHnJrtff_ZlqCzlX1eKTqv1euuGv-jjipLqCz5mdv7Z2RLCI2_Sg5-9VZRKC0bxwdtpfxoQrhsVKS5zJUYHwWoxpjU3vjQIXYASQO57TUbiw-MEY5oNujvrFfKYDx4Y2qDXdfWNGMs0GSEU41v_cT5xyjLjduQVxrJhGNPbQnz2RUPJlCg4R8YP3_ph1arNauQs0yqVMCwPzcCiQuolweHUd-71KlTiRMM1sPzz3kdwlTVYfcU8CdtRM0oAxXzpRX3Wk1Qu7Zc1QsPZDd8GaHYOqiEFa2NoWT9fv3w15oGymsCq8JsOCo_drfvP9U2_Rylom53WIus6PKk5KkSyxNy2MEnE_K-1rCtQBylmb_gpEJ2BOcyo-6qrijaUV_9ohG12ZSm2fZu2S3pv9OhlbIJHw=="
+    },
+    {
+      "name": "랩앤툴스 냉장고 온도계 LT-144",
+      "price": 6350,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9672944951&itemId=28922107643&vendorItemId=95733555217&traceid=V0-153-1a0b3d5c29633016&requestid=20261203080148227307530231&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/NlfiaFxp1kiJS8oYNjrpwkXlGWgvQYKwi2KG2ycseYy-chgzfJunRcuJBnCHkEkyXIzzcUC7IQhealO98yxvaEY1Zdoo-lf9uYxE-kqHxWoE8HP4QD8SLm7rYW5omDbIW50o5gkfJZGYwK2KlNFfUiwsZdt9KnOflj56SadKMKQHYAq3kw4oGGz-Vn1yHURmaZ6gcU8oxIM9U4TBqeFt_AU592Got5VnSBS5s1CCzwmkehPpvJn-qizRsdsiaS82tw0XCOjpaEMiN5OxACAAX-IS0hZcy9oGAx6BA_M1SjTaPSj7xLgDLdWPxAd_UnX4fwr9riMx5tP2AYMWL1yMAQjRpPZ7lxHhGbxV0bIiVC7j1LM5qUlOG2-IxKQjrDupnH4lJUvTWksznp7ERqWr44UmrLuNDtR7I8a9dtWREzO9bHma9nTlZcm4emcs_Au7Ip3mBf5bcmvPCnyGu3q6L7C8SMlLIxGJ7WppU9wOP_bRevRgKVsw8MaLW5sLxuayE9zPccFIh3EI0SMKM-U747BzU34="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 444,
+    "has_photo": true
+  }
+}
