@@ -2,7 +2,7 @@
   "id": "20261202-1801",
   "created_at": "2026-12-02T18:01:01.227657+09:00",
   "publish_at": "2026-12-02T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 지퍼백 바닥 접힌 부분(스탠딩 거셋) 펴서 세워 담기",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 442,
     "has_photo": true
-  }
+  },
+  "threads_id": "18144028822628344",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgcgZbum1M2",
+  "reply_id": "18084514922379539",
+  "published_at": "2026-12-02T21:01:38.532310+09:00"
 }
