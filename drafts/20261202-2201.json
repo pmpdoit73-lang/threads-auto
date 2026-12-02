@@ -1,0 +1,53 @@
+{
+  "id": "20261202-2201",
+  "created_at": "2026-12-02T22:01:06.146173+09:00",
+  "publish_at": "2026-12-03T07:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 냉장고 계란칸·전기밥솥 말고 — 쿠킹호일·랩 아닌 → 고무장갑 아닌 → 에어프라이어·세탁기 아닌, '전기밥솥' 아닌 → 페트병 아닌 '빨래집게' 아닌 → 커피포트 아닌 → 머리끈 아닌 '집게' 아닌 → 수건걸이 아닌 → 무선청소기 아닌 → 식빵 봉지 묶는 클립(빵끈) 대신 '봉지 접어 묶기'",
+  "angle": "과자·식빵 봉지 남은 거 집게 찾느라 헤매던 습관, 봉지 자체를 접어 잠그는 법을 몰랐던 손해",
+  "category": "주방",
+  "subject": "과자 봉지",
+  "hooks": [
+    "과자 봉지 30년 동안 이렇게 닫고 있었어... (9/10)",
+    "과자 봉지 먹다 남기면 너넨 어떻게 해..? (6/10)",
+    "얘들아 과자 봉지에 이런 방법이 있었어? (7/10)",
+    "과자 봉지 닫다가 나 뭐 한 거지? (8/10)",
+    "과자 봉지 집게 원래 필수품인 줄 알았는데..? (7/10)"
+  ],
+  "text": "과자 봉지 30년 동안 이렇게 닫고 있었어...\n집게 찾다 없으면 고무줄, 그것도 없으면 그냥 둠ㅋㅋ\n근데 윗부분 2~3번 돌돌 말고 양 귀퉁이를 안쪽으로 접으면 잠긴대\n난 이제 집게 없이 이렇게 해, 하루 지나도 덜 눅눅해\n너네 남은 과자 봉지 어떻게 닫아..?",
+  "subject_en": "half-eaten crinkly snack chip bag with top rolled down and side corners folded inward to seal it",
+  "image_prompt": "A half-eaten crinkly snack chip bag with its top rolled down and both side corners folded inward is clearly visible in the center of the frame, sitting on a slightly cluttered Korean kitchen counter. Casual phone snapshot taken at home, slightly tilted angle, ordinary warm indoor lighting, a few crumbs and a plastic clip lying nearby unused. No people, no faces, no readable text or logos on the bag.",
+  "photo_query": "folded chip bag",
+  "product_keyword": "봉지 밀봉 집게",
+  "benchmark_note": "내 글 상위권의 '○○ 30년 동안 이렇게 ~있었어...' 셀프 디스 첫 줄 + 'ㅋㅋ' 실수 고백 + '난 이제' 경험 말투 + '너네 ~..?' 열린 질문 마무리 형식을 가져옴",
+  "products": [
+    {
+      "name": "[국내검수완료] 심플베이직 밀봉 비닐봉지집게 대형4P+중형5P+소형5P, 1개, 멀티",
+      "price": 6980,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8797560863&itemId=25613674628&vendorItemId=92604123803&traceid=V0-153-3288900478456536&clickBeacon=85528c50-ee50-11f1-966c-0dd0a7a3f476%7E3&requestid=20261202220142574256915350&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/bANb7uFRcPS3uB40bHYMPA0fNB8Eb1p7s9kGou4qdLFBh7CnGyeEkAUfcA8ZvI_aQkA22isb4iqHctYxiO8-TwxZHV7BjnhxJX722VRfPveb-bV_fa0kVRgDZQosVBKpjyzuHM4JSj7Ss9ATOKXBk4Z5LyjcNWoJNqM1Lm25wISLP-TrT8N-yAHMwcl-0TcPa_UxugI9biHPbWMJ1kw2Sn010yrmrU-qDo7nMUp298K3nv7Gp8UUC-wyqm74YK7konYrYYHOreZMIqR2hIChMpRWDtertFyttOL9YD8oplj7iQXATkAEVI9X-igkyyORfOBnYTQj8soqzgkj0hTGs5OYHewA2qt2BT44ghowilJ2fpEjMpzsGqT1ot1YJjb9e5rHv-_OyF-H6oKjg0ESt1bVnh0Ygj9zLCErcj64pSwB8ZIpx-bIR0eXJOZxXDCaG0Rsnbm-h87C_k5YaHk7aZN-Rqsz1udp3Is6NvHcOMcanoIqKf5LqTyJABX2KQVvON8PoTjTnaH_yCV_DlMFWRTfekt-4lKBfeZSsyLuPqtwSwSc1QLCxITBnbRCmYmjqni9kFrUA0_RIbc="
+    },
+    {
+      "name": "다용도 봉투 클립 밀폐클립 봉지 집게 소+중+대 1세트, 12개, 혼합색상",
+      "price": 4850,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9623271795&itemId=28737748058&vendorItemId=95683341533&traceid=V0-153-819c133a975aee94&clickBeacon=85528c50-ee50-11f1-be63-f8839f76a722%7E3&requestid=20261202220142574256915350&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/qDVHDBePCLuYHOSzqIvZnUAo4F7U3A_4JSundm2JNUbFdIo4L-fQCewlOZJmiKdxQVXZ75d3nZyI8_iE6tqH_SjrMx94qqUsR7BCuIBlQZRVKavOHBmwPvhjdl-VHftc1bbcYyGIdZxAPfbblBNulV5YpS3KZxdBY-bUd454cY9OtRmLU5yDFqgtkXI0YbB2CV019V2i5P8XcSqqXYKMaNwIIicnrqfL-pwMypIufXlLUlkkik-XID3TKmX33wvIHn4AZzbSELFWlQtMSxU1reniqexRg3wsW67BxXpMfQttP39SIWPfJt3-acKKOiMKLJhgSce1TeUwBgi7HpIL_kKE-cbsIUUzu8sLHGRasR1-cfVbw8-5XvfjFoUpImR16CMVhDuzch524iatnGHwlrjOoCZcmyRzeoezzg7EM4We2B6i2LEtcTwv-kTJ21NBNVGMjF7DkyxBUSpeSWyioSOZqyiiph5pyVNX4zQSwTzfZyc6GHT_6hUK41s17HKinWThSKFQXuk8pOu7tzHaHh4JagUBgDg="
+    },
+    {
+      "name": "이케아 봉지 밀봉 집게, 2set=12개 ,밀봉 집게,(그린+바이올렛컬러)",
+      "price": 5690,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9619504659&itemId=28803954580&vendorItemId=87098126238&traceid=V0-153-8e6ef257285f872b&requestid=20261202220142574256915350&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/x9TCzMLlsXSfnEW7x2DqUWL49BSYnqlwkgVznc3u3tHYEfJU6S4fU9sZ-yozYQkSp7WIt0IzzaltxcnIlJOQqWAohAwfWZNDR_mRL7C2jbkMioWhmM752zzT6UQGFlpX0SNofwAlGBdV281SfonS7RyXKwu4MzhC-IoVjErF6PuLbvEMCxT5qcvKLmQb4W8E0ocmIQm-7A0SRShg7VF3C_GxHzKQliauQsRzV9bPPykk2iEyDgVpUnEOtAcIGeJf8ms0hvGBg8CnYP70n_AaGIkjiGsl0X-ShzwTi7dlPJPbeXyRp2-aCUpU6YS0IrSZmr01hJhpI0i7DyKunLB6SwPwldzN71z7ny8OsWO97YB4F8WMFRossWsm0ZnfMIcPBg32MqF0MVOE16P1bAiF46VFSqCvRwfl8RU305hnRa5GzJ0xV2Tth4rYLiBlsfUeCOIhWcmi_dyR-ARnqLP1w4Fhw5h--l2MKjHx_IptwB2M9-blPTo51gGFr5cgKXq6Ga5Rlz8TLSz4KfBRauv2fl7fIj6Bnz_V6X3lFC4Fa3Oz05A="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '윗부분이 열려 구겨진 빨간 감자칩 과자 봉지(로고가 뭉개진 Lay's 비슷한 봉지)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 443,
+    "has_photo": true
+  }
+}
