@@ -1,0 +1,53 @@
+{
+  "id": "20261203-1401",
+  "created_at": "2026-12-03T14:01:05.297770+09:00",
+  "publish_at": "2026-12-03T18:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 김치냉장고 아닌 — 멀티탭·세탁기 말고 → 냉장고 제빙 아닌, 정수기 아닌 '에어프라이어 바스켓' 아닌 → 전자레인지 아닌 '수납 정리' 각도: 수납장 문 안쪽 공간 대신 → 신발장 아닌 '옷장' 아닌 → 랩 상자 톱날 반대쪽 아닌, '청소기 헤드 바퀴 엉킨 머리카락' 아닌 → 고장 오해: 식기세척기 끝나고 문 살짝 열리는 '자동 문열림' 기능을 고장으로 아는 것",
+  "angle": "식기세척기 끝나면 문이 저절로 열리는 걸 고장인 줄 알았는데, 건조 돕는 기능이라는 고장 오해",
+  "category": "주방",
+  "subject": "식기세척기",
+  "hooks": [
+    "식기세척기 문이 혼자 열려서 AS 부를 뻔했어... (9/10)",
+    "식기세척기 끝나고 문 틈 벌어진 거 보고 놀란 사람? (7/10)",
+    "얘들아 식기세척기가 끝나면 지가 문을 연다? (8/10)",
+    "식기세척기 고장 난 줄 알고 문 꾹꾹 닫았던 나... (8/10)",
+    "식기세척기 문 고무가 늘어난 건가..? (6/10)"
+  ],
+  "text": "식기세척기 문이 혼자 열려서 AS 부를 뻔했어...\n고무패킹 늘어난 줄 알고 꾹꾹 닫았지ㅋㅋ\n근데 이게 자동 문열림이래, 김 빼서 건조 돕는 기능\n난 이제 끝나고 30분쯤 그대로 뒀다 꺼내\n너네 세척기도 문 열려..?",
+  "subject_en": "built-in kitchen dishwasher with its front door automatically popped open a few centimeters after the cycle, steam escaping, clean dishes visible in the rack",
+  "image_prompt": "A built-in kitchen dishwasher is clearly visible in the center of the frame, its front door slightly popped open a few centimeters after a wash cycle with faint steam escaping. Casual smartphone snapshot taken at home in an ordinary Korean apartment kitchen, slightly tilted angle, dim evening lighting, cabinets and a dish towel nearby, a bit cluttered countertop. Realistic, unpolished, no people, no faces, no text, no logos.",
+  "photo_query": "dishwasher door open steam",
+  "product_keyword": "식기세척기 린스",
+  "benchmark_note": "내 글 '국자 30년…장식인 줄' 구조(오해 고백→ㅋㅋ→이유→난 이제+숫자→'너네 ~..?')와 공감 글의 '나 뭐 한 거지' 셀프 디스 실수담 형식을 가져옴",
+  "products": [
+    {
+      "name": "공간케어 대용량 업소용 프리미엄 식기세척기 린스, 1개, 18.75L",
+      "price": 14730,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8374525431&itemId=24199833439&vendorItemId=91217437282&traceid=V0-153-e53ab6c50b29266a&clickBeacon=9ac54e70-eed6-11f1-bf79-ed2ab7699664%7E3&requestid=20261203140131098208735296&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/te5ZgE_R7kvB2D6TtVG0NimJN2VkV9uDX9WJLj9GugbwQBVN8XzpOTPf2o6XUSFTBts2c6sdfX-rGJoLNyPlT52_M7Zgs0d9IrURsHazd7kRZFkmiX2wSU4ubvc9FGAXjH0lsNVFl1B4g3nBROL1mNq4_AjImN7OcvOkJyawH_WFWKk4wLF4a0qUetKxGyZ2AN0Gma4t4IrfgsdPSqejmN74GFDdcLVWsjTIU7_5I-ItY92oHUMI0L9RLjTdfdkUWGtaaKOjGTZR9-WiiiZwOx1Xs5HwmnGQgiQZ0kF_X_D6ZXWLEqbqZtkFBJ0pAr-qIn4007uf00O3lqu9nynlLPTy0oFfonvU3z9uaEXTVHfs5Qw11oW9-YhRTS5btRiqGVT8iW1tZqGr7dOU_DbgP3FhqbMnpCz6lEFfTnRwdWQGORT3DYbyDtKhqax6h9IQapora2vhM0w3K97m6_hXI5jq0Y0VLrp6XMIcE22e7sPi60bf5I-sLsr5ghvdSPmKgWt2FVPTQfRnGZYT9QX0PHRfz7VJW9E="
+    },
+    {
+      "name": "공간케어 대용량 업소용 프리미엄 식기세척기 린스, 2개, 18.75L",
+      "price": 22680,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8374525431&itemId=24199833437&vendorItemId=91217437274&traceid=V0-153-e53ab6c50b29266a&clickBeacon=9ac54e70-eed6-11f1-bdd5-306138f90bb9%7E3&requestid=20261203140131098208735296&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/iMiL8kpyFbg8KYAQiMtFXc7KjS07QQJ0RBVEl2YIzzB6yEAQwmdqo3Brlq3g0D15SAt2ExtsiFlxHULgb7jXbFulfcpunfVtbml0eOpK6BKUCHjhMNWUeQIjYktOk0qI_KHdlR4nhfLCwcJItCy1d-3BngFR3DOadnKx8EbSK3xHlgNnlnkz7Lbt0L1bv_hUz7_-7E-La4tvpoIIsL4EGH1AUmIXctLalga2j3cMd193fAk71bdMjUWI35d9Ga2YbPubJeheVlah1atyun0eUPMnNHEuGtYxaE1Yz40rLiqja9vP3jhgvaZ-RWYpxUNB1J2jidcoazLSMX10ZTzsojFdWaSwmh1KCx9A1L2QT4py1Os4xyy5EZdxj5lkjvwpLX8UfzVq5sDLRDp33CEYjjU7onXJxbb_Z6ZTckoCnE_6ASgd44tVhz_pioqk-qA0WRJ710o5fRxPB-jHLyYJ5iTx6kVX5qaZuNcN90HgFbMIRfCerDoC9Q_RWyKhuks-HSluc2gheV3zkn5AiGJrinkgDlPqOdc="
+    },
+    {
+      "name": "자연퐁 스팀워시 식기세척기용 헹굼제 린스",
+      "price": 13900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7246255499&itemId=18422322605&vendorItemId=88376555817&traceid=V0-153-34119001f4b4b122&requestid=20261203140131098208735296&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/gxY0o5bzwXj5rPqwg3DnU_RsvjVi2aX97smFtDKCbbNG9enZmjDscJHd6PFZfh2In-ydmQNWdfGuFHvCUwttXotWIt-Pl5GmO1HE64K8fgYz9ugUrlb84KEi2xErDYBi9aS8zwVbGBf9wHCWsR8TMgIeFhOxEE7VbixOx7Ahvbd_7HJbivAsot6CiJfmEz8L_qwScAwsUbf-bqsm_l2KSiqCD2nJxu8WH8dYDKc2YyqSXORNagYY_XxuBTlah6h0Gd7uKX9WompfDBsSwUw1FHgtNdB3_9xU0w3y1YGi8u4zgN8CXh_O1bWuF-iu1LpOQAQvohZr4kDAwTsJg64MdPlAj3ROjG8dUGwmHUNyuL3hmz8V2qOatUZYgCTOO5lTp1BJXUWIQQ9WzaHj885pkRQ1sVZYrOMtMv9yMlhC3GPTgUDeoS-wovTH1eA-eqog4WUv_hLC78DRvq0AUtt_f5goHw94Y7dH3aj1llgee3HBSHAQeEEnOxr-jbkITJLESVpNMEZiUos4YMhvzxcjRkFmccCg4P11NoH7x16Ip3_FAbfMMQ=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 445,
+    "has_photo": true
+  }
+}
