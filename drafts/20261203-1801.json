@@ -1,0 +1,53 @@
+{
+  "id": "20261203-1801",
+  "created_at": "2026-12-03T18:01:39.796179+09:00",
+  "publish_at": "2026-12-03T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "[단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다 (계기만 참고) → TV 리모컨 숨은 기능",
+  "angle": "TV 리모컨 말고 — 리모컨 버튼 아닌 '셋톱박스 전원' 아닌 → TV 절전 설정: 화면 끄기(소리만 켜기) 기능을 몰라 라디오처럼 틀어놓고 화면 전기 쓰는 습관",
+  "category": "살림템·가전",
+  "subject": "TV 화면 끄기",
+  "hooks": [
+    "TV 30년 봤는데 이 메뉴는 처음 봤어... (8/10)",
+    "TV 소리만 듣다가 나 뭐 한 거지? (9/10)",
+    "얘들아 와, TV에 이런 버튼이 있었어? (7/10)",
+    "TV 틀어놓고 설거지하는 사람 나만 이래..? (6/10)",
+    "TV 화면 꺼지면 고장인 줄 알았는데..? (7/10)"
+  ],
+  "text": "TV 소리만 듣다가 나 뭐 한 거지?\n설거지하면서 뉴스 켜놓고 화면은 안 봤거든ㅋㅋ\n근데 설정에 '화면 끄기'가 있더라, 소리는 그대로 나와\n난 이제 라디오처럼 화면 끄고 들어, 리모컨 한 번이면 다시 켜져\n너네 TV에 이 메뉴 있어..?",
+  "subject_en": "living room flat-screen television with a black dark screen (powered on but screen off, audio-only mode) and a TV remote control in front",
+  "image_prompt": "A living room flat-screen television with a black screen sits in the center of the frame on a low wooden TV stand, a plain TV remote control lying on the stand in front. Ordinary Korean apartment living room, slightly cluttered with a tissue box and a mug nearby, afternoon window light, casual smartphone snapshot, slightly tilted angle, no people, no text, no logos.",
+  "photo_query": "tv remote living room",
+  "product_keyword": "TV 리모컨",
+  "benchmark_note": "4만 조회 글의 '나 뭐 한 거지?' 셀프 디스 첫 줄과 내 글의 고백→이유→'난 이제'→'너네 ~있어..?' 질문 끝맺음 형식을 가져옴",
+  "products": [
+    {
+      "name": "LG TV 전용 무설정 리모컨 L1",
+      "price": 11000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9037291293&itemId=26513094799&vendorItemId=93487618019&traceid=V0-153-1237f184bdc8a945&clickBeacon=346bb4d0-eef8-11f1-a56e-056e18671d06%7E3&requestid=20261203180202282260659807&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/qqGUQFEbTzfaQXNfqnN4gepfrf16vOwpR8lc6BG6S5A-rhwiCPJAVWeqhak1C4CsQASxE6t6ArC7PWyQMILPlVKpo00GQLmViiV3x4Pjb1Zy_WdjJzjqKsiHT-wxEcIEL1hNtftNu3OQFrgsFjdxTJPhLTvOsM_dCu8ESrfyLOAKiSdn5p-IENw0_vXKKAi_4P934un8EZwv8z7v2uNY_BH2-8dXyXkbScYvATKAZMv19t7im55VBIvm4rcpaD-3obGr_3XLj3IFv5dyOMoE1MiVH73jegEF_j-pxfFl5kp6BFtCr2A2koPnZNPwgTGG9rQ0hpH_RyiX_d6M0INACupM1p4Dg-9w7kWDOXFUWqq1HqgHLiJChh69PExXmE_7CFo1Rsoyn4Uw4Wez73yeS5kzXdiCcaS0URuoEKIOqEIfVsisOaGfBnzUCuJi18MJ4tJBraGmCS6KcWwKVwhdIyXfhxYW9GO3VKZZSnJ1hvXdHuszj2HR_rsEc8boodvuxirCqRpfmHfO12ZPEcLXu1y24hjYgveI6g=="
+    },
+    {
+      "name": "삼성 TV 전용 무설정 리모컨 S1",
+      "price": 11900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9037217177&itemId=26512756123&vendorItemId=93487287155&traceid=V0-153-883515e416139e7c&clickBeacon=346bb4d0-eef8-11f1-9b2a-11398ff3b553%7E3&requestid=20261203180202282260659807&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/sz_keILEgfFjxqLPsxx1dfYVg-zBf4TUSA62a3hbnx6auZR4qRozJeYBDmphFnVpO1QpvCx_oiaaWILo3J4FRoBXrSVDrIzD62Fwm9ps2yj5OPU5WRH8th-RjJXdf_suA9Es2pA8YWEM48-VDXAtWus8rwVLpuGqASt4TO7sUjuHu2iczNvsO4Pqv9cZVDn2pg9eTrHKZMHsauYPkBVcjUkEmGHNfEDPoDi8jZb1N4Pk3crjYv7ModV559pZvNIssdymngWwQhLgLBOV_G4gi3rqBrPjBR9DmcHMyhbJvGE1XFUHM0FAiIvHZhlezNjdI1Xlpaevq5UKsSMGKcRdHHVfcogSnEUhRjN8gY255O8vu0Xo1U4WLLnbIlQe9WJhzXO3lDYkOuvfo-uPJyqs3pWYwkk6fpslhk1gcFwEOSIBYvnhfqR46wFs6I-2ULdLfvKmU-JS4yv6guaNqfJQktM9klnLyuQbGETl5OiWeUZy31DknNEe_l6cjxCWcg10XNagkzQWMLiZlCKHuCBRTgBDpN7S2n1W"
+    },
+    {
+      "name": "KT 기가지니 AI 리모컨 TV 정품 새상품 지니티비 셋톱박스1/2/3 호환",
+      "price": 19700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9636683156&itemId=28790612250&vendorItemId=95142411874&traceid=V0-153-e01b04964fa75597&requestid=20261203180202282260659807&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/2hY0OFvgFrb-KqHY2uMVnf9_asvCUnJ99zycSR5FFN8WmZlP83N7hToXY4DdWz5wdLeRfN4cYa13DjIaxAkp3P1951wSV4Mcc2piGxLro81nBUtQ91xK1OIS8lGD_ASOIenhJKVSfgafDrh_nIP_0vZbySe90DaXkkDHCs8m6TMWQKgG2xShl99y8uA6fUxq2Wy8oHX855cow458rk-11-kh1m4A3tc9TLa4Wl5JE_KBn853srSuXVKTa071oFy-MzF48ZDXvJgVLLn0Nnx_2FmVzlRJXAIGpTKQAu9yUybkuOB90BUeC3W4QLol5EScWgeFCAGkSXmYUddFRKa0pcwMVbNBdJgkIKRMp4ZGCLkc0t--K3Nsa0XrIMZ6Qf1H7xitCbp-kq0uGuKxzbYC8j9e2znjvcLCJFKvieM1gFVfCX4LZZ27aLJCnq5vCS-aQxS7zKqX7awrofXhijtjcRsVRMFb5_-5gTOy_PKNrtZ2PATFrrwmy7S3NrL6m-ZP-PcYL8GMrAKp3IGQW5vXm_3dMn95yBLCI-5mbp9U7GMj4Y0="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 446,
+    "has_photo": true
+  }
+}
