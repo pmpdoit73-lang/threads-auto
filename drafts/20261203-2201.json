@@ -1,0 +1,53 @@
+{
+  "id": "20261203-2201",
+  "created_at": "2026-12-03T22:01:40.566980+09:00",
+  "publish_at": "2026-12-04T07:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 다리미 스팀 말고 — 청소기 바닥 헤드 아닌 → 고무장갑·지퍼백 아닌 '전기면도기' 아닌 → 랩 상자 끝 양옆 고정 탭(랩 빠짐 방지 누름 버튼) 용도",
+  "angle": "랩 상자 옆면에 '누르는 곳' 탭이 있는 걸 모르고 랩이 통째로 튀어나와 롤을 손으로 잡고 뜯던 손해 습관",
+  "category": "주방",
+  "subject": "랩 상자",
+  "hooks": [
+    "랩 상자 30년 썼는데 옆구리를 안 봤어... (9/10)",
+    "랩 뜯다가 롤째 튀어나와서 나 뭐 한 거지? (8/10)",
+    "얘들아 와, 랩 상자 옆에 이런 게 있었어? (7/10)",
+    "랩 상자 옆에 동그란 표시, 장식인 줄 알았는데..? (8/10)",
+    "랩 상자 옆면 이거 나만 몰랐어? (6/10)"
+  ],
+  "text": "랩 상자 30년 썼는데 옆구리를 안 봤어...\n뜯을 때마다 롤이 통째로 튀어나와서 손으로 붙잡았지ㅋㅋ\n근데 상자 양옆에 꾹 눌러 접는 탭이 있대\n난 이제 양쪽 2군데 눌러 두니까 롤이 안 빠져\n너네 이거 원래 알았어..?",
+  "subject_en": "household plastic cling wrap roll in a long rectangular cardboard dispenser box with serrated cutting edge and punch-in side tabs",
+  "image_prompt": "A household plastic cling wrap roll in a long rectangular cardboard dispenser box is clearly visible in the center of the frame, lid open, side tab pushed in. Casual phone snapshot on a slightly cluttered Korean kitchen counter, a bit tilted angle, ordinary warm indoor lighting, some wrap film hanging loosely, a cutting board and dish rack blurred in background. No people's faces, no text, no logos.",
+  "photo_query": "cling wrap box",
+  "product_keyword": "주방 랩",
+  "benchmark_note": "내 조회수 높은 '○○ 30년 썼는데 ~했어...' 첫 줄+셀프디스 ㅋㅋ+'난 이제'+질문 끝 형식, 42,193 글의 '나 뭐 한 거지?' 실수담 톤을 가져옴",
+  "products": [
+    {
+      "name": "크린랩 위생랩, 100m, 2개",
+      "price": 13220,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6122427900&itemId=87300110&vendorItemId=86690766363&traceid=V0-153-b6c4d1741f7a425d&clickBeacon=c1dfb340-ef19-11f1-923e-15ee2be26da5%7E3&requestid=20261203220212971031258684&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/ov_xA6W__2A0yrNaotuQrFacR9XQf-UA9f3Dp8LQsJN-HuCe9Os0U0XJq1NbWQW78jgL69WIqv5RT4aAwjminzU6IJ1h3tl2x4S7iXuKDRsVu5vntw9BpajzaPcZtL0Z5jWjG_vswjKRHmnEd1lk_TCfpb34zaLPgJ1lHBXAN0gpzoCeyza4k6SqPJfzBJZ6lEsC9FizwoyFeBfaVEUdG3SNy1_Z2xk_yNm6AHKxFXk5Sp-Y283eWwD3iOTkPqLdh9sPiPKwRljJXkTOGxJQUsaLfpeISxQxpAW_zTSWBdVr-RuxPcbDPXgUB7Sl-EYSIplSGEz9cuDXHqoKNqNRe3UzR_8rv9nQ4bUnTUyQIHMcdzrn8k6oIL4gr35y39PPbY_HpNBRYxFD265oIixd1_Yam57GRiHz9RDPdk6jvR3ON-hv533H5N66BPwK7EznhRgXu6dp1pX__aU5nBiHSHN40PWKof542RUwEkRopNipKUSniM1TltvrYvEgszIwLuceE0wDJw=="
+    },
+    {
+      "name": "크린랩 위생랩, 100m, 1개",
+      "price": 8230,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6122427900&itemId=19573479434&vendorItemId=86681217228&traceid=V0-153-b6c4d1741f7a425d&clickBeacon=c1dfb340-ef19-11f1-b2c2-fb4ae26be6fa%7E3&requestid=20261203220212971031258684&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/qphcnSDmE_QOe23qqpdlq-jIPa4mvcyMjbXFM8KmzEGvvD1PXcq0sq5U-4V4M6dRYjBx12uvg2fhc9BcDt21kFGCBIk1sH-vH51RaOlmtKam7BaQrLdZWKs4D61g4bqo9Lg6HAg-77AkB8it16vg-TLMInk7Tzh5C-OoRPKezL6U0ohTvxQ95fIJtvpvtKzfYsWH15WiIXO2zN388WrcNmEcnqBHpQjqW-pv6juNLDERKFjoTgUC2Ne1O5-qpyHEyPpT55bLPymmX_PULs7WqtGebYkTaeqRVRGCUgeQNOXS0LOQorXSXczMk5snFOtHPdPSxCvc0--3XhnYSp0QuHCZxTpO-bKV-L_iI2IEeH1paXVbuHL5SVB6oKz9dSpV7IrTjnf-nd-7RoXcAaQQeTmRdnpVdJ3ud3CIuVQVxaT-lN49xa_Hkuy2foKLNT_tJKD6I70oZ7l7goX1cGaozN8e8B0LYPeblIdfhuBuCrBOj2NjB3lbUe9ZbvLdWIoEzNS7Sa7OA3xpjKfLO2AaQtR-S6aTkB2DUC_rXEKMQjk="
+    },
+    {
+      "name": "코멧 슬라이딩 커터 위생랩",
+      "price": 5510,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5582056148&itemId=19134711130&vendorItemId=86254248393&traceid=V0-153-896c053d8496d801&requestid=20261203220212971031258684&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/jhEnQdW-P-zvaCtVjvIPQQLZ3H7WDNgXGdkb-3erA656kF-uiWdITuUS_NoXZcCyxvb-DkWq3tmydZlfB-ULedRbv9WH-O04iZ_Za9EFA1XjrGG_IiZQIh4tlWpx_3_7UxLdRp76RUnBKp3PC2ZRhUqkDfTgsZFPP9EdBxfGDoVSaSgf7RTcTWtsqFQE1_n0ye3dzgCnPnDH0otkgHzM19qmfcM1O9FnJjj6ZpaT_fwyg19YAKqIiuZCEvrTtfJ3HM0Wc9qpFYsyNDr3gs9ecNzVYNy-OyNnY2GQwUyUS2AuX4En8CGGUo4l3gg0l5FTdx0l8kFEaJXZOobbTn1-HFKEyQCRwwFPrMPz22ZnVxHMS96IaZe1BM7Lc-1ifYjUgmYweWR9zoNLQ0NiOvCQaQSYn3jLmHn3Vn8Y2vh8bpd94ceDsAXnk5bXRUvxMZs6TJmSukx8Bk9nDyMeA7oV2hc-DbWQ4LL0NNTlS3TXPnMH3a6U6gt9DBKgZy5GEP0XwCfaJcDfyZ0oOxZCtyXjYjL3DA=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '종이 상자 안에 꽂힌, 비닐 포장에 싸인 랩 롤 형태의 물건 (랩 상자가 아니라 포장된 롤)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 447,
+    "has_photo": true
+  }
+}
