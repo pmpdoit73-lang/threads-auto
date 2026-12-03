@@ -193,3 +193,5 @@
 {"t": "2026-12-03 22:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1841, "out": 198, "cache_r": 0}
 {"t": "2026-12-03 22:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1841, "out": 198, "cache_r": 0}
 {"t": "2026-12-03 22:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 1841, "out": 223, "cache_r": 0}
+{"t": "2026-12-04 08:01", "task": "글쓰기", "model": "claude-opus-5-5", "in": 28643, "out": 1424, "cache_r": 0}
+{"t": "2026-12-04 08:02", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2642, "out": 195, "cache_r": 0}
