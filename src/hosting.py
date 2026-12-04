@@ -172,6 +172,10 @@ def verify(url, data):
         return False
 
 
+class UploadFailed(RuntimeError):
+    """모든 저장소에 올리기 실패 — poll이 이걸 보고 '글만 게시'로 넘어간다."""
+
+
 def upload_temp(image_bytes, filename="post.png"):
     filename = _real_name(image_bytes, filename)
     errors = []
@@ -189,7 +193,7 @@ def upload_temp(image_bytes, filename="post.png"):
         except Exception as e:
             errors.append(f"{name}: {str(e)[:100]}")
         print(f"[hosting] {errors[-1]}")
-    raise RuntimeError("사진·영상 업로드 실패 (" + " / ".join(errors) + ")")
+    raise UploadFailed("사진·영상 업로드 실패 (" + " / ".join(errors) + ")")
 
 
 if __name__ == "__main__":
