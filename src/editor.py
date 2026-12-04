@@ -252,6 +252,67 @@ def _scene_clip(stage_png, bubble_png, motion, seconds, out, y_bubble):
         raise RuntimeError(f"장면 만들기 실패: {r.stderr[-300:]}")
 
 
+# ---------- 배경음 (직접 만든 소리라 저작권 걱정 없음) ----------
+
+BGM_BPM = 112
+BGM_CHORDS = [  # C - G - Am - F, 밝고 가벼운 진행 (각 음의 주파수 Hz)
+    (261.63, 329.63, 392.00), (196.00, 246.94, 293.66), (220.00, 261.63, 329.63), (174.61, 220.00, 261.63)]
+
+
+def make_bgm(seconds, rate=24000):
+    """통통 튀는 아르페지오 + 부드러운 베이스 + 살짝 찰랑이는 소리로 된 밝은 배경음 (WAV 바이트)."""
+    import array
+    import math
+    import random
+    import wave
+
+    n = int(seconds * rate)
+    out = array.array("f", bytes(4 * n))
+    beat = 60 / BGM_BPM
+    step = beat / 2  # 8분음표
+    bar = beat * 4
+    rnd = random.Random(7)
+
+    def add(start, dur, freq, amp, decay, wave_fn=math.sin):
+        s0, length = int(start * rate), int(dur * rate)
+        w = 2 * math.pi * freq / rate
+        for i in range(length):
+            j = s0 + i
+            if j >= n:
+                break
+            env = math.exp(-decay * i / rate) * min(1.0, i / (0.005 * rate))
+            out[j] += amp * env * wave_fn(w * i)
+
+    t = 0.0
+    k = 0
+    while t < seconds:
+        chord = BGM_CHORDS[int(t / bar) % len(BGM_CHORDS)]
+        notes = [chord[0] * 2, chord[1] * 2, chord[2] * 2, chord[1] * 2]
+        add(t, step * 1.5, notes[k % 4], 0.22, 7)  # 아르페지오 (톡톡)
+        if k % 4 == 0:  # 박마다 베이스
+            add(t, beat * 1.5, chord[0] / 2, 0.30, 3)
+        if k % 2 == 1:  # 엇박에 찰랑 (짧은 잡음)
+            s0 = int(t * rate)
+            for i in range(int(0.04 * rate)):
+                if s0 + i < n:
+                    out[s0 + i] += 0.05 * (rnd.random() * 2 - 1) * math.exp(-90 * i / rate)
+        t += step
+        k += 1
+    peak = max(1e-6, max(abs(x) for x in out))
+    fade = int(min(1.0, seconds / 4) * rate)
+    pcm = array.array("h", bytes(2 * n))
+    for i in range(n):
+        g = min(1.0, (n - i) / fade) if fade else 1.0  # 끝에서 서서히 작아짐
+        pcm[i] = int(32000 * 0.9 * out[i] / peak * g)
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(pcm.tobytes())
+    return buf.getvalue()
+
+
 def _wav_seconds(wav):
     try:
         import wave
@@ -261,7 +322,11 @@ def _wav_seconds(wav):
         return 0
 
 
-def product_video(image_bytes, scenes, price="", voice_wav=None):
+BGM_VOLUME_WITH_VOICE = 0.18  # 목소리가 있으면 배경음은 작게
+BGM_VOLUME_ALONE = 0.45
+
+
+def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True):
     """쿠팡 상품 사진 한 장 → 4장면 세로 영상 (mp4 바이트).
     scenes: [{"caption": 화면 말풍선, "narration": 읽을 문장}, ...]. 마지막 장면엔 가격을 작게 붙임."""
     ensure_tools(video=True)
@@ -308,12 +373,26 @@ def product_video(image_bytes, scenes, price="", voice_wav=None):
         if not parts:
             video_label = "[x0]"
         total = sum(durations) - TRANSITION * (len(clips) - 1)
-        audio = []
+        audio, tracks, idx = [], [], len(clips)
         if voice_wav:
             wav = tmp / "voice.wav"
             wav.write_bytes(voice_wav)
             inputs += ["-i", str(wav)]
-            graph += f";[{len(clips)}:a]adelay=300|300,apad[a]"
+            graph += f";[{idx}:a]adelay=300|300,apad[voice]"
+            tracks.append("[voice]")
+            idx += 1
+        if bgm:
+            music = tmp / "bgm.wav"
+            music.write_bytes(make_bgm(total + 0.5))
+            inputs += ["-i", str(music)]
+            vol = BGM_VOLUME_WITH_VOICE if voice_wav else BGM_VOLUME_ALONE
+            graph += f";[{idx}:a]volume={vol}[bgm]"
+            tracks.append("[bgm]")
+        if len(tracks) == 2:
+            graph += f";{tracks[0]}{tracks[1]}amix=inputs=2:duration=longest:normalize=0[a]"
+        elif tracks:
+            graph += f";{tracks[0]}anull[a]"
+        if tracks:
             audio = ["-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
         out = tmp / "out.mp4"
         cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", graph,

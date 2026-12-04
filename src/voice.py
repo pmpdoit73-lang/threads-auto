@@ -1,5 +1,7 @@
-"""AI 목소리 (제미나이 TTS). 실패하면 None → 영상은 목소리 없이 자막만으로 만든다.
+"""AI 목소리. ① 무료 edge-tts(마이크로소프트 엣지 '소리 내어 읽기'의 한국어 목소리, 키 필요 없음)
+→ ② 제미나이 TTS(결제 필요할 수 있음). 모두 실패하면 None → 영상은 자막만으로 만든다.
 
+edge-tts는 공식 유료 API가 아니라서 언젠가 막힐 수 있어요. 그래서 제미나이를 예비로 둔다.
 제미나이 TTS는 이름·주소가 자주 바뀌어서, 새 방식(Interactions)과 예전 방식(generateContent)을
 차례로 시도한다. 결과는 24kHz 모노 16비트 WAV 바이트.
 """
@@ -10,6 +12,9 @@ import os
 import wave
 
 import requests
+
+EDGE_VOICE = os.environ.get("EDGE_TTS_VOICE", "ko-KR-InJoonNeural")  # 남자 목소리 (여자: ko-KR-SunHiNeural)
+EDGE_RATE = "+12%"  # 쇼츠라 조금 빠르게
 
 VOICE = os.environ.get("GEMINI_TTS_VOICE", "Achird")  # Friendly (친근한 목소리)
 STYLE = "친한 동네 언니·형이 살림 꿀팁 알려주듯 밝고 빠르게, 짧은 쇼츠 내레이션처럼 읽어 줘"
@@ -62,12 +67,42 @@ def _old_api(key, model, text):
     raise RuntimeError("응답에 소리가 없음")
 
 
+def _edge(text):
+    """edge-tts로 mp3를 받아 ffmpeg로 WAV로 바꾼다."""
+    import asyncio
+    import subprocess
+    import tempfile
+    from pathlib import Path
+
+    import edge_tts
+
+    import editor
+    editor.ensure_tools(video=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        mp3, wav = Path(tmp, "v.mp3"), Path(tmp, "v.wav")
+        asyncio.run(edge_tts.Communicate(text, EDGE_VOICE, rate=EDGE_RATE).save(str(mp3)))
+        if not mp3.exists() or mp3.stat().st_size < 1000:
+            raise RuntimeError("edge-tts 소리 파일이 비었음")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ac", "1", "-ar", "24000", str(wav)],
+                       check=True, capture_output=True, timeout=120)
+        return wav.read_bytes()
+
+
 def speak(text):
-    """한국어 문장 → WAV 바이트. 키가 없거나 모두 실패하면 None."""
-    key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not key or not text.strip():
+    """한국어 문장 → WAV 바이트. 모두 실패하면 None."""
+    if not text.strip():
         return None
     errors = []
+    try:
+        wav = _edge(text)
+        print(f"[voice] edge-tts {EDGE_VOICE} 목소리 성공")
+        return wav
+    except Exception as e:
+        errors.append(f"edge-tts: {str(e)[:120]}")
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        print(f"[voice] 목소리 실패, 자막만으로 만들어요: {errors}")
+        return None
     for fn, models in ((_new_api, NEW_MODELS), (_old_api, OLD_MODELS)):
         for model in models:
             try:
