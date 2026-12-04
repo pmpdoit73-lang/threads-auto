@@ -47,7 +47,26 @@ def _tmpfiles(image_bytes, filename):
     return url.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)  # 사진 자체로 바로 가는 주소
 
 
-HOSTS = [("litterbox", _litterbox), ("uguu", _uguu), ("tmpfiles", _tmpfiles)]
+def _catbox(image_bytes, filename):
+    """catbox.moe 영구 저장 (litterbox와 같은 곳의 다른 서버, 익명 업로드)."""
+    resp = requests.post("https://catbox.moe/user/api.php", headers=HEADERS, timeout=TIMEOUT,
+                         data={"reqtype": "fileupload"},
+                         files={"fileToUpload": (filename, image_bytes, _mime(filename, image_bytes))})
+    resp.raise_for_status()
+    return resp.text.strip()
+
+
+def _0x0(image_bytes, filename):
+    """0x0.st 임시 저장 (용량에 따라 30일~1년 보관)."""
+    resp = requests.post("https://0x0.st", headers={"User-Agent": "threads-auto/1.0"}, timeout=TIMEOUT,
+                         files={"file": (filename, image_bytes, _mime(filename, image_bytes))})
+    resp.raise_for_status()
+    return resp.text.strip()
+
+
+# 12-04: litterbox 500·uguu 접속 안 됨·tmpfiles는 파일 대신 페이지를 줘서 게시 실패 → 저장소를 늘림.
+# 올린 뒤 verify로 진짜 파일이 나오는지 확인하니, 안 되는 곳은 저절로 건너뜀
+HOSTS = [("litterbox", _litterbox), ("catbox", _catbox), ("0x0", _0x0), ("uguu", _uguu), ("tmpfiles", _tmpfiles)]
 
 
 def _real_name(image_bytes, filename):
