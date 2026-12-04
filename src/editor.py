@@ -166,3 +166,161 @@ def edit_video(data, hook_lines=(), max_seconds=MAX_SECONDS):
         if result.returncode != 0 or not dst.exists():
             raise RuntimeError(f"영상 편집 실패: {result.stderr[-300:]}")
         return dst.read_bytes()
+
+
+# ---------- 쿠팡 상품 사진 → 재미있는 짧은 세로 영상 ----------
+# 장면마다 움직임(확 당기기·옆으로 훑기·뒤로 빠지기·두근두근)과 말풍선 자막을 달고,
+# 장면 사이는 밀기·원형 열기 같은 전환으로 잇는다. 목소리(있으면)에 맞춰 장면 길이를 나눈다.
+
+FPS = 30
+SCENE_SECONDS = 2.6      # 목소리가 없을 때 장면 하나 길이
+TRANSITION = 0.3         # 장면 전환 길이
+MOTIONS = ["punch", "pan", "zoomout", "pulse"]
+TRANSITIONS = ["slideleft", "circleopen", "smoothup", "fadewhite"]
+BUBBLE = (255, 221, 0)   # 말풍선 노란색
+
+
+def bubble_image(text, width, sub="", fill=BUBBLE):
+    """노란 말풍선 + 검은 굵은 글씨 (아래 작은 글씨 sub는 흰 바탕). 투명 배경 PNG."""
+    text = (text or "").strip()
+    if not text:
+        return None
+    size = 92
+    while size > 44 and _font(size).getlength(text) > width * 0.82:
+        size -= 4
+    font = _font(size)
+    pad_x, pad_y = size // 2, size // 3
+    tw = font.getlength(text)
+    box_w, box_h = int(tw + pad_x * 2), int(size * 1.25 + pad_y * 2)
+    sub_font = _font(46) if sub else None
+    sub_h = 80 if sub else 0
+    img = Image.new("RGBA", (width, box_h + sub_h + 20), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(img)
+    x0 = (width - box_w) // 2
+    draw.rounded_rectangle((x0 + 8, 8, x0 + box_w + 8, box_h + 8), radius=28, fill=(0, 0, 0, 110))  # 그림자
+    draw.rounded_rectangle((x0, 0, x0 + box_w, box_h), radius=28, fill=fill + (255,))
+    draw.text(((width - tw) / 2, pad_y), text, font=font, fill="black")
+    if sub:
+        sw = sub_font.getlength(sub)
+        sx = (width - sw - 40) / 2
+        draw.rounded_rectangle((sx, box_h + 14, sx + sw + 40, box_h + 14 + 66), radius=20, fill=(255, 255, 255, 235))
+        draw.text((sx + 20, box_h + 18), sub, font=sub_font, fill=(220, 30, 30))
+    return img
+
+
+def _stage(product):
+    """상품 사진을 세로 화면 가운데 크게 놓은 바탕 (2배 크기 — 확대해도 덜 뭉개지게)."""
+    w, h = VIDEO_SIZE[0] * 2, VIDEO_SIZE[1] * 2
+    img = _color(product.convert("RGB"))
+    bg = _fit_on_blur(img, (w, h))
+    bg = ImageEnhance.Brightness(bg).enhance(0.75)
+    fg = img.copy()
+    scale = min(w * 0.86 / fg.width, h * 0.55 / fg.height)
+    fg = fg.resize((round(fg.width * scale), round(fg.height * scale)), Image.LANCZOS)
+    card = Image.new("RGB", (fg.width + 40, fg.height + 40), "white")  # 흰 카드에 올려 상품이 또렷하게
+    card.paste(fg, (20, 20))
+    bg.paste(card, ((w - card.width) // 2, int(h * 0.47 - card.height / 2)))
+    return bg
+
+
+def _zoompan(motion, frames):
+    n = max(frames - 1, 1)
+    center = "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+    if motion == "punch":    # 확 당겼다가 천천히
+        return f"z='if(lt(on,6),1+0.05*on,1.3+0.0015*(on-6))':{center}"
+    if motion == "pan":      # 가까이서 왼쪽→오른쪽으로 훑기
+        return f"z='1.45':x='(iw-iw/zoom)*on/{n}':y='ih/2-(ih/zoom/2)'"
+    if motion == "zoomout":  # 가까이에서 뒤로 빠지며 전체 보여 주기
+        return f"z='max(1.6-0.6*on/{n},1)':{center}"
+    return f"z='1.08+0.04*sin(on/3)':{center}"  # pulse: 두근두근
+
+
+def _scene_clip(stage_png, bubble_png, motion, seconds, out, y_bubble):
+    frames = max(int(seconds * FPS), 10)
+    w, h = VIDEO_SIZE
+    inputs = ["-loop", "1", "-t", f"{seconds:.2f}", "-i", str(stage_png)]
+    graph = f"[0:v]zoompan={_zoompan(motion, frames)}:d={frames}:s={w}x{h}:fps={FPS},setsar=1"
+    if bubble_png:
+        inputs += ["-loop", "1", "-t", f"{seconds:.2f}", "-i", str(bubble_png)]
+        # 말풍선은 0.15초 동안 아래에서 톡 올라옴
+        graph += (f"[bg];[bg][1:v]overlay=0:'{y_bubble}+max(0,60-400*t)':shortest=1")
+    graph += ",format=yuv420p[v]"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", graph, "-map", "[v]",
+           "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-r", str(FPS), str(out)]
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    if r.returncode != 0:
+        raise RuntimeError(f"장면 만들기 실패: {r.stderr[-300:]}")
+
+
+def _wav_seconds(wav):
+    try:
+        import wave
+        with wave.open(io.BytesIO(wav)) as f:
+            return f.getnframes() / f.getframerate()
+    except Exception:
+        return 0
+
+
+def product_video(image_bytes, scenes, price="", voice_wav=None):
+    """쿠팡 상품 사진 한 장 → 4장면 세로 영상 (mp4 바이트).
+    scenes: [{"caption": 화면 말풍선, "narration": 읽을 문장}, ...]. 마지막 장면엔 가격을 작게 붙임."""
+    ensure_tools(video=True)
+    scenes = [s for s in scenes if s.get("caption")][:5]
+    if not scenes:
+        raise RuntimeError("장면 자막이 없어요")
+    voice_len = _wav_seconds(voice_wav) if voice_wav else 0
+    if voice_len:  # 목소리 길이를 글자 수 비율로 장면에 나눔
+        weights = [max(len(s.get("narration") or s["caption"]), 4) for s in scenes]
+        total = voice_len + 0.6 + TRANSITION * (len(scenes) - 1)
+        durations = [max(1.6, total * wt / sum(weights)) for wt in weights]
+    else:
+        durations = [SCENE_SECONDS] * len(scenes)
+    product = Image.open(io.BytesIO(image_bytes))
+    w, h = VIDEO_SIZE
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        stage = tmp / "stage.png"
+        _stage(product).save(stage)
+        clips = []
+        for i, (s, sec) in enumerate(zip(scenes, durations)):
+            last = i == len(scenes) - 1
+            bub = bubble_image(s["caption"], w, sub=price if last else "")
+            bub_png = None
+            if bub:
+                bub_png = tmp / f"b{i}.png"
+                bub.save(bub_png)
+            y = 230 if i % 2 == 0 else int(h * 0.74)  # 위·아래 번갈아 (상품을 가리지 않게)
+            clip = tmp / f"s{i}.mp4"
+            _scene_clip(stage, bub_png, MOTIONS[i % len(MOTIONS)], sec, clip, y)
+            clips.append(clip)
+        # 장면 잇기 (전환 효과)
+        inputs, parts, prev, offset = [], [], "[0:v]", 0.0
+        for c in clips:
+            inputs += ["-i", str(c)]
+        for i in range(1, len(clips)):
+            offset += durations[i - 1] - TRANSITION
+            label = f"[x{i}]"
+            parts.append(f"{prev}[{i}:v]xfade=transition={TRANSITIONS[(i - 1) % len(TRANSITIONS)]}:"
+                         f"duration={TRANSITION}:offset={offset:.2f}{label}")
+            prev = label
+        video_label = prev
+        graph = ";".join(parts) if parts else "[0:v]null[x0]"
+        if not parts:
+            video_label = "[x0]"
+        total = sum(durations) - TRANSITION * (len(clips) - 1)
+        audio = []
+        if voice_wav:
+            wav = tmp / "voice.wav"
+            wav.write_bytes(voice_wav)
+            inputs += ["-i", str(wav)]
+            graph += f";[{len(clips)}:a]adelay=300|300,apad[a]"
+            audio = ["-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
+        out = tmp / "out.mp4"
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", graph,
+               "-map", video_label, *audio, "-t", f"{total:.2f}",
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "2500k", "-bufsize", "5000k",
+               "-pix_fmt", "yuv420p", "-r", str(FPS), "-movflags", "+faststart", str(out)]
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+        if r.returncode != 0 or not out.exists():
+            raise RuntimeError(f"영상 잇기 실패: {r.stderr[-300:]}")
+        return out.read_bytes()

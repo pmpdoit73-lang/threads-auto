@@ -21,6 +21,10 @@ on:
         description: "텔레그램으로 보낸 벤치마킹 캡처를 본보기로 시험 글 만들기 (몇 개, 예: 2. 비우면 안 함)"
         type: string
         default: ""
+      best:
+        description: "쿠팡 살림 베스트 상품으로 글+상품 영상 만들기 (몇 개, 예: 1. 비우면 안 함)"
+        type: string
+        default: ""
       redo_mode:
         description: "text면 주제·사진은 두고 글만 다시 쓰기"
         type: string
@@ -52,6 +56,7 @@ jobs:
           REDO_MODE: ${{ inputs.redo_mode }}
           REMAKE: ${{ inputs.remake }}
           BENCH: ${{ inputs.bench }}
+          BEST: ${{ inputs.best }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}

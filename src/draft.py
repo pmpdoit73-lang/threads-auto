@@ -16,6 +16,7 @@ import media
 import telegram
 import threads_api
 import trends
+import voice
 import writer
 
 KST = timezone(timedelta(hours=9))
@@ -445,6 +446,115 @@ def apply_edit(d):
     return hook
 
 
+# ---------- 쿠팡 상품 사진 → 재미있는 짧은 영상 ----------
+
+def make_product_video(d):
+    """고른 쿠팡 상품 사진으로 4장면 쇼츠(말풍선 자막·움직임·전환·AI 목소리)를 만들어 이 초안의 영상으로 쓴다."""
+    import editor  # ffmpeg·폰트가 필요해서 쓸 때만 불러옴
+    product = chosen_product(d)
+    if not product or not product.get("image"):
+        raise RuntimeError("쿠팡 상품 사진이 없어요")
+    image = coupang.download_image(product["image"])
+    scenes = writer.product_video_script(d["text"], product)
+    wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
+    price = f"{product['price']:,}원" if isinstance(product.get("price"), int) else ""
+    out = editor.product_video(image, scenes, price, wav)
+    note = "🎬 쿠팡 상품 영상 미리보기" + (" (AI 목소리)" if wav else " (목소리 없이 자막만)")
+    file_id = telegram.send_media_preview([("video", media._check_video(out))],
+                                          note + "\n" + " / ".join(x["caption"] for x in scenes))[0]
+    if not d.get("media"):
+        d["format_before_video"] = d.get("format")
+    d["media"] = {"kind": "video", "file_id": file_id, "url": "", "product_video": True,
+                  "voice": bool(wav), "product": d.get("product", 0)}
+    d["format"] = "coupang" if d.get("products") and not _no_coupang(d) else "text"
+    save(d)
+    return d
+
+
+def drop_product_video(d):
+    """상품 영상을 빼고 원래 사진 글로 되돌린다 (글은 그대로)."""
+    d.pop("media", None)
+    d["format"] = d.pop("format_before_video", None) or default_format(d)
+    save(d)
+
+
+BEST_LOG = Path(__file__).resolve().parent.parent / "state" / "best_products.json"
+BEST_GAP_DAYS = 30  # 같은 베스트 상품은 한 달 안에 다시 안 올림
+
+
+def _best_log():
+    return json.loads(BEST_LOG.read_text(encoding="utf-8")) if BEST_LOG.exists() else []
+
+
+def pick_best(n=1):
+    """쿠팡 살림 카테고리 베스트에서 최근에 안 다룬 상품 n개 (카테고리는 날마다 돌아가며)."""
+    since = (datetime.now(KST) - timedelta(days=BEST_GAP_DAYS)).strftime("%Y-%m-%d")
+    done = [x["name"] for x in _best_log() if x["date"] >= since]
+    subjects = [subj for _, subj, _ in used_topics(days=14)]
+    cats = list(coupang.BEST_CATEGORIES)
+    start = datetime.now(KST).toordinal() % len(cats)
+    picks, errors = [], []
+    for cid in cats[start:] + cats[:start]:
+        try:
+            items = coupang.best_products(cid)
+        except Exception as e:
+            errors.append(f"{cid}: {e}")
+            continue
+        for p in items:
+            if not p.get("image") or any(writer.similarity(p["name"], x) > 0.6 for x in done):
+                continue
+            if any(subj and subj.replace(" ", "") in p["name"].replace(" ", "") for subj in subjects):
+                continue
+            picks.append(p)
+            break  # 카테고리마다 하나씩 (같은 종류만 몰리지 않게)
+        if len(picks) >= n:
+            break
+    if not picks and errors:
+        raise RuntimeError(f"쿠팡 베스트 상품을 못 가져왔어요: {errors[0][:150]}")
+    print(f"[draft] 베스트 상품 후보: {[(p['category'], p['rank'], p['name'][:30]) for p in picks]}")
+    return picks
+
+
+def create_best(product, video=True):
+    """쿠팡 베스트 상품 하나로 추가 초안 (글 + 상품 영상, 쿠팡 첫 댓글). 예약 글과 1시간 넘게 떨어진 때 자동 게시."""
+    now = datetime.now(KST)
+    d = {
+        "id": now.strftime("%Y%m%d-%H%M%S") + "s",
+        "created_at": now.isoformat(),
+        "publish_at": extra_time(now).isoformat(),
+        "status": "pending",
+        "product": 0,
+        "extra": True,
+        "best_of": {k: product.get(k) for k in ("name", "rank", "category", "price")},
+    }
+    image = coupang.download_image(product["image"])
+    d.update(writer.write_for_best(product, used_topics(), bench_store.load(), image))
+    others = []
+    try:
+        others = [p for p in coupang.search_products(d["product_keyword"]) if p["url"] != product["url"]]
+    except Exception as e:
+        print(f"[draft] 쿠팡 검색 실패: {e}")
+    d["products"] = [product] + others[:2]
+    path(d["id"], "png").write_bytes(image)
+    d["has_photo"] = True
+    d["image_note"] = "쿠팡 상품 사진"
+    d["benchmark_note"] = f"🏆 쿠팡 {product.get('category', '')} 베스트 {product.get('rank', '')}위"
+    d["format"] = default_format(d)
+    save(d)
+    if video:
+        try:
+            make_product_video(d)
+        except Exception as e:
+            print(f"[draft] 상품 영상 실패, 사진 글로 둠: {e}")
+            d["error"] = f"상품 영상은 실패해서 사진 글로 올라가요: {str(e)[:120]}"
+            save(d)
+    log = _best_log()
+    log.append({"date": now.strftime("%Y-%m-%d"), "name": product["name"], "draft": d["id"]})
+    BEST_LOG.parent.mkdir(exist_ok=True)
+    BEST_LOG.write_text(json.dumps(log[-200:], ensure_ascii=False, indent=2), encoding="utf-8")
+    return d
+
+
 def album_files(item):
     """gil이 보낸 사진 글의 파일 목록 (한 장이면 그 한 장)."""
     if item["kind"] != "photo":
@@ -583,6 +693,12 @@ def keyboard(d):
         if products:
             rows.append([_btn(d, f"상품 {i + 1}", "p", str(i), d.get("product", 0) == i)
                          for i in range(len(products))])
+        if d["media"].get("product_video"):
+            return rows + [
+                [_btn(d, "🎬 영상 다시 만들기", "a", "pvideo"), _btn(d, "↩️ 사진 글로", "a", "pvoff")],
+                [_btn(d, "✅ 승인", "a", "ok"), _btn(d, "🚀 지금 게시", "a", "now")],
+                [_btn(d, "⏭ 건너뛰기", "a", "skip")],
+            ]
         return rows + [
             [_btn(d, "🔁 글만 다시", "a", "retext")]
             + ([] if d.get("extra") else [_btn(d, "🎬 영상 빼기", "a", "nomedia")]),
@@ -597,7 +713,8 @@ def keyboard(d):
             rows.append([_btn(d, f"상품 {i + 1}", "p", str(i), d.get("product", 0) == i)
                          for i in range(len(products))])
         return rows + [
-            [_btn(d, "🔁 글만 다시", "a", "retext")],
+            [_btn(d, "🔁 글만 다시", "a", "retext")]
+            + ([_btn(d, "🎬 상품 영상으로", "a", "pvideo")] if products else []),
             [_btn(d, "✅ 승인", "a", "ok"), _btn(d, "🚀 지금 게시", "a", "now")],
             [_btn(d, "⏭ 건너뛰기", "a", "skip")],
         ]
@@ -613,7 +730,8 @@ def keyboard(d):
                      for i in range(len(products))])
     rows += [
         [_btn(d, "🔁 같은 이슈로 다시", "a", "retext"), _btn(d, "🆕 새 이슈로", "a", "rewrite")],
-        [_btn(d, "🖼 다른 사진", "a", "photo")],
+        [_btn(d, "🖼 다른 사진", "a", "photo")]
+        + ([_btn(d, "🎬 상품 영상으로", "a", "pvideo")] if products else []),
         [_btn(d, "✅ 승인", "a", "ok"), _btn(d, "🚀 지금 게시", "a", "now")],
         [_btn(d, "⏭ 건너뛰기", "a", "skip")],
     ]
