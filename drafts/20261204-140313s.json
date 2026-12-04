@@ -1,0 +1,93 @@
+{
+  "id": "20261204-140313s",
+  "created_at": "2026-12-04T14:03:13.757206+09:00",
+  "publish_at": "2026-12-04T15:20:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "대륜이앤티 280시리즈 매직 리필 호환 향균 베이비파우더향",
+    "rank": 5,
+    "category": "생활용품",
+    "price": 20730.0
+  },
+  "issue": "생활정보: 기저귀 휴지통 냄새, 통보다 리필 봉투 관리가 관건",
+  "angle": "기저귀 휴지통 냄새를 통 탓만 하지만, 리필 봉투를 끝까지 꽉 채워 오래 두는 습관이 냄새를 키운다는 점",
+  "category": "청소·세탁·정리",
+  "subject": "기저귀 휴지통",
+  "subject_en": "diaper pail (baby diaper disposal bin with refill bag cassette)",
+  "hooks": [
+    "기저귀 휴지통 냄새, 통 탓만 하기 쉬운데... (9/10)",
+    "기저귀 휴지통 뚜껑 열 때마다 훅... 이유가 따로 있대 (8/10)",
+    "기저귀 휴지통 새로 사도 냄새 그대로라면..? (8/10)",
+    "기저귀 휴지통, 꽉 찰 때까지 두는 집 많지? (6/10)",
+    "기저귀 휴지통 리필 봉투 자주 갈면 냄새 안 나 (0/10)"
+  ],
+  "text": "기저귀 휴지통 냄새, 통 탓만 하기 쉬운데...\n알고 보면 통보다 비우는 타이밍이 문제래\n꽉 찰 때까지 며칠 두면 봉투 안에서 냄새가 쌓인대\n반쯤 찼을 때 묶어 버리고, 향 들어간 리필 봉투 쓰는 집도 많대\n너네는 며칠에 한 번 비워?",
+  "image_prompt": "A white diaper pail (baby diaper disposal bin with refill bag cassette) clearly visible in the center of the frame, standing on the floor next to a baby changing mat in a slightly messy Korean apartment room, a pale mint green folded refill bag lying beside it, lid half open, ordinary daytime indoor light, casual smartphone snapshot, slightly tilted framing, no people, no text, no logos",
+  "photo_query": "diaper pail bin",
+  "product_keyword": "기저귀 휴지통 리필 봉투",
+  "tone_check": {
+    "ok": true,
+    "reason": "상품명·브랜드·가격·구매 권유 없이 냄새 관리 팁(비우는 타이밍)이 중심이고, '~래', '쓰는 집도 많대' 같은 전언 말투라 직접 써 본 경험을 지어내지 않았다. 마지막 질문도 자연스럽다."
+  },
+  "products": [
+    {
+      "name": "대륜이앤티 280시리즈 매직 리필 호환 향균 베이비파우더향",
+      "price": 20730.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9735711313&itemId=29135913896&vendorItemId=89119405007&traceid=V0-113-5407e7389b288805&pt=0&slot=5",
+      "image": "https://img4c.coupangcdn.com/image/vendor_inventory/a110/3810d666dc0e3ada3e1ba7dc1ed476313f011a14b8a44c603f7f0c05d137.png",
+      "rank": 5,
+      "category": "생활용품",
+      "rocket": true
+    },
+    {
+      "name": "이지캔 매직 공용 리필 280 쓰레기봉투, 10개",
+      "price": 14000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1352914251&itemId=13330538925&vendorItemId=70184244029&traceid=V0-153-c3d7cd9dbf4c95d9&clickBeacon=13f70e40-efa0-11f1-99bc-4343bf240a4c%7E3&requestid=20261204140343312173460910&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/-PB9RFH5_FpWAZZL-Exi4eZdYrG5G55sIjJjA6HTJvyUz5X-KvSyXsBjXq-SkO0OHTpkaob5qC6g0zXfRXuC_GNeFXXbY2lkg3jHHAs3rdSvqM22e7bEApQqzZelSkYd9fTRE6ml53PlCXNi9HF-hEfuRlm2sHwUMCufPa7M-FMJOOsyCpdM1qGCJUONV4_KUtuyay2xjw0YXe-7afp3EWY0iSfjb-kA8BXU8AkIUow_3o2bwtOTbgNiUQAYvtH4_S6Yq2pzBohTj6Z3QOHVXQ-elz3Gc8TaJIYe_nH6qp-fMcTppsGIjr7L2oBTGr8fOZIyXH87W52ve0KEXywDXuWf8LNuTkmoOW0ug3Ut93jQI33xiiwrFZsi7bIpjqRFNYy500Oh7e2hOOIl2T8DyW7AVlqInwZOsaGapgZwWDy5F8rb2l0JFSHc49Zc6sW2Jx7WmXZ1jD6OY91T5xYBhbjzY95wA9l2Mr7Q-WCkAbcVq18t9El_C_NKqqt66et3ZOQUQqFCdDg="
+    },
+    {
+      "name": "이지캔 매직 공용 리필 280 기저귀쓰레기봉투, 20개",
+      "price": 28000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1352914251&itemId=2189453506&vendorItemId=70187436741&traceid=V0-153-c3d7cd9dbf4c95d9&clickBeacon=13f73550-efa0-11f1-b211-d631494b197f%7E3&requestid=20261204140343312173460910&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/z9dnbnLLwo2PRgidz7EFwu-1j9liUx005ZxDpe5hAmfyHMY7BBxb8d0mcbkTHa6wOiSpsAz6Ntjxq3oiwIxc9Z4ok3L1OSc_u4SNq9_ZkFF6HxFHmjWPllUxwBuywZmDiVGo4uHgYsZx4Z0IVau1UjFQ_9Hcg1UZvxEoQhEWxDFNH6kfLboaP0JndW9Yd5qTd4pa8Mjm--JscmUzmPg_Hp0x5pk81lnnLiorngZMvAJ7avkY4DVuwrIQmtXLW52QCZ9fnBeUM69u5F5K8weFWauVVtWkGr7FTGlxetI_tMRfbtxz97hoqgm3gZ63UoQMRIsZ-6VmNDo67madvMMowW5asPFfw6q5rT_WeD13SB5BtQf8qyjIKcLjncIrChhbaWv9_fhtSsAyxrg-2P82_0HINWq2DT9CCblVmaxxU5u4wCagFx5zM61keTlyfxb_PuGxX9xI3M_UR7PGwFtCRNYoA2khVzzD9oxL05q0YZPXj5AbgCnFrXCwatDHnxLH3094tNsaFc8="
+    }
+  ],
+  "image_note": "쿠팡 상품 사진 (무료 사진도 안 맞음: 민트색으로 접어 쌓아 놓은 일회용 방수 위생패드(언더패)",
+  "has_photo": true,
+  "photo_ok": null,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxJKAX0VoC_w2iR9IP9x4PAj8ocAAmMkAAKGGZBU8AIyLBgajbo9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxJKAX0VoC_w2iR9IP9x4PAj8ocAAmMkAAKGGZBU8AIyLBgajbo9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJKAcGeoO0BE7n7u923wD5k_N8AAhwTaxuGGZBUXmrQOw0Em1UBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJKAexTJtpLnsLIkjMdN0gDlxUAAhsTaxuGGZBUuTbm0R3EODUBAAMCAAN3AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJKAd4x744WQqMLhT7cbK7FAQ0AAhoTaxuGGZBUrORPMoJT9cwBAAMCAAN3AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 468,
+    "has_photo": false
+  }
+}
