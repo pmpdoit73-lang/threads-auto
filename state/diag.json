@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T23:31:58.748225+00:00",
+ "checked_at": "2026-12-04T23:47:31.450085+00:00",
  "token_shape": {
   "length": 46,
   "stripped_length": 46,
@@ -488,7 +488,7 @@
     "length": 19
    },
    "R2_SECRET_ACCESS_KEY": {
-    "length": 10
+    "length": 14
    },
    "R2_PUBLIC_URL": {
     "length": 65,
@@ -498,7 +498,7 @@
   },
   "bucket": "threads-media",
   "upload_ok": false,
-  "upload_error": "HTTPSConnectionPool(host='b03fa25279673e4bbcb5d3fb51b395d3.r2.cloudflarestorage.com', port=443): Max retries exceeded with url: /threads-media/202612/1796427134-diag-test.png (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+  "upload_error": "HTTPSConnectionPool(host='b03fa25279673e4bbcb5d3fb51b395d3.r2.cloudflarestorage.com', port=443): Max retries exceeded with url: /threads-media/202612/1796428068-diag-test.png (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
  },
  "cloudflare": {
   "account_id_shape": {
