@@ -754,9 +754,23 @@ def new_photo(d):
 
 # ---------- 텔레그램 표시 ----------
 
+def review_issues(d):
+    """검수에서 걸린 이유 목록. 하나라도 있으면 자동 게시하지 않고 gil의 승인을 기다린다
+    (gil 결정 12-04: 기본은 자동 게시, 검수에서 문제가 된 글만 승인)."""
+    issues = []
+    tone = d.get("tone_check")
+    if tone and not tone.get("ok"):
+        issues.append(f"글 톤 검수 불합격 ({(tone.get('reason') or '')[:50]})")
+    if d.get("photo_ok") is False:
+        issues.append("사진이 글·상품과 안 맞아요")
+    if d.get("best_of") and d.get("error"):
+        issues.append("상품 영상을 못 만들어서 사진 글이에요")
+    return issues
+
+
 def needs_ok(d):
     """시간이 돼도 자동 게시하지 않고 gil의 승인을 기다리는 초안인가."""
-    return BEST_NEEDS_OK and bool(d.get("best_of"))
+    return (BEST_NEEDS_OK and bool(d.get("best_of"))) or bool(review_issues(d))
 
 
 def wants_photo(d):
@@ -796,7 +810,8 @@ def caption(d):
     lines = [
         f"📝 {when:%m/%d} {when:%H:%M} 게시 예정",
         f"상태: {STATUS_LABEL[d['status']]}",
-        *(["🔒 승인해야 올라가요 (✅ 승인 또는 🚀 지금 게시)"] if needs_ok(d) and d["status"] == "pending" else []),
+        *(["🔒 승인해야 올라가요 (✅ 승인 또는 🚀 지금 게시)"]
+          + [f"⚠️ 검수: {x}" for x in review_issues(d)] if needs_ok(d) and d["status"] == "pending" else []),
         "",
         d["text"],
         f"({len(d['text'])}자{', 직접 고친 글' if d.get('edited_by_hand') else ''})",
