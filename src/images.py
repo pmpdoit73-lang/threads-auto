@@ -210,13 +210,14 @@ def blur_text(data, boxes):
         for b in boxes:
             x0, x1 = sorted((float(b["x0"]), float(b["x1"])))
             y0, y1 = sorted((float(b["y0"]), float(b["y1"])))
-            pad_x, pad_y = (x1 - x0) * 0.15 + 0.01, (y1 - y0) * 0.15 + 0.01
+            pad_x, pad_y = (x1 - x0) * 0.08 + 0.005, (y1 - y0) * 0.08 + 0.005
             box = (max(0, int((x0 - pad_x) * w)), max(0, int((y0 - pad_y) * h)),
                    min(w, int((x1 + pad_x) * w)), min(h, int((y1 + pad_y) * h)))
             if box[2] - box[0] < 2 or box[3] - box[1] < 2:
                 continue
             region = img.crop(box)
-            radius = max(6, min(region.size) // 4)
+            # 12-05 gil: 너무 뿌옇게 말고 '글자만 안 읽힐 정도'로 살짝 (예전 //4 → //12)
+            radius = max(3, min(region.size) // 12)
             img.paste(region.filter(ImageFilter.GaussianBlur(radius)), box)
         out = io.BytesIO()
         img.save(out, fmt, quality=92) if fmt == "JPEG" else img.save(out, fmt)
@@ -232,6 +233,16 @@ def _ai_clean(data, note, v):
     if v and not note.startswith("Pexels"):
         return blur_text(data, v.get("text_boxes") or [])
     return data
+
+
+def _has_ai_text(note, v):
+    """AI가 만든 사진인데 검수가 글자를 찾았나 (진짜 사진·검수 없음은 해당 없음)."""
+    return bool(v and v.get("text_boxes") and not note.startswith("Pexels"))
+
+
+# 12-05 gil: 글자가 보이면 먼저 '글자 없이' 다시 만들고, 끝까지 남을 때만 살짝 흐리게
+TEXT_RETRY = {"seen": "visible letters or writing on objects",
+              "fix": "Make every label, box, bottle and surface completely plain and blank, with no writing at all."}
 
 
 def _retry_prompt(d, v, must):
@@ -305,6 +316,7 @@ def get_checked_image(d, prefer_free=False):
     else:
         sources = [_try_cloudflare(d, CF_TRIES), _try_gemini(d, GEMINI_TRIES), _try_pexels(d, PEXELS_CHECKS)]
     first = None  # 끝내 맞는 사진이 없을 때 쓸 첫 사진
+    texty = None  # 물건은 맞지만 글자가 남은 AI 사진 (다시 만들어도 글자가 남으면 이걸 살짝 흐려서 씀)
     for source in sources:
         try:
             data, note = next(source)
@@ -313,12 +325,22 @@ def get_checked_image(d, prefer_free=False):
                 if v is None:
                     return data, note, None
                 if v["match"]:
+                    if _has_ai_text(note, v):  # 물건은 맞지만 글자가 보임 → 글자 없이 다시
+                        if texty is None:
+                            texty = (_ai_clean(data, note, v), f"{note} · ✅ 글과 일치 확인 (글자 살짝 흐림)", True)
+                        try:
+                            data, note = source.send(TEXT_RETRY)
+                        except StopIteration:
+                            return texty
+                        continue
                     return _ai_clean(data, note, v), f"{note} · ✅ 글과 일치 확인", True
                 if first is None:
                     first = (_ai_clean(data, note, v), f"{note} · ⚠️ 검수 불일치: 사진에 '{v['seen']}'이(가) 보여요", False)
                 data, note = source.send(v)
         except StopIteration:
             pass
+    if texty:
+        return texty
     if first:
         return first
     return None, "사진 준비 실패", None
@@ -351,6 +373,7 @@ def scene_photo(prompt, subject, subject_en="", caption=""):
     if os.environ.get("GEMINI_API_KEY") and not _gemini_down:
         makers.append(("제미나이", gemini_image))
     reason = "AI 사진 설정 없음"
+    texty = None
     for name, make in makers:
         p = prompt
         for _ in range(SCENE_TRIES):
@@ -363,8 +386,17 @@ def scene_photo(prompt, subject, subject_en="", caption=""):
                     _gemini_down = True
                 break
             v = _verify(data, subject, subject_en, caption)
+            if v and v["match"] and _has_ai_text(name, v):  # 글자가 보이면 글자 없이 다시
+                if texty is None:
+                    texty = (_ai_clean(data, name, v), f"{name} 생성 · ✅ 장면과 일치 (글자 살짝 흐림)")
+                p = f"{prompt} IMPORTANT: {TEXT_RETRY['fix']} Show {must} clearly."
+                continue
             if v is None or v["match"]:
                 return _ai_clean(data, name, v), f"{name} 생성" + (" · ✅ 장면과 일치" if v else "")
             reason = f"{name} 사진 불일치 ({v['seen'][:30]})"
             p = f"{prompt} IMPORTANT: a previous attempt wrongly showed {v['seen']}. {v['fix']} Show {must} clearly."
+        if texty:
+            return texty
+    if texty:
+        return texty
     return None, reason
