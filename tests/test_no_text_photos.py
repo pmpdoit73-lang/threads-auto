@@ -52,3 +52,38 @@ def test_only_ai_photos_are_blurred():
     assert images._ai_clean(data, "Pexels 무료 사진 (작가: a)", v) is data
     assert images._ai_clean(data, "Cloudflare FLUX.1 schnell 생성", v) != data
     assert images._ai_clean(data, "제미나이", None) is data
+
+
+def _fake_source(images_list, sent):
+    def gen():
+        for data in images_list:
+            v = yield data, "Cloudflare FLUX.1 schnell 생성"
+            sent.append(v)
+    return gen()
+
+
+def test_text_photo_is_remade_first(monkeypatch):
+    """12-05 gil: 글자가 보이면 흐리게 하기 전에 먼저 글자 없이 다시 만든다."""
+    a, b = _img(), _img("JPEG")
+    sent = []
+    monkeypatch.setattr(images, "_try_cloudflare", lambda d, t: _fake_source([a, b], sent))
+    monkeypatch.setattr(images, "_try_gemini", lambda d, t: iter(()))
+    monkeypatch.setattr(images, "_try_pexels", lambda d, t: iter(()))
+    verdicts = iter([{"match": True, "seen": "kettle", "reason": "", "fix": "",
+                      "text_boxes": [{"x0": 0, "y0": 0, "x1": 0.3, "y1": 0.3}]},
+                     {"match": True, "seen": "kettle", "reason": "", "fix": "", "text_boxes": []}])
+    monkeypatch.setattr(images, "_verify", lambda *a, **k: next(verdicts))
+    data, note, ok = images.get_checked_image({"subject": "주전자", "image_prompt": "a kettle"})
+    assert data is b and ok is True and "흐림" not in note       # 두 번째(글자 없는) 사진을 그대로 씀
+    assert sent and sent[0] is images.TEXT_RETRY
+
+
+def test_text_left_after_retries_gets_light_blur(monkeypatch):
+    a = _img()
+    monkeypatch.setattr(images, "_try_cloudflare", lambda d, t: _fake_source([a], []))
+    monkeypatch.setattr(images, "_try_gemini", lambda d, t: iter(()))
+    monkeypatch.setattr(images, "_try_pexels", lambda d, t: iter(()))
+    monkeypatch.setattr(images, "_verify", lambda *x, **k: {"match": True, "seen": "kettle", "reason": "", "fix": "",
+                                                            "text_boxes": [{"x0": 0, "y0": 0, "x1": 0.3, "y1": 0.3}]})
+    data, note, ok = images.get_checked_image({"subject": "주전자", "image_prompt": "a kettle"})
+    assert ok is True and data != a and "글자 살짝 흐림" in note
