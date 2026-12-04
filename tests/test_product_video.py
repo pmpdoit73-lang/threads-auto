@@ -109,3 +109,29 @@ def test_stills_from_video():
     out = editor.product_video(_jpg(), [{"caption": "후킹", "narration": "a"}], "1,000원", bgm=False)
     shots = editor.stills(out)
     assert len(shots) == 2 and shots[0][:2] == b"\xff\xd8"
+
+
+def test_create_best_info_concept_with_checks(monkeypatch, tmp_path):
+    import draft
+    calls = {"write": [], "fill": 0}
+    monkeypatch.setattr(draft, "path", lambda i, ext="json": tmp_path / f"{i}.{ext}")
+    monkeypatch.setattr(draft, "save", lambda d: None)
+    monkeypatch.setattr(draft, "BEST_LOG", tmp_path / "best.json")
+    monkeypatch.setattr(draft, "used_topics", lambda *a, **k: [])
+    monkeypatch.setattr(draft, "open_drafts", lambda: [])
+    monkeypatch.setattr(draft.bench_store, "load", lambda: [])
+    monkeypatch.setattr(draft.coupang, "download_image", lambda url: (_ for _ in ()).throw(RuntimeError("막힘")))
+    monkeypatch.setattr(draft.coupang, "search_products", lambda kw: [])
+
+    def write(product, used, ext, image, fix=""):
+        calls["write"].append(fix)
+        return {"text": "글" + fix, "subject": "봉투", "product_keyword": "봉투"}
+    monkeypatch.setattr(draft.writer, "write_for_best", write)
+    tones = iter([{"ad_like": True, "fake_review": False, "info_ok": False, "reason": "광고 같음", "fix": "순위 빼"},
+                  {"ad_like": False, "fake_review": False, "info_ok": True, "reason": "좋음", "fix": ""}])
+    monkeypatch.setattr(draft.writer, "check_tone", lambda text, name: next(tones))
+    monkeypatch.setattr(draft, "_fill_photo", lambda d: calls.__setitem__("fill", calls["fill"] + 1))
+    d = draft.create_best({"name": "롤 봉투", "url": "u", "image": "i"}, video=False)
+    assert calls["write"] == ["", "순위 빼"]          # 톤 불합격 → 고칠 점을 넣어 한 번 다시
+    assert d["tone_check"]["ok"] and calls["fill"] == 1  # 쿠팡 사진 실패 → 무료 사진
+    assert "생활정보" in d["benchmark_note"]

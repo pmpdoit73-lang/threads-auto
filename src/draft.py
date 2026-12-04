@@ -448,18 +448,25 @@ def apply_edit(d):
 
 # ---------- 쿠팡 상품 사진 → 재미있는 짧은 영상 ----------
 
+PRICE_IN_VIDEO = False  # gil 결정(12-04): 홍보가 아니라 생활정보처럼 → 가격 도장 안 넣음
 CAROUSEL_STILLS = 2  # 영상과 함께 올릴 영상 속 장면 사진 수 (상품 사진 1장은 따로 더함)
 
 def make_product_video(d):
     """고른 쿠팡 상품 사진으로 4장면 쇼츠(말풍선 자막·움직임·전환·AI 목소리)를 만들어 이 초안의 영상으로 쓴다."""
     import editor  # ffmpeg·폰트가 필요해서 쓸 때만 불러옴
     product = chosen_product(d)
-    if not product or not product.get("image"):
-        raise RuntimeError("쿠팡 상품 사진이 없어요")
-    image = coupang.download_image(product["image"])
+    if not product:
+        raise RuntimeError("쿠팡 상품이 없어요")
+    image = photo_bytes(d) if d.get("best_of") else None  # 생활정보 글은 검수한 사진을 그대로
+    if not image:
+        if not product.get("image"):
+            raise RuntimeError("쿠팡 상품 사진이 없어요")
+        image = coupang.download_image(product["image"])
     scenes = writer.product_video_script(d["text"], product)
     wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
-    price = f"{int(product['price']):,}원" if isinstance(product.get("price"), (int, float)) else ""
+    # 생활정보 컨셉이라 영상에 가격은 넣지 않음 (PRICE_IN_VIDEO로 켜기)
+    price = (f"{int(product['price']):,}원" if PRICE_IN_VIDEO and isinstance(product.get("price"), (int, float))
+             else "")
     out = editor.product_video(image, scenes, price, wav)
     # 넘겨 보기 글: 영상 + 상품 사진 + 영상 속 장면 사진 (CAROUSEL_STILLS가 0이면 영상만)
     items = [("video", media._check_video(out))]
@@ -524,7 +531,9 @@ def pick_best(n=1):
 
 
 def create_best(product, video=True):
-    """쿠팡 베스트 상품 하나로 추가 초안 (글 + 상품 영상, 쿠팡 첫 댓글). 예약 글과 1시간 넘게 떨어진 때 자동 게시."""
+    """쿠팡 인기 상품을 계기로 한 '생활정보' 추가 초안 (글 + 영상·사진 넘겨 보기, 쿠팡은 첫 댓글).
+    검수: 글 톤(광고 말투·지어낸 후기, 가벼운 모델) → 사진-글 일치(가벼운 모델).
+    사진: 쿠팡 상품 사진, 없거나 못 받으면 무료 생성 사진(제미나이 → Cloudflare → Pexels, 검수 포함)."""
     now = datetime.now(KST)
     d = {
         "id": now.strftime("%Y%m%d-%H%M%S") + "s",
@@ -535,18 +544,44 @@ def create_best(product, video=True):
         "extra": True,
         "best_of": {k: product.get(k) for k in ("name", "rank", "category", "price")},
     }
-    image = coupang.download_image(product["image"])
-    d.update(writer.write_for_best(product, used_topics(), bench_store.load(), image))
+    image = None
+    if product.get("image"):
+        try:
+            image = coupang.download_image(product["image"])
+        except Exception as e:
+            print(f"[draft] 쿠팡 사진 못 받음, 무료 사진으로: {e}")
+    external = bench_store.load()
+    post = writer.write_for_best(product, used_topics(), external, image)
+    tone = writer.check_tone(post["text"], product["name"])
+    if not writer.tone_ok(tone):  # 광고 같거나 지어낸 경험이면 한 번 다시 씀
+        print(f"[draft] 톤 검수 불합격, 다시 씀: {tone['reason']}")
+        post = writer.write_for_best(product, used_topics(), external, image, fix=tone["fix"] or tone["reason"])
+        tone = writer.check_tone(post["text"], product["name"])
+    d.update(post)
+    d["tone_check"] = {"ok": writer.tone_ok(tone), "reason": tone["reason"]}
     others = []
     try:
         others = [p for p in coupang.search_products(d["product_keyword"]) if p["url"] != product["url"]]
     except Exception as e:
         print(f"[draft] 쿠팡 검색 실패: {e}")
     d["products"] = [product] + others[:2]
-    path(d["id"], "png").write_bytes(image)
-    d["has_photo"] = True
-    d["image_note"] = "쿠팡 상품 사진"
-    d["benchmark_note"] = f"🏆 쿠팡 {product.get('category', '')} 베스트 {product.get('rank', '')}위"
+    if image:
+        v = None
+        try:
+            v = writer.check_photo(image, d.get("subject", ""), d.get("subject_en", ""), d["text"])
+        except Exception as e:
+            print(f"[draft] 사진 검수 못 함: {e}")
+        if v is None or v["match"]:
+            path(d["id"], "png").write_bytes(image)
+            d["has_photo"], d["photo_ok"] = True, (True if v else None)
+            d["image_note"] = "쿠팡 상품 사진" + (" · ✅ 글과 일치 확인" if v else "")
+        else:
+            print(f"[draft] 쿠팡 사진이 글과 안 맞음({v['seen']}), 무료 사진으로")
+            image = None
+    if not image:
+        _fill_photo(d)  # 무료 생성 사진 + 검수
+    d["benchmark_note"] = ("💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 "
+                           + ("✅ 통과" if d["tone_check"]["ok"] else f"⚠️ {d['tone_check']['reason'][:60]}"))
     d["format"] = default_format(d)
     save(d)
     if video:
