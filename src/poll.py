@@ -382,6 +382,36 @@ def handle_video(message):
     add_media({"kind": "video", "file_id": video["file_id"], "url": "", "memo": memo, "edit": edit})
 
 
+REVIEW_WORD = "리뷰"  # 사진 설명란이 이 말로 시작하면 쿠팡 상품평 캡처
+
+
+def is_review(messages):
+    return any(_starts_with(m.get("caption"), REVIEW_WORD) is not None for m in messages)
+
+
+def handle_reviews(messages):
+    """쿠팡 상품평 캡처 → 자주 나오는 장점을 뽑아 저장하고, 맞는 열린 초안의 글·영상에 넣는다."""
+    note = next((_starts_with(m.get("caption"), REVIEW_WORD) for m in messages
+                 if _starts_with(m.get("caption"), REVIEW_WORD) is not None), "")
+    images = [telegram.download_file(media_file(m)["file_id"]) for m in messages if is_photo(m)]
+    info = writer.read_reviews(images, note)
+    if not info["is_review"] or not info["points"]:
+        telegram.send_text("⭐ 상품평 화면이 아닌 것 같아요. 쿠팡 앱에서 상품평이 보이게 캡처해서 설명란에 '리뷰'라고 적어 보내 주세요.")
+        return
+    if note and not info["product"]:
+        info["product"] = note
+    draft.save_reviews(info)
+    lines = "\n".join(f"• {x}" for x in info["points"])
+    d = draft.review_target(info)
+    if not d:
+        telegram.send_text(f"⭐ 상품평 저장! 자주 나오는 장점:\n{lines}\n\n지금 열린 쿠팡 초안이 없어서, 같은 상품 글을 만들 때 쓸게요.")
+        return
+    draft.apply_reviews(d, info)
+    draft.send(d)
+    telegram.send_text(f"⭐ 상품평을 읽고 초안 {d['id']}에 넣었어요. 자주 나오는 장점:\n{lines}")
+    print(f"[poll] 상품평 반영: {d['id']} ← {info['product'][:30]}")
+
+
 def process_buttons():
     offset = read_offset()
     updates = telegram.get_updates(offset)
@@ -402,6 +432,14 @@ def process_buttons():
             topic = next((post_topic(m) for m in members if post_topic(m) is not None), None)
             if gid in done_groups:
                 pass  # 묶음은 첫 장에서 한꺼번에 처리함
+            elif str(msg.get("from", {}).get("id")) == allowed and is_photo(msg) and is_review(members):
+                if gid:
+                    done_groups.add(gid)
+                try:
+                    handle_reviews(members)
+                except Exception as e:
+                    print(f"[poll] 상품평 읽기 실패: {e}")
+                    telegram.send_text(f"⭐ 상품평 읽기 실패: {str(e)[:150]}")
             elif gid and gid in groups and (topic is not None or add_late_album_part(members)):
                 done_groups.add(gid)
                 if topic is not None:

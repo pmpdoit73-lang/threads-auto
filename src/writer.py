@@ -384,7 +384,56 @@ SCENES_SCHEMA = {
 }
 
 
-def product_video_script(text, product):
+REVIEW_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "product": {"type": "string", "description": "화면에 보이는 상품 이름 (안 보이면 빈 문자열)"},
+        "is_review": {"type": "boolean", "description": "쇼핑몰 상품평(구매 후기) 화면이면 true"},
+        "count": {"type": "string", "description": "보이는 상품평 수·별점 (예: '리뷰 1.2만개, 별점 4.8'), 없으면 빈 문자열"},
+        "points": {"type": "array", "items": {"type": "string"},
+                   "description": "여러 후기에 자주 나오는 장점 3~5개. 원문 그대로 말고 우리 말로 짧게(20자 안팎) 다시 쓴 것"},
+        "cons": {"type": "array", "items": {"type": "string"},
+                 "description": "자주 나오는 아쉬운 점 0~2개, 짧게 다시 쓴 것"},
+    },
+    "required": ["product", "is_review", "count", "points", "cons"],
+    "additionalProperties": False,
+}
+
+
+def read_reviews(images, note=""):
+    """gil이 보낸 쿠팡 상품평 캡처를 읽어 자주 나오는 장점·아쉬운 점을 짧게 다시 써서 돌려준다."""
+    content = [{"type": "image", "source": {"type": "base64",
+                                            "media_type": "image/png" if img[:4] == b"\x89PNG" else "image/jpeg",
+                                            "data": base64.b64encode(img).decode()}} for img in images[:10]]
+    content.append({"type": "text", "text": (
+        "이건 쿠팡 상품평(구매 후기) 화면 캡처야. 여러 후기에서 '자주 나오는' 장점과 아쉬운 점만 뽑아.\n"
+        "- 후기 문장을 그대로 베끼지 말고 우리 말로 짧게 다시 써. 리뷰 쓴 사람 이름·아이디는 절대 넣지 마.\n"
+        "- 한 사람만 한 말이나 광고 같은 말은 빼."
+        + (f"\n보낸 사람 메모: {note}" if note else ""))})
+    return _ask(content, REVIEW_SCHEMA, model=LIGHT_MODEL, task="상품평 읽기")
+
+
+def _review_text(reviews):
+    if not reviews or not reviews.get("points"):
+        return ""
+    cons = f"\n아쉬운 점: {', '.join(reviews.get('cons') or [])}" if reviews.get("cons") else ""
+    count = f" ({reviews['count']})" if reviews.get("count") else ""
+    return (f"\n\n구매평에 자주 나오는 말{count}: {', '.join(reviews['points'])}{cons}\n"
+            "- 이건 다른 구매자들의 평이야. 내가 써 본 것처럼 쓰지 말고 '구매평 보니 ~라는 말이 제일 많더라'처럼 전해.\n"
+            "- 구매평 문장을 그대로 옮기지 말고, 리뷰 쓴 사람은 밝히지 마.")
+
+
+def rewrite_with_reviews(d, reviews):
+    """이미 쓴 글을 구매평에 자주 나오는 장점을 넣어 다시 쓴다 (물건·후킹 구조는 그대로)."""
+    msg = ("아래 쓰레드 글을 구매평 내용을 넣어 다시 써. 물건·첫 줄 후킹 방식·마지막 질문은 살리고, "
+           "셋째 줄 이후에 구매평에서 자주 나오는 장점 1~2개를 자연스럽게 넣어. 100~150자, 4~5줄.\n"
+           f"물건: {d.get('subject', '')}\n원래 글:\n{d['text']}" + _review_text(reviews))
+    schema = {"type": "object", "properties": {"text": {"type": "string"}}, "required": ["text"],
+              "additionalProperties": False}
+    return _ask(msg, schema, task="구매평 넣어 다시 쓰기")["text"]
+
+
+def product_video_script(text, product, reviews=None):
     """상품 사진 한 장으로 만드는 10초 안팎 쇼츠의 4장면 자막·내레이션."""
     msg = ("쿠팡 상품 사진 한 장으로 10초 안팎의 재미있는 세로 쇼츠를 만들 거야. 장면 4개의 자막과 내레이션을 써.\n"
            "흐름: ① 공감 가는 불편·실수 장면 (후킹, 정답 없이) → ② 궁금증 한 번 더 → ③ 이 물건이 답 → "
@@ -392,17 +441,20 @@ def product_video_script(text, product):
            "- 자막은 12자 안팎, 내레이션은 25자 안팎의 반말 한 문장. 이모지·해시태그 없이.\n"
            "- 직접 써 본 척하는 후기('써봤는데', '샀는데')와 글·상품명에 없는 기능·숫자는 지어내지 마.\n"
            "- 아래 글과 같은 이야기를 하되 문장은 짧고 리듬감 있게.\n\n"
-           f"상품: {product.get('name', '')}\n글:\n{text}")
+           f"상품: {product.get('name', '')}\n글:\n{text}"
+           + (_review_text(reviews) + "\n- ③ 장면에 구매평에 자주 나오는 장점을 하나 넣어 ('구매평 1위가 ~' 같은 식)."
+              if reviews else ""))
     scenes = _ask(msg, SCENES_SCHEMA, model=LIGHT_MODEL, task="상품 영상 대본")["scenes"]
     return [x for x in scenes if x.get("caption", "").strip()][:5]
 
 
-def write_for_best(product, used=(), external=None, image=None):
+def write_for_best(product, used=(), external=None, image=None, reviews=None):
     """쿠팡 베스트 상품으로 글을 쓴다 (사진은 Claude가 함께 봄)."""
     rank = f"쿠팡 {product.get('category', '')} 베스트 {product.get('rank', '')}위"
     price = f"{product['price']:,}원" if isinstance(product.get("price"), int) else ""
     topic = (f"{product['name']}\n(사실: {rank}, {price}. 많이 팔리는 이유가 궁금해지게 쓰되, "
-             "직접 써 본 후기처럼 쓰지 말고 상품명·사진으로 알 수 있는 것만 써. 순위·가격은 써도 돼.)")
+             "직접 써 본 후기처럼 쓰지 말고 상품명·사진으로 알 수 있는 것만 써. 순위·가격은 써도 돼.)"
+             + _review_text(reviews))
     used_text = "\n".join(f"- {day} {subject}: {issue}" for day, subject, issue in used) or "(없음)"
     return _write_for_photo(topic, used_text, external, [image] if image else [], 0)
 

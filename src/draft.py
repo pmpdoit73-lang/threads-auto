@@ -455,7 +455,7 @@ def make_product_video(d):
     if not product or not product.get("image"):
         raise RuntimeError("쿠팡 상품 사진이 없어요")
     image = coupang.download_image(product["image"])
-    scenes = writer.product_video_script(d["text"], product)
+    scenes = writer.product_video_script(d["text"], product, d.get("reviews"))
     wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
     price = f"{product['price']:,}원" if isinstance(product.get("price"), int) else ""
     out = editor.product_video(image, scenes, price, wav)
@@ -528,7 +528,8 @@ def create_best(product, video=True):
         "best_of": {k: product.get(k) for k in ("name", "rank", "category", "price")},
     }
     image = coupang.download_image(product["image"])
-    d.update(writer.write_for_best(product, used_topics(), bench_store.load(), image))
+    d["reviews"] = find_reviews(product["name"])
+    d.update(writer.write_for_best(product, used_topics(), bench_store.load(), image, d["reviews"]))
     others = []
     try:
         others = [p for p in coupang.search_products(d["product_keyword"]) if p["url"] != product["url"]]
@@ -552,6 +553,52 @@ def create_best(product, video=True):
     log.append({"date": now.strftime("%Y-%m-%d"), "name": product["name"], "draft": d["id"]})
     BEST_LOG.parent.mkdir(exist_ok=True)
     BEST_LOG.write_text(json.dumps(log[-200:], ensure_ascii=False, indent=2), encoding="utf-8")
+    return d
+
+
+# ---------- 쿠팡 상품평 (gil이 캡처로 보냄) ----------
+
+REVIEWS_FILE = Path(__file__).resolve().parent.parent / "state" / "reviews.json"
+
+
+def _reviews():
+    return json.loads(REVIEWS_FILE.read_text(encoding="utf-8")) if REVIEWS_FILE.exists() else []
+
+
+def save_reviews(info):
+    items = [x for x in _reviews() if x.get("product") != info.get("product")]
+    items.append({**info, "added_at": datetime.now(KST).isoformat()})
+    REVIEWS_FILE.parent.mkdir(exist_ok=True)
+    REVIEWS_FILE.write_text(json.dumps(items[-100:], ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def find_reviews(name):
+    """이 상품 이름과 비슷한 상품평 요약 (없으면 None)."""
+    best = max(_reviews(), key=lambda x: writer.similarity(name, x.get("product", "")), default=None)
+    return best if best and writer.similarity(name, best.get("product", "")) > 0.4 else None
+
+
+def review_target(info):
+    """상품평을 넣을 초안: 상품 이름이 비슷한 열린 초안, 없으면 쿠팡 후보가 있는 가장 최근 열린 초안."""
+    cands = [d for d in open_drafts() if d.get("products")]
+    if not cands:
+        return None
+    name = info.get("product", "")
+
+    def score(d):
+        return max(writer.similarity(name, p.get("name", "")) for p in d["products"]) if name else 0
+
+    best = max(cands, key=score)
+    return best if name and score(best) > 0.4 else cands[-1]
+
+
+def apply_reviews(d, info):
+    """초안 글(과 상품 영상)에 구매평에 자주 나오는 장점을 넣어 다시 만든다."""
+    d["reviews"] = info
+    d["text"] = writer.rewrite_with_reviews(d, info)
+    save(d)
+    if (d.get("media") or {}).get("product_video"):
+        make_product_video(d)
     return d
 
 
@@ -651,6 +698,7 @@ def caption(d):
         *(["⚠️ 사진이 글의 물건과 안 맞아서 기본은 사진 없이 올라가요. "
            "'🖼 다른 사진'을 누르거나, 그래도 쓰려면 사진 형태를 고르세요."] if photo_mismatch(d) else []),
         *([EDIT_NOTE] if d.get("edited_media") else []),
+        *([f"⭐ 구매평 반영: {', '.join(d['reviews']['points'][:3])}"] if (d.get("reviews") or {}).get("points") else []),
         *([f"🙏 {d['credit']}"] if d.get("credit") else []),
         f"📦 형태: {FORMATS[d['format']]}",
         *(["🔥 오늘의 대박 공식 글 (모두 쓰는 가전 + 의견 갈리는 질문)"] if d.get("viral") else []),
