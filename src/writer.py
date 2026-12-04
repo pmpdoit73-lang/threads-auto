@@ -385,26 +385,84 @@ SCENES_SCHEMA = {
 
 
 def product_video_script(text, product):
-    """상품 사진 한 장으로 만드는 10초 안팎 쇼츠의 4장면 자막·내레이션."""
-    msg = ("쿠팡 상품 사진 한 장으로 10초 안팎의 재미있는 세로 쇼츠를 만들 거야. 장면 4개의 자막과 내레이션을 써.\n"
-           "흐름: ① 공감 가는 불편·실수 장면 (후킹, 정답 없이) → ② 궁금증 한 번 더 → ③ 이 물건이 답 → "
-           "④ '링크는 댓글에' 같은 마무리 (가격은 화면에 따로 붙으니 쓰지 마).\n"
+    """상품 사진 한 장으로 만드는 10초 안팎 쇼츠의 4장면 자막·내레이션 (생활정보 컨셉)."""
+    msg = ("살림 생활정보 쇼츠를 10초 안팎으로 만들 거야. 화면엔 이 물건 사진이 나와. 장면 4개의 자막과 내레이션을 써.\n"
+           "컨셉: 상품 광고가 아니라 '살림 꿀팁'. 흐름: ① 누구나 겪는 불편·실수 장면 (후킹, 정답 없이) → "
+           "② 왜 그런지 / 몰랐던 사실 → ③ 해결 방법 (이 물건은 방법 중 하나로 자연스럽게) → "
+           "④ '자세한 건 댓글에' 같은 마무리.\n"
            "- 자막은 12자 안팎, 내레이션은 25자 안팎의 반말 한 문장. 이모지·해시태그 없이.\n"
-           "- 직접 써 본 척하는 후기('써봤는데', '샀는데')와 글·상품명에 없는 기능·숫자는 지어내지 마.\n"
-           "- 아래 글과 같은 이야기를 하되 문장은 짧고 리듬감 있게.\n\n"
-           f"상품: {product.get('name', '')}\n글:\n{text}")
+           "- 순위·가격·'강추'·'구매' 같은 광고 말투 금지. 직접 써 본 척('써봤는데', '샀는데') 금지.\n"
+           "- 글·상품명에 없는 기능·숫자는 지어내지 마. 아래 글과 같은 이야기를 짧고 리듬감 있게.\n\n"
+           f"물건: {product.get('name', '')}\n글:\n{text}")
     scenes = _ask(msg, SCENES_SCHEMA, model=LIGHT_MODEL, task="상품 영상 대본")["scenes"]
     return [x for x in scenes if x.get("caption", "").strip()][:5]
 
 
-def write_for_best(product, used=(), external=None, image=None):
-    """쿠팡 베스트 상품으로 글을 쓴다 (사진은 Claude가 함께 봄)."""
-    rank = f"쿠팡 {product.get('category', '')} 베스트 {product.get('rank', '')}위"
-    price = f"{product['price']:,}원" if isinstance(product.get("price"), int) else ""
-    topic = (f"{product['name']}\n(사실: {rank}, {price}. 많이 팔리는 이유가 궁금해지게 쓰되, "
-             "직접 써 본 후기처럼 쓰지 말고 상품명·사진으로 알 수 있는 것만 써. 순위·가격은 써도 돼.)")
+BEST_SCHEMA = {
+    "type": "object",
+    "properties": {k: SCHEMA["properties"][k] for k in
+                   ("issue", "angle", "category", "subject", "subject_en", "hooks", "text",
+                    "image_prompt", "photo_query", "product_keyword")},
+    "required": ["issue", "angle", "category", "subject", "subject_en", "hooks", "text",
+                 "image_prompt", "photo_query", "product_keyword"],
+    "additionalProperties": False,
+}
+
+
+def write_for_best(product, used=(), external=None, image=None, fix=""):
+    """쿠팡 인기 상품을 계기로 '생활정보' 글을 쓴다. 상품은 해결책 중 하나로만, 링크는 첫 댓글.
+    fix: 톤 검수에서 돌려받은 고칠 점 (다시 쓸 때)."""
     used_text = "\n".join(f"- {day} {subject}: {issue}" for day, subject, issue in used) or "(없음)"
-    return _write_for_photo(topic, used_text, external, [image] if image else [], 0)
+    user_msg = (
+        "이 글은 상품 홍보가 아니라 '살림 생활정보' 글이야. 아래 물건이 많이 팔린다는 걸 계기로, "
+        "그 물건이 해결하는 생활 속 불편과 꿀팁을 알려 줘. 쿠팡 링크는 첫 댓글에 따로 달려.\n"
+        f"물건: {product['name']}\n\n"
+        f"최근 30일 동안 올린 글 (같은 주제·같은 팁은 되풀이하지 마):\n{used_text}\n\n"
+        "1. 주인공은 '생활 문제와 해결 정보'야. 물건은 셋째 줄 이후에 해결 방법 중 하나로 자연스럽게 한 번만 나와.\n"
+        "   상품명 전체를 쓰지 말고 '롤 봉투', '냄새 차단 봉투'처럼 물건의 종류로 불러.\n"
+        "2. 순위·'1위'·가격·'강추'·'사세요'·'할인' 같은 광고 말투 금지. 직접 써 본 후기처럼 쓰지 마 (지어낸 경험 금지).\n"
+        "3. 확실한 일반 상식과 사진·물건 이름으로 알 수 있는 것만 써. 숫자·기능은 지어내지 마. 안전하지 않은 방법 금지.\n"
+        "4. 페르소나의 '후킹 문법'으로 첫 줄 후보 5개를 만들고 스스로 채점해. 첫 줄에 정답이 있으면 0점.\n"
+        "5. 가장 센 후킹으로 시작해 100~150자, 4~5줄. subject는 생활 속 물건 종류(예: 음식물 쓰레기 봉투)로, 첫 줄에 넣어.\n"
+        "6. 마지막 줄은 누구나 답할 쉬운 경험 질문으로 댓글을 불러.\n"
+        "7. issue는 '생활정보: ' 뒤에 주제 한 줄, product_keyword는 이 물건을 쿠팡에서 찾을 짧은 검색어.\n"
+        "8. image_prompt·photo_query는 이 물건이 실제 집에서 쓰이는 장면 (쿠팡 사진이 없을 때 씀)."
+        + (f"\n\n지난번 검수에서 지적된 점 (꼭 고쳐): {fix}" if fix else "")
+        + _external_text(external)
+    )
+    content = user_msg
+    if image:
+        content = [{"type": "image", "source": {"type": "base64",
+                                                "media_type": "image/png" if image[:4] == b"\x89PNG" else "image/jpeg",
+                                                "data": base64.b64encode(image).decode()}},
+                   {"type": "text", "text": user_msg}]
+    return _ask(content, BEST_SCHEMA, task="생활정보 글")
+
+
+TONE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "ad_like": {"type": "boolean", "description": "광고·홍보처럼 읽히면 true (순위·가격·구매 권유·상품명 나열·과장)"},
+        "fake_review": {"type": "boolean", "description": "직접 써 본 것처럼 지어낸 경험이 있으면 true"},
+        "info_ok": {"type": "boolean", "description": "생활정보·꿀팁이 글의 중심이면 true"},
+        "reason": {"type": "string", "description": "판단 이유 한 줄"},
+        "fix": {"type": "string", "description": "문제가 있으면 다시 쓸 때 고칠 점 한두 문장, 없으면 빈 문자열"},
+    },
+    "required": ["ad_like", "fake_review", "info_ok", "reason", "fix"],
+    "additionalProperties": False,
+}
+
+
+def check_tone(text, product_name=""):
+    """글이 '생활정보' 컨셉에 맞는지 검수 (광고 말투·지어낸 후기·정보 중심 여부). 가벼운 모델."""
+    msg = ("아래 쓰레드 글을 깐깐하게 검수해. 이 계정은 살림 생활정보 계정이고, 상품 링크는 첫 댓글에만 달려. "
+           "본문이 광고처럼 읽히거나 직접 써 본 척 지어낸 경험이 있으면 안 돼.\n"
+           f"관련 물건: {product_name}\n글:\n{text}")
+    return _ask(msg, TONE_SCHEMA, model=LIGHT_MODEL, task="톤 검수")
+
+
+def tone_ok(v):
+    return bool(v) and v["info_ok"] and not v["ad_like"] and not v["fake_review"]
 
 
 def _ask(user_msg, schema, model=MODEL, task="글쓰기"):
