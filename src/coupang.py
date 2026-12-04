@@ -24,7 +24,8 @@ def _authorization(method, path, query):
 
 BEST_PATH = "/v2/providers/affiliate_open_api/apis/openapi/v1/products/bestcategories/{cid}"
 # 쿠팡 파트너스 카테고리 번호 (살림 계정에 맞는 것만)
-BEST_CATEGORIES = {1013: "주방용품", 1014: "생활용품", 1016: "가전디지털", 1015: "홈인테리어"}
+# 가전디지털(1016)은 폰·이어폰이 많아 살림 계정 주제와 안 맞아서 뺌 (gil 결정 2026-12-04)
+BEST_CATEGORIES = {1013: "주방용품", 1014: "생활용품", 1015: "홈인테리어"}
 
 
 def _get(path, params):

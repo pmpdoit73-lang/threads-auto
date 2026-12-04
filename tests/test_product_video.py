@@ -64,3 +64,24 @@ def test_make_product_video_sets_media(monkeypatch):
     assert "↩️ 사진 글로" in labels
     draft.drop_product_video(d)
     assert "media" not in d and d["format"] == "both"
+
+
+def test_bgm_length():
+    wav = editor.make_bgm(2.0)
+    assert abs(editor._wav_seconds(wav) - 2.0) < 0.01
+
+
+def test_best_categories_are_household_only():
+    import coupang
+    assert 1016 not in coupang.BEST_CATEGORIES  # 폰·이어폰이 많은 가전디지털은 뺌
+
+
+@needs_tools
+def test_product_video_has_bgm(tmp_path):
+    import subprocess
+    out = editor.product_video(_jpg(), [{"caption": "후킹", "narration": "a"}], "1,000원")
+    f = tmp_path / "o.mp4"
+    f.write_bytes(out)
+    streams = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type", "-of", "csv=p=0", str(f)],
+                             capture_output=True, text=True).stdout
+    assert "audio" in streams
