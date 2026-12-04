@@ -19,6 +19,7 @@ EDGE_VOICES = [v for v in (os.environ.get("EDGE_TTS_VOICE", "").strip(),
 EDGE_VOICE = EDGE_VOICES[0]
 ELEVEN_VOICE = os.environ.get("ELEVENLABS_VOICE_ID", "").strip() or "pNInz6obpgDQGcFmaJgB"  # 기본 남자 목소리
 ELEVEN_MODEL = "eleven_multilingual_v2"
+EDGE_TIMEOUT = 45  # 초. edge-tts가 가끔 응답 없이 멈춰서 (12-04 초안 실행이 30분 멈춤)
 EDGE_RATE = "+20%"  # 쇼츠라 빠르게 (gil 요청 12-04), 문장 사이엔 editor.VOICE_GAP만큼 쉼
 
 VOICE = os.environ.get("GEMINI_TTS_VOICE", "Achird")  # Friendly (친근한 목소리)
@@ -87,7 +88,7 @@ def _edge(text):
         mp3, wav = Path(tmp, "v.mp3"), Path(tmp, "v.wav")
         for v in EDGE_VOICES:
             try:
-                asyncio.run(edge_tts.Communicate(text, v, rate=EDGE_RATE).save(str(mp3)))
+                asyncio.run(asyncio.wait_for(edge_tts.Communicate(text, v, rate=EDGE_RATE).save(str(mp3)), EDGE_TIMEOUT))
                 if mp3.exists() and mp3.stat().st_size > 1000:
                     print(f"[voice] edge-tts 목소리: {v}")
                     break

@@ -230,3 +230,11 @@ def test_best_slots_fill_within_ahead(monkeypatch, tmp_path):
     (tmp_path / "x.json").write_text('{"publish_at": "2026-12-05T13:00:00+09:00"}', encoding="utf-8")
     assert [t.hour for t in draft.best_slots_to_fill(now)] == [16]
     assert [t.hour for t in draft.upcoming_slots(now)][:2] == [11, 21]
+
+
+def test_time_limit_stops_slow_work():
+    import time
+    import draft
+    with pytest.raises(draft._TimeUp):
+        with draft._time_limit(1):
+            time.sleep(3)

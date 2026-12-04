@@ -51,6 +51,7 @@ jobs:
       - name: 초안 만들기
         run: python src/make_draft.py
         env:
+          PYTHONUNBUFFERED: "1"  # 멈췄을 때도 어디까지 했는지 로그에 남게
           FORCE: ${{ inputs.force && '1' || '' }}
           REDO_ID: ${{ inputs.redo_id }}
           REDO_MODE: ${{ inputs.redo_mode }}
