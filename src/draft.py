@@ -634,7 +634,7 @@ def _time_limit(seconds):
 def create_best(product, video=True, slot=None):
     """쿠팡 인기 상품을 계기로 한 '생활정보' 추가 초안 (글 + 영상·사진 넘겨 보기, 쿠팡은 첫 댓글).
     검수: 글 톤(광고 말투·지어낸 후기, 가벼운 모델) → 사진-글 일치(가벼운 모델).
-    사진: 쿠팡 상품 사진, 없거나 못 받으면 무료 생성 사진(제미나이 → Cloudflare → Pexels, 검수 포함)."""
+    사진: 쿠팡 상품 사진, 없거나 못 받으면 무료 생성 사진(Cloudflare → 제미나이 → Pexels, 검수 포함)."""
     now = datetime.now(KST)
     d = {
         "id": now.strftime("%Y%m%d-%H%M%S") + "s",

@@ -180,7 +180,7 @@ def test_gemini_and_cloudflare_use_same_prompt(monkeypatch):
 
 # ---------- 순서: Gemini → Cloudflare → Pexels ----------
 
-def test_gemini_used_first_and_cloudflare_not_called_without_config(monkeypatch):
+def test_gemini_used_when_no_cloudflare_config(monkeypatch):
     gemini = fake_gemini(monkeypatch)
     cloudflare = fake_cloudflare(monkeypatch)
     fake_pexels(monkeypatch)
@@ -329,4 +329,43 @@ def test_scene_photo_checks_and_retries(monkeypatch):
     monkeypatch.setattr(images, "_verify", lambda data, *a: {"match": data == b"right", "seen": "컵", "fix": "봉투로"})
     data, note = images.scene_photo("a bag", "봉투", "bag", "자막")
     assert data == b"right" and "Cloudflare" in note
-    assert images._gemini_down  # 제미나이가 막히면 다음 장면엔 안 부름
+    assert not images._gemini_down  # Cloudflare가 먼저라 제미나이는 부르지도 않음
+
+
+def test_scene_photo_cloudflare_fails_then_gemini(monkeypatch):
+    import images
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("CF_ACCOUNT_ID", "a")
+    monkeypatch.setenv("CF_API_TOKEN", "t")
+    monkeypatch.setattr(images, "_gemini_down", False)
+    def cf(*a, **k):
+        raise RuntimeError("cf down")
+    monkeypatch.setattr(images, "cloudflare_image", cf)
+    monkeypatch.setattr(images, "gemini_image", lambda p, must_show="", style=None: b"gem")
+    monkeypatch.setattr(images, "_verify", lambda data, *a: {"match": True, "seen": "", "fix": ""})
+    data, note = images.scene_photo("a bag", "봉투", "bag", "자막")
+    assert data == b"gem" and "제미나이" in note
+
+
+def test_cloudflare_used_before_gemini(cf_env, monkeypatch):
+    gemini = fake_gemini(monkeypatch)
+    cloudflare = fake_cloudflare(monkeypatch)
+    fake_pexels(monkeypatch)
+    fake_writer(monkeypatch, MATCH)
+
+    data, note, ok = images.get_checked_image(make_draft())
+
+    assert ok is True and note.startswith("Cloudflare")
+    assert len(cloudflare) == 1
+    assert gemini == []  # Cloudflare가 맞으면 제미나이는 안 부름
+
+
+def test_cloudflare_failure_falls_back_to_gemini(cf_env, monkeypatch):
+    gemini = fake_gemini(monkeypatch)
+    fake_cloudflare(monkeypatch, payload={"success": False, "errors": [{"message": "boom"}]})
+    fake_pexels(monkeypatch)
+    fake_writer(monkeypatch, MATCH)
+
+    data, note, ok = images.get_checked_image(make_draft())
+    assert ok is True and note.startswith("제미나이 생성")
+    assert len(gemini) == 1
