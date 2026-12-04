@@ -409,6 +409,42 @@ def attach(d, item):
     save(d)
 
 
+EDIT_NOTE = "✂️ 재편집: 세로 화면·색감 보정·첫 화면 후킹 자막"
+
+
+def apply_edit(d):
+    """gil이 '편집'이라고 보낸 사진·영상을 재편집해서 초안의 미디어를 바꾼다.
+    편집본은 텔레그램에 미리보기로 올리고, 게시 때는 그 편집본을 쓴다."""
+    import editor  # ffmpeg·폰트가 필요한 편집 기능은 쓸 때만 불러옴
+    hook = writer.overlay_hook(d["text"])
+    if d.get("media", {}).get("kind") == "video":
+        data = media.fetch(d["media"])
+        out = editor.edit_video(data, hook)
+        new_id = telegram.send_media_preview([("video", media._check_video(out))],
+                                             f"✂️ 재편집본 미리보기\n자막: {' / '.join(hook)}")[0]
+        d["media"] = {**d["media"], "file_id": new_id, "url": "", "edited": True}
+    else:
+        files = d.get("album") or []
+        edited = []
+        for i, f in enumerate(files):
+            data = telegram.download_file(f["file_id"])
+            lines = hook if i == 0 else ()  # 자막은 첫 장에만
+            if f["type"] == "video":
+                edited.append(("video", editor.edit_video(data, lines)))
+            else:
+                edited.append(("photo", editor.edit_photo(data, lines)))
+        ids = telegram.send_media_preview(edited, f"✂️ 재편집본 미리보기\n자막: {' / '.join(hook)}")
+        d["album"] = [{"type": kind, "file_id": fid} for (kind, _), fid in zip(edited, ids)]
+        first_photo = next((data for kind, data in edited if kind == "photo"), None)
+        if first_photo:
+            path(d["id"], "png").write_bytes(first_photo)  # 미리보기·한 장 게시는 이 파일을 씀
+            d["has_photo"] = True
+    d["edited_media"] = True
+    d["hook_caption"] = hook
+    save(d)
+    return hook
+
+
 def album_files(item):
     """gil이 보낸 사진 글의 파일 목록 (한 장이면 그 한 장)."""
     if item["kind"] != "photo":
@@ -504,6 +540,7 @@ def caption(d):
         *([media.label(d["media"])] if d.get("media") else [f"🖼 사진: {d.get('image_note', '')}"]),
         *(["⚠️ 사진이 글의 물건과 안 맞아서 기본은 사진 없이 올라가요. "
            "'🖼 다른 사진'을 누르거나, 그래도 쓰려면 사진 형태를 고르세요."] if photo_mismatch(d) else []),
+        *([EDIT_NOTE] if d.get("edited_media") else []),
         *([f"🙏 {d['credit']}"] if d.get("credit") else []),
         f"📦 형태: {FORMATS[d['format']]}",
         *(["🔥 오늘의 대박 공식 글 (모두 쓰는 가전 + 의견 갈리는 질문)"] if d.get("viral") else []),
