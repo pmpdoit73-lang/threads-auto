@@ -2,7 +2,7 @@
   "id": "20261204-143210s",
   "created_at": "2026-12-04T14:32:10.972793+09:00",
   "publish_at": "2026-12-04T22:00:00+09:00",
-  "status": "pending",
+  "status": "skipped",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -58,5 +58,6 @@
   "photo_ok": true,
   "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
   "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
-  "format": "both"
+  "format": "both",
+  "error": "영상 만들기 중 실행이 30분 넘게 멈춰 취소됨 (텔레그램엔 안 감)"
 }

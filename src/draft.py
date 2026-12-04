@@ -5,6 +5,7 @@ status: pending(선택 대기) → approved(승인) → published(게시 완료)
         또는 skipped(건너뜀) / failed(게시 실패)
 """
 
+import contextlib
 import hashlib
 import json
 from datetime import datetime, timedelta, timezone
@@ -604,6 +605,32 @@ def _use_photo(d, data, note, ok):
 BEST_NEEDS_OK = True  # gil 결정(12-04): 인기상품 생활정보 글은 gil이 ✅ 승인·🚀 눌러야 올라감 (자동 게시 안 함)
 
 
+VIDEO_TIME_LIMIT = 8 * 60  # 초. 영상 하나 만들기 최대 시간 (넘으면 사진 글로 둠)
+
+
+class _TimeUp(Exception):
+    pass
+
+
+@contextlib.contextmanager
+def _time_limit(seconds):
+    """정해진 시간이 넘으면 _TimeUp (리눅스 메인 스레드에서만, 아니면 제한 없이)."""
+    import signal
+    import threading
+    if not hasattr(signal, "SIGALRM") or threading.current_thread() is not threading.main_thread():
+        yield
+        return
+    def stop(*_):
+        raise _TimeUp(f"영상 만들기가 {seconds // 60}분을 넘었어요")
+    old = signal.signal(signal.SIGALRM, stop)
+    signal.alarm(seconds)
+    try:
+        yield
+    finally:
+        signal.alarm(0)
+        signal.signal(signal.SIGALRM, old)
+
+
 def create_best(product, video=True, slot=None):
     """쿠팡 인기 상품을 계기로 한 '생활정보' 추가 초안 (글 + 영상·사진 넘겨 보기, 쿠팡은 첫 댓글).
     검수: 글 톤(광고 말투·지어낸 후기, 가벼운 모델) → 사진-글 일치(가벼운 모델).
@@ -661,7 +688,8 @@ def create_best(product, video=True, slot=None):
     save(d)
     if video:
         try:
-            make_product_video(d)
+            with _time_limit(VIDEO_TIME_LIMIT):  # 사진·목소리 서버가 멈춰도 실행 전체가 멈추지 않게
+                make_product_video(d)
         except Exception as e:
             print(f"[draft] 상품 영상 실패, 사진 글로 둠: {e}")
             d["error"] = f"상품 영상은 실패해서 사진 글로 올라가요: {str(e)[:120]}"
