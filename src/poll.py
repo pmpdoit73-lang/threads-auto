@@ -67,13 +67,24 @@ def _media_problem(e):
     return any(k in msg for k in ("not supported", "media not found", "2207", "쓰레드 준비 실패"))
 
 
+# 12-04 gil: "글만 올리면 의미가 없어" → 글만 게시는 끔. 사진·영상이 안 올라가면 게시하지 않고
+# 다음 확인(20분마다) 때 다시 시도, 예정보다 STALE_AFTER(6시간) 넘게 늦으면 건너뜀.
+TEXT_ONLY_FALLBACK = False
+
+
+class MediaWait(RuntimeError):
+    """사진·영상 업로드가 안 돼서 이번엔 게시하지 않고 기다림."""
+
+
 def publish(d):
-    """사진·영상까지 올려 보고, 사진·영상 때문에 안 되면 글만 게시한다."""
+    """사진·영상까지 올린다. 사진·영상 때문에 안 되면 기다리거나(기본) 글만 게시(TEXT_ONLY_FALLBACK)."""
     try:
         post_id = _post_main(d)
     except Exception as e:
         if not _media_problem(e):
             raise
+        if not TEXT_ONLY_FALLBACK:
+            raise MediaWait(str(e)) from e
         print(f"[poll] {d['id']} 사진·영상 없이 글만 게시 (이유: {str(e)[:200]})")
         post_id = threads_api.post(draft.final_text(d))
         d["media_dropped"] = str(e)[:300]
@@ -142,6 +153,10 @@ def try_publish(d):
     try:
         publish(d)
         print(f"[poll] {d['id']} 게시 완료: {d.get('permalink')}")
+    except MediaWait as e:  # 실패로 두지 않고 다음 확인 때 다시 (상태 그대로)
+        d["media_wait"] = d.get("media_wait", 0) + 1
+        d["error"] = f"사진·영상 업로드가 안 돼서 게시를 미뤘어요 ({d['media_wait']}번째, 20분 뒤 다시 시도)"
+        print(f"[poll] {d['id']} 사진·영상 업로드 실패로 게시 보류: {str(e)[:200]}")
     except Exception as e:
         print(f"[poll] {d['id']} 게시 실패: {e}")
         d["status"] = "failed"
