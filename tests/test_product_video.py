@@ -147,8 +147,9 @@ def test_create_best_info_concept_with_checks(monkeypatch, tmp_path):
     assert "생활정보" in d["benchmark_note"]
 
 
-def test_best_draft_waits_for_approval(monkeypatch):
+def test_best_draft_waits_for_approval_when_gate_on(monkeypatch):
     import poll
+    monkeypatch.setattr(poll.draft, "BEST_NEEDS_OK", True)
     d = {"id": "x", "status": "pending", "best_of": {"name": "n"}, "publish_at": "2026-01-01T10:00:00+09:00"}
     published = []
     monkeypatch.setattr(poll.draft, "open_drafts", lambda: [d])
@@ -159,6 +160,17 @@ def test_best_draft_waits_for_approval(monkeypatch):
     d["status"] = "approved"
     poll.process_schedule()
     assert published == ["x"]
+
+
+def test_best_draft_auto_posts_by_default(monkeypatch):
+    import poll
+    d = {"id": "x", "status": "pending", "best_of": {"name": "n"}, "publish_at": "2026-01-01T10:00:00+09:00"}
+    published = []
+    monkeypatch.setattr(poll.draft, "open_drafts", lambda: [d])
+    monkeypatch.setattr(poll, "STALE_AFTER", poll.timedelta(days=99999))
+    monkeypatch.setattr(poll, "try_publish", lambda x: published.append(x["id"]))
+    poll.process_schedule()
+    assert published == ["x"]  # gil 결정 12-04: 승인 없어도 예정 시간에 올림
 
 
 def test_coupang_photo_checked_against_product_name(monkeypatch, tmp_path):
@@ -179,7 +191,7 @@ def test_coupang_photo_checked_against_product_name(monkeypatch, tmp_path):
     monkeypatch.setattr(draft.writer, "check_photo",
                         lambda img, subj, en, text: seen.update(subj=subj) or {"match": True, "seen": ""})
     d = draft.create_best({"name": "일회용 아기턱받이 30매", "url": "u", "image": "i"}, video=False)
-    assert seen["subj"] == "일회용 아기턱받이 30매" and d["photo_ok"] is True and draft.needs_ok(d)
+    assert seen["subj"] == "일회용 아기턱받이 30매" and d["photo_ok"] is True
 
 
 @needs_tools

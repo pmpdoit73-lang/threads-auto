@@ -2,7 +2,7 @@
   "id": "20261204-131439s",
   "created_at": "2026-12-04T13:14:39.126132+09:00",
   "publish_at": "2026-12-04T14:20:00+09:00",
-  "status": "pending",
+  "status": "skipped",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -63,5 +63,6 @@
   "message": {
     "message_id": 450,
     "has_photo": false
-  }
+  },
+  "error": "예전 시험 글이라 건너뜀 (영상 글 자동 게시로 바꾸면서 정리, 12-04)"
 }

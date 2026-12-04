@@ -602,7 +602,7 @@ def _use_photo(d, data, note, ok):
     d["has_photo"], d["photo_ok"], d["image_note"] = True, ok, note
 
 
-BEST_NEEDS_OK = True  # gil 결정(12-04): 인기상품 생활정보 글은 gil이 ✅ 승인·🚀 눌러야 올라감 (자동 게시 안 함)
+BEST_NEEDS_OK = False  # gil 결정(12-04 오후): 영상 글도 승인 없으면 예정 시간에 자동 게시 (싫은 것만 ⏭). True면 승인제
 
 
 VIDEO_TIME_LIMIT = 8 * 60  # 초. 영상 하나 만들기 최대 시간 (넘으면 사진 글로 둠)
