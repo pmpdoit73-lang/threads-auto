@@ -219,3 +219,14 @@ def test_caption_wraps_into_balanced_two_lines():
     assert " ".join(sum(lines, [])) == "기저귀 봉투 꽉 묶었는데 가방에서 냄새가 나"  # 단어는 안 끊김
     one, _ = motion._wrap("세제 눈금선")
     assert len(one) == 1
+
+
+def test_best_slots_fill_within_ahead(monkeypatch, tmp_path):
+    import draft
+    from datetime import datetime
+    monkeypatch.setattr(draft, "DRAFT_DIR", tmp_path)
+    now = datetime(2026, 12, 5, 8, 2, tzinfo=draft.KST)  # 08시 실행: 13·16시 영상 글 (19시는 아직 멂)
+    assert [t.hour for t in draft.best_slots_to_fill(now)] == [13, 16]
+    (tmp_path / "x.json").write_text('{"publish_at": "2026-12-05T13:00:00+09:00"}', encoding="utf-8")
+    assert [t.hour for t in draft.best_slots_to_fill(now)] == [16]
+    assert [t.hour for t in draft.upcoming_slots(now)][:2] == [11, 21]

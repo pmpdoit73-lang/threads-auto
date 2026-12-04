@@ -46,33 +46,45 @@ def main():
             print(f"[make_draft] 벤치마킹 시험 초안 {d['id']} 전송 (게시 예정 {d['publish_at']})")
         return
     best = os.environ.get("BEST", "").strip()
-    if best:  # 쿠팡 살림 카테고리 베스트 상품으로 글 + 상품 영상 (숫자 = 몇 개)
-        want = int(best) if best.isdigit() else 1
-        picks = draft.pick_best(want + 4, per_category=3)  # 사진 검수에서 떨어질 때를 대비한 예비 후보
-        made, skipped = 0, []
-        for product in picks:
-            if made >= want or len(skipped) >= 4:
-                break
-            try:
-                d = draft.create_best(product)
-            except draft.SkipProduct as e:
-                skipped.append(f"{product['name'][:20]}: {e}")
-                print(f"[make_draft] 건너뜀 — {product['name'][:30]}: {e}")
-                continue
-            draft.send(d)
-            made += 1
-            print(f"[make_draft] 베스트 상품 초안 {d['id']} 전송 (게시 예정 {d['publish_at']})")
-        if not made:
-            telegram.send_text("🏆 이번엔 사진 검수를 통과한 인기상품이 없어요.\n" + "\n".join(skipped[:4]))
+    if best:  # 쿠팡 살림 카테고리 베스트 상품으로 글 + 상품 영상 (숫자 = 몇 개, 예약 시간 밖 추가 글)
+        make_best([None] * (int(best) if best.isdigit() else 1))
         return
     force = os.environ.get("FORCE") == "1"  # Actions 탭에서 수동 실행하면 바로 만듦
-    slot = draft.slot_to_fill(datetime.now(draft.KST), force)
-    if not slot:
-        print("[make_draft] 지금 채울 회차가 없어요 (이미 초안이 있거나 아직 이름)")
-        return
-    d = draft.create(slot)
-    draft.send(d)
-    print(f"[make_draft] 초안 {d['id']} 전송 완료 (게시 예정 {d['publish_at']})")
+    now = datetime.now(draft.KST)
+    slot = draft.slot_to_fill(now, force)
+    if slot:
+        d = draft.create(slot)
+        draft.send(d)
+        print(f"[make_draft] 초안 {d['id']} 전송 완료 (게시 예정 {d['publish_at']})")
+    else:
+        print("[make_draft] 지금 채울 기존 글 회차가 없어요 (이미 초안이 있거나 아직 이름)")
+    best_slots = draft.best_slots_to_fill(now)  # 새 버전 영상 글 회차 (하루 4번)
+    if best_slots:
+        try:
+            make_best(best_slots)
+        except Exception as e:  # 영상 글이 실패해도 기존 글은 이미 보냈음
+            print(f"[make_draft] 영상 글 실패: {e}")
+            telegram.send_text(f"⚠️ 인기상품 영상 글 만들기 실패: {e}")
+
+
+def make_best(slots):
+    """slots마다 인기상품 영상 글 하나씩 (None이면 예약 시간 밖 추가 글). 사진 검수에서 떨어지면 다음 후보로."""
+    picks = draft.pick_best(len(slots) + 4, per_category=3)  # 사진 검수에서 떨어질 때를 대비한 예비 후보
+    made, skipped = 0, []
+    for product in picks:
+        if made >= len(slots) or len(skipped) >= 4:
+            break
+        try:
+            d = draft.create_best(product, slot=slots[made])
+        except draft.SkipProduct as e:
+            skipped.append(f"{product['name'][:20]}: {e}")
+            print(f"[make_draft] 건너뜀 — {product['name'][:30]}: {e}")
+            continue
+        draft.send(d)
+        made += 1
+        print(f"[make_draft] 베스트 상품 초안 {d['id']} 전송 (게시 예정 {d['publish_at']})")
+    if not made:
+        telegram.send_text("🏆 이번엔 사진 검수를 통과한 인기상품이 없어요.\n" + "\n".join(skipped[:4]))
 
 
 if __name__ == "__main__":
