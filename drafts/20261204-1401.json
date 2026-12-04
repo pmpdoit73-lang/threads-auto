@@ -2,7 +2,7 @@
   "id": "20261204-1401",
   "created_at": "2026-12-04T14:01:40.324176+09:00",
   "publish_at": "2026-12-04T18:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기그릴·밥솥 말고 — 고무장갑 손목 고리 아닌 → 세탁기 도어 안쪽 고무패킹 아닌 → 전자레인지 아닌 '청소기' 아닌 → 냉장고 아닌, 도마 아닌 → 비닐장갑 아닌 '샤워기' 아닌 → 커튼 아닌 → '세탁기 아닌' 전기주전자 아닌 → 행주 아닌 → 페트병 아닌 → 커피포트 아닌 → 압력솥 아닌 → 빨래바구니 아닌 → 감자칼 아닌 → 무선청소기 아닌 '멀티탭 개별 스위치' 대기전력 용도",
@@ -49,5 +49,6 @@
   "message": {
     "message_id": 463,
     "has_photo": true
-  }
+  },
+  "error": "사진·영상 업로드 실패 (litterbox: 500 Server Error: Internal Server Error for url: https://litterbox.catbox.moe/resources/internals/ap / x0.at: HTTPSConnectionPool(host='x0.at', port=443): Max retries exceeded with url: / (Caused by ConnectTime / envs.sh: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width= / catbox: 412 Client Error: Precondition Failed for url: https://catbox.moe/user/api.php / 0x0: 503 Server Error: Service Temporarily Unavailable for url: https://0x0.st/ / uguu: HTTPSConnectionPool(host='uguu.se', port=443): Max retries exceeded with url: /upload (Caused by Nam / tmpfiles: 주소에서 파일이 안 나옴 (https://tmpfiles.org/dl/wVAc9A2KNk8h/20261204-1401.jpg))"
 }
