@@ -61,7 +61,7 @@ def test_make_product_video_sets_media(monkeypatch):
     monkeypatch.setattr(draft.voice, "speak", lambda text: None)
     got = {}
     monkeypatch.setattr(editor, "product_video",
-                        lambda *a, scene_images=None: got.update(pics=scene_images) or b"\x00\x00\x00\x18ftypmp42" + b"0" * 2000)
+                        lambda *a, scene_images=None, voice_wavs=None: got.update(pics=scene_images) or b"\x00\x00\x00\x18ftypmp42" + b"0" * 2000)
     monkeypatch.setattr(draft.telegram, "send_media_preview",
                         lambda items, caption="": got.update(items=items) or ["VID", "P0", "P1", "P2"][:len(items)])
     monkeypatch.setattr(draft, "save", lambda d: None)
@@ -192,3 +192,41 @@ def test_motion_uses_different_scene_photos():
               {"caption": "상품 장면", "highlight": "", "_kind": "product"}]
     out = motion.render([solid((200, 30, 30)), solid((30, 30, 200))], scenes, durations=[0.6, 0.6])
     assert out[4:8] == b"ftyp"
+
+
+def _tone(seconds, rate=24000, quiet=0.3):
+    import array, math, wave
+    a = array.array("h", [0] * int(rate * quiet) + [int(8000 * math.sin(i / 5)) for i in range(int(rate * seconds))]
+                    + [0] * int(rate * quiet))
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(rate); f.writeframes(a.tobytes())
+    return buf.getvalue()
+
+
+def test_voice_track_pauses_between_sentences():
+    wav, durs = editor.voice_track([_tone(1.0), _tone(0.5)])
+    # 앞뒤 조용한 0.3초는 잘라 내고, 문장마다 VOICE_GAP만큼 쉼 (짧은 문장은 최소 장면 길이)
+    assert abs(durs[0] - (1.0 + editor.VOICE_GAP)) < 0.1
+    assert durs[1] == editor.VOICE_MIN_SCENE
+    assert abs(editor._wav_seconds(wav) - sum(durs)) < 0.01
+
+
+def test_caption_wraps_into_balanced_two_lines():
+    import motion
+    lines, size = motion._wrap("기저귀 봉투 꽉 묶었는데 가방에서 냄새가 나")
+    assert len(lines) == 2 and all(lines)
+    assert " ".join(sum(lines, [])) == "기저귀 봉투 꽉 묶었는데 가방에서 냄새가 나"  # 단어는 안 끊김
+    one, _ = motion._wrap("세제 눈금선")
+    assert len(one) == 1
+
+
+def test_best_slots_fill_within_ahead(monkeypatch, tmp_path):
+    import draft
+    from datetime import datetime
+    monkeypatch.setattr(draft, "DRAFT_DIR", tmp_path)
+    now = datetime(2026, 12, 5, 8, 2, tzinfo=draft.KST)  # 08시 실행: 13·16시 영상 글 (19시는 아직 멂)
+    assert [t.hour for t in draft.best_slots_to_fill(now)] == [13, 16]
+    (tmp_path / "x.json").write_text('{"publish_at": "2026-12-05T13:00:00+09:00"}', encoding="utf-8")
+    assert [t.hour for t in draft.best_slots_to_fill(now)] == [16]
+    assert [t.hour for t in draft.upcoming_slots(now)][:2] == [11, 21]

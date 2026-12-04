@@ -322,11 +322,62 @@ def _wav_seconds(wav):
         return 0
 
 
+VOICE_GAP = 0.45   # 문장(장면) 사이에 쉬는 시간 — 국어책 읽듯 이어지지 않게 (gil 요청 12-04)
+VOICE_MIN_SCENE = 1.3
+
+
+def _pcm(wav):
+    import wave
+    with wave.open(io.BytesIO(wav)) as f:
+        return f.readframes(f.getnframes()), f.getframerate(), f.getsampwidth(), f.getnchannels()
+
+
+def _trim(pcm, rate, width=2, threshold=500, margin=0.04):
+    """앞뒤 조용한 부분을 잘라 낸다 (16비트 모노). 쉼 길이를 우리가 정하려고."""
+    import array
+    if width != 2:
+        return pcm
+    a = array.array("h", pcm)
+    loud = [i for i in range(0, len(a), max(1, rate // 200)) if abs(a[i]) > threshold]
+    if not loud:
+        return pcm
+    pad = int(rate * margin)
+    lo, hi = max(0, loud[0] - pad), min(len(a), loud[-1] + pad)
+    return a[lo:hi].tobytes()
+
+
+def voice_track(wavs, gap=VOICE_GAP, min_scene=VOICE_MIN_SCENE):
+    """장면마다 따로 읽은 목소리 → (한 줄로 이은 WAV, 장면별 길이).
+    문장 끝마다 gap초 쉬고, 다음 장면은 다음 문장과 함께 시작해서 자막과 목소리가 딱 맞는다."""
+    import wave
+    rate = None
+    parts, durations = [], []
+    for w in wavs:
+        pcm, r, width, ch = _pcm(w)
+        if rate is None:
+            rate, sw, chans = r, width, ch
+        if (r, width, ch) != (rate, sw, chans):
+            raise RuntimeError("목소리 형식이 서로 달라요")
+        pcm = _trim(pcm, rate, width) if ch == 1 else pcm
+        seconds = len(pcm) / (rate * width * chans)
+        dur = max(min_scene, seconds + gap)
+        silence = b"\x00" * (int((dur - seconds) * rate) * width * chans)
+        parts.append(pcm + silence)
+        durations.append(dur)
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as f:
+        f.setnchannels(chans)
+        f.setsampwidth(sw)
+        f.setframerate(rate)
+        f.writeframes(b"".join(parts))
+    return buf.getvalue(), durations
+
+
 BGM_VOLUME_WITH_VOICE = 0.18  # 목소리가 있으면 배경음은 작게
 BGM_VOLUME_ALONE = 0.45
 
 
-def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True, scene_images=None):
+def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True, scene_images=None, voice_wavs=None):
     """쿠팡 상품 사진 → 고급 모션 그래픽 세로 영상 (motion.py). 실패하면 예전 단순 영상으로.
     scene_images: 장면마다 쓸 사진 목록 (없으면 모든 장면에 상품 사진)."""
     import motion
@@ -335,7 +386,9 @@ def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True, scene
     if not scenes:
         raise RuntimeError("장면 자막이 없어요")
     voice_len = _wav_seconds(voice_wav) if voice_wav else 0
-    if voice_len:  # 목소리 길이를 글자 수 비율로 장면에 나눔 (목소리 끝나면 0.4초 뒤 끝)
+    if voice_wavs and len(voice_wavs) == len(scenes):  # 장면마다 따로 읽은 목소리: 문장 사이 쉼 + 장면 맞춤
+        voice_wav, durations = voice_track(voice_wavs)
+    elif voice_len:  # 목소리 길이를 글자 수 비율로 장면에 나눔 (목소리 끝나면 0.4초 뒤 끝)
         weights = [max(len(s.get("narration") or s["caption"]), 4) for s in scenes]
         total = voice_len + 0.4
         durations = [max(1.3, total * wt / sum(weights)) for wt in weights]

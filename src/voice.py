@@ -19,7 +19,7 @@ EDGE_VOICES = [v for v in (os.environ.get("EDGE_TTS_VOICE", "").strip(),
 EDGE_VOICE = EDGE_VOICES[0]
 ELEVEN_VOICE = os.environ.get("ELEVENLABS_VOICE_ID", "").strip() or "pNInz6obpgDQGcFmaJgB"  # 기본 남자 목소리
 ELEVEN_MODEL = "eleven_multilingual_v2"
-EDGE_RATE = "+25%"  # 쇼츠라 빠르게 (gil 요청 2026-12-04)
+EDGE_RATE = "+20%"  # 쇼츠라 빠르게 (gil 요청 12-04), 문장 사이엔 editor.VOICE_GAP만큼 쉼
 
 VOICE = os.environ.get("GEMINI_TTS_VOICE", "Achird")  # Friendly (친근한 목소리)
 STYLE = "친한 동네 언니·형이 살림 꿀팁 알려주듯 밝고 빠르게, 짧은 쇼츠 내레이션처럼 읽어 줘"

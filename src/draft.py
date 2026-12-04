@@ -95,16 +95,18 @@ def used_topics(days=30, exclude_id=None):
 
 # ---------- 시간 ----------
 
-SLOTS = [(7, 0), (11, 0), (18, 0), (21, 0)]  # 하루 게시 시간 (한국 시간)
-DRAFT_AHEAD = timedelta(hours=10)     # 게시 몇 시간 전부터 초안을 만들지 (07시 회차는 전날 22시)
+# 하루 게시 시간 (한국 시간). gil 결정 12-04: 기존 글 하루 2번 + 새 버전(쿠팡 인기상품 생활정보 영상) 4번
+SLOTS = [(11, 0), (21, 0)]                         # 기존 글 (사진+글)
+BEST_SLOTS = [(8, 0), (13, 0), (16, 0), (19, 0)]  # 새 버전 영상 글 (초안 실행 08/14/18/22시가 채움)
+DRAFT_AHEAD = timedelta(hours=10)     # 게시 몇 시간 전부터 초안을 만들지 (08시 영상 글은 전날 22시 실행이 만듦)
 
 
-def upcoming_slots(now, days=2):
+def upcoming_slots(now, days=2, slots=None):
     """지금 이후 게시 시간들을 가까운 순서로."""
     base = now.replace(second=0, microsecond=0)
     result = []
     for day in range(days):
-        for hour, minute in SLOTS:
+        for hour, minute in (SLOTS if slots is None else slots):
             t = base.replace(hour=hour, minute=minute) + timedelta(days=day)
             if t > now:
                 result.append(t)
@@ -135,6 +137,17 @@ def slot_to_fill(now, force=False):
             return slot
         return None
     return next_slot(now) if force else None
+
+
+def best_slots_to_fill(now, force=False):
+    """새 버전(인기상품 영상 글) 게시 시간 중 아직 초안이 없고 DRAFT_AHEAD 안에 드는 것 모두."""
+    taken = set()
+    for p in DRAFT_DIR.glob("*.json"):
+        at = json.loads(p.read_text(encoding="utf-8")).get("publish_at")
+        if at:
+            taken.add(datetime.fromisoformat(at))
+    slots = [t for t in upcoming_slots(now, slots=BEST_SLOTS) if t not in taken and t - now <= DRAFT_AHEAD]
+    return slots
 
 
 def publish_time(d):
@@ -184,7 +197,7 @@ def photo_mismatch(d):
     return d.get("photo_ok") is False and not d.get("media") and not d.get("album")
 
 
-NO_COUPANG_HOURS = {7, 18}  # 하루 첫째(07시)·셋째(18시) 글은 쿠팡 링크 없이
+NO_COUPANG_HOURS = {21}  # 기존 21시 글은 쿠팡 링크 없이 (영상 글 4번이 모두 쿠팡이라 링크가 몰리지 않게)
 
 
 def _no_coupang(d):
@@ -265,7 +278,8 @@ EXTRA_HOURS = (6, 23)              # 버튼 확인이 도는 시간 (06:00~23:40
 
 def extra_time(now):
     """추가 초안을 올릴 시간: 1시간 뒤부터, 예약 글·다른 초안과 1시간 넘게 떨어진 가장 빠른 때."""
-    busy = list(upcoming_slots(now)) + [publish_time(d) for d in open_drafts()]
+    busy = (list(upcoming_slots(now)) + list(upcoming_slots(now, slots=BEST_SLOTS))
+            + [publish_time(d) for d in open_drafts()])
     t = (now + EXTRA_DELAY).replace(second=0, microsecond=0)
     t += timedelta(minutes=-t.minute % 10)  # 10분 단위로
     for _ in range(100):
@@ -499,11 +513,20 @@ def make_product_video(d):
     scenes = writer.product_video_script(d["text"], product)
     pics, extra, notes = _scene_images(scenes, image)
     print("[draft] 장면 사진: " + " / ".join(notes or ["모두 상품 사진"]))
-    wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
+    # 문장(장면)마다 따로 읽어서 사이에 쉼을 넣음. 하나라도 실패하면 한 번에 읽기로
+    wavs = []
+    for x in scenes:
+        w = voice.speak(x.get("narration") or x["caption"])
+        if not w:
+            wavs = None
+            break
+        wavs.append(w)
+    wav = None if wavs else voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
     # 생활정보 컨셉이라 영상에 가격은 넣지 않음 (PRICE_IN_VIDEO로 켜기)
     price = (f"{int(product['price']):,}원" if PRICE_IN_VIDEO and isinstance(product.get("price"), (int, float))
              else "")
-    out = editor.product_video(image, scenes, price, wav, scene_images=pics)
+    out = editor.product_video(image, scenes, price, wav, scene_images=pics, voice_wavs=wavs)
+    wav = wav or wavs
     # 넘겨 보기 글: 영상 + 상품 사진 + 장면 AI 사진 (같은 사진은 빼고)
     items = [("video", media._check_video(out))]
     items += [("photo", x) for x in _unique([image] + extra)[:CAROUSEL_PHOTOS]]
@@ -581,7 +604,7 @@ def _use_photo(d, data, note, ok):
 BEST_NEEDS_OK = True  # gil 결정(12-04): 인기상품 생활정보 글은 gil이 ✅ 승인·🚀 눌러야 올라감 (자동 게시 안 함)
 
 
-def create_best(product, video=True):
+def create_best(product, video=True, slot=None):
     """쿠팡 인기 상품을 계기로 한 '생활정보' 추가 초안 (글 + 영상·사진 넘겨 보기, 쿠팡은 첫 댓글).
     검수: 글 톤(광고 말투·지어낸 후기, 가벼운 모델) → 사진-글 일치(가벼운 모델).
     사진: 쿠팡 상품 사진, 없거나 못 받으면 무료 생성 사진(제미나이 → Cloudflare → Pexels, 검수 포함)."""
@@ -589,7 +612,7 @@ def create_best(product, video=True):
     d = {
         "id": now.strftime("%Y%m%d-%H%M%S") + "s",
         "created_at": now.isoformat(),
-        "publish_at": extra_time(now).isoformat(),
+        "publish_at": (slot or extra_time(now)).isoformat(),
         "status": "pending",
         "product": 0,
         "extra": True,
@@ -716,7 +739,7 @@ def wants_coupang(d):
     return d["format"] in ("both", "coupang") and d.get("products")
 
 
-INSTA_HOURS = {7, 18}  # 쿠팡 없는 07·18시 글엔 인스타 홍보 첫 댓글
+INSTA_HOURS = {21}  # 쿠팡 없는 21시 글엔 인스타 홍보 첫 댓글
 INSTA_URL = "https://www.instagram.com/salim.kkultip/"
 INSTA_COMMENTS = [  # 매번 같은 문장이면 광고처럼 보여서 날마다 돌려 씀
     "살림템 직접 써보는 영상은 인스타에 올리고 있어 📷",

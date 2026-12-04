@@ -157,6 +157,31 @@ def _glow(color, radius, alpha=90):
     return img.filter(ImageFilter.GaussianBlur(radius // 2))
 
 
+ONE_LINE_MIN = 84   # 이 크기 이상으로 한 줄에 들어가면 한 줄
+MAX_TEXT_W = W - 150
+
+
+def _wrap(caption):
+    """(줄 목록[단어 목록], 글씨 크기). 두 줄은 두 줄 길이가 가장 비슷해지는 띄어쓰기에서 나눈다."""
+    words = caption.split() or [caption]
+    for size in range(104, ONE_LINE_MIN - 1, -4):
+        if editor._font(size).getlength(" ".join(words)) <= MAX_TEXT_W:
+            return [words], size
+    ref = editor._font(100)
+    if len(words) > 1:
+        best = min(range(1, len(words)), key=lambda i: max(ref.getlength(" ".join(words[:i])),
+                                                           ref.getlength(" ".join(words[i:]))))
+        lines = [words[:best], words[best:]]
+    else:  # 띄어쓰기가 없는 긴 말은 가운데에서
+        mid = len(words[0]) // 2
+        lines = [[words[0][:mid]], [words[0][mid:]]]
+    for size in range(100, 46, -4):
+        f = editor._font(size)
+        if all(f.getlength(" ".join(l)) <= MAX_TEXT_W for l in lines):
+            return lines, size
+    return lines, 46
+
+
 class Scene:
     """장면 하나에 필요한 그림을 미리 다 만들어 둔다."""
 
@@ -175,23 +200,11 @@ class Scene:
 
     @staticmethod
     def _layout(caption, highlight):
-        """단어를 줄에 배치: [(이미지, x, y)] — 글씨 크기는 두 줄 안에 들어가게."""
-        words = caption.split()
+        """단어를 줄에 배치: [(이미지, x, y)].
+        한 줄에 크게 들어가면 한 줄, 아니면 띄어쓰기 기준으로 길이가 고른 두 줄 (단어 중간은 안 끊음)."""
+        lines, size = _wrap(caption)
+        font = editor._font(size)
         hl = (highlight or "").strip()
-        for size in range(104, 50, -6):
-            font = editor._font(size)
-            space = font.getlength(" ")
-            lines, line, width = [], [], 0
-            for w in words:
-                ww = font.getlength(w)
-                if line and width + space + ww > W - 150:
-                    lines.append(line)
-                    line, width = [], 0
-                line.append(w)
-                width += (space if len(line) > 1 else 0) + ww
-            lines.append(line)
-            if len(lines) <= 2 and all(font.getlength(" ".join(l)) <= W - 150 for l in lines):
-                break
         placed = []
         line_h = int(size * 1.32)
         for li, line in enumerate(lines):
@@ -199,7 +212,7 @@ class Scene:
             x = (W - total) / 2
             for w in line:
                 ww = font.getlength(w)
-                gold = bool(hl) and (hl in w or w in hl) and len(w) > 1
+                gold = bool(hl) and (w in hl.split() or (len(hl) > 1 and hl in w))
                 img = Image.new("RGBA", (int(ww + 20), int(size * 1.5)), (0, 0, 0, 0))
                 dr = ImageDraw.Draw(img)
                 dr.text((10, 4), w, font=font, fill=(0, 0, 0, 120))  # 아주 옅은 그림자
