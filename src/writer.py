@@ -325,6 +325,49 @@ def _write_for_photo(topic, used_text, external, images, videos=0):
     return post
 
 
+HOOK_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "lines": {"type": "array", "items": {"type": "string"},
+                  "description": "화면 위에 크게 얹을 자막 1~2줄. 줄마다 공백 포함 12자 안팎"},
+    },
+    "required": ["lines"],
+    "additionalProperties": False,
+}
+
+
+def _short_lines(text, width=12):
+    """글 첫 줄을 자막 두 줄로 자른다 (Claude가 안 될 때 쓰는 예비)."""
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+        if len(lines) == 2:
+            break
+    if cur and len(lines) < 2:
+        lines.append(cur)
+    return lines[:2]
+
+
+def overlay_hook(text):
+    """재편집한 사진·영상 첫 화면에 얹을 짧은 후킹 자막 (1~2줄)."""
+    msg = ("아래 쓰레드 글과 함께 올라갈 사진·영상의 첫 화면에 크게 얹을 후킹 자막을 만들어.\n"
+           "- 1~2줄, 줄마다 공백 포함 12자 안팎. 화면을 넘기던 손가락이 멈출 만큼 궁금하게.\n"
+           "- 글의 정답은 자막에 쓰지 마 (정답은 글에서). 글에 없는 숫자·가격은 지어내지 마.\n"
+           "- 이모지·따옴표·해시태그 없이.\n\n"
+           f"글:\n{text}")
+    try:
+        lines = [x.strip() for x in _ask(msg, HOOK_SCHEMA, model=LIGHT_MODEL, task="후킹 자막")["lines"] if x.strip()]
+        if lines:
+            return lines[:2]
+    except Exception as e:
+        print(f"[writer] 후킹 자막 실패, 글 첫 줄로 대신: {e}")
+    return _short_lines(text.strip().splitlines()[0] if text.strip() else "")
+
+
 def _ask(user_msg, schema, model=MODEL, task="글쓰기"):
     """user_msg는 글자, 또는 사진이 섞인 내용 목록."""
     client = anthropic.Anthropic()

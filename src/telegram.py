@@ -11,7 +11,8 @@ CAPTION_LIMIT = 1024
 
 def _call(method, **kwargs):
     url = API.format(token=os.environ["TELEGRAM_BOT_TOKEN"].strip(), method=method)
-    resp = requests.post(url, timeout=30, **kwargs)
+    kwargs.setdefault("timeout", 120 if "files" in kwargs else 30)  # 영상 올리기는 오래 걸림
+    resp = requests.post(url, **kwargs)
     body = resp.json()
     if not body.get("ok"):
         raise RuntimeError(f"텔레그램 {method} 실패: {body.get('description')}")
@@ -44,6 +45,43 @@ def send_draft(caption, photo=None, keyboard=None, silent=False):
     if keyboard:
         data["reply_markup"] = json.dumps({"inline_keyboard": keyboard})
     return _call("sendPhoto", data=data, files={"photo": ("draft.png", photo)})
+
+
+def _largest_file_id(msg):
+    if msg.get("photo"):
+        return max(msg["photo"], key=lambda p: p.get("file_size", 0))["file_id"]
+    return (msg.get("video") or msg.get("document") or {})["file_id"]
+
+
+def send_media_preview(items, caption=""):
+    """재편집한 사진·영상을 텔레그램에 미리보기로 올리고 각각의 새 file_id를 돌려준다.
+    items: [("photo"|"video", 바이트), ...]. 게시할 때는 이 file_id로 다시 받는다."""
+    ids = []
+    for start in range(0, len(items), 10):  # 텔레그램 묶음은 10개까지
+        chunk = items[start:start + 10]
+        cap = caption if start == 0 else ""
+        if len(chunk) == 1:
+            kind, data = chunk[0]
+            method, field, name = (("sendVideo", "video", "edit.mp4") if kind == "video"
+                                   else ("sendPhoto", "photo", "edit.jpg"))
+            data_ = {"chat_id": _chat_id(), "caption": cap[:CAPTION_LIMIT], "disable_notification": "true"}
+            if kind == "video":
+                data_["supports_streaming"] = "true"
+            msg = _call(method, data=data_, files={field: (name, data)})
+            ids.append(_largest_file_id(msg))
+            continue
+        media, files = [], {}
+        for i, (kind, data) in enumerate(chunk):
+            key = f"f{i}"
+            files[key] = (f"edit{i}.{'mp4' if kind == 'video' else 'jpg'}", data)
+            entry = {"type": kind, "media": f"attach://{key}"}
+            if i == 0 and cap:
+                entry["caption"] = cap[:CAPTION_LIMIT]
+            media.append(entry)
+        msgs = _call("sendMediaGroup", data={"chat_id": _chat_id(), "media": json.dumps(media),
+                                             "disable_notification": "true"}, files=files)
+        ids += [_largest_file_id(m) for m in msgs]
+    return ids
 
 
 def edit_draft(message, caption, keyboard=None):

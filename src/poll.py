@@ -198,7 +198,9 @@ def handle_text(message):
             add_media(item)
         elif media.load_pending():  # 제품명 없이 먼저 보낸 영상이 있으면 이 글을 제품명으로
             item = media.pop_pending()
-            item["memo"] = message.get("text", "")
+            memo, edit = edit_memo(message.get("text", ""))
+            item["memo"] = memo
+            item["edit"] = item.get("edit") or edit
             print("[poll] 기다리던 영상에 제품명 받음")
             add_media(item)
         return  # 링크 없이 그냥 보낸 대화는 무시
@@ -256,26 +258,54 @@ def add_media(item):
     elif not item.get("file_id"):
         media.probe(item["url"])  # 영상이 맞는지 미리 확인 (게시 때 실패하지 않게)
     d = draft.create_extra(item)
+    edit_failed = ""
+    if item.get("edit") and item["kind"] in ("photo", "video"):
+        try:
+            hook = draft.apply_edit(d)
+            print(f"[poll] {d['id']} 재편집 완료, 자막: {hook}")
+        except Exception as e:
+            print(f"[poll] {d['id']} 재편집 실패: {e}")
+            edit_failed = f"\n✂️ 재편집은 실패해서 보낸 원본 그대로 올라가요: {str(e)[:120]}"
     draft.send(d)
     when = draft.publish_time(d)
     print(f"[poll] 추가 초안 {d['id']} 만듦 (게시 {when:%m/%d %H:%M})")
     icon = "📷" if item["kind"] == "photo" else "🎬"
+    remind = ("\n🙏 남의 사진·영상이면 원작자 허락을 받고 '출처: @아이디'를 꼭 적어 주세요."
+              if item.get("edit") and not media.split_memo(item.get("memo", ""))[1] else "")
     telegram.send_text(f"{icon} 접수! 예약 글과 따로 추가 초안을 만들었어요. 그대로 두면 {when:%m/%d %H:%M}에 올라가요.\n"
-                       "바로 올리려면 🚀 지금 게시, 안 올리려면 ⏭ 건너뛰기를 눌러 주세요.")
+                       "바로 올리려면 🚀 지금 게시, 안 올리려면 ⏭ 건너뛰기를 눌러 주세요." + edit_failed + remind)
 
 
-POST_WORD = "글"  # 사진 설명란이 이 말로 시작하면 게시용 사진
+POST_WORD = "글"     # 사진 설명란이 이 말로 시작하면 게시용 사진
+EDIT_WORD = "편집"   # 이 말로 시작하면 게시용 + 재편집 (세로 화면·색감·후킹 자막)
+
+
+def _starts_with(text, word):
+    """text가 word로 시작하면 나머지를, 아니면 None. ('글자'·'편집자' 같은 말은 아님)"""
+    text = (text or "").strip()
+    if not text.startswith(word):
+        return None
+    rest = text[len(word):]
+    if rest and rest[0] not in " :\n":
+        return None
+    return rest.lstrip(" :\n")
+
+
+def edit_memo(text):
+    """'편집 제품명' → ("제품명", True), 그 밖에는 (text, False)."""
+    rest = _starts_with(text, EDIT_WORD)
+    return (rest, True) if rest is not None else (text, False)
 
 
 def post_topic(message):
-    """게시용 사진이면 주제를, 벤치마킹 캡처면 None을 돌려준다."""
-    caption = (message.get("caption") or "").strip()
-    if not caption.startswith(POST_WORD):
-        return None
-    rest = caption[len(POST_WORD):]
-    if rest and rest[0] not in " :\n":  # '글자', '글씨' 같은 말은 게시용이 아님
-        return None
-    return rest.lstrip(" :\n")
+    """게시용 사진이면 주제를, 벤치마킹 캡처면 None을 돌려준다. '편집'도 게시용."""
+    caption = message.get("caption")
+    rest = _starts_with(caption, EDIT_WORD)
+    return rest if rest is not None else _starts_with(caption, POST_WORD)
+
+
+def wants_edit(messages):
+    return any(_starts_with(m.get("caption"), EDIT_WORD) is not None for m in messages)
 
 
 def is_photo(msg):
@@ -297,7 +327,7 @@ def media_file(msg):
     return {"type": kind, "file_id": doc["file_id"], "size": doc.get("file_size", 0)}
 
 
-def handle_photo_post(messages, topic):
+def handle_photo_post(messages, topic, edit=None):
     """설명란이 '글'로 시작하는 사진(여러 장 묶음이면 묶음 전체) → 그 사진들과 주제로 추가 초안."""
     files = [media_file(m) for m in messages]
     big = [f for f in files if f.get("size", 0) > media.TELEGRAM_MB << 20]
@@ -310,7 +340,8 @@ def handle_photo_post(messages, topic):
         f.pop("size", None)
     first_photo = next((f["file_id"] for f in files if f["type"] == "photo"), files[0]["file_id"])
     add_media({"kind": "photo", "file_id": first_photo, "files": files, "url": "", "memo": topic,
-               "media_group_id": messages[0].get("media_group_id")})
+               "media_group_id": messages[0].get("media_group_id"),
+               "edit": wants_edit(messages) if edit is None else edit})
 
 
 def add_late_album_part(messages):
@@ -335,7 +366,8 @@ def handle_video(message):
         telegram.send_text(f"🎬 텔레그램으로는 {media.TELEGRAM_MB}MB까지만 받을 수 있어요. "
                            "구글 드라이브에 올리고 공유 링크를 메모와 함께 보내 주세요.")
         return
-    add_media({"kind": "video", "file_id": video["file_id"], "url": "", "memo": message.get("caption", "")})
+    memo, edit = edit_memo(message.get("caption", ""))
+    add_media({"kind": "video", "file_id": video["file_id"], "url": "", "memo": memo, "edit": edit})
 
 
 def process_buttons():
