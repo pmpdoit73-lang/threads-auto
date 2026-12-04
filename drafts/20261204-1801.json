@@ -1,0 +1,53 @@
+{
+  "id": "20261204-1801",
+  "created_at": "2026-12-04T18:01:01.584519+09:00",
+  "publish_at": "2026-12-04T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 냉장고 문 아닌 — 수세미 아닌 → 식빵·과자 말고 '우유팩 입구 반대쪽 뜯기' 대신 → 계란판 아닌 '참치캔 기름' 아닌 → 라면 봉지 아닌 '전자레인지 아닌' 쌀통 아닌 → 우유팩 윗면 '반대편 열기' 오해",
+  "angle": "",
+  "category": "주방",
+  "subject": "우유팩",
+  "hooks": [
+    "우유팩 30년 동안 이렇게 따고 있었어... (9/10)",
+    "우유팩 따다가 나 뭐 한 거지? (8/10)",
+    "얘들아 우유팩 위에 이런 표시 있었어? (7/10)",
+    "우유팩 반대쪽은 그냥 장식인 줄 알았는데..? (7/10)",
+    "우유팩 입구 매번 너덜너덜한 사람? (6/10)"
+  ],
+  "text": "우유팩 30년 동안 이렇게 따고 있었어...\n손톱으로 아무 데나 벌리다 다 찢고ㅋㅋ\n근데 팩 윗면에 '여는 곳' 표시 있는 쪽 반대편을 먼저 뒤로 젖히래\n난 이제 양쪽 날개 2번 젖히고 앞으로 밀어, 한 번에 깔끔히 열려\n너네 우유팩 한 번에 열려..?",
+  "subject_en": "1-liter gable-top paper milk carton (Korean style cardboard milk pack with folded triangle top)",
+  "image_prompt": "A 1-liter gable-top paper milk carton stands clearly in the center of the frame on a slightly cluttered Korean home kitchen counter, its top partially opened with slightly torn, crumpled paper at the spout. Shot casually on a phone, slightly tilted angle, ordinary kitchen lighting, a sponge and a cup blurred in the background. Realistic amateur snapshot, no people's faces, no text, no logos.",
+  "photo_query": "paper milk carton",
+  "product_keyword": "우유팩 클립 마개",
+  "benchmark_note": "내 글 상위권의 '○○ 30년 동안 이렇게 ~있었어...' 셀프디스 첫 줄+ㅋㅋ 실수담+'난 이제' 숫자 공개+'너네 ~..?' 질문 끝맺음 형식을 가져옴",
+  "products": [
+    {
+      "name": "천연사이다",
+      "price": 10900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9192498879&itemId=13899224&vendorItemId=95589244144&traceid=V0-153-7d4cf2bbdfd8d41b&requestid=20261204180124297230900696&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Mhh5Hp1sbUiD0dmjMnxW9_4H8VG9ps2l_2l6X45DOMY572Qy5Yl4bvxR7zjJZcpuklVMkQ3KSKRmLa_u5jDACq0WssL1HvonovKOvlyJ5x1BO3q6Cfx_6OnA0qpnfvkHmYhaHfQD6v6D4pNx7uDai5rtWxO6a51NURWQ3buRjt8asgvuvE2vSEgSpjB_gXLCuiG7LGpE3oMK9TDpcbfyKQbBDmS93p6uf0kKN7THCjYy_Ftw9G1Mu8SZAqgU_Qi2JdTN-BIABR76zrNNv4wqsuo_YABcVvIcSeKu-NEd1og4o5sUNjFsa7uHYcx58aU9fu_kL_z2G9r4U4AHBvtthzpxga7Tm_0N1NKW1b0-KBOUQFmuI4zKbtxrcM7ddKtNn7UgdK2jIX3G442XdqBO3S2kpQwPHERY5r8QoXyoeqh9z_-OK6AM4M5ZYefHzAsMcHG5KqWWFM06Bt2Dtc3sep11hLzQv93ZMDpzYZ2yLT4WZe1idIHaCWTg4i9-W6FzPh6Wx8vdDMoDCR-_CHe1ZPbwwN98AV2IfKZV7ZU="
+    },
+    {
+      "name": "FRANKLIIN 유아용 주방세제 리필",
+      "price": 7500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8366421156&itemId=24173033408&vendorItemId=91191257812&traceid=V0-153-ae2aa7b48966d433&requestid=20261204180124297230900696&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/PYyFDwpcJOpKTrNGPRIc_tL3aauX2_TdjRdBilPnZ5m9uyU056Ehao7DG-ZBlYNaFWOsVNYUaHwiatW4hZmA_Kv1U_oi7mjfutHG85UDXlK-XdY7SdfsCA1gjyD7Z5dbn2diX89fwHfcRwlBKhVUJKky4bqNRIgvrJXX9E57f7JC2ajOoyRSZ7A1DSe3oL3Dsx6YDj1vbagCyxstjMWOxT_i3XjKfow2I7ewmHicqJlsbiyKdtXsc6buEKhxPOqTXcx5BhtZ21oatUCFsxaVwUIvy5PmvBmqVUforB20wHSgC2GFaUYbZWezEM7EeTFX5T3a9pKxaxSfldY2qzm7lLNRQKNY2BmMlJ5xMswdpmsccay4Mtla7cYMmP8Yemf7XdcZETcG4Juc7wR7c4QuejPD9Br7MzPXZEaTZ4VVqeDtuphpO_o3_2eHNAVuWD4_5Com901ue4EbS0eEDoT_AGy8mRswnxA_XFdOIM3quLeO8befKiBIXKu-5OZJNuRuawYcp5aXF7qvf7grSQ=="
+    },
+    {
+      "name": "자연쓰임 프리미엄 3겹 대나무 펄프 화장지",
+      "price": 17830,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7014484793&itemId=17250896916&vendorItemId=85158643623&traceid=V0-153-d359557cc31873bf&requestid=20261204180124297230900696&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/IJWXTKS7eQpXfIWgIFwMaCjGdeCjBPJhmsPwepQpSRW0DQPfaOzwKaZTCjLhFUpYiNCePivqITy_RY0bCc19aTuJ2XrLc4tovMP63RfBO6CpboXcnWDW0amlaVf0Fbed9KoSlhhS242jCxGYiBxd9_ivhiCiYHwCshLLiaPINs-FWi8aOucSTsVD_Ge1Ust5yyGdy9PPmRBiiJyvbGOyfFWzK9cmVAezmH_mcY9F41BFsnyk9bOhVF5JRpdLNYtUuuocE-k7Q8GtRcAxLE7Tp9Nl1_Cbx1wDVhxsFNJZA4_0118grfNvE-bMBfrvlB7HyAzSOBmT6RM11NqdUYAHliDyOJCIexkuZGWGG8itdGobOXZczEOLcfnTY369pj9d_OH3O99Kyo6pZYhkHXvaqP9zXDmnjcKfP3u-cqqSxV4PpvVzMPpUVz1rKzP42kTRu14DFJC_Cr1pMo0Y3S8e07C-cU3nV8f0qxUUuoSWkGsEc7s1MUxuEsIcZ1uwhsHZoSSJJnnVvT-sWA8uF5i-ZXsg_UpT38YUA7bGyPuPBS0="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 484,
+    "has_photo": true
+  }
+}
