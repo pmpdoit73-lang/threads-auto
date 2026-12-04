@@ -250,3 +250,15 @@ def test_time_limit_stops_slow_work():
     with pytest.raises(draft._TimeUp):
         with draft._time_limit(1):
             time.sleep(3)
+
+
+def test_only_drafts_failing_review_wait_for_ok(monkeypatch):
+    import draft
+    monkeypatch.setattr(draft, "BEST_NEEDS_OK", False)
+    good = {"best_of": {"name": "n"}, "tone_check": {"ok": True, "reason": ""}, "photo_ok": True}
+    assert not draft.needs_ok(good)
+    assert draft.needs_ok({**good, "tone_check": {"ok": False, "reason": "지어낸 경험"}})
+    assert draft.needs_ok({**good, "photo_ok": False})
+    assert draft.needs_ok({**good, "error": "영상 실패"})
+    assert draft.needs_ok({"photo_ok": False})          # 기존 글도 사진이 틀리면 기다림
+    assert not draft.needs_ok({"error": "쿠팡 댓글 실패"})  # 기존 글의 게시 오류는 검수 문제가 아님
