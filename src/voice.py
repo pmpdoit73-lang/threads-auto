@@ -1,4 +1,4 @@
-"""AI 목소리. ① 무료 edge-tts(마이크로소프트 엣지 '소리 내어 읽기'의 한국어 목소리, 키 필요 없음)
+"""AI 목소리. ⓪ ElevenLabs(ELEVENLABS_API_KEY가 있을 때만, 가장 사람 같음, 유료) → ① 무료 edge-tts(마이크로소프트 엣지 '소리 내어 읽기'의 한국어 목소리, 키 필요 없음)
 → ② 제미나이 TTS(결제 필요할 수 있음). 모두 실패하면 None → 영상은 자막만으로 만든다.
 
 edge-tts는 공식 유료 API가 아니라서 언젠가 막힐 수 있어요. 그래서 제미나이를 예비로 둔다.
@@ -13,7 +13,12 @@ import wave
 
 import requests
 
-EDGE_VOICE = os.environ.get("EDGE_TTS_VOICE", "ko-KR-InJoonNeural")  # 남자 목소리 (여자: ko-KR-SunHiNeural)
+# 더 사람 같은 새 목소리(현수, 다국어 신경망)를 먼저, 안 되면 예전 남자 목소리(인준)로
+EDGE_VOICES = [v for v in (os.environ.get("EDGE_TTS_VOICE", "").strip(),
+                           "ko-KR-HyunsuMultilingualNeural", "ko-KR-InJoonNeural") if v]
+EDGE_VOICE = EDGE_VOICES[0]
+ELEVEN_VOICE = os.environ.get("ELEVENLABS_VOICE_ID", "").strip() or "pNInz6obpgDQGcFmaJgB"  # 기본 남자 목소리
+ELEVEN_MODEL = "eleven_multilingual_v2"
 EDGE_RATE = "+25%"  # 쇼츠라 빠르게 (gil 요청 2026-12-04)
 
 VOICE = os.environ.get("GEMINI_TTS_VOICE", "Achird")  # Friendly (친근한 목소리)
@@ -80,9 +85,41 @@ def _edge(text):
     editor.ensure_tools(video=True)
     with tempfile.TemporaryDirectory() as tmp:
         mp3, wav = Path(tmp, "v.mp3"), Path(tmp, "v.wav")
-        asyncio.run(edge_tts.Communicate(text, EDGE_VOICE, rate=EDGE_RATE).save(str(mp3)))
+        for v in EDGE_VOICES:
+            try:
+                asyncio.run(edge_tts.Communicate(text, v, rate=EDGE_RATE).save(str(mp3)))
+                if mp3.exists() and mp3.stat().st_size > 1000:
+                    print(f"[voice] edge-tts 목소리: {v}")
+                    break
+            except Exception as e:
+                print(f"[voice] edge-tts {v} 실패: {str(e)[:80]}")
         if not mp3.exists() or mp3.stat().st_size < 1000:
             raise RuntimeError("edge-tts 소리 파일이 비었음")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ac", "1", "-ar", "24000", str(wav)],
+                       check=True, capture_output=True, timeout=120)
+        return wav.read_bytes()
+
+
+def _eleven(text):
+    """ElevenLabs (유료 키가 있을 때만). mp3를 받아 WAV로 바꾼다."""
+    import subprocess
+    import tempfile
+    from pathlib import Path
+
+    import editor
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("ELEVENLABS_API_KEY 없음")
+    resp = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN_VOICE}",
+                         params={"output_format": "mp3_44100_128"}, headers={"xi-api-key": key},
+                         json={"text": text, "model_id": ELEVEN_MODEL, "language_code": "ko",
+                               "voice_settings": {"stability": 0.4, "similarity_boost": 0.75, "speed": 1.15}},
+                         timeout=120)
+    resp.raise_for_status()
+    editor.ensure_tools(video=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        mp3, wav = Path(tmp, "v.mp3"), Path(tmp, "v.wav")
+        mp3.write_bytes(resp.content)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ac", "1", "-ar", "24000", str(wav)],
                        check=True, capture_output=True, timeout=120)
         return wav.read_bytes()
@@ -93,9 +130,16 @@ def speak(text):
     if not text.strip():
         return None
     errors = []
+    if os.environ.get("ELEVENLABS_API_KEY", "").strip():
+        try:
+            wav = _eleven(text)
+            print("[voice] ElevenLabs 목소리 성공")
+            return wav
+        except Exception as e:
+            errors.append(f"ElevenLabs: {str(e)[:120]}")
     try:
         wav = _edge(text)
-        print(f"[voice] edge-tts {EDGE_VOICE} 목소리 성공")
+        print("[voice] edge-tts 목소리 성공")
         return wav
     except Exception as e:
         errors.append(f"edge-tts: {str(e)[:120]}")

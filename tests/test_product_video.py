@@ -54,12 +54,15 @@ def test_make_product_video_sets_media(monkeypatch):
     monkeypatch.setattr(draft.writer, "product_video_script", lambda text, p: [{"caption": "후킹", "narration": "읽기"}])
     monkeypatch.setattr(draft.voice, "speak", lambda text: None)
     monkeypatch.setattr(editor, "product_video", lambda *a: b"\x00\x00\x00\x18ftypmp42" + b"0" * 2000)
-    monkeypatch.setattr(draft.telegram, "send_media_preview", lambda items, caption="": ["VID"])
+    monkeypatch.setattr(editor, "stills", lambda v: [b"s1", b"s2"])
+    monkeypatch.setattr(draft.telegram, "send_media_preview",
+                        lambda items, caption="": ["VID", "P0", "P1", "P2"][:len(items)])
     monkeypatch.setattr(draft, "save", lambda d: None)
     d = {"id": "t", "text": "글", "format": "both", "product": 0, "publish_at": "2026-12-04T11:00:00+09:00",
          "products": [{"name": "세제", "price": 10990, "url": "u", "image": "i"}]}
     draft.make_product_video(d)
     assert d["media"]["file_id"] == "VID" and d["media"]["product_video"] and d["format"] == "coupang"
+    assert [f["type"] for f in d["media"]["album"]] == ["video", "photo", "photo", "photo"]
     labels = [b["text"] for row in draft.keyboard({**d, "status": "pending"}) for b in row]
     assert "↩️ 사진 글로" in labels
     draft.drop_product_video(d)
@@ -85,3 +88,24 @@ def test_product_video_has_bgm(tmp_path):
     streams = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type", "-of", "csv=p=0", str(f)],
                              capture_output=True, text=True).stdout
     assert "audio" in streams
+
+
+def test_publish_product_video_as_carousel(monkeypatch):
+    import poll
+    sent = {}
+    monkeypatch.setattr(poll, "album_urls", lambda d, files=None: [(f["type"], "u") for f in files])
+    monkeypatch.setattr(poll.threads_api, "post_carousel", lambda text, items: sent.setdefault("items", items) and "PID")
+    monkeypatch.setattr(poll.threads_api, "post", lambda *a, **k: "RID")
+    monkeypatch.setattr(poll.threads_api, "permalink", lambda pid: "link")
+    d = {"id": "t", "text": "글", "format": "text", "status": "approved", "products": [], "publish_at": "2026-12-04T15:20:00+09:00",
+         "media": {"kind": "video", "file_id": "V", "product_video": True,
+                   "album": [{"type": "video", "file_id": "V"}, {"type": "photo", "file_id": "P"}]}}
+    poll.publish(d)
+    assert [k for k, _ in sent["items"]] == ["video", "photo"] and d["status"] == "published"
+
+
+@needs_tools
+def test_stills_from_video():
+    out = editor.product_video(_jpg(), [{"caption": "후킹", "narration": "a"}], "1,000원", bgm=False)
+    shots = editor.stills(out)
+    assert len(shots) == 2 and shots[0][:2] == b"\xff\xd8"

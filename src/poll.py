@@ -62,7 +62,10 @@ def resend_open_drafts():
 def publish(d):
     image_url = video_url = quote_id = link_url = None
     item = d.get("media")
-    if item and item["kind"] == "video":
+    carousel = bool(item and len(item.get("album") or []) > 1)  # 상품 영상 + 사진 넘겨 보기
+    if carousel:
+        post_id = threads_api.post_carousel(draft.final_text(d), album_urls(d, item["album"]))
+    elif item and item["kind"] == "video":
         video_url = hosting.upload_temp(media.fetch(item), f"{d['id']}.mp4")
     elif item and item["kind"] == "quote":
         quote_id, link_url = item.get("quote_id"), None if item.get("quote_id") else item["url"]
@@ -70,7 +73,7 @@ def publish(d):
         post_id = threads_api.post_carousel(draft.final_text(d), album_urls(d))
     elif draft.wants_photo(d):
         image_url = hosting.upload_temp(draft.photo_bytes(d), f"{d['id']}.png")
-    if not (draft.wants_photo(d) and len(d.get("album") or []) > 1):
+    if not carousel and not (draft.wants_photo(d) and len(d.get("album") or []) > 1):
         post_id = threads_api.post(draft.final_text(d), image_url=image_url, video_url=video_url,
                                    quote_post_id=quote_id, link_url=link_url)
     d["threads_id"] = post_id
@@ -94,10 +97,10 @@ def publish(d):
     d["published_at"] = datetime.now(draft.KST).isoformat()
 
 
-def album_urls(d):
+def album_urls(d, files=None):
     """여러 장 글의 사진·영상을 텔레그램에서 다시 받아 공개 주소로 올린다."""
     items = []
-    for i, f in enumerate(d["album"]):
+    for i, f in enumerate(files or d["album"]):
         data = telegram.download_file(f["file_id"])
         ext = "mp4" if f["type"] == "video" else "png"
         if f["type"] == "video":

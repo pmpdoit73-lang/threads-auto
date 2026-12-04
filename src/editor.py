@@ -348,6 +348,23 @@ def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True):
     return add_audio(silent, sum(durations), voice_wav, bgm)
 
 
+def stills(video_bytes, fractions=(0.2, 0.97)):
+    """영상의 몇 장면을 사진(JPEG)으로 뽑는다 (넘겨 보기 글에 영상과 함께 올릴 사진)."""
+    ensure_tools(video=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        src = Path(tmp, "v.mp4")
+        src.write_bytes(video_bytes)
+        dur = _duration(src)
+        shots = []
+        for i, f in enumerate(fractions):
+            dst = Path(tmp, f"s{i}.jpg")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{dur * f:.2f}", "-i", str(src),
+                            "-frames:v", "1", "-q:v", "2", str(dst)], capture_output=True, timeout=60)
+            if dst.exists():
+                shots.append(dst.read_bytes())
+        return shots
+
+
 def add_audio(video_bytes, seconds, voice_wav=None, bgm=True):
     """소리 없는 영상에 목소리(0.15초 뒤 시작)와 배경음을 섞는다."""
     if not voice_wav and not bgm:

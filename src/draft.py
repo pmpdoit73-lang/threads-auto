@@ -448,6 +448,8 @@ def apply_edit(d):
 
 # ---------- 쿠팡 상품 사진 → 재미있는 짧은 영상 ----------
 
+CAROUSEL_STILLS = 2  # 영상과 함께 올릴 영상 속 장면 사진 수 (상품 사진 1장은 따로 더함)
+
 def make_product_video(d):
     """고른 쿠팡 상품 사진으로 4장면 쇼츠(말풍선 자막·움직임·전환·AI 목소리)를 만들어 이 초안의 영상으로 쓴다."""
     import editor  # ffmpeg·폰트가 필요해서 쓸 때만 불러옴
@@ -459,13 +461,19 @@ def make_product_video(d):
     wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
     price = f"{int(product['price']):,}원" if isinstance(product.get("price"), (int, float)) else ""
     out = editor.product_video(image, scenes, price, wav)
+    # 넘겨 보기 글: 영상 + 상품 사진 + 영상 속 장면 사진 (CAROUSEL_STILLS가 0이면 영상만)
+    items = [("video", media._check_video(out))]
+    if CAROUSEL_STILLS:
+        shots = editor.stills(out)
+        items += [("photo", image)] + [("photo", x) for x in shots[:CAROUSEL_STILLS]]
     note = "🎬 쿠팡 상품 영상 미리보기" + (" (AI 목소리)" if wav else " (목소리 없이 자막만)")
-    file_id = telegram.send_media_preview([("video", media._check_video(out))],
-                                          note + "\n" + " / ".join(x["caption"] for x in scenes))[0]
+    ids = telegram.send_media_preview(items, note + "\n" + " / ".join(x["caption"] for x in scenes))
     if not d.get("media"):
         d["format_before_video"] = d.get("format")
-    d["media"] = {"kind": "video", "file_id": file_id, "url": "", "product_video": True,
+    d["media"] = {"kind": "video", "file_id": ids[0], "url": "", "product_video": True,
                   "voice": bool(wav), "product": d.get("product", 0)}
+    if len(ids) > 1:
+        d["media"]["album"] = [{"type": kind, "file_id": fid} for (kind, _), fid in zip(items, ids)]
     d["format"] = "coupang" if d.get("products") and not _no_coupang(d) else "text"
     save(d)
     return d
