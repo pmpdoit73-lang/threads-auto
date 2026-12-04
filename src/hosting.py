@@ -6,6 +6,13 @@
 실행: python src/hosting.py  → 저장소마다 시험 업로드 결과를 보여 줌
 """
 
+import datetime
+import hashlib
+import hmac
+import os
+import time
+import urllib.parse
+
 import requests
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (threads-auto)"}
@@ -74,6 +81,65 @@ def _simple_form(url):
     return upload
 
 
+# ── Cloudflare R2 (gil 전용 저장소, 12-04) ─────────────────────────────
+# 무료 임시 저장소가 모두 막혀서 만든 우리 전용 저장소. 시크릿이 있으면 맨 먼저 쓴다.
+#   CF_ACCOUNT_ID        클라우드플레어 계정 ID (이미 있음)
+#   R2_ACCESS_KEY_ID     R2 API 토큰의 Access Key ID
+#   R2_SECRET_ACCESS_KEY R2 API 토큰의 Secret Access Key
+#   R2_PUBLIC_URL        버킷 공개 주소 (예: https://pub-xxxx.r2.dev)
+#   R2_BUCKET            버킷 이름 (없으면 threads-media)
+R2_DEFAULT_BUCKET = "threads-media"
+
+
+def r2_ready():
+    return all(os.environ.get(k, "").strip() for k in
+               ("CF_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_PUBLIC_URL"))
+
+
+def _sign(key, msg):
+    return hmac.new(key, msg.encode(), hashlib.sha256).digest()
+
+
+def r2_headers(method, host, path, body, content_type, access_key, secret_key, now=None):
+    """S3 방식(AWS SigV4) 서명 헤더 — boto3 없이 requests만으로 올리려고 직접 만든다."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    amz_date = now.strftime("%Y%m%dT%H%M%SZ")
+    day = amz_date[:8]
+    payload_hash = hashlib.sha256(body).hexdigest()
+    headers = {"content-type": content_type, "host": host,
+               "x-amz-content-sha256": payload_hash, "x-amz-date": amz_date}
+    signed = ";".join(sorted(headers))
+    canonical = "\n".join([method, path, "",
+                           "".join(f"{k}:{headers[k]}\n" for k in sorted(headers)),
+                           signed, payload_hash])
+    scope = f"{day}/auto/s3/aws4_request"
+    to_sign = "\n".join(["AWS4-HMAC-SHA256", amz_date, scope,
+                         hashlib.sha256(canonical.encode()).hexdigest()])
+    k = _sign(("AWS4" + secret_key).encode(), day)
+    for part in ("auto", "s3", "aws4_request"):
+        k = _sign(k, part)
+    signature = hmac.new(k, to_sign.encode(), hashlib.sha256).hexdigest()
+    headers["authorization"] = (f"AWS4-HMAC-SHA256 Credential={access_key}/{scope}, "
+                                f"SignedHeaders={signed}, Signature={signature}")
+    del headers["host"]  # requests가 알아서 넣는다
+    return headers
+
+
+def _r2(image_bytes, filename):
+    account = os.environ["CF_ACCOUNT_ID"].strip()
+    bucket = os.environ.get("R2_BUCKET", "").strip() or R2_DEFAULT_BUCKET
+    key = f"{time.strftime('%Y%m')}/{int(time.time())}-{filename}"
+    path = "/" + bucket + "/" + urllib.parse.quote(key)
+    host = f"{account}.r2.cloudflarestorage.com"
+    headers = r2_headers("PUT", host, path, image_bytes, _mime(filename, image_bytes),
+                         os.environ["R2_ACCESS_KEY_ID"].strip(),
+                         os.environ["R2_SECRET_ACCESS_KEY"].strip())
+    resp = requests.put(f"https://{host}{path}", data=image_bytes, headers=headers, timeout=TIMEOUT)
+    if resp.status_code >= 300:
+        raise RuntimeError(f"R2 {resp.status_code}: {resp.text[:150]}")
+    return os.environ["R2_PUBLIC_URL"].strip().rstrip("/") + "/" + urllib.parse.quote(key)
+
+
 # 12-04: litterbox 500·uguu 접속 안 됨·tmpfiles는 파일 대신 페이지를 줘서 게시 실패 → 저장소를 늘림.
 # 올린 뒤 verify로 진짜 파일이 나오는지 확인하니, 안 되는 곳은 저절로 건너뜀
 HOSTS = [("litterbox", _litterbox), ("x0.at", _simple_form("https://x0.at/")),
@@ -109,7 +175,8 @@ def verify(url, data):
 def upload_temp(image_bytes, filename="post.png"):
     filename = _real_name(image_bytes, filename)
     errors = []
-    for name, upload in HOSTS:
+    hosts = ([("r2", _r2)] if r2_ready() else []) + HOSTS
+    for name, upload in hosts:
         try:
             url = upload(image_bytes, filename)
             if not url.startswith("https://"):
