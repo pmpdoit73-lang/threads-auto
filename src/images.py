@@ -1,4 +1,5 @@
-"""사진 준비: Gemini 생성 → Cloudflare Workers AI(FLUX.1 schnell) → Pexels 무료 사진.
+"""사진 준비: Cloudflare Workers AI(FLUX.1 schnell) → Gemini 생성 → Pexels 무료 사진.
+(12-04 gil 결정: Cloudflare 먼저, 실패하면 제미나이)
 
 get_checked_image는 사진마다 Claude가 '글의 물건과 맞는지' 검수하고,
 안 맞으면 더 구체적인 프롬프트로 다시 만들거나 다른 무료 사진을 찾는다.
@@ -149,6 +150,11 @@ def pexels_photo(query):
 
 
 def get_image(image_prompt, photo_query):
+    if cloudflare_ready():
+        try:
+            return cloudflare_image(image_prompt), "Cloudflare FLUX.1 schnell 생성"
+        except Exception as e:
+            print(f"[images] Cloudflare 실패, 제미나이로: {e}")
     try:
         return gemini_image(image_prompt), "제미나이 생성"
     except Exception as e:
@@ -204,7 +210,7 @@ def _try_gemini(d, tries):
 
 
 def _try_cloudflare(d, tries):
-    """Gemini 다음 순서: Cloudflare Workers AI. 설정이 없으면 소리 없이 건너뛰고 Pexels로."""
+    """첫 순서: Cloudflare Workers AI. 설정이 없으면 소리 없이 건너뛰고 제미나이로."""
     if not cloudflare_ready():
         return
     prompt, must = d["image_prompt"], d.get("subject_en") or d.get("subject", "")
@@ -244,12 +250,14 @@ def get_checked_image(d, prefer_free=False):
     """(사진, 설명, 검수결과). 검수결과: True 일치 / False 끝내 불일치 / None 검수 못 함.
 
     d는 초안 dict (subject, subject_en, text, image_prompt, photo_query 사용).
-    순서: Gemini → Cloudflare Workers AI → Pexels. prefer_free면 반대로 Pexels부터.
+    순서: Cloudflare Workers AI → Gemini → Pexels (12-04 gil 결정).
+    prefer_free면 Pexels → Cloudflare → Gemini.
     """
     subject, subject_en, text = d.get("subject", ""), d.get("subject_en", ""), d.get("text", "")
-    sources = [_try_pexels(d, PEXELS_CHECKS), _try_cloudflare(d, CF_TRIES), _try_gemini(d, GEMINI_TRIES)]
-    if not prefer_free:
-        sources.reverse()  # Gemini → Cloudflare → Pexels
+    if prefer_free:
+        sources = [_try_pexels(d, PEXELS_CHECKS), _try_cloudflare(d, CF_TRIES), _try_gemini(d, GEMINI_TRIES)]
+    else:
+        sources = [_try_cloudflare(d, CF_TRIES), _try_gemini(d, GEMINI_TRIES), _try_pexels(d, PEXELS_CHECKS)]
     first = None  # 끝내 맞는 사진이 없을 때 쓸 첫 사진
     for source in sources:
         try:
@@ -287,15 +295,15 @@ _gemini_down = False  # 제미나이가 결제(402)·한도로 막히면 이번 
 def scene_photo(prompt, subject, subject_en="", caption=""):
     """상품 영상 한 장면에 쓸 생활 사진을 만들어 검수까지. (사진 바이트, 설명) 또는 (None, 이유).
 
-    제미나이 → Cloudflare 순서, 매번 Claude(낮은 모델)가 '그 장면의 물건이 맞는지' 확인한다.
+    Cloudflare → 제미나이 순서, 매번 Claude(낮은 모델)가 '그 장면의 물건이 맞는지' 확인한다.
     맞는 사진이 없으면 None (그 장면은 상품 사진으로 대신)."""
     global _gemini_down
     must = subject_en or subject
     makers = []
-    if os.environ.get("GEMINI_API_KEY") and not _gemini_down:
-        makers.append(("제미나이", gemini_image))
     if cloudflare_ready():
         makers.append(("Cloudflare", cloudflare_image))
+    if os.environ.get("GEMINI_API_KEY") and not _gemini_down:
+        makers.append(("제미나이", gemini_image))
     reason = "AI 사진 설정 없음"
     for name, make in makers:
         p = prompt
