@@ -2,7 +2,7 @@
   "id": "20261204-1801",
   "created_at": "2026-12-04T18:01:01.584519+09:00",
   "publish_at": "2026-12-04T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 냉장고 문 아닌 — 수세미 아닌 → 식빵·과자 말고 '우유팩 입구 반대쪽 뜯기' 대신 → 계란판 아닌 '참치캔 기름' 아닌 → 라면 봉지 아닌 '전자레인지 아닌' 쌀통 아닌 → 우유팩 윗면 '반대편 열기' 오해",
@@ -49,5 +49,11 @@
   "message": {
     "message_id": 484,
     "has_photo": true
-  }
+  },
+  "media_dropped": "사진·영상 업로드 실패 (litterbox: 500 Server Error: Internal Server Error for url: https://litterbox.catbox.moe/resources/internals/ap / x0.at: HTTPSConnectionPool(host='x0.at', port=443): Max retries exceeded with url: / (Caused by ConnectTime / envs.sh: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset",
+  "threads_id": "18292183402293614",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DghqISZFtBJ",
+  "reply_id": "18107164406350245",
+  "published_at": "2026-12-04T21:02:47.666066+09:00",
+  "error": "사진·영상 업로드가 안 돼서 글만 올렸어요"
 }
