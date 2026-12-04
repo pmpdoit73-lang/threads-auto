@@ -64,9 +64,21 @@ def _0x0(image_bytes, filename):
     return resp.text.strip()
 
 
+def _simple_form(url):
+    """curl -F file=@... 방식으로 받는 0x0 계열 저장소 (x0.at, envs.sh). 응답 = 파일 주소."""
+    def upload(image_bytes, filename):
+        resp = requests.post(url, headers={"User-Agent": "curl/8.5.0"}, timeout=TIMEOUT,
+                             files={"file": (filename, image_bytes, _mime(filename, image_bytes))})
+        resp.raise_for_status()
+        return resp.text.strip()
+    return upload
+
+
 # 12-04: litterbox 500·uguu 접속 안 됨·tmpfiles는 파일 대신 페이지를 줘서 게시 실패 → 저장소를 늘림.
 # 올린 뒤 verify로 진짜 파일이 나오는지 확인하니, 안 되는 곳은 저절로 건너뜀
-HOSTS = [("litterbox", _litterbox), ("catbox", _catbox), ("0x0", _0x0), ("uguu", _uguu), ("tmpfiles", _tmpfiles)]
+HOSTS = [("litterbox", _litterbox), ("x0.at", _simple_form("https://x0.at/")),
+         ("envs.sh", _simple_form("https://envs.sh/")), ("catbox", _catbox), ("0x0", _0x0),
+         ("uguu", _uguu), ("tmpfiles", _tmpfiles)]
 
 
 def _real_name(image_bytes, filename):

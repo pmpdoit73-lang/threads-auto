@@ -2,7 +2,7 @@
   "id": "20261204-150643s",
   "created_at": "2026-12-04T15:06:43.995252+09:00",
   "publish_at": "2026-12-04T15:43:00+09:00",
-  "status": "failed",
+  "status": "approved",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -94,6 +94,5 @@
   "message": {
     "message_id": 483,
     "has_photo": false
-  },
-  "error": "사진·영상 업로드 실패 (litterbox: 500 Server Error: Internal Server Error for url: https://litterbox.catbox.moe/resources/internals/ap / catbox: 412 Client Error: Precondition Failed for url: https://catbox.moe/user/api.php / 0x0: 503 Server Error: Service Temporarily Unavailable for url: https://0x0.st/ / uguu: HTTPSConnectionPool(host='uguu.se', port=443): Max retries exceeded with url: /upload (Caused by Nam / tmpfiles: 주소에서 파일이 안 나옴 (https://tmpfiles.org/dl/wFAo9rFys0d3/20261204-150643s-1.mp4))"
+  }
 }
