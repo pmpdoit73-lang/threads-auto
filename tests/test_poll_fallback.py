@@ -20,8 +20,21 @@ def _patch(monkeypatch, poll, album_error):
     return calls
 
 
+def test_upload_failure_waits_by_default(monkeypatch):
+    import poll
+    calls = _patch(monkeypatch, poll, poll.hosting.UploadFailed("사진·영상 업로드 실패 (전부)"))
+    monkeypatch.setattr(poll.draft, "save", lambda d: None)
+    monkeypatch.setattr(poll.draft, "refresh", lambda d: None)
+    d = _draft()
+    poll.try_publish(d)
+    assert calls == []                      # 글만 올리지 않음
+    assert d["status"] == "approved"        # 실패로 두지 않고 다음 확인 때 다시
+    assert d["media_wait"] == 1 and "미뤘어요" in d["error"]
+
+
 def test_upload_failure_posts_text_only(monkeypatch):
     import poll
+    monkeypatch.setattr(poll, "TEXT_ONLY_FALLBACK", True)
     calls = _patch(monkeypatch, poll, poll.hosting.UploadFailed("사진·영상 업로드 실패 (전부)"))
     d = _draft()
     poll.publish(d)
@@ -32,6 +45,7 @@ def test_upload_failure_posts_text_only(monkeypatch):
 
 def test_format_error_posts_text_only(monkeypatch):
     import poll
+    monkeypatch.setattr(poll, "TEXT_ONLY_FALLBACK", True)
     calls = _patch(monkeypatch, poll, RuntimeError("쓰레드 오류: The image format is not supported (2207083)"))
     d = _draft()
     poll.publish(d)
