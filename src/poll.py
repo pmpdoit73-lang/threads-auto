@@ -164,6 +164,18 @@ def handle(callback):
         draft.retext(d)
         draft.send(d)
         return "같은 이슈로 글만 새로 썼어요"
+    elif value == "pvideo":
+        try:
+            draft.make_product_video(d)
+        except Exception as e:
+            print(f"[poll] 상품 영상 실패: {e}")
+            return f"상품 영상 실패: {str(e)[:150]}"
+        draft.send(d)
+        return "상품 영상을 만들었어요"
+    elif value == "pvoff":
+        draft.drop_product_video(d)
+        draft.send(d)
+        return "영상을 빼고 사진 글로 되돌렸어요"
     elif value == "nomedia":
         draft.detach(d)
         draft.send(d)

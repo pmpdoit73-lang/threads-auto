@@ -368,6 +368,45 @@ def overlay_hook(text):
     return _short_lines(text.strip().splitlines()[0] if text.strip() else "")
 
 
+SCENES_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "scenes": {"type": "array", "items": {
+            "type": "object",
+            "properties": {
+                "caption": {"type": "string", "description": "화면 말풍선 자막, 공백 포함 12자 안팎"},
+                "narration": {"type": "string", "description": "AI 목소리로 읽을 한 문장, 25자 안팎 반말"},
+            },
+            "required": ["caption", "narration"], "additionalProperties": False}},
+    },
+    "required": ["scenes"],
+    "additionalProperties": False,
+}
+
+
+def product_video_script(text, product):
+    """상품 사진 한 장으로 만드는 10초 안팎 쇼츠의 4장면 자막·내레이션."""
+    msg = ("쿠팡 상품 사진 한 장으로 10초 안팎의 재미있는 세로 쇼츠를 만들 거야. 장면 4개의 자막과 내레이션을 써.\n"
+           "흐름: ① 공감 가는 불편·실수 장면 (후킹, 정답 없이) → ② 궁금증 한 번 더 → ③ 이 물건이 답 → "
+           "④ '링크는 댓글에' 같은 마무리 (가격은 화면에 따로 붙으니 쓰지 마).\n"
+           "- 자막은 12자 안팎, 내레이션은 25자 안팎의 반말 한 문장. 이모지·해시태그 없이.\n"
+           "- 직접 써 본 척하는 후기('써봤는데', '샀는데')와 글·상품명에 없는 기능·숫자는 지어내지 마.\n"
+           "- 아래 글과 같은 이야기를 하되 문장은 짧고 리듬감 있게.\n\n"
+           f"상품: {product.get('name', '')}\n글:\n{text}")
+    scenes = _ask(msg, SCENES_SCHEMA, model=LIGHT_MODEL, task="상품 영상 대본")["scenes"]
+    return [x for x in scenes if x.get("caption", "").strip()][:5]
+
+
+def write_for_best(product, used=(), external=None, image=None):
+    """쿠팡 베스트 상품으로 글을 쓴다 (사진은 Claude가 함께 봄)."""
+    rank = f"쿠팡 {product.get('category', '')} 베스트 {product.get('rank', '')}위"
+    price = f"{product['price']:,}원" if isinstance(product.get("price"), int) else ""
+    topic = (f"{product['name']}\n(사실: {rank}, {price}. 많이 팔리는 이유가 궁금해지게 쓰되, "
+             "직접 써 본 후기처럼 쓰지 말고 상품명·사진으로 알 수 있는 것만 써. 순위·가격은 써도 돼.)")
+    used_text = "\n".join(f"- {day} {subject}: {issue}" for day, subject, issue in used) or "(없음)"
+    return _write_for_photo(topic, used_text, external, [image] if image else [], 0)
+
+
 def _ask(user_msg, schema, model=MODEL, task="글쓰기"):
     """user_msg는 글자, 또는 사진이 섞인 내용 목록."""
     client = anthropic.Anthropic()

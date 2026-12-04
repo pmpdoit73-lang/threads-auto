@@ -166,5 +166,7 @@ def label(item):
     if item["kind"] == "quote":
         how = "인용 게시" if item.get("quote_id") else "링크 카드 (인용 번호를 못 찾음)"
         return f"🔗 {how}: {item['url']}"
+    if item.get("product_video"):
+        return f"🎬 쿠팡 상품 {item.get('product', 0) + 1} 영상 ({'AI 목소리' if item.get('voice') else '자막만'})"
     where = "텔레그램 영상" if item.get("file_id") else item["url"][:60]
     return f"🎬 영상: {where}"
