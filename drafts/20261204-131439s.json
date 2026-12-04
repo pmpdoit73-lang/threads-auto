@@ -1,0 +1,67 @@
+{
+  "id": "20261204-131439s",
+  "created_at": "2026-12-04T13:14:39.126132+09:00",
+  "publish_at": "2026-12-04T14:20:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "Apple USB-C 커넥터 EarPods",
+    "rank": 1,
+    "category": "가전디지털",
+    "price": 28000.0
+  },
+  "issue": "사진: USB-C 커넥터 유선 이어폰, 쿠팡 가전디지털 베스트 1위",
+  "angle": "다들 무선 쓰는 줄 알았는데 줄 달린 C타입 유선 이어폰이 1위인 이유를 궁금하게",
+  "category": "최근 이슈",
+  "subject": "유선 이어폰",
+  "hooks": [
+    "요즘 다 무선인데 유선 이어폰이 1위라고...? (9/10)",
+    "유선 이어폰 보고 나 아직 옛날 사람인 줄 알았는데... (7/10)",
+    "얘들아 와, 유선 이어폰이 베스트 1위래 (6/10)",
+    "유선 이어폰 이거 서랍에 버려둔 사람 나만 있어? (6/10)",
+    "무선 이어폰 잃어버리고 나서 유선 이어폰 다시 봤어... (5/10)"
+  ],
+  "text": "요즘 다 무선인데 유선 이어폰이 1위라고...?\n가전디지털 베스트 1위 보고 눈 비볐어ㅋㅋ\n사진 보니 끝이 C타입, 폰에 바로 꽂는 거더라\n충전 걱정 0번에 한쪽 잃어버릴 일도 덜하겠고\n너네는 아직 줄 있는 거 써..?",
+  "product_keyword": "USB-C 유선 이어폰",
+  "products": [
+    {
+      "name": "Apple USB-C 커넥터 EarPods",
+      "price": 28000.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8300107736&itemId=25246423475&vendorItemId=90965273088&traceid=V0-113-6d3bd893a0f3e865&pt=0&slot=1",
+      "image": "https://image9.coupangcdn.com/image/1025_amir_coupang_oct_80k/f4ad/0b8783dc665eaa6b7088efd8152d14d08f51878a3a5bb80b1eb67a60a775.jpg",
+      "rank": 1,
+      "category": "가전디지털",
+      "rocket": true
+    },
+    {
+      "name": "필립스 C타입 내장 DAC 오픈형 유선 이어폰, TAE1018, 블랙, TAE1018, 블랙",
+      "price": 15900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7648561462&itemId=20344451449&vendorItemId=91334009209&traceid=V0-153-fbc5b10f41bcde5b&clickBeacon=3fd08160-ef99-11f1-be4c-06458eb1001e%7E3&requestid=20261204131450338320635782&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/unr4eHBdlfqwFrRuuqv8yFbA1cicI-erPmlU9MpdLF_nkW2X1Lg0GQybkoBav_7CpYfVP6-f5wKcY5J_nuUB5Rkhq0H1-6ARcFdN4b-iHyD2RzWKdwOelAbhte-6JWRWiadI5oG-rOZJBua7V90EmvF1Vy0KWEM2YE6h3LivOqVnOZaZm8-G6lhwz-Cey9_gzww6YB4Dg_mdSiUyjP-wMUnNcGf4EA5ZsdI_1e2LCM4INPQ2AKp-qN-3VCJNuOjy5miet851hK_Ld8N4zrq2TA93DCGti1SJccI2ZHswynnVa3ir6uiFihXlGQpj0xC_y7JsoIn1QeMFEAh7lw6z5AqCc0OIjJBAbWoJhGTGaMTv1-fqNZguBztdlqFfuLzIcl_2mZivGc4UnY4vdgKAWmytcFJodOdYGgi5eaphvigcxmBKiEmXjH1JS2mU2KQTwfwFiYVMF9W7IPJ8Azudk6jVROjqVVRUuq0mj2iUKHnQHgN4yGj6yyL-6yqCCS0Kpcu0waIOSmA="
+    },
+    {
+      "name": "벨킨 사운드폼 USB C타입 커널형 액티브 노이즈 캔슬링 Hi Res 이어폰, 화이트, G3H0003fqWH",
+      "price": 26900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9131234087&itemId=26868442728&vendorItemId=93838063971&traceid=V0-153-28e9709de1c48737&clickBeacon=3fd08160-ef99-11f1-857f-27fac3a18754%7E3&requestid=20261204131450338320635782&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/xs8x-nQlmXOFYVS_xlwe3yTnpR57HF8gfGwcYtQtZ_Wd9Xb6IRYP_FWNC3JvhV0cosrkARa4cQmn77Icqx2Uqg9TJqZHi0y_1ycgEMtuELQ84ANg0a0-iODJuqYU-uJ_UmIdZQo9qEdt_qs4xeH4H5vqy2qFDKjewMZmwO3GBpzgtOSGBbsUNGMvPKqTdrjGOdhTRcM8yXAh-KfQFORcGkl63oZTe2MqeqIRAM9-6Pvm7czsClI5ckXtB7NB1wGP0smhef7eZyTpQTksucDyz7Jt7Xao5qXDqmbbAAHjs6srsPDAz65rJ2s4KHUA9_m_JlslFdbjk05K524cW3skFJvtDRJ_whrQTZN6u5OwbSkv5e6dzB1__w7qDFuMt-BaHAXZdptHNwMKnx9sGuZN1Cl8eRXOOqd7hVCNF08zmuPnrAVwkgVjveI5qkdFcrgagaUZ5dDLLAVGU3K_RXYUKtOvNVjzFmp5bNSffYAYRe4yftfesHcIUKtIxRgitcn_PYC7e3VINQ=="
+    }
+  ],
+  "has_photo": true,
+  "image_note": "쿠팡 상품 사진",
+  "benchmark_note": "🏆 쿠팡 가전디지털 베스트 1위",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxkDAAIBwWsSPlpqzN442jrdpSlJ1YKCjPd1AAI8JAAChhmQVIG9KQqbgOimPQQ",
+    "url": "",
+    "product_video": true,
+    "voice": false,
+    "product": 0
+  },
+  "message": {
+    "message_id": 450,
+    "has_photo": false
+  }
+}
