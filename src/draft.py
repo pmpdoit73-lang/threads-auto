@@ -530,6 +530,14 @@ def pick_best(n=1):
     return picks
 
 
+def _use_photo(d, data, note, ok):
+    path(d["id"], "png").write_bytes(data)
+    d["has_photo"], d["photo_ok"], d["image_note"] = True, ok, note
+
+
+BEST_NEEDS_OK = True  # gil 결정(12-04): 인기상품 생활정보 글은 gil이 ✅ 승인·🚀 눌러야 올라감 (자동 게시 안 함)
+
+
 def create_best(product, video=True):
     """쿠팡 인기 상품을 계기로 한 '생활정보' 추가 초안 (글 + 영상·사진 넘겨 보기, 쿠팡은 첫 댓글).
     검수: 글 톤(광고 말투·지어낸 후기, 가벼운 모델) → 사진-글 일치(가벼운 모델).
@@ -566,19 +574,20 @@ def create_best(product, video=True):
         print(f"[draft] 쿠팡 검색 실패: {e}")
     d["products"] = [product] + others[:2]
     if image:
+        # 쿠팡 사진은 그 상품 자체라서, 글의 물건이 아니라 '상품 이름'과 맞는지 검수 (다른 상품 사진이 오는 경우만 거름)
         v = None
         try:
-            v = writer.check_photo(image, d.get("subject", ""), d.get("subject_en", ""), d["text"])
+            v = writer.check_photo(image, product["name"], "", "")
         except Exception as e:
             print(f"[draft] 사진 검수 못 함: {e}")
         if v is None or v["match"]:
-            path(d["id"], "png").write_bytes(image)
-            d["has_photo"], d["photo_ok"] = True, (True if v else None)
-            d["image_note"] = "쿠팡 상품 사진" + (" · ✅ 글과 일치 확인" if v else "")
+            _use_photo(d, image, "쿠팡 상품 사진" + (" · ✅ 상품과 일치 확인" if v else ""), True if v else None)
         else:
-            print(f"[draft] 쿠팡 사진이 글과 안 맞음({v['seen']}), 무료 사진으로")
-            image = None
-    if not image:
+            print(f"[draft] 쿠팡 사진이 상품과 안 맞음({v['seen']}), 무료 사진으로")
+            _fill_photo(d)
+            if d.get("photo_ok") is not True:  # 무료 사진도 안 맞으면 그래도 상품 사진이 낫다
+                _use_photo(d, image, f"쿠팡 상품 사진 (무료 사진도 안 맞음: {v['seen'][:30]})", None)
+    else:
         _fill_photo(d)  # 무료 생성 사진 + 검수
     d["benchmark_note"] = ("💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 "
                            + ("✅ 통과" if d["tone_check"]["ok"] else f"⚠️ {d['tone_check']['reason'][:60]}"))
@@ -647,6 +656,11 @@ def new_photo(d):
 
 # ---------- 텔레그램 표시 ----------
 
+def needs_ok(d):
+    """시간이 돼도 자동 게시하지 않고 gil의 승인을 기다리는 초안인가."""
+    return BEST_NEEDS_OK and bool(d.get("best_of"))
+
+
 def wants_photo(d):
     return d["format"] in ("both", "photo") and (d.get("has_photo") or d.get("album")) and not d.get("media")
 
@@ -684,6 +698,7 @@ def caption(d):
     lines = [
         f"📝 {when:%m/%d} {when:%H:%M} 게시 예정",
         f"상태: {STATUS_LABEL[d['status']]}",
+        *(["🔒 승인해야 올라가요 (✅ 승인 또는 🚀 지금 게시)"] if needs_ok(d) and d["status"] == "pending" else []),
         "",
         d["text"],
         f"({len(d['text'])}자{', 직접 고친 글' if d.get('edited_by_hand') else ''})",
