@@ -1,0 +1,53 @@
+{
+  "id": "20261204-1401",
+  "created_at": "2026-12-04T14:01:40.324176+09:00",
+  "publish_at": "2026-12-04T18:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기그릴·밥솥 말고 — 고무장갑 손목 고리 아닌 → 세탁기 도어 안쪽 고무패킹 아닌 → 전자레인지 아닌 '청소기' 아닌 → 냉장고 아닌, 도마 아닌 → 비닐장갑 아닌 '샤워기' 아닌 → 커튼 아닌 → '세탁기 아닌' 전기주전자 아닌 → 행주 아닌 → 페트병 아닌 → 커피포트 아닌 → 압력솥 아닌 → 빨래바구니 아닌 → 감자칼 아닌 → 무선청소기 아닌 '멀티탭 개별 스위치' 대기전력 용도",
+  "angle": "멀티탭 개별 스위치를 장식처럼 두고 TV·밥솥 대기전력을 늘 흘려보내던 습관",
+  "category": "살림템·가전",
+  "subject": "멀티탭",
+  "hooks": [
+    "멀티탭 30년 썼는데 이 스위치를 그냥 두고 있었어... (9/10)",
+    "멀티탭 구멍마다 달린 버튼, 나 뭐 한 거지? (8/10)",
+    "얘들아 멀티탭 이 버튼 원래 장식인 줄 알았는데..? (8/10)",
+    "멀티탭 버튼 하나 눌렀다고 고지서가 달라져? (7/10)",
+    "멀티탭 꽂아만 두는 거 나만 이랬어? (6/10)"
+  ],
+  "text": "멀티탭 30년 썼는데 이 스위치를 그냥 두고 있었어...\n구멍마다 버튼 달린 건 비싸 보이려고 단 줄ㅋㅋ\n근데 꺼진 TV·셋톱박스도 대기전력이 계속 샌대\n난 이제 자기 전에 개별 스위치 2~3개 딸깍 꺼\n너네 멀티탭 버튼 눌러봤어..?",
+  "subject_en": "household power strip with individual on/off switches for each outlet (multi-socket extension cord), not a single wall outlet",
+  "image_prompt": "A white household power strip with individual on/off switches for each outlet is clearly visible in the center of the frame, lying on a wooden floor behind a TV stand with a few plugs inserted, some switch lights glowing red. Casual smartphone snapshot taken at home, slightly tilted angle, ordinary indoor lighting, a bit of dust and tangled cables around, no people, no text, no logos.",
+  "photo_query": "power strip individual switches",
+  "product_keyword": "개별스위치 멀티탭",
+  "benchmark_note": "국자 글의 '30년 썼는데 ~을 장식인 줄...' 첫 줄+셀프디스, 4~5줄 구어체, 마지막 '너네 ~해봤어..?' 질문 형식을 가져옴",
+  "products": [
+    {
+      "name": "스윗홈 국내생산 개별 절전 과부하차단 컬러 슬림 납작멀티탭 콘센트 5구+안전커버",
+      "price": 14720,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6585783381&itemId=28639845463&vendorItemId=95582610008&traceid=V0-153-932db5aa682bb5db&requestid=20261204140207390117530520&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/DpilBMt7OomKYYazDvUSYKuzjJr9nNyTkHkUEKhlgn-12bJBNhK_0F63KzxUdTJWuqPIOO76BE-Saym3-oOD4YKHOzwy88JRh_260SQE4HtMfBadxvB6MMCwXihWrN4m6P4SgCyl4nFrFt9jo4DijsOrY5oTlrp8SDV5FhOsb3trHeF4KELxPUeKLVwL7nCYLNFTZ4BV3v_ZVpqFR_Ycy78tiw3MatshTqF_bSIJ3pmlbyMgd_-wW_qhmKsTQdxCi4n9ntb0gj9-ZJSmVMNML5ngOosfdG6lGg4wdRaZYWyQT45fn2rZJtXNv3exER6Lch2b5OUV3bvIDZ5_kW9nh2f29PT8GqGT2pfgAVynMeQt2RnZ13i-vyjgjOIlc3sAwXE2xUNgVr1I_Nliz_0OZs4k_J4Jaantk1-0IGS2mkJJW1POOjnKa1pyRJEmWkTuE__8UHYMr-GIG8exRgXQg1uzy6IRXqaGKcPVJAc5kBS42n9rpuo5wU-GXYPDiEHzxdsd6B6THGgkT3_CGTod8af3idHitP3TEp0a75NwJvt_GhMn1mrhGymOVUrAUWueNMXysg=="
+    },
+    {
+      "name": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버",
+      "price": 14800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5732864713&itemId=23626836611&vendorItemId=90652355481&traceid=V0-153-47c37fb8f7ceb8af&requestid=20261204140207390117530520&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/5uFaxa3OMTHbKstp5tPMJgzi-QwgHAHSiKZUM1yLgZL6whypA4a2izyd6Jfz171n5qwhwWab6vVai8ikVJhxRQ5OHKGtP4FdlD4ZhjPgM5v5SIoI34hUJwW-bcq9Gw_4_EoMjFV239388UaWTOnzrVnUnwNV8W3IwI-BgDKbd2sug9sZ2l_aCjX6hOz1x1HCe25_bTQEZMb2C1YmBKolZLYChplAozcZqZsMrOgneX_8yktvWhfOuaboKVG-mzgO855rz88Ruo0lC1L5rpme2q2H0cHdAankYIWWiJGRqmkyS24-zBYk01BLZzmOHPPtO47TnbKhjZG5x0hVDpcVzl2aif6VnjrqqlnKwqFNu2CYGYuvApR_0nBBnNW1LIkUOiI_jru7-NNwI9YH8iJCy5ohPG_qr7b6-8P94DtfsSxEGeuq_q11l9mAIUmQoV26-wgpNXKyGisYkrnKerNXPJUcLZIqX31r_bOmvtGCGTCpA3t99IFtwJeUHH_5MSQbewYIlnEf3ok8tAy9PlVT8eNFjSDn8iptnz0GqYTxqr65ZEejIEcP1ZhXpDklHV4dZ50brUUYHyHJ1Y6J"
+    },
+    {
+      "name": "과부하차단 고용량 멀티탭 4000w 냉장고 에어컨 개별스위치 멀티콘센트 4구",
+      "price": 9890,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8906687528&itemId=26013510488&vendorItemId=92995366693&traceid=V0-153-a21dfecbc96c073a&requestid=20261204140207390117530520&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/B3DCFlkmxu54IxFcB9GZrZ6orGD6hij-SyG4AGBVESYVZ0QmRc5XRroFkQMgbIFZiBWzWqvhMOeMWFbgrNcgPU-22F_IVIMeIgpedOgDp079Y0ism-7EEXK6L_2UzdOJkzCHAzsfgIPnqKxbljKHiH4OR3nzI12Gl4RZBLpVGv8bE-6bncqym5TNhfQrCb5WW0yf5cUGCemyTlTuUnZySp4KLVQQ809qQk6hPsHJGxa2mZ16mLikN0DqjPC1LV2YLMqfpwKqO6_2ASboXRB9rBTxBJb8I-0VqSZQwy6uo5cPt19xVFsJcC6W8snZFwYY3sAhbKkQJi9RFft5RCsshIKOoi-WN2CrOEkY_YkBx9Vn9jIRrymsbYSbieYGNbM9cCvLolgd8Z6C-5Ooug23guaqeIqQzR9-PZ4WwD-rloB7SWuSPK5uMjJ21apTsxeTm0e6MCV8MTs6fXBLtZ0aaGE5549xoeBlZe-NQx-A3nR2zuVYOGN0Rz22_3xM5oiCyShBw6D061ZvFrYME4Lewlwk_CuwbgkL31RFjocTqAVY8sRyHUTTSJ0dh0ebvMQ4xOunnYR3CTf89ZUDd_dlviTgjlqnC3Z0NS-D_w=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 463,
+    "has_photo": true
+  }
+}
