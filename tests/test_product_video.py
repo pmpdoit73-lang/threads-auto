@@ -135,3 +135,38 @@ def test_create_best_info_concept_with_checks(monkeypatch, tmp_path):
     assert calls["write"] == ["", "순위 빼"]          # 톤 불합격 → 고칠 점을 넣어 한 번 다시
     assert d["tone_check"]["ok"] and calls["fill"] == 1  # 쿠팡 사진 실패 → 무료 사진
     assert "생활정보" in d["benchmark_note"]
+
+
+def test_best_draft_waits_for_approval(monkeypatch):
+    import poll
+    d = {"id": "x", "status": "pending", "best_of": {"name": "n"}, "publish_at": "2026-01-01T10:00:00+09:00"}
+    published = []
+    monkeypatch.setattr(poll.draft, "open_drafts", lambda: [d])
+    monkeypatch.setattr(poll, "STALE_AFTER", poll.timedelta(days=99999))
+    monkeypatch.setattr(poll, "try_publish", lambda x: published.append(x["id"]))
+    poll.process_schedule()
+    assert published == []          # 승인 전엔 안 올림
+    d["status"] = "approved"
+    poll.process_schedule()
+    assert published == ["x"]
+
+
+def test_coupang_photo_checked_against_product_name(monkeypatch, tmp_path):
+    import draft
+    seen = {}
+    monkeypatch.setattr(draft, "path", lambda i, ext="json": tmp_path / f"{i}.{ext}")
+    monkeypatch.setattr(draft, "save", lambda d: None)
+    monkeypatch.setattr(draft, "BEST_LOG", tmp_path / "best.json")
+    monkeypatch.setattr(draft, "used_topics", lambda *a, **k: [])
+    monkeypatch.setattr(draft, "open_drafts", lambda: [])
+    monkeypatch.setattr(draft.bench_store, "load", lambda: [])
+    monkeypatch.setattr(draft.coupang, "download_image", lambda url: _jpg())
+    monkeypatch.setattr(draft.coupang, "search_products", lambda kw: [])
+    monkeypatch.setattr(draft.writer, "write_for_best",
+                        lambda *a, **k: {"text": "천 턱받이 얘기", "subject": "아기 턱받이", "product_keyword": "턱받이"})
+    monkeypatch.setattr(draft.writer, "check_tone", lambda t, n: {"ad_like": False, "fake_review": False,
+                                                                  "info_ok": True, "reason": "", "fix": ""})
+    monkeypatch.setattr(draft.writer, "check_photo",
+                        lambda img, subj, en, text: seen.update(subj=subj) or {"match": True, "seen": ""})
+    d = draft.create_best({"name": "일회용 아기턱받이 30매", "url": "u", "image": "i"}, video=False)
+    assert seen["subj"] == "일회용 아기턱받이 30매" and d["photo_ok"] is True and draft.needs_ok(d)

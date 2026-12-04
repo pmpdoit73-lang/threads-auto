@@ -472,6 +472,8 @@ def process_schedule():
             draft.refresh(d)
             print(f"[poll] {d['id']} 예정 시간이 너무 지나서 건너뜀")
             continue
+        if d["status"] == "pending" and draft.needs_ok(d):  # 승인해야 올라가는 초안은 기다림
+            continue
         # 승인했든, 승인 신호를 놓쳤든 시간이 되면 게시한다 (⏭ 건너뛰기를 누른 것만 안 올림)
         if d["status"] == "pending":
             print(f"[poll] {d['id']} 승인 신호 없이 시간이 돼서 자동 게시")
