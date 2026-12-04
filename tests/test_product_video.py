@@ -51,18 +51,28 @@ def test_pick_best_skips_recent(monkeypatch):
 def test_make_product_video_sets_media(monkeypatch):
     import draft
     monkeypatch.setattr(draft.coupang, "download_image", lambda url: _jpg())
-    monkeypatch.setattr(draft.writer, "product_video_script", lambda text, p: [{"caption": "후킹", "narration": "읽기"}])
+    scenes = [{"caption": "문제", "narration": "a", "photo": "bag in a backpack", "photo_subject": "가방", "photo_subject_en": "bag"},
+              {"caption": "이유", "narration": "b", "photo": "thin plastic", "photo_subject": "비닐", "photo_subject_en": "plastic"},
+              {"caption": "해결", "narration": "c", "photo": "product", "photo_subject": "", "photo_subject_en": ""},
+              {"caption": "댓글", "narration": "d", "photo": "clean bag", "photo_subject": "가방", "photo_subject_en": "bag"}]
+    monkeypatch.setattr(draft.writer, "product_video_script", lambda text, p: scenes)
+    made = iter([(b"ai1", "ok"), (None, "불일치"), (b"ai1", "ok")])  # 둘째는 실패, 넷째는 첫째와 같은 사진
+    monkeypatch.setattr(draft.images, "scene_photo", lambda *a: next(made))
     monkeypatch.setattr(draft.voice, "speak", lambda text: None)
-    monkeypatch.setattr(editor, "product_video", lambda *a: b"\x00\x00\x00\x18ftypmp42" + b"0" * 2000)
-    monkeypatch.setattr(editor, "stills", lambda v: [b"s1", b"s2"])
+    got = {}
+    monkeypatch.setattr(editor, "product_video",
+                        lambda *a, scene_images=None: got.update(pics=scene_images) or b"\x00\x00\x00\x18ftypmp42" + b"0" * 2000)
     monkeypatch.setattr(draft.telegram, "send_media_preview",
-                        lambda items, caption="": ["VID", "P0", "P1", "P2"][:len(items)])
+                        lambda items, caption="": got.update(items=items) or ["VID", "P0", "P1", "P2"][:len(items)])
     monkeypatch.setattr(draft, "save", lambda d: None)
     d = {"id": "t", "text": "글", "format": "both", "product": 0, "publish_at": "2026-12-04T11:00:00+09:00",
          "products": [{"name": "세제", "price": 10990, "url": "u", "image": "i"}]}
     draft.make_product_video(d)
     assert d["media"]["file_id"] == "VID" and d["media"]["product_video"] and d["format"] == "coupang"
-    assert [f["type"] for f in d["media"]["album"]] == ["video", "photo", "photo", "photo"]
+    assert got["pics"] == [b"ai1", _jpg(), _jpg(), b"ai1"]  # 실패한 장면은 상품 사진으로
+    assert [s["_kind"] for s in scenes] == ["photo", "product", "product", "photo"]
+    assert [x for _, x in got["items"][1:]] == [_jpg(), b"ai1"]  # 같은 사진은 한 장만
+    assert [f["type"] for f in d["media"]["album"]] == ["video", "photo", "photo"]
     labels = [b["text"] for row in draft.keyboard({**d, "status": "pending"}) for b in row]
     assert "↩️ 사진 글로" in labels
     draft.drop_product_video(d)
@@ -170,3 +180,15 @@ def test_coupang_photo_checked_against_product_name(monkeypatch, tmp_path):
                         lambda img, subj, en, text: seen.update(subj=subj) or {"match": True, "seen": ""})
     d = draft.create_best({"name": "일회용 아기턱받이 30매", "url": "u", "image": "i"}, video=False)
     assert seen["subj"] == "일회용 아기턱받이 30매" and d["photo_ok"] is True and draft.needs_ok(d)
+
+
+@needs_tools
+def test_motion_uses_different_scene_photos():
+    import motion
+    from PIL import Image as Im
+    def solid(c):
+        b = io.BytesIO(); Im.new("RGB", (400, 400), c).save(b, "JPEG"); return b.getvalue()
+    scenes = [{"caption": "첫 장면", "highlight": "첫", "_kind": "photo"},
+              {"caption": "상품 장면", "highlight": "", "_kind": "product"}]
+    out = motion.render([solid((200, 30, 30)), solid((30, 30, 200))], scenes, durations=[0.6, 0.6])
+    assert out[4:8] == b"ftyp"

@@ -41,27 +41,27 @@ def _must_clause(must_show):
             "Do NOT replace it with a similar-looking but different object. ")
 
 
-def _photo_prompt(prompt, must_show=""):
+def _photo_prompt(prompt, must_show="", style=None):
     """Gemini·Cloudflare가 함께 쓰는 지시문 — AI 티가 나지 않는 생활 사진으로 만든다."""
-    return STYLE + _must_clause(must_show) + "Subject: " + prompt
+    return (style or STYLE) + _must_clause(must_show) + "Subject: " + prompt
 
 
-def _cf_prompt(prompt, must_show=""):
+def _cf_prompt(prompt, must_show="", style=None):
     """FLUX.1 schnell이 받는 2048자 안으로 — 규칙과 '찍어야 할 물건'은 두고 주제 설명 끝만 줄인다."""
-    head = STYLE + _must_clause(must_show) + "Subject: "
+    head = (style or STYLE) + _must_clause(must_show) + "Subject: "
     text = head + prompt
     if len(text) <= CF_PROMPT_MAX:
         return text
     return (head + prompt[:max(0, CF_PROMPT_MAX - len(head))])[:CF_PROMPT_MAX]
 
 
-def gemini_image(prompt, must_show=""):
+def gemini_image(prompt, must_show="", style=None):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY 없음")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_IMAGE_MODEL}:generateContent"
     body = {
-        "contents": [{"parts": [{"text": _photo_prompt(prompt, must_show)}]}],
+        "contents": [{"parts": [{"text": _photo_prompt(prompt, must_show, style)}]}],
     }
     resp = requests.post(url, params={"key": key}, json=body, timeout=TIMEOUT)
     resp.raise_for_status()
@@ -78,7 +78,7 @@ def cloudflare_ready():
     return bool(os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"))
 
 
-def cloudflare_image(prompt, must_show=""):
+def cloudflare_image(prompt, must_show="", style=None):
     """Cloudflare Workers AI FLUX.1 schnell로 사진을 만든다 (PNG/JPEG 바이트).
 
     요청: POST /accounts/{account_id}/ai/run/@cf/black-forest-labs/flux-1-schnell
@@ -90,7 +90,7 @@ def cloudflare_image(prompt, must_show=""):
     if not account or not token:
         raise RuntimeError("CF_ACCOUNT_ID/CF_API_TOKEN 없음")
     url = f"https://api.cloudflare.com/client/v4/accounts/{account.strip()}/ai/run/{CF_IMAGE_MODEL}"
-    body = {"prompt": _cf_prompt(prompt, must_show), "steps": CF_STEPS}
+    body = {"prompt": _cf_prompt(prompt, must_show, style), "steps": CF_STEPS}
     resp = requests.post(url, headers={"Authorization": f"Bearer {token.strip()}"}, json=body, timeout=TIMEOUT)
     if resp.status_code >= 400:  # 401 등: Cloudflare가 알려 준 이유(코드·문구)까지 남긴다
         try:
@@ -268,3 +268,49 @@ def get_checked_image(d, prefer_free=False):
     if first:
         return first
     return None, "사진 준비 실패", None
+
+
+# ---------- 상품 영상 장면 사진 ----------
+
+# 영상 카드에 들어갈 사진: 진짜 생활 사진이지만 대충 찍은 티는 덜 나게 (영상이 고급스러워 보이도록)
+SCENE_STYLE = (
+    "A realistic, natural photo taken with a smartphone in an ordinary Korean apartment. "
+    "Must look like a real photo, NOT AI art, NOT a render, NOT an illustration, NOT an advertisement. "
+    "Soft natural window light, true-to-life colors, clean simple composition with the main subject "
+    "in the center and fully visible, a little real-life background. "
+    "Square 1:1, no text, no logos, no watermarks, no human faces. "
+)
+SCENE_TRIES = 2       # 장면 사진 하나당 (처음 + 고쳐서 다시 1번)
+_gemini_down = False  # 제미나이가 결제(402)·한도로 막히면 이번 실행에선 다시 안 부름
+
+
+def scene_photo(prompt, subject, subject_en="", caption=""):
+    """상품 영상 한 장면에 쓸 생활 사진을 만들어 검수까지. (사진 바이트, 설명) 또는 (None, 이유).
+
+    제미나이 → Cloudflare 순서, 매번 Claude(낮은 모델)가 '그 장면의 물건이 맞는지' 확인한다.
+    맞는 사진이 없으면 None (그 장면은 상품 사진으로 대신)."""
+    global _gemini_down
+    must = subject_en or subject
+    makers = []
+    if os.environ.get("GEMINI_API_KEY") and not _gemini_down:
+        makers.append(("제미나이", gemini_image))
+    if cloudflare_ready():
+        makers.append(("Cloudflare", cloudflare_image))
+    reason = "AI 사진 설정 없음"
+    for name, make in makers:
+        p = prompt
+        for _ in range(SCENE_TRIES):
+            try:
+                data = make(p, must_show=must, style=SCENE_STYLE)
+            except Exception as e:
+                print(f"[images] 장면 사진 {name} 실패: {e}")
+                reason = f"{name} 실패"
+                if name == "제미나이":
+                    _gemini_down = True
+                break
+            v = _verify(data, subject, subject_en, caption)
+            if v is None or v["match"]:
+                return data, f"{name} 생성" + (" · ✅ 장면과 일치" if v else "")
+            reason = f"{name} 사진 불일치 ({v['seen'][:30]})"
+            p = f"{prompt} IMPORTANT: a previous attempt wrongly showed {v['seen']}. {v['fix']} Show {must} clearly."
+    return None, reason

@@ -326,8 +326,9 @@ BGM_VOLUME_WITH_VOICE = 0.18  # 목소리가 있으면 배경음은 작게
 BGM_VOLUME_ALONE = 0.45
 
 
-def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True):
-    """쿠팡 상품 사진 → 고급 모션 그래픽 세로 영상 (motion.py). 실패하면 예전 단순 영상으로."""
+def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True, scene_images=None):
+    """쿠팡 상품 사진 → 고급 모션 그래픽 세로 영상 (motion.py). 실패하면 예전 단순 영상으로.
+    scene_images: 장면마다 쓸 사진 목록 (없으면 모든 장면에 상품 사진)."""
     import motion
     ensure_tools(video=True)
     scenes = [s for s in scenes if s.get("caption")][:5]
@@ -341,7 +342,8 @@ def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True):
     else:
         durations = [motion.SCENE_SECONDS] * len(scenes)
     try:
-        silent = motion.render(image_bytes, scenes, price, durations)
+        pics = scene_images if scene_images and len(scene_images) >= len(scenes) else image_bytes
+        silent = motion.render(pics if isinstance(pics, bytes) else pics[:len(scenes)], scenes, price, durations)
     except Exception as e:
         print(f"[editor] 모션 영상 실패, 단순 영상으로: {e}")
         return product_video_simple(image_bytes, scenes, price, voice_wav, bgm)

@@ -376,8 +376,13 @@ SCENES_SCHEMA = {
             "properties": {
                 "caption": {"type": "string", "description": "화면 말풍선 자막, 공백 포함 12자 안팎"},
                 "narration": {"type": "string", "description": "AI 목소리로 읽을 한 문장, 25자 안팎 반말"},
+                "highlight": {"type": "string", "description": "자막에서 금색으로 강조할 핵심 단어 하나 (자막에 그대로 있는 말)"},
+                "photo": {"type": "string", "description": "'product' = 이 장면엔 쿠팡 상품 사진. 아니면 이 장면에 어울리는 생활 사진을 영어 한두 문장으로 (사람 얼굴·글자 없이)"},
+                "photo_subject": {"type": "string", "description": "그 생활 사진의 주인공 물건·장면을 한국어로 짧게 (product면 빈칸)"},
+                "photo_subject_en": {"type": "string", "description": "photo_subject의 영어 (product면 빈칸)"},
             },
-            "required": ["caption", "narration"], "additionalProperties": False}},
+            "required": ["caption", "narration", "highlight", "photo", "photo_subject", "photo_subject_en"],
+            "additionalProperties": False}},
     },
     "required": ["scenes"],
     "additionalProperties": False,
@@ -386,13 +391,16 @@ SCENES_SCHEMA = {
 
 def product_video_script(text, product):
     """상품 사진 한 장으로 만드는 10초 안팎 쇼츠의 4장면 자막·내레이션 (생활정보 컨셉)."""
-    msg = ("살림 생활정보 쇼츠를 10초 안팎으로 만들 거야. 화면엔 이 물건 사진이 나와. 장면 4개의 자막과 내레이션을 써.\n"
+    msg = ("살림 생활정보 쇼츠를 10초 안팎으로 만들 거야. 장면 4개의 자막과 내레이션을 써.\n"
            "컨셉: 상품 광고가 아니라 '살림 꿀팁'. 흐름: ① 누구나 겪는 불편·실수 장면 (후킹, 정답 없이) → "
            "② 왜 그런지 / 몰랐던 사실 → ③ 해결 방법 (이 물건은 방법 중 하나로 자연스럽게) → "
            "④ '자세한 건 댓글에' 같은 마무리.\n"
            "- 자막은 12자 안팎, 내레이션은 25자 안팎의 반말 한 문장. 이모지·해시태그 없이.\n"
            "- 순위·가격·'강추'·'구매' 같은 광고 말투 금지. 직접 써 본 척('써봤는데', '샀는데') 금지.\n"
-           "- 글·상품명에 없는 기능·숫자는 지어내지 마. 아래 글과 같은 이야기를 짧고 리듬감 있게.\n\n"
+           "- 글·상품명에 없는 기능·숫자는 지어내지 마. 아래 글과 같은 이야기를 짧고 리듬감 있게.\n"
+           "- 장면마다 다른 사진이 나와. ③ 해결 장면 하나만 photo='product'(쿠팡 상품 사진), 나머지 장면은 "
+           "그 장면 내용에 맞는 서로 다른 생활 사진을 영어로 묘사해 (불편한 상황, 원인, 깔끔해진 결과 등). "
+           "photo_subject는 그 사진의 주인공 물건 (예: 가방 안에 묶어 둔 기저귀 봉투).\n\n"
            f"물건: {product.get('name', '')}\n글:\n{text}")
     scenes = _ask(msg, SCENES_SCHEMA, model=LIGHT_MODEL, task="상품 영상 대본")["scenes"]
     return [x for x in scenes if x.get("caption", "").strip()][:5]

@@ -5,6 +5,7 @@ status: pending(선택 대기) → approved(승인) → published(게시 완료)
         또는 skipped(건너뜀) / failed(게시 실패)
 """
 
+import hashlib
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -449,10 +450,43 @@ def apply_edit(d):
 # ---------- 쿠팡 상품 사진 → 재미있는 짧은 영상 ----------
 
 PRICE_IN_VIDEO = False  # gil 결정(12-04): 홍보가 아니라 생활정보처럼 → 가격 도장 안 넣음
-CAROUSEL_STILLS = 2  # 영상과 함께 올릴 영상 속 장면 사진 수 (상품 사진 1장은 따로 더함)
+CAROUSEL_PHOTOS = 3  # 영상과 함께 올릴 사진 수 (상품 사진 + 장면 AI 사진, 같은 사진은 한 번만)
+SCENE_AI_PHOTOS = 3  # 장면용 AI 사진을 최대 몇 장 만들지 (무료 한도·검수 비용 아끼기)
+
+
+def _scene_images(scenes, image):
+    """장면마다 사진: 'product' 장면은 쿠팡 사진, 나머지는 검수한 AI 생활 사진 (실패하면 쿠팡 사진).
+    돌려줌: (장면별 사진 목록, 새로 만든 AI 사진 목록, 메모 목록)"""
+    if not any(s.get("photo") == "product" for s in scenes):  # 상품 장면이 없으면 셋째(없으면 마지막)
+        scenes[min(2, len(scenes) - 1)]["photo"] = "product"
+    pics, extra, notes, made = [], [], [], 0
+    for i, s in enumerate(scenes):
+        data = None
+        if s.get("photo") != "product" and made < SCENE_AI_PHOTOS:
+            made += 1
+            data, note = images.scene_photo(s["photo"], s.get("photo_subject") or s["caption"],
+                                            s.get("photo_subject_en", ""), s["caption"])
+            notes.append(f"장면{i + 1}: {note}")
+        s["_kind"] = "photo" if data else "product"
+        pics.append(data or image)
+        if data:
+            extra.append(data)
+    return pics, extra, notes
+
+
+def _unique(photos):
+    """같은 사진은 한 장만 (바이트가 같으면 같은 사진)."""
+    seen, out = set(), []
+    for p in photos:
+        h = hashlib.sha1(p).hexdigest()
+        if h not in seen:
+            seen.add(h)
+            out.append(p)
+    return out
+
 
 def make_product_video(d):
-    """고른 쿠팡 상품 사진으로 4장면 쇼츠(말풍선 자막·움직임·전환·AI 목소리)를 만들어 이 초안의 영상으로 쓴다."""
+    """쿠팡 상품 영상: 장면마다 다른 사진(쿠팡 사진 + 검수한 AI 생활 사진), 고급 모션 그래픽, AI 목소리."""
     import editor  # ffmpeg·폰트가 필요해서 쓸 때만 불러옴
     product = chosen_product(d)
     if not product:
@@ -463,22 +497,23 @@ def make_product_video(d):
             raise RuntimeError("쿠팡 상품 사진이 없어요")
         image = coupang.download_image(product["image"])
     scenes = writer.product_video_script(d["text"], product)
+    pics, extra, notes = _scene_images(scenes, image)
+    print("[draft] 장면 사진: " + " / ".join(notes or ["모두 상품 사진"]))
     wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
     # 생활정보 컨셉이라 영상에 가격은 넣지 않음 (PRICE_IN_VIDEO로 켜기)
     price = (f"{int(product['price']):,}원" if PRICE_IN_VIDEO and isinstance(product.get("price"), (int, float))
              else "")
-    out = editor.product_video(image, scenes, price, wav)
-    # 넘겨 보기 글: 영상 + 상품 사진 + 영상 속 장면 사진 (CAROUSEL_STILLS가 0이면 영상만)
+    out = editor.product_video(image, scenes, price, wav, scene_images=pics)
+    # 넘겨 보기 글: 영상 + 상품 사진 + 장면 AI 사진 (같은 사진은 빼고)
     items = [("video", media._check_video(out))]
-    if CAROUSEL_STILLS:
-        shots = editor.stills(out)
-        items += [("photo", image)] + [("photo", x) for x in shots[:CAROUSEL_STILLS]]
-    note = "🎬 쿠팡 상품 영상 미리보기" + (" (AI 목소리)" if wav else " (목소리 없이 자막만)")
+    items += [("photo", x) for x in _unique([image] + extra)[:CAROUSEL_PHOTOS]]
+    note = ("🎬 쿠팡 상품 영상 미리보기" + (" (AI 목소리)" if wav else " (목소리 없이 자막만)")
+            + f" · 사진 {len(items) - 1}장")
     ids = telegram.send_media_preview(items, note + "\n" + " / ".join(x["caption"] for x in scenes))
     if not d.get("media"):
         d["format_before_video"] = d.get("format")
     d["media"] = {"kind": "video", "file_id": ids[0], "url": "", "product_video": True,
-                  "voice": bool(wav), "product": d.get("product", 0)}
+                  "voice": bool(wav), "product": d.get("product", 0), "scene_photos": notes}
     if len(ids) > 1:
         d["media"]["album"] = [{"type": kind, "file_id": fid} for (kind, _), fid in zip(items, ids)]
     d["format"] = "coupang" if d.get("products") and not _no_coupang(d) else "text"
