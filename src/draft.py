@@ -499,11 +499,20 @@ def make_product_video(d):
     scenes = writer.product_video_script(d["text"], product)
     pics, extra, notes = _scene_images(scenes, image)
     print("[draft] 장면 사진: " + " / ".join(notes or ["모두 상품 사진"]))
-    wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
+    # 문장(장면)마다 따로 읽어서 사이에 쉼을 넣음. 하나라도 실패하면 한 번에 읽기로
+    wavs = []
+    for x in scenes:
+        w = voice.speak(x.get("narration") or x["caption"])
+        if not w:
+            wavs = None
+            break
+        wavs.append(w)
+    wav = None if wavs else voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
     # 생활정보 컨셉이라 영상에 가격은 넣지 않음 (PRICE_IN_VIDEO로 켜기)
     price = (f"{int(product['price']):,}원" if PRICE_IN_VIDEO and isinstance(product.get("price"), (int, float))
              else "")
-    out = editor.product_video(image, scenes, price, wav, scene_images=pics)
+    out = editor.product_video(image, scenes, price, wav, scene_images=pics, voice_wavs=wavs)
+    wav = wav or wavs
     # 넘겨 보기 글: 영상 + 상품 사진 + 장면 AI 사진 (같은 사진은 빼고)
     items = [("video", media._check_video(out))]
     items += [("photo", x) for x in _unique([image] + extra)[:CAROUSEL_PHOTOS]]
