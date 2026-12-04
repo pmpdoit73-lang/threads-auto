@@ -94,5 +94,7 @@
   "message": {
     "message_id": 489,
     "has_photo": false
-  }
+  },
+  "media_wait": 1,
+  "error": "사진·영상 업로드가 안 돼서 게시를 미뤘어요 (1번째, 20분 뒤 다시 시도)"
 }
