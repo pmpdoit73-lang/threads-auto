@@ -327,6 +327,59 @@ BGM_VOLUME_ALONE = 0.45
 
 
 def product_video(image_bytes, scenes, price="", voice_wav=None, bgm=True):
+    """쿠팡 상품 사진 → 고급 모션 그래픽 세로 영상 (motion.py). 실패하면 예전 단순 영상으로."""
+    import motion
+    ensure_tools(video=True)
+    scenes = [s for s in scenes if s.get("caption")][:5]
+    if not scenes:
+        raise RuntimeError("장면 자막이 없어요")
+    voice_len = _wav_seconds(voice_wav) if voice_wav else 0
+    if voice_len:  # 목소리 길이를 글자 수 비율로 장면에 나눔 (목소리 끝나면 0.4초 뒤 끝)
+        weights = [max(len(s.get("narration") or s["caption"]), 4) for s in scenes]
+        total = voice_len + 0.4
+        durations = [max(1.3, total * wt / sum(weights)) for wt in weights]
+    else:
+        durations = [motion.SCENE_SECONDS] * len(scenes)
+    try:
+        silent = motion.render(image_bytes, scenes, price, durations)
+    except Exception as e:
+        print(f"[editor] 모션 영상 실패, 단순 영상으로: {e}")
+        return product_video_simple(image_bytes, scenes, price, voice_wav, bgm)
+    return add_audio(silent, sum(durations), voice_wav, bgm)
+
+
+def add_audio(video_bytes, seconds, voice_wav=None, bgm=True):
+    """소리 없는 영상에 목소리(0.15초 뒤 시작)와 배경음을 섞는다."""
+    if not voice_wav and not bgm:
+        return video_bytes
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        src, out = tmp / "v.mp4", tmp / "out.mp4"
+        src.write_bytes(video_bytes)
+        inputs, parts, tracks, idx = ["-i", str(src)], [], [], 1
+        if voice_wav:
+            (tmp / "voice.wav").write_bytes(voice_wav)
+            inputs += ["-i", str(tmp / "voice.wav")]
+            parts.append(f"[{idx}:a]adelay=150|150,apad[voice]")
+            tracks.append("[voice]")
+            idx += 1
+        if bgm:
+            (tmp / "bgm.wav").write_bytes(make_bgm(seconds + 0.5))
+            inputs += ["-i", str(tmp / "bgm.wav")]
+            parts.append(f"[{idx}:a]volume={BGM_VOLUME_WITH_VOICE if voice_wav else BGM_VOLUME_ALONE}[bgm]")
+            tracks.append("[bgm]")
+        parts.append(f"{''.join(tracks)}amix=inputs={len(tracks)}:duration=longest:normalize=0[a]"
+                     if len(tracks) == 2 else f"{tracks[0]}anull[a]")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(parts),
+               "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
+               "-t", f"{seconds:.2f}", "-movflags", "+faststart", str(out)]
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+        if r.returncode != 0 or not out.exists():
+            raise RuntimeError(f"소리 넣기 실패: {r.stderr[-300:]}")
+        return out.read_bytes()
+
+
+def product_video_simple(image_bytes, scenes, price="", voice_wav=None, bgm=True):
     """쿠팡 상품 사진 한 장 → 4장면 세로 영상 (mp4 바이트).
     scenes: [{"caption": 화면 말풍선, "narration": 읽을 문장}, ...]. 마지막 장면엔 가격을 작게 붙임."""
     ensure_tools(video=True)

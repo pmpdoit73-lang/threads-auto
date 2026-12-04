@@ -457,7 +457,7 @@ def make_product_video(d):
     image = coupang.download_image(product["image"])
     scenes = writer.product_video_script(d["text"], product)
     wav = voice.speak(" ".join(x["narration"] for x in scenes if x.get("narration")))
-    price = f"{product['price']:,}원" if isinstance(product.get("price"), int) else ""
+    price = f"{int(product['price']):,}원" if isinstance(product.get("price"), (int, float)) else ""
     out = editor.product_video(image, scenes, price, wav)
     note = "🎬 쿠팡 상품 영상 미리보기" + (" (AI 목소리)" if wav else " (목소리 없이 자막만)")
     file_id = telegram.send_media_preview([("video", media._check_video(out))],

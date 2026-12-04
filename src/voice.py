@@ -14,7 +14,7 @@ import wave
 import requests
 
 EDGE_VOICE = os.environ.get("EDGE_TTS_VOICE", "ko-KR-InJoonNeural")  # 남자 목소리 (여자: ko-KR-SunHiNeural)
-EDGE_RATE = "+12%"  # 쇼츠라 조금 빠르게
+EDGE_RATE = "+25%"  # 쇼츠라 빠르게 (gil 요청 2026-12-04)
 
 VOICE = os.environ.get("GEMINI_TTS_VOICE", "Achird")  # Friendly (친근한 목소리)
 STYLE = "친한 동네 언니·형이 살림 꿀팁 알려주듯 밝고 빠르게, 짧은 쇼츠 내레이션처럼 읽어 줘"
