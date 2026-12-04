@@ -1,0 +1,98 @@
+{
+  "id": "20261205-080413s",
+  "created_at": "2026-12-05T08:04:13.183170+09:00",
+  "publish_at": "2026-12-05T13:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "듀라셀 알카라인 AA 건전지",
+    "rank": 1,
+    "category": "홈인테리어",
+    "price": 14900.0
+  },
+  "issue": "생활정보: 리모컨 건전지 하나만 갈면 금방 닳는 이유 (새것·헌것 섞어 쓰기)",
+  "angle": "새 건전지와 헌 건전지를 섞으면 새것도 빨리 닳고 누액 위험까지 있다는 걸 모르는 습관",
+  "category": "살림템·가전",
+  "subject": "리모컨 건전지",
+  "subject_en": "AA alkaline batteries being inserted into a TV remote control battery compartment",
+  "hooks": [
+    "리모컨 건전지 하나만 갈면 왜 금방 닳을까?.. (9/10)",
+    "리모컨 건전지 갈았는데 일주일 만에 또 먹통..? (8/10)",
+    "리모컨 건전지 아까워서 하나만 갈면 손해라고? (5/10)",
+    "얘들아 리모컨 건전지 갈 때 몇 개 갈아? (6/10)",
+    "리모컨 건전지는 둘 다 갈아야 해 (0/10)"
+  ],
+  "text": "리모컨 건전지 하나만 갈면 왜 금방 닳을까?..\n아까워서 그런 건데 오히려 손해래\n새것·헌것 섞으면 새 건전지가 헌 거 몫까지 일해서 빨리 닳고\n누액 생길 위험도 있대. 같은 종류 알카라인으로 한 번에 다 가는 게 나아\n너네 집 리모컨은 몇 개짜리야?ㅋㅋ",
+  "image_prompt": "A TV remote control with its battery cover removed and two AA alkaline batteries is clearly visible in the center of the frame, lying on a living room sofa cushion next to the small plastic battery cover. Ordinary casual smartphone snapshot taken at home, slightly tilted angle, indoor evening lamp light, a bit cluttered background with a blanket edge. No people, no faces, no text, no logos, no brand markings.",
+  "photo_query": "remote control AA batteries",
+  "product_keyword": "알카라인 건전지 AA",
+  "tone_check": {
+    "ok": true,
+    "reason": "브랜드명이나 가격, 구매 권유 없이 건전지 새것·헌것 섞어 쓰면 손해라는 생활정보가 중심이고, '~대'라는 전달 말투라 직접 써 본 경험을 지어내지 않았다. 다만 '알카라인으로 가는 게 나아'는 종류 권유라 약간의 광고 느낌은 있으나 일반 정보 수준이다."
+  },
+  "products": [
+    {
+      "name": "듀라셀 알카라인 AA 건전지",
+      "price": 14900.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-113-f0e7e0b4d5b695e9&pt=0&slot=1",
+      "image": "https://static.coupangcdn.com/image/retail/images/943896774536058-084f28ad-2c21-4ee4-bcc0-e6912a06198e.jpg",
+      "rank": 1,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "에너자이저 알카라인 AA 건전지, 18개입, 1개",
+      "price": 13030,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7012059398&itemId=26849816535&vendorItemId=93819645500&traceid=V0-153-6dd5880e8110856c&clickBeacon=175ca0d0-f037-11f1-b029-f407faa0f737%7E3&requestid=20261205080443049115431237&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/mm6557_JZgwcxGe2mgaxOr7vj9tHqIu7XvLkcNypRfqTGtFRxnAkBRxSXN5Vtu7gTKyqNmVu-j3jnXKUuqtS7MmMif9H1-iWB_kZuYJR2Vm16irUEWQwIJqcEPQnaE5aHSO4xqQJLHUA60VFC9IH_Br0ilZTRcymbF0uNPECFJ5_EeW0UgcITbL-NU8HG1D00GsUWEdAikXPtJb0livgmQJHaIBX6jgq7X4eEcKHfsKfEmCAGgFNyOGDIHjCmSJxabOfYIvtnd1aux1IuLKbR0Nr1q8FXrmeP6_ex1LrPyBNDF7Sqb5RANNce0ciY14E_4uUgju_QEUY6kdB0kSwAWJMaLxyO1e38qKKZWNERiLM0PyLN1GT1-POCQYijHhkI_jreB0HIDS6tWQf_2IHtCaz-J6KubxUo9-e-Yj1l-dqdcn3G7ScruKarzRMsSKYkHoJGa7cZtwGlU-3T-yStCfHOjBzGr2Tv4RbGOu_ujLy3OeMheA_UF9dWj55MhMY9fsIGnK63xg="
+    },
+    {
+      "name": "하이퍼맥스 스탠다드 알카라인 AA 건전지, 25개, 24개입",
+      "price": 197500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9782874692&itemId=29306218630&vendorItemId=96221549300&traceid=V0-153-4ab90fda1ae19d87&clickBeacon=175ca0d0-f037-11f1-81cd-865e50b48e8a%7E3&requestid=20261205080443049115431237&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/VORAFFe94EsPXMeSVLaMyxf30VVoxjOjfkKvkRJooIu82a9X1e-2LT5jD3JNRP5Nh4ZL2BlftJR8iJ23pKRucJg-PFwuRhRagK_zIQ7btMTOA7BUlJb-5Ame9a8Y23aQsmBt-9zw_HztSdU6EbGk56hJTzzFJIJSC2qNwdMHGHY7a_ct1UUY6L7cvBbDppWGKs6-lfak1ifIXdTz6ykbDIE4AO6pJiun-zsFfHx23K65F2chznrGtmF7fwrarxrsWb45sj0gaLDPbki9vQ87NXVXxSQMG2rU8IwFIp6h-ASdY6o5YZJqrxsCR4BO0Y-NJbqYb8_ysb9xvcikNBYVrYXzyZtF2w_fgpYIL9ezHBzkBCuS6BsbcJiLnmNUIao1VYAzPizWYQVu7VtnBB1nm8Z0AZDU-pS3qJPyq9UQQvSdWS7zOjs2A6VZrzonW9NiAV3W10KxVtDIUN0iGKPxuwJv-fOyjhAMmHR4Q8Sul70W-GaiULN7LWv5VkekAxWF-gjUwRuTVgGdr9sH"
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxNHeNbcsl6uA-t72nNaD1laAAGSAAJFJQAChhmYVNOE2FnuxfDxPQQ",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 생성 · ✅ 장면과 일치",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxNHeNbcsl6uA-t72nNaD1laAAGSAAJFJQAChhmYVNOE2FnuxfDxPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxNHeJmZ1Y-QPc5xkfMns4jrxmoAAvIUaxuGGZhUq-R9C_97E0UBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxNHeMIQ1pZ-6bROMCLrE1OK0OYAAvMUaxuGGZhUrY1nxwnLFQgBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxNHeHItBsMmSxB5wIRL0K0OFI4AAvEUaxuGGZhUF5DvO59yqHkBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 495,
+    "has_photo": false
+  }
+}
