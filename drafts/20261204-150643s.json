@@ -2,7 +2,7 @@
   "id": "20261204-150643s",
   "created_at": "2026-12-04T15:06:43.995252+09:00",
   "publish_at": "2026-12-04T20:30:12+09:00",
-  "status": "approved",
+  "status": "published",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -94,5 +94,11 @@
   "message": {
     "message_id": 483,
     "has_photo": false
-  }
+  },
+  "media_dropped": "사진·영상 업로드 실패 (litterbox: 500 Server Error: Internal Server Error for url: https://litterbox.catbox.moe/resources/internals/ap / x0.at: HTTPSConnectionPool(host='x0.at', port=443): Max retries exceeded with url: / (Caused by ConnectTime / envs.sh: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset",
+  "threads_id": "18174322123476240",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DghmrE_lcbF",
+  "reply_id": "18401745022164621",
+  "published_at": "2026-12-04T20:32:35.687948+09:00",
+  "error": "사진·영상 업로드가 안 돼서 글만 올렸어요"
 }
