@@ -47,14 +47,23 @@ def main():
         return
     best = os.environ.get("BEST", "").strip()
     if best:  # 쿠팡 살림 카테고리 베스트 상품으로 글 + 상품 영상 (숫자 = 몇 개)
-        picks = draft.pick_best(int(best) if best.isdigit() else 1)
-        if not picks:
-            telegram.send_text("🏆 새로 올릴 쿠팡 베스트 상품이 없어요 (한 달 안에 다 다룸)")
-            return
+        want = int(best) if best.isdigit() else 1
+        picks = draft.pick_best(want + 4, per_category=3)  # 사진 검수에서 떨어질 때를 대비한 예비 후보
+        made, skipped = 0, []
         for product in picks:
-            d = draft.create_best(product)
+            if made >= want or len(skipped) >= 4:
+                break
+            try:
+                d = draft.create_best(product)
+            except draft.SkipProduct as e:
+                skipped.append(f"{product['name'][:20]}: {e}")
+                print(f"[make_draft] 건너뜀 — {product['name'][:30]}: {e}")
+                continue
             draft.send(d)
+            made += 1
             print(f"[make_draft] 베스트 상품 초안 {d['id']} 전송 (게시 예정 {d['publish_at']})")
+        if not made:
+            telegram.send_text("🏆 이번엔 사진 검수를 통과한 인기상품이 없어요.\n" + "\n".join(skipped[:4]))
         return
     force = os.environ.get("FORCE") == "1"  # Actions 탭에서 수동 실행하면 바로 만듦
     slot = draft.slot_to_fill(datetime.now(draft.KST), force)

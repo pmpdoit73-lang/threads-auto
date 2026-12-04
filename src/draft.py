@@ -501,8 +501,9 @@ def _best_log():
     return json.loads(BEST_LOG.read_text(encoding="utf-8")) if BEST_LOG.exists() else []
 
 
-def pick_best(n=1):
-    """쿠팡 살림 카테고리 베스트에서 최근에 안 다룬 상품 n개 (카테고리는 날마다 돌아가며)."""
+def pick_best(n=1, per_category=1):
+    """쿠팡 살림 카테고리 베스트에서 최근에 안 다룬 상품 n개 (카테고리는 날마다 돌아가며).
+    per_category: 카테고리마다 몇 개까지 (예비 후보를 더 받을 때 늘림)."""
     since = (datetime.now(KST) - timedelta(days=BEST_GAP_DAYS)).strftime("%Y-%m-%d")
     done = [x["name"] for x in _best_log() if x["date"] >= since]
     subjects = [subj for _, subj, _ in used_topics(days=14)]
@@ -515,19 +516,26 @@ def pick_best(n=1):
         except Exception as e:
             errors.append(f"{cid}: {e}")
             continue
+        taken = 0
         for p in items:
             if not p.get("image") or any(writer.similarity(p["name"], x) > 0.6 for x in done):
                 continue
             if any(subj and subj.replace(" ", "") in p["name"].replace(" ", "") for subj in subjects):
                 continue
             picks.append(p)
-            break  # 카테고리마다 하나씩 (같은 종류만 몰리지 않게)
+            taken += 1
+            if taken >= per_category:
+                break  # 같은 종류만 몰리지 않게
         if len(picks) >= n:
             break
     if not picks and errors:
         raise RuntimeError(f"쿠팡 베스트 상품을 못 가져왔어요: {errors[0][:150]}")
     print(f"[draft] 베스트 상품 후보: {[(p['category'], p['rank'], p['name'][:30]) for p in picks]}")
     return picks
+
+
+class SkipProduct(Exception):
+    """이 상품은 사진 검수에서 떨어져 건너뜀 (다음 후보로)."""
 
 
 def _use_photo(d, data, note, ok):
@@ -552,12 +560,21 @@ def create_best(product, video=True):
         "extra": True,
         "best_of": {k: product.get(k) for k in ("name", "rank", "category", "price")},
     }
-    image = None
+    image, v = None, None
     if product.get("image"):
         try:
             image = coupang.download_image(product["image"])
         except Exception as e:
             print(f"[draft] 쿠팡 사진 못 받음, 무료 사진으로: {e}")
+    if image:
+        # 글을 쓰기 전에 먼저 검수 (가벼운 모델): 쿠팡 사진이 그 상품이 아니면 이 상품은 건너뜀
+        try:
+            v = writer.check_photo(image, product["name"], "", "")
+        except Exception as e:
+            print(f"[draft] 사진 검수 못 함: {e}")
+        if v is not None and not v["match"]:
+            _log_best(now, product, "")  # 다음에 또 고르지 않게
+            raise SkipProduct(f"쿠팡 사진이 상품과 달라요 (사진 속: {v['seen'][:40]})")
     external = bench_store.load()
     post = writer.write_for_best(product, used_topics(), external, image)
     tone = writer.check_tone(post["text"], product["name"])
@@ -574,21 +591,12 @@ def create_best(product, video=True):
         print(f"[draft] 쿠팡 검색 실패: {e}")
     d["products"] = [product] + others[:2]
     if image:
-        # 쿠팡 사진은 그 상품 자체라서, 글의 물건이 아니라 '상품 이름'과 맞는지 검수 (다른 상품 사진이 오는 경우만 거름)
-        v = None
-        try:
-            v = writer.check_photo(image, product["name"], "", "")
-        except Exception as e:
-            print(f"[draft] 사진 검수 못 함: {e}")
-        if v is None or v["match"]:
-            _use_photo(d, image, "쿠팡 상품 사진" + (" · ✅ 상품과 일치 확인" if v else ""), True if v else None)
-        else:
-            print(f"[draft] 쿠팡 사진이 상품과 안 맞음({v['seen']}), 무료 사진으로")
-            _fill_photo(d)
-            if d.get("photo_ok") is not True:  # 무료 사진도 안 맞으면 그래도 상품 사진이 낫다
-                _use_photo(d, image, f"쿠팡 상품 사진 (무료 사진도 안 맞음: {v['seen'][:30]})", None)
+        _use_photo(d, image, "쿠팡 상품 사진" + (" · ✅ 상품과 일치 확인" if v else ""), True if v else None)
     else:
-        _fill_photo(d)  # 무료 생성 사진 + 검수
+        _fill_photo(d)  # 쿠팡 사진을 못 받았을 때만: 무료 생성 사진 + 검수
+        if d.get("photo_ok") is False:
+            _log_best(now, product, "")
+            raise SkipProduct("쿠팡 사진을 못 받았고 무료 사진도 글과 안 맞아요")
     d["benchmark_note"] = ("💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 "
                            + ("✅ 통과" if d["tone_check"]["ok"] else f"⚠️ {d['tone_check']['reason'][:60]}"))
     d["format"] = default_format(d)
@@ -600,11 +608,15 @@ def create_best(product, video=True):
             print(f"[draft] 상품 영상 실패, 사진 글로 둠: {e}")
             d["error"] = f"상품 영상은 실패해서 사진 글로 올라가요: {str(e)[:120]}"
             save(d)
+    _log_best(now, product, d["id"])
+    return d
+
+
+def _log_best(now, product, draft_id):
     log = _best_log()
-    log.append({"date": now.strftime("%Y-%m-%d"), "name": product["name"], "draft": d["id"]})
+    log.append({"date": now.strftime("%Y-%m-%d"), "name": product["name"], "draft": draft_id})
     BEST_LOG.parent.mkdir(exist_ok=True)
     BEST_LOG.write_text(json.dumps(log[-200:], ensure_ascii=False, indent=2), encoding="utf-8")
-    return d
 
 
 def album_files(item):
