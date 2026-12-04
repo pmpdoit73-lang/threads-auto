@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T20:28:16.091311+00:00",
+ "checked_at": "2026-12-04T23:31:58.748225+00:00",
  "token_shape": {
   "length": 46,
   "stripped_length": 46,
@@ -281,7 +281,7 @@
   },
   {
    "date": "2026-11-28",
-   "views": 34,
+   "views": 35,
    "likes": 0,
    "replies": 1,
    "text": "양념통 뚜껑 30년 동안 이렇게 쓰고 있었어...\n뚜껑 통째 열고 숟가락으로 퍼 넣었지ㅋㅋ\n근데 돌려 보면 구멍 작은 쪽, 큰 쪽이 따로 있더라\n난 이제 소금은 작은 구멍 2~3번, 깨는 큰 구멍으로 톡톡\n너네 이 구멍 뭔지 알았어..?"
@@ -350,6 +350,13 @@
    "text": "냉동실 검은 봉지 30년 동안 이렇게 쌓았어...\n열어보기 전까진 고기인지 떡인지 몰랐지ㅋㅋ\n결국 언제 넣은 건지 몰라서 버린 게 한가득\n난 이제 투명 지퍼백에 담고 날짜 적어서 세워 둬\n너네 냉동실 맨 안쪽엔 뭐 있어..?"
   },
   {
+   "date": "2026-12-04",
+   "views": 21,
+   "likes": 0,
+   "replies": 1,
+   "text": "천기저귀 아기 다 크면 끝인 줄 알았지...?\n근데 살림 오래 한 집들은 안 버리더라\n면이라 물기 잘 먹고 삶아도 멀쩡해서\n그릇 물기 닦기, 냉장고 선반 닦기로 쓰는 집이 많대\n너네 집 천기저귀는 지금 어디 있어?ㅋㅋ"
+  },
+  {
    "date": "2026-12-02",
    "views": 21,
    "likes": 0,
@@ -383,13 +390,6 @@
    "likes": 0,
    "replies": 1,
    "text": "에어프라이어 온도 맨날 이렇게 맞췄어...\n뭘 넣든 무조건 200도ㅋㅋ\n근데 겉만 타고 속은 차가웠던 이유가 이거래\n두꺼운 건 온도 낮추고 시간을 늘려야 속까지 익는대\n난 이제 180도로 돌리고 중간에 한 번 뒤집어\n너넨 몇 도로 돌려..?"
-  },
-  {
-   "date": "2026-12-04",
-   "views": 19,
-   "likes": 0,
-   "replies": 1,
-   "text": "천기저귀 아기 다 크면 끝인 줄 알았지...?\n근데 살림 오래 한 집들은 안 버리더라\n면이라 물기 잘 먹고 삶아도 멀쩡해서\n그릇 물기 닦기, 냉장고 선반 닦기로 쓰는 집이 많대\n너네 집 천기저귀는 지금 어디 있어?ㅋㅋ"
   },
   {
    "date": "2026-11-28",
@@ -482,21 +482,23 @@
   }
  ],
  "r2": {
-  "ready": false,
+  "ready": true,
   "shapes": {
    "R2_ACCESS_KEY_ID": {
-    "length": 0
+    "length": 19
    },
    "R2_SECRET_ACCESS_KEY": {
-    "length": 0
+    "length": 10
    },
    "R2_PUBLIC_URL": {
-    "length": 0,
-    "starts_https": false,
+    "length": 65,
+    "starts_https": true,
     "is_r2_dev": false
    }
   },
-  "bucket": "threads-media"
+  "bucket": "threads-media",
+  "upload_ok": false,
+  "upload_error": "HTTPSConnectionPool(host='b03fa25279673e4bbcb5d3fb51b395d3.r2.cloudflarestorage.com', port=443): Max retries exceeded with url: /threads-media/202612/1796427134-diag-test.png (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
  },
  "cloudflare": {
   "account_id_shape": {
