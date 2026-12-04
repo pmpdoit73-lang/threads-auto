@@ -27,6 +27,7 @@ def test_upload_temp_sends_jpeg_name_and_type(monkeypatch):
         return "https://files.test/abc.jpg"
 
     monkeypatch.setattr(hosting, "HOSTS", [("fake", fake_upload)])
+    monkeypatch.setattr(hosting, "verify", lambda url, data: True)
     url = hosting.upload_temp(JPEG, "20261201-1401.png")
 
     assert url == "https://files.test/abc.jpg"
@@ -44,3 +45,15 @@ def test_upload_temp_falls_through_and_raises(monkeypatch):
         assert "업로드 실패" in str(e)
     else:
         raise AssertionError("실패해야 하는데 성공으로 끝났다")
+
+
+def test_upload_skips_host_that_serves_a_page(monkeypatch):
+    monkeypatch.setattr(hosting, "HOSTS", [("html", lambda d, f: "https://bad/x.jpg"),
+                                           ("good", lambda d, f: "https://good/x.jpg")])
+    monkeypatch.setattr(hosting, "verify", lambda url, data: url.startswith("https://good"))
+    assert hosting.upload_temp(JPEG, "a.png") == "https://good/x.jpg"
+
+
+def test_looks_same_rejects_html():
+    assert hosting._looks_same(JPEG[:64], JPEG)
+    assert not hosting._looks_same(b"<!DOCTYPE html><html>", JPEG)

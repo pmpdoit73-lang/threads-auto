@@ -57,18 +57,40 @@ def _real_name(image_bytes, filename):
     return filename
 
 
+def _looks_same(head, data):
+    """받은 앞부분이 올린 파일의 앞부분과 같은가 (오류 페이지·HTML이 아닌지)."""
+    return bool(head) and head[:16] == data[:16]
+
+
+def verify(url, data):
+    """올린 주소를 다시 받아서 진짜 그 파일이 나오는지 확인한다.
+    쓰레드는 주소에서 HTML(안내·오류 페이지)이 나오면 'image format is not supported'로 실패한다 (12-04 tmpfiles)."""
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT, stream=True)
+        head = next(resp.iter_content(64), b"")
+        resp.close()
+        return resp.status_code == 200 and _looks_same(head, data)
+    except Exception as e:
+        print(f"[hosting] 확인 실패 {url}: {str(e)[:80]}")
+        return False
+
+
 def upload_temp(image_bytes, filename="post.png"):
     filename = _real_name(image_bytes, filename)
     errors = []
     for name, upload in HOSTS:
         try:
             url = upload(image_bytes, filename)
-            if url.startswith("https://"):
+            if not url.startswith("https://"):
+                errors.append(f"{name}: {url[:100]}")
+            elif not verify(url, image_bytes):
+                errors.append(f"{name}: 주소에서 파일이 안 나옴 ({url})")
+            else:
                 print(f"[hosting] {name} 업로드 성공: {url}")
                 return url
-            errors.append(f"{name}: {url[:100]}")
         except Exception as e:
             errors.append(f"{name}: {str(e)[:100]}")
+        print(f"[hosting] {errors[-1]}")
     raise RuntimeError("사진·영상 업로드 실패 (" + " / ".join(errors) + ")")
 
 
