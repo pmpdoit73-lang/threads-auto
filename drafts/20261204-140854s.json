@@ -1,0 +1,93 @@
+{
+  "id": "20261204-140854s",
+  "created_at": "2026-12-04T14:08:54.183828+09:00",
+  "publish_at": "2026-12-04T16:20:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "케라타 휴대용 기저귀 확실한 냄새 차단 배변봉투 SS 210p",
+    "rank": 7,
+    "category": "생활용품",
+    "price": 19400.0
+  },
+  "issue": "생활정보: 외출 중 기저귀·배변 쓰레기 냄새, 일반 비닐로는 왜 새어 나올까",
+  "angle": "일반 비닐은 얇아서 냄새가 통과할 수 있다는 점, 외출용 냄새 차단 봉투의 존재를 질문형으로 짚음",
+  "category": "청소·세탁·정리",
+  "subject": "기저귀 봉투",
+  "subject_en": "small roll of scented odor-blocking disposable diaper bags (pocket-size, for baby diapers and pet waste), not regular grocery plastic bags",
+  "hooks": [
+    "기저귀 봉투 꽉 묶었는데 가방에서 냄새가..? (9/10)",
+    "외출 때 기저귀 봉투, 묶는 게 문제가 아니었어... (8/10)",
+    "기저귀 버릴 비닐 아무거나 쓰다가 나 뭐 한 거지? (6/10)",
+    "얘들아 기저귀 봉투에 이런 차이가 있었어? (7/10)",
+    "기저귀 냄새는 비닐 두 겹으로 막으면 돼 (0/10)"
+  ],
+  "text": "기저귀 봉투 꽉 묶었는데 가방에서 냄새가..?\n근데 이유가 묶는 법이 아니었대\n일반 비닐은 얇아서 냄새가 그냥 통과한다더라\n냄새 차단 봉투는 보통 다층 필름이라던데\n외출 때 이런 거 따로 챙기는 사람?ㅋㅋ",
+  "image_prompt": "A small roll of odor-blocking disposable diaper bags sits clearly in the center of the frame, one bag partly pulled out, placed on top of an open diaper bag on a car back seat next to a folded baby diaper and a pack of wet wipes. Casual smartphone snapshot taken at home-life angle, slightly tilted, uneven daylight from a car window, ordinary messy everyday scene, not styled, no people's faces, no text, no logos.",
+  "photo_query": "diaper disposal bags roll",
+  "product_keyword": "기저귀 냄새차단 봉투",
+  "tone_check": {
+    "ok": true,
+    "reason": "상품명·가격·구매 권유 없이 냄새가 새는 이유와 냄새 차단 봉투 구조를 전달형 말투('~라더라')로 알려줘서 광고처럼 읽히지 않고, 직접 써본 경험도 지어내지 않았다."
+  },
+  "products": [
+    {
+      "name": "케라타 휴대용 기저귀 확실한 냄새 차단 배변봉투 SS 210p",
+      "price": 19400.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9542460319&itemId=28465253596&vendorItemId=90525179569&traceid=V0-113-b0edd754bc113797&pt=0&slot=7",
+      "image": "https://image1.coupangcdn.com/image/vendor_inventory/image_audit/prod/5f9a0870-a4ff-4db4-819d-673fb1532308_fixing_v2.png",
+      "rank": 7,
+      "category": "생활용품",
+      "rocket": true
+    },
+    {
+      "name": "프로그 향기나는 기저귀봉투 베이비파우더향 100p",
+      "price": 5560,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8520281997&itemId=154765889&vendorItemId=3361346762&traceid=V0-153-fd869e24ac667329&requestid=20261204140921467226186901&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/drZi_t_7_3pbNWNPdswVCPHu1PN0YiWL1Fxwef2lEiNz0FzoJb3KGue-84ah8V8ovUlc6SnlxTNx58YgGLy1Cc-kys4UHvIRXxx35Eoe-1ILteUX3D7JVINsqnPZPHJWfS1Kdv025-X0ZcDtePQ09u1JenryYgamSfpiE_Tf-HqSIRC4dBjdYXjMZ4tFrlO8bicIXTFfUe7l_raWckn7IOd8eLieopB9UZ4Ftto9BrIqP0nA45g2P0eHMwkNtS8FsavRhsCFD_Fa5KJzPdLvZJc-RtUxbIY2YwfhmhAsxnnroUjCDycRvsUE_clsE8JpfGl5rsuqnPvZqLVjlamBTn86jamntTDOyDv3zPSywo53NXa0N3In2tHfTN0KtVhLTTKThunlFuaJLQL6fxQGdvRHvbYbtWrmbCTJw6ZXyWubmgIeOYmjpT6lc_BKcLTpe5ytnfNV90lcBCHzfzKW13NsQgRAQYLaMc_oMFrYmmeaSxDZWdDpuU3mmUC9QZVk1P_72DqSGkOiJCyOqKk="
+    },
+    {
+      "name": "탐사 향기나는 기저귀 쓰레기봉투 베이비파우더향 100p",
+      "price": 5000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8510780911&itemId=24635173109&vendorItemId=91646131047&traceid=V0-153-ca43c3b6d0743d1c&requestid=20261204140921467226186901&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/SbuheE6bS6KXFZwuSYwBYY0V_G_ncrZlaAFnWS9YGn6X6XY5S1T0cP2_prGU6fNm19RqCe-S845WQ9OJ_Q3lf1-A1a-PMZgEs5gf7bwSTRTkuHQsYDB0pOnOIgc_Aoe4zMHi9XrQl5-mfn7WuuhhfnbmyPgOURZHS43g9Exsa0F5cL06BF9MuzhrlX9U4g4aeXAB5cdAaRd381sG4yRJ2ZRsKXrnA1MmWveNDyNyP3Pa-r0hPwLvM8spehgr01a9Co7L36-jVkx7F7y6XFDWykU09WHb7-PhLHMyZz2crPttneYX0s6B6U49tSSZ_qwWb2mCQBNiZQSvVDRtD_5yg6a6mX19Hiimnmeav_cL8ALxuxEMMTr3tZlCyFAM9tikLc3n7Gu7K7SEmZ3rgpQJtUnWPNo72Y9mGuSQKxvQgHXxOctVwSZ_oNJseXEVLZvLs0z9Ik3dd7lM1JehJKUb9qoX8t8YcQVOCxyCZEtC-ZPmlWDN1Qvf1qj_LW2bSq47yEgiw_FCudgly6b2mBqJ9-q_"
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxJLM0bknkrKOza5gdwwaaohnkAAAmUkAAKGGZBUo20Ums4AAcJsPQQ",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxJLM0bknkrKOza5gdwwaaohnkAAAmUkAAKGGZBUo20Ums4AAcJsPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJLM7fBoWOdbNEmV2oUu253hH4AAh8TaxuGGZBUxSAho3sD2qwBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJLM4FHt5me7ItqMdLi-uu_SfIAAh4TaxuGGZBUXEIFWkK36PcBAAMCAAN3AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJLM5CagsNUvNsmpCDlvGfYml8AAiATaxuGGZBUOXGc4KwLqqkBAAMCAAN3AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 473,
+    "has_photo": false
+  }
+}
