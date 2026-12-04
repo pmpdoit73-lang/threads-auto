@@ -558,8 +558,17 @@ CHECK_SCHEMA = {
         "reason": {"type": "string", "description": "판단 이유 한 줄 (한국어)"},
         "fix": {"type": "string",
                 "description": "match가 false면, 다시 생성할 때 덧붙일 영어 지시 한두 문장 (무엇을 빼고 무엇을 보여야 하는지). true면 빈 문자열"},
+        "text_boxes": {
+            "type": "array",
+            "description": "사진 속에 글자(한글·영어·숫자·깨진 글자 모양·상표 글씨)가 보이는 곳마다 상자 하나. "
+                           "사진 전체를 0~1로 본 비율 좌표(x0,y0 왼쪽 위, x1,y1 오른쪽 아래). 글자가 없으면 빈 배열",
+            "items": {"type": "object",
+                      "properties": {"x0": {"type": "number"}, "y0": {"type": "number"},
+                                     "x1": {"type": "number"}, "y1": {"type": "number"}},
+                      "required": ["x0", "y0", "x1", "y1"], "additionalProperties": False},
+        },
     },
-    "required": ["seen", "match", "reason", "fix"],
+    "required": ["seen", "match", "reason", "fix", "text_boxes"],
     "additionalProperties": False,
 }
 
@@ -582,7 +591,9 @@ def check_photo(image_bytes, subject, subject_en="", text=""):
                 f"글:\n{text}\n\n"
                 "규칙: 사진의 주인공이 정확히 그 물건이어야 match=true. 비슷하지만 다른 물건이면 false "
                 "(예: 휴대용 가스버너 글인데 집에 붙박이된 가스레인지·인덕션, 세탁기 글인데 건조기). "
-                "물건이 아주 작거나 잘려서 무엇인지 알아보기 어려워도 false. 분위기·구도·화질은 따지지 마.")},
+                "물건이 아주 작거나 잘려서 무엇인지 알아보기 어려워도 false. 분위기·구도·화질은 따지지 마.\n"
+                "그리고 사진 속 글자(포장·라벨·간판·화면의 글씨, 깨진 한글 같은 글자 모양 포함)를 작은 것까지 모두 찾아 "
+                "text_boxes에 넉넉한 상자로 적어 줘. 글자가 없으면 빈 배열.")},
         ]}],
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": CHECK_SCHEMA}},
         betas=["server-side-fallback-2026-07-01"],

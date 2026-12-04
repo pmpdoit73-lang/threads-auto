@@ -35,6 +35,14 @@ STYLE = (
 )
 
 
+# 12-04 gil: AI 사진의 한글이 깨져 나옴 → 글자를 아예 안 그리게 하고, 그래도 보이면 흐리게(blur_text)
+NO_TEXT = (
+    "ABSOLUTELY NO TEXT anywhere in the image: no letters, no Korean or English characters, no numbers, "
+    "no labels, no stickers or tags with writing, no brand names, no printed packaging text, no signs, "
+    "no screens or displays showing text. Every box, bottle, label and product surface must be plain and blank. "
+)
+
+
 def _must_clause(must_show):
     if not must_show:
         return ""
@@ -44,12 +52,12 @@ def _must_clause(must_show):
 
 def _photo_prompt(prompt, must_show="", style=None):
     """Gemini·Cloudflare가 함께 쓰는 지시문 — AI 티가 나지 않는 생활 사진으로 만든다."""
-    return (style or STYLE) + _must_clause(must_show) + "Subject: " + prompt
+    return (style or STYLE) + NO_TEXT + _must_clause(must_show) + "Subject: " + prompt
 
 
 def _cf_prompt(prompt, must_show="", style=None):
     """FLUX.1 schnell이 받는 2048자 안으로 — 규칙과 '찍어야 할 물건'은 두고 주제 설명 끝만 줄인다."""
-    head = (style or STYLE) + _must_clause(must_show) + "Subject: "
+    head = (style or STYLE) + NO_TEXT + _must_clause(must_show) + "Subject: "
     text = head + prompt
     if len(text) <= CF_PROMPT_MAX:
         return text
@@ -188,6 +196,44 @@ def _verify(data, subject, subject_en, text):
         return None
 
 
+def blur_text(data, boxes):
+    """검수가 찾은 글자 자리를 흐리게 (상자를 조금 넓혀서). 실패하면 원본 그대로."""
+    if not boxes:
+        return data
+    try:
+        import io
+        from PIL import Image, ImageFilter
+        img = Image.open(io.BytesIO(data))
+        fmt = "JPEG" if img.format == "JPEG" else "PNG"
+        img = img.convert("RGB")
+        w, h = img.size
+        for b in boxes:
+            x0, x1 = sorted((float(b["x0"]), float(b["x1"])))
+            y0, y1 = sorted((float(b["y0"]), float(b["y1"])))
+            pad_x, pad_y = (x1 - x0) * 0.15 + 0.01, (y1 - y0) * 0.15 + 0.01
+            box = (max(0, int((x0 - pad_x) * w)), max(0, int((y0 - pad_y) * h)),
+                   min(w, int((x1 + pad_x) * w)), min(h, int((y1 + pad_y) * h)))
+            if box[2] - box[0] < 2 or box[3] - box[1] < 2:
+                continue
+            region = img.crop(box)
+            radius = max(6, min(region.size) // 4)
+            img.paste(region.filter(ImageFilter.GaussianBlur(radius)), box)
+        out = io.BytesIO()
+        img.save(out, fmt, quality=92) if fmt == "JPEG" else img.save(out, fmt)
+        print(f"[images] 사진 속 글자 {len(boxes)}곳 흐리게 처리")
+        return out.getvalue()
+    except Exception as e:
+        print(f"[images] 글자 흐리게 실패, 원본 사용: {e}")
+        return data
+
+
+def _ai_clean(data, note, v):
+    """AI가 만든 사진(Cloudflare·제미나이)이면 글자 자리를 흐리게. 진짜 사진(Pexels·쿠팡)은 그대로."""
+    if v and not note.startswith("Pexels"):
+        return blur_text(data, v.get("text_boxes") or [])
+    return data
+
+
 def _retry_prompt(d, v, must):
     """검수에서 틀린 사진을 받았을 때: 무엇이 잘못 나왔는지 알려 주고 더 구체적으로 다시."""
     return (f"{d['image_prompt']} IMPORTANT: a previous attempt wrongly showed {v['seen']}. "
@@ -267,9 +313,9 @@ def get_checked_image(d, prefer_free=False):
                 if v is None:
                     return data, note, None
                 if v["match"]:
-                    return data, f"{note} · ✅ 글과 일치 확인", True
+                    return _ai_clean(data, note, v), f"{note} · ✅ 글과 일치 확인", True
                 if first is None:
-                    first = (data, f"{note} · ⚠️ 검수 불일치: 사진에 '{v['seen']}'이(가) 보여요", False)
+                    first = (_ai_clean(data, note, v), f"{note} · ⚠️ 검수 불일치: 사진에 '{v['seen']}'이(가) 보여요", False)
                 data, note = source.send(v)
         except StopIteration:
             pass
@@ -318,7 +364,7 @@ def scene_photo(prompt, subject, subject_en="", caption=""):
                 break
             v = _verify(data, subject, subject_en, caption)
             if v is None or v["match"]:
-                return data, f"{name} 생성" + (" · ✅ 장면과 일치" if v else "")
+                return _ai_clean(data, name, v), f"{name} 생성" + (" · ✅ 장면과 일치" if v else "")
             reason = f"{name} 사진 불일치 ({v['seen'][:30]})"
             p = f"{prompt} IMPORTANT: a previous attempt wrongly showed {v['seen']}. {v['fix']} Show {must} clearly."
     return None, reason
