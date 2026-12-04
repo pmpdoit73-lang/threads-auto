@@ -92,6 +92,34 @@ def _cf_check():
     return res
 
 
+def _r2_check():
+    """R2 저장소 점검: 값은 남기지 않고 모양 + 1x1 사진 시험 업로드·다시 받기 결과만 기록."""
+    import base64
+    import hosting
+    shapes = {k: {"length": len(os.environ.get(k, "").strip())} for k in
+              ("R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_PUBLIC_URL")}
+    pub = os.environ.get("R2_PUBLIC_URL", "").strip()
+    shapes["R2_PUBLIC_URL"]["starts_https"] = pub.startswith("https://")
+    shapes["R2_PUBLIC_URL"]["is_r2_dev"] = ".r2.dev" in pub
+    res = {"ready": hosting.r2_ready(), "shapes": shapes, "bucket": os.environ.get("R2_BUCKET", "") or hosting.R2_DEFAULT_BUCKET}
+    if not res["ready"]:
+        return res
+    png = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==")
+    try:
+        url = hosting._r2(png, "diag-test.png")
+        res["upload_ok"] = True
+        res["public_url_works"] = hosting.verify(url, png)
+    except Exception as e:
+        res["upload_ok"] = False
+        res["upload_error"] = str(e)[:300]
+    return res
+
+
+try:
+    out["r2"] = _r2_check()
+except Exception as e:
+    out["r2_error"] = str(e)[:200]
+
 try:
     out["cloudflare"] = _cf_check()
 except Exception as e:
