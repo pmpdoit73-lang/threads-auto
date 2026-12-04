@@ -1,0 +1,98 @@
+{
+  "id": "20261204-150643s",
+  "created_at": "2026-12-04T15:06:43.995252+09:00",
+  "publish_at": "2026-12-04T22:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "밤부베베 대나무 시그니처 사각 천기저귀",
+    "rank": 9,
+    "category": "생활용품",
+    "price": 36300.0
+  },
+  "issue": "생활정보: 사각 천기저귀, 아기 크고 나면 집안 살림 행주로 두루 쓰는 집이 많은 이유",
+  "angle": "천기저귀는 아기 때만 쓰는 줄 알지만, 면 소재라 흡수 잘 되고 삶아 쓰기 좋아 행주·식기 물기 닦기·냉장고 선반 닦기로 오래 쓰는 집이 많다는 점",
+  "category": "청소·세탁·정리",
+  "subject": "천기저귀",
+  "subject_en": "plain white square cloth diaper (flat woven baby cloth nappy, folded fabric sheet, not a disposable diaper)",
+  "hooks": [
+    "천기저귀 아기 다 크면 끝인 줄 알았지...? (8/10)",
+    "얘들아 천기저귀 서랍에 그대로 있지? (7/10)",
+    "천기저귀가 주방에 걸려 있는 집, 이유가 있더라.. (8/10)",
+    "천기저귀 아기 거라고만 생각했는데..? (7/10)",
+    "천기저귀 박스째 쌓아둔 집 손 ✋ (6/10)"
+  ],
+  "text": "천기저귀 아기 다 크면 끝인 줄 알았지...?\n근데 살림 오래 한 집들은 안 버리더라\n면이라 물기 잘 먹고 삶아도 멀쩡해서\n그릇 물기 닦기, 냉장고 선반 닦기로 쓰는 집이 많대\n너네 집 천기저귀는 지금 어디 있어?ㅋㅋ",
+  "image_prompt": "A stack of plain white square cloth diapers (flat woven cotton baby cloth nappies) is clearly visible in the center of the frame, folded on a slightly cluttered home kitchen counter next to a dish drying rack with a few wet bowls, one cloth half unfolded and slightly damp, ordinary warm indoor lighting, casual smartphone snapshot taken at home, slightly tilted angle, no people faces, no text, no logos",
+  "photo_query": "white cloth diaper folded",
+  "product_keyword": "사각 천기저귀",
+  "tone_check": {
+    "ok": true,
+    "reason": "상품명·가격·구매 권유 없이 천기저귀 재활용 팁이 중심이고, '~한 집이 많대'라는 전언 형식이라 직접 써 본 경험을 지어내지 않음. 다만 '면이라'는 표현이 관련 상품(대나무 소재)과 어긋날 수 있음."
+  },
+  "products": [
+    {
+      "name": "밤부베베 대나무 시그니처 사각 천기저귀",
+      "price": 36300.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8750529335&itemId=24815408091&vendorItemId=79524604109&traceid=V0-113-4cb02d58e44f7c8a&pt=0&slot=9",
+      "image": "https://static.coupangcdn.com/image/retail/images/1140453514045880-2c658dad-9164-40c8-aa6d-af51131c309b.jpg",
+      "rank": 9,
+      "category": "생활용품",
+      "rocket": true
+    },
+    {
+      "name": "리에또 국내산 순면 천기저귀 대형 신생아 아기 목욕타올 다용도 면타월, 토리프렌즈 순면 대형, 3개",
+      "price": 13500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9818319698&itemId=29405854031&vendorItemId=91313579156&traceid=V0-153-b977ba799abc9654&clickBeacon=f2fa7340-efa8-11f1-a2f6-38892350dd14%7E3&requestid=20261204150713355267917494&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/VBDPLKD_Imwn57ESVAcmHwONZ3mNhHp1sSDvZPfXKLQz6gAYpgmBNmct6k-FRzCD-5RqH2V_pir8ODpuin3g3nfLB_lHpeMUK-6SWrYsmEA5t2_kq6mWm7P86l8PBlYQC6s3rpVO4OowSkB7CDP1rCceEcbnszleHZ4mcVjOiy_jrbWYhx05D5bkMWKGsF4kCvm31pzwVsG86j9b3cUR15kUE4pNJ4ARMfMOpbGzDdtPvY1eCkb2l-RybZsfXnOdwbqZPwWDybZpH1amWMcF660ZL6hp1mY_qZpx2n7tlV1Gi0pxq2Q9vGyW0ZBaZWYkdwoJxOt0DcyThQH7QICrJABdS6qLeUU0wsKpw1IWUEl59Wkxc6h17ULDc0XG8oO5WVosFmD6At6FNYkKP46dor4RwPnBc-H4dyM4Xtz5-gWdynIY9B06Vumh5xt1C-lZklT1IMMETMyYeENi6GRU334TjUj-zHl4ldNnjfdxRgCHLbfvhWpZ1XbX_WDdzZYo-igt2YTM8Mo1EfTLzrCLoGEPQPsVkmWI"
+    },
+    {
+      "name": "베이비앙 순면 365 사각_원통형 천기저귀 대형 5장, 원통형",
+      "price": 26900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9804876766&itemId=29361506130&vendorItemId=3009619741&traceid=V0-153-54895b43819ddbbc&clickBeacon=f2fa7340-efa8-11f1-a412-0a1c345cd689%7E3&requestid=20261204150713355267917494&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/F3GH3frDB8wq0TpAF6F3oGw-LEkErFSzqMMwYYLhEcDKCF9ZROt5mF6HLZqp1JCWUk6u9Yg1vNM4SH7VXHaZ9cWvEmPKXthJyUb-mHjjwD6ZAuWwTTtilRBGMfgKTUWxw5_mqs9B3Nv2DPntypOn_jt7A-OKgKwfjJpmoccp4idDpBuSOY0pLvHKr1va21Mz61CGoKGI75WNmWSolYpTQ9QfWctECQHeaU-EluotfAWayNl-Za0Dv29LRVsCElVFrSrPf2lGrncLC15dcFFlNukj_V3R5h-lxRNzcv5f8Z7COUAx5y-IsdDeHZM3kTNTyOcipH7dpZvTi-mf7OXsJNRyeWEVVrlbg64S2AQhrpgaev4K9KN_pUNcPNgnrqLk-klnpg99_1i6Y-9b40kXNNwg6EPu1cSZ9k2SXjnw14_dpAiSBDPYl1owahutNekUH92ZltgpbLVut80qpmiVfjPHlQUlDUGYCbqCGtAawJabYtGp667AhwWVtvU-hP8B8EXtAaGaZ9XOdKV-kZByWJKSCw4="
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxJZhB-jIGzfoZEY0K5HGmIRUawAAhMjAAKGGZhUKb7wpA22rWQ9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxJZhB-jIGzfoZEY0K5HGmIRUawAAhMjAAKGGZhUKb7wpA22rWQ9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJZhKYoPNccFJ2INQEp4ckvgzYAAvwSaxuGGZhUoBWk6OlUrjIBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJZhA-MFrnl669rYvgDbT0Bd28AAv0SaxuGGZhUAAFwINOrlhFsAQADAgADeQADPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxJZhLz-hjqGU84T52Dz9kvL3HcAAv4SaxuGGZhUqviyWr8QtmEBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 483,
+    "has_photo": false
+  }
+}
