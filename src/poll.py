@@ -59,7 +59,28 @@ def resend_open_drafts():
 
 # ---------- 게시 ----------
 
+def _media_problem(e):
+    """사진·영상 때문에 실패했는가 (그럼 글만이라도 올린다, 12-04 gil '발행이 되는 게 중요')."""
+    if isinstance(e, hosting.UploadFailed):
+        return True
+    msg = str(e).lower()
+    return any(k in msg for k in ("not supported", "media not found", "2207", "쓰레드 준비 실패"))
+
+
 def publish(d):
+    """사진·영상까지 올려 보고, 사진·영상 때문에 안 되면 글만 게시한다."""
+    try:
+        post_id = _post_main(d)
+    except Exception as e:
+        if not _media_problem(e):
+            raise
+        print(f"[poll] {d['id']} 사진·영상 없이 글만 게시 (이유: {str(e)[:200]})")
+        post_id = threads_api.post(draft.final_text(d))
+        d["media_dropped"] = str(e)[:300]
+    _finish(d, post_id)
+
+
+def _post_main(d):
     image_url = video_url = quote_id = link_url = None
     item = d.get("media")
     carousel = bool(item and len(item.get("album") or []) > 1)  # 상품 영상 + 사진 넘겨 보기
@@ -76,6 +97,10 @@ def publish(d):
     if not carousel and not (draft.wants_photo(d) and len(d.get("album") or []) > 1):
         post_id = threads_api.post(draft.final_text(d), image_url=image_url, video_url=video_url,
                                    quote_post_id=quote_id, link_url=link_url)
+    return post_id
+
+
+def _finish(d, post_id):
     d["threads_id"] = post_id
     d["permalink"] = threads_api.permalink(post_id)
 
@@ -95,6 +120,9 @@ def publish(d):
             d["error"] = f"본문은 올라갔지만 인스타 댓글은 실패했어요: {e}"
     d["status"] = "published"
     d["published_at"] = datetime.now(draft.KST).isoformat()
+    if d.get("media_dropped"):
+        note = "사진·영상 업로드가 안 돼서 글만 올렸어요"
+        d["error"] = f"{note}. {d['error']}" if d.get("error") else note
 
 
 def album_urls(d, files=None):
