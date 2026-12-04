@@ -313,3 +313,20 @@ def test_workflows_pass_cloudflare_secrets():
         text = (root / name).read_text(encoding="utf-8")
         assert "CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}" in text
         assert "CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}" in text
+
+
+def test_scene_photo_checks_and_retries(monkeypatch):
+    import images
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("CF_ACCOUNT_ID", "a")
+    monkeypatch.setenv("CF_API_TOKEN", "t")
+    monkeypatch.setattr(images, "_gemini_down", False)
+    def gem(*a, **k):
+        raise RuntimeError("402")
+    monkeypatch.setattr(images, "gemini_image", gem)
+    shots = iter([b"wrong", b"right"])
+    monkeypatch.setattr(images, "cloudflare_image", lambda p, must_show="", style=None: next(shots))
+    monkeypatch.setattr(images, "_verify", lambda data, *a: {"match": data == b"right", "seen": "컵", "fix": "봉투로"})
+    data, note = images.scene_photo("a bag", "봉투", "bag", "자막")
+    assert data == b"right" and "Cloudflare" in note
+    assert images._gemini_down  # 제미나이가 막히면 다음 장면엔 안 부름
