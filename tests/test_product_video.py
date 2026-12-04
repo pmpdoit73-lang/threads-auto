@@ -51,7 +51,7 @@ def test_pick_best_skips_recent(monkeypatch):
 def test_make_product_video_sets_media(monkeypatch):
     import draft
     monkeypatch.setattr(draft.coupang, "download_image", lambda url: _jpg())
-    monkeypatch.setattr(draft.writer, "product_video_script", lambda text, p: [{"caption": "후킹", "narration": "읽기"}])
+    monkeypatch.setattr(draft.writer, "product_video_script", lambda text, p, r=None: [{"caption": "후킹", "narration": "읽기"}])
     monkeypatch.setattr(draft.voice, "speak", lambda text: None)
     monkeypatch.setattr(editor, "product_video", lambda *a: b"\x00\x00\x00\x18ftypmp42" + b"0" * 2000)
     monkeypatch.setattr(draft.telegram, "send_media_preview", lambda items, caption="": ["VID"])
@@ -85,3 +85,26 @@ def test_product_video_has_bgm(tmp_path):
     streams = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type", "-of", "csv=p=0", str(f)],
                              capture_output=True, text=True).stdout
     assert "audio" in streams
+
+
+def test_review_caption_routing():
+    import poll
+    assert poll.is_review([{"caption": "리뷰 매직캔 리필"}])
+    assert not poll.is_review([{"caption": "리뷰어 추천"}, {}])
+    assert poll.post_topic({"caption": "리뷰 매직캔"}) is None  # 게시용 사진으로 오해하지 않게
+
+
+def test_apply_reviews_targets_matching_draft(monkeypatch, tmp_path):
+    import draft
+    monkeypatch.setattr(draft, "REVIEWS_FILE", tmp_path / "reviews.json")
+    a = {"id": "a", "status": "pending", "text": "글A", "products": [{"name": "스텐 수세미 10개"}]}
+    b = {"id": "b", "status": "pending", "text": "글B", "products": [{"name": "매직캔 매직롤 280 리필"}]}
+    monkeypatch.setattr(draft, "open_drafts", lambda: [b, a])
+    info = {"product": "매직캔 매직롤 280 리필 봉투", "is_review": True, "count": "", "points": ["냄새 안 남"], "cons": []}
+    assert draft.review_target(info)["id"] == "b"
+    draft.save_reviews(info)
+    assert draft.find_reviews("매직캔 매직롤 280 리필")["points"] == ["냄새 안 남"]
+    monkeypatch.setattr(draft.writer, "rewrite_with_reviews", lambda d, r: "새 글")
+    monkeypatch.setattr(draft, "save", lambda d: None)
+    draft.apply_reviews(b, info)
+    assert b["text"] == "새 글" and b["reviews"]["points"] == ["냄새 안 남"]
