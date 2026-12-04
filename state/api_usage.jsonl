@@ -243,3 +243,14 @@
 {"t": "2026-12-04 14:20", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2489, "out": 130, "cache_r": 0}
 {"t": "2026-12-04 14:20", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2490, "out": 245, "cache_r": 0}
 {"t": "2026-12-04 14:20", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2490, "out": 131, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2385, "out": 148, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "생활정보 글", "model": "claude-opus-5-5", "in": 24879, "out": 758, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "톤 검수", "model": "claude-sonnet-5-5", "in": 3202, "out": 313, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "생활정보 글", "model": "claude-opus-5-5", "in": 25027, "out": 670, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "톤 검수", "model": "claude-sonnet-5-5", "in": 3177, "out": 243, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "상품 영상 대본", "model": "claude-sonnet-5-5", "in": 3925, "out": 534, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2483, "out": 144, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2481, "out": 218, "cache_r": 0}
+{"t": "2026-12-04 14:32", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2481, "out": 131, "cache_r": 0}
+{"t": "2026-12-04 14:33", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2486, "out": 254, "cache_r": 0}
+{"t": "2026-12-04 14:33", "task": "사진 검수", "model": "claude-sonnet-5-5", "in": 2486, "out": 221, "cache_r": 0}

@@ -1,0 +1,62 @@
+{
+  "id": "20261204-143210s",
+  "created_at": "2026-12-04T14:32:10.972793+09:00",
+  "publish_at": "2026-12-04T22:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "밤부베베 대나무 시그니처 사각 천기저귀",
+    "rank": 9,
+    "category": "생활용품",
+    "price": 36300.0
+  },
+  "issue": "생활정보: 천기저귀, 빨기 전에 뭘 먼저 해야 얼룩이 덜 남을까",
+  "angle": "천기저귀를 바로 세탁기에 넣거나 뜨거운 물부터 붓는 흔한 순서 실수, 얼룩 고정 위험을 짚음",
+  "category": "청소·세탁·정리",
+  "subject": "천기저귀",
+  "subject_en": "white square bamboo cloth diaper (flat folded reusable baby nappy)",
+  "hooks": [
+    "천기저귀 빨 때 순서 하나 틀리면...(9/10)",
+    "천기저귀 뜨거운 물부터 붓는 집 많다던데..?(8/10)",
+    "천기저귀 누렇게 되는 이유가 세제가 아니래...(8/10)",
+    "천기저귀 다들 바로 세탁기 넣어?(6/10)",
+    "천기저귀는 찬물로 먼저 헹궈야 얼룩이 덜 남아.(0/10)"
+  ],
+  "text": "천기저귀 빨 때 순서 하나 틀리면...\n얼룩이 더 안 빠진다는 거 알았어?\n대변 얼룩은 뜨거운 물부터 부으면 단백질이 굳어서 배기 쉽대\n찬물로 먼저 헹구고 나서 빨래하는 게 기본이래\n너네는 바로 세탁기 넣어?ㅋㅋ",
+  "image_prompt": "A stack of folded white square bamboo cloth diapers clearly visible in the center of the frame, sitting on the edge of a plain bathroom sink next to a small plastic basin of water. Casual smartphone snapshot taken at home, slightly tilted angle, ordinary bathroom tiles, soft overhead light, a bit cluttered and unstaged, not an advertisement. No people, no faces, no text, no logos.",
+  "photo_query": "cloth diaper washing",
+  "product_keyword": "대나무 천기저귀",
+  "tone_check": {
+    "ok": true,
+    "reason": "브랜드명이나 가격, 구매 권유 없이 천기저귀 얼룩 세탁 순서를 전달하는 생활정보 글이다. 직접 써 봤다는 경험담도 없고 '~래'라는 전언 말투라 지어낸 후기로 보이지 않는다."
+  },
+  "products": [
+    {
+      "name": "밤부베베 대나무 시그니처 사각 천기저귀",
+      "price": 36300.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8750529335&itemId=24815408091&vendorItemId=79524604109&traceid=V0-113-4cb02d58e44f7c8a&pt=0&slot=9",
+      "image": "https://image3.coupangcdn.com/image/retail/images/1140453514045880-2c658dad-9164-40c8-aa6d-af51131c309b.jpg",
+      "rank": 9,
+      "category": "생활용품",
+      "rocket": true
+    },
+    {
+      "name": "밤부베베 대나무 시그니처 사각 천기저귀",
+      "price": 36300,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8750529335&itemId=24815408091&vendorItemId=79524604109&traceid=V0-153-4cb02d58e44f7c8a&requestid=20261204143238155225199526&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/qrZVNnmYN1JPEdoGqurYefQpBWZfjc6uxm8CIa8XtE9iPjrHkKonoo1ob6dU3zjR8KauhHUq_PvBpiNCejOsst-bfBCKoiocoVvQTqX30Nxn_3uj8iAmWdaCXXc92hyykDrhjvLgQkPVwQJZesSoPfxj5qD3MALCbfBrt1Id6OtMfCm1NDuf3D5TzUy2rCFwl2dF2JRjmHcAN3hDJZdYkEhMMC3bPsL_Un7jap7b25hquy99MBrTze63drk_mPyfgPIMvZ0KOTyfunqFT-0Orzv0YYR6TPiHTarfbxkzOWO5aJhdkU0gX64riVqd14n-eO6ZfDKA_S2lCl1NddeFVhfBCUaAFONKIjiQ97I-TXTOUkliA2w3JB7eDeww5C-1PwE0bCOP-vrieMse9Od3tsBOVxofDeUj-VhANGRgxHsV__fiEP-Aq15tpTiiecs-a_Q0VV36hZRnBiS-XKrDm0XEW5yk6WF4Cq4jj1NRbUTYJNY-IC7SuDkvUi4B8qM9WqdwXIpANlJIg-yWkD5RTm4="
+    },
+    {
+      "name": "밤부베베 대나무 시그니처 사각 기저귀",
+      "price": 26400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8750529335&itemId=24815373102&vendorItemId=79524604097&traceid=V0-153-4cb02d58e44f7c8a&requestid=20261204143238155225199526&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/YvmxAN1NNm872BkbYrZ3OTxDtoln5mjmLyjjk6ENaezF0VN8m7pRG3KcKxwWdQSI2zBv_oCTHhAPEbsB5yRisOBpzmnFjN7wSz2NkNwcH-51JTSK2q-6K1kqBv5EzDTckBpiKA764ykN2BIZwWmvvjAa_KEGYP6VC5bLsOSEzyQ20ZX0rOJro8rqtU8MzClmrNCHYK6HMp8BDNkH7R1C0JLiTfXmLa7c8EiN0rbTRYG8Suk4nx26yzafPEyBRN-mNm1qDHNzn3Hiyf6T4VU5r5u8UOM381oVCMwGwrGyN279LM5sCwZD6kHh6t_K_RGnXakjMLulG0qrg0bC0OTAh5KNDh2gHXx9f7x8o9MBr0HUdoFLKGbJqYkMRZChkfLvsTTPX9C-MnM_kYjUITZzEhAO_3VK5s_cg3Yt9FcRyEgsJLstevOuraM6MvGFoiJRFwono8GGgtogBg7e3glmBxFK4WZ3x0Odv4qnO9XmoLVnPkJNPdnJU8BDkHR2Q7x3WliK5vQ2RUw_eoxNwqmhQ6k3saaNaaDA7ECdkoI="
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "both"
+}
