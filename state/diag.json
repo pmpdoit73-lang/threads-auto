@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T01:23:16.716817+00:00",
+ "checked_at": "2026-12-05T01:38:55.186485+00:00",
  "token_shape": {
   "length": 46,
   "stripped_length": 46,
@@ -485,7 +485,7 @@
   "ready": true,
   "shapes": {
    "R2_ACCESS_KEY_ID": {
-    "length": 19
+    "length": 32
    },
    "R2_SECRET_ACCESS_KEY": {
     "length": 53
@@ -498,7 +498,7 @@
   },
   "bucket": "threads-media",
   "upload_ok": false,
-  "upload_error": "R2 400: <?xml version=\"1.0\" encoding=\"UTF-8\"?><Error><Code>InvalidArgument</Code><Message>Credential access key has length 19, should be 32</Message></Error>"
+  "upload_error": "R2 401: <?xml version=\"1.0\" encoding=\"UTF-8\"?><Error><Code>Unauthorized</Code><Message>Unauthorized</Message></Error>"
  },
  "cloudflare": {
   "account_id_shape": {
