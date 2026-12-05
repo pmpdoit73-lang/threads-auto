@@ -155,7 +155,7 @@ def try_publish(d):
         print(f"[poll] {d['id']} 게시 완료: {d.get('permalink')}")
     except MediaWait as e:  # 실패로 두지 않고 다음 확인 때 다시 (상태 그대로)
         d["media_wait"] = d.get("media_wait", 0) + 1
-        d["error"] = f"사진·영상 업로드가 안 돼서 게시를 미뤘어요 ({d['media_wait']}번째, 20분 뒤 다시 시도)"
+        d["error"] = f"{draft.MEDIA_WAIT_NOTE} ({d['media_wait']}번째, 20분 뒤 다시 시도)"
         print(f"[poll] {d['id']} 사진·영상 업로드 실패로 게시 보류: {str(e)[:200]}")
     except Exception as e:
         print(f"[poll] {d['id']} 게시 실패: {e}")

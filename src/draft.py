@@ -754,6 +754,9 @@ def new_photo(d):
 
 # ---------- 텔레그램 표시 ----------
 
+MEDIA_WAIT_NOTE = "사진·영상 업로드가 안 돼서 게시를 미뤘어요"
+
+
 def review_issues(d):
     """검수에서 걸린 이유 목록. 하나라도 있으면 자동 게시하지 않고 gil의 승인을 기다린다
     (gil 결정 12-04: 기본은 자동 게시, 검수에서 문제가 된 글만 승인)."""
@@ -763,7 +766,8 @@ def review_issues(d):
         issues.append(f"글 톤 검수 불합격 ({(tone.get('reason') or '')[:50]})")
     if d.get("photo_ok") is False:
         issues.append("사진이 글·상품과 안 맞아요")
-    if d.get("best_of") and d.get("error"):
+    # 12-05: '업로드 안 돼서 게시를 미뤘어요' 안내는 영상 실패가 아님 → 이걸로 승인 대기에 걸리면 재시도가 멈춤
+    if d.get("best_of") and d.get("error") and not d.get("error", "").startswith(MEDIA_WAIT_NOTE):
         issues.append("상품 영상을 못 만들어서 사진 글이에요")
     return issues
 
