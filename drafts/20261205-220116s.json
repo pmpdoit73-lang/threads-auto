@@ -1,0 +1,98 @@
+{
+  "id": "20261205-220116s",
+  "created_at": "2026-12-05T22:01:16.327808+09:00",
+  "publish_at": "2026-12-06T08:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "코멧 사선컷팅 일반형 테이프 클리너 리필, 16cm x 12m",
+    "rank": 3,
+    "category": "홈인테리어",
+    "price": 10890.0
+  },
+  "issue": "생활정보: 돌돌이(테이프 클리너) 앞뒤로 왕복하면 털이 다시 묻는 이유와 한 장씩 뜯는 타이밍",
+  "angle": "돌돌이를 왕복으로 문지르고 털 꽉 찬 면을 계속 쓰면 접착력만 버리는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "돌돌이",
+  "subject_en": "handheld lint roller with white sticky adhesive paper roll refill (tape cleaner for clothes and fabric)",
+  "hooks": [
+    "돌돌이 앞뒤로 왕복하는 사람 많지 않아?.. (9/10)",
+    "돌돌이 굴리다가 나 뭐 한 거지..? (7/10)",
+    "돌돌이 열심히 굴렸는데 털이 그대로야... (8/10)",
+    "얘들아 돌돌이 이렇게 쓰는 거였어? (6/10)",
+    "돌돌이 한 장으로 옷 세 벌 하는 사람..? (7/10)"
+  ],
+  "text": "돌돌이 앞뒤로 왕복하는 사람 많지 않아?..\n근데 그게 붙은 털 도로 묻히는 거래\n한 방향으로만 굴리고, 한 바퀴 차면\n바로 한 장 뜯어내야 접착력이 살아있어\n다 쓴 롤은 리필만 갈아 끼우면 되고\n너네는 몇 번 굴리고 뜯어?ㅋㅋ",
+  "image_prompt": "A handheld lint roller with a white sticky paper roll is clearly visible in the center of the frame, lying on a dark gray knit sweater spread on a bed, its adhesive surface covered with hair and lint. Slightly tilted casual smartphone snapshot taken at home, ordinary indoor lighting, a torn-off used sheet crumpled beside it and a spare white refill roll nearby, wrinkled bedsheet visible at the edges. Realistic, unpolished, no people's faces, no text, no logos.",
+  "photo_query": "lint roller sweater",
+  "product_keyword": "테이프 클리너 리필 16cm",
+  "tone_check": {
+    "ok": true,
+    "reason": "상품명·브랜드·가격·구매 권유가 없고, 돌돌이를 한 방향으로 굴리고 한 바퀴 차면 뜯으라는 사용 팁과 마지막 질문이 중심이라 생활정보 글로 읽힌다. '써봤다'는 식의 지어낸 경험도 없다."
+  },
+  "products": [
+    {
+      "name": "코멧 사선컷팅 일반형 테이프 클리너 리필, 16cm x 12m",
+      "price": 10890.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7828230571&itemId=21283314170&vendorItemId=88343353193&traceid=V0-113-c7be4fae2979fb95&pt=0&slot=3",
+      "image": "https://static.coupangcdn.com/image/retail/images/34151739335745-d2947c52-74e5-479f-9a81-14bb801b5379.png",
+      "rank": 3,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "meijoy 테이프 클리너 리필 12롤 사선절단 60매 총720매, 12개",
+      "price": 15900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9726139023&itemId=29105791061&vendorItemId=96030710810&traceid=V0-153-dc509d80b3eed3a0&clickBeacon=0f7038d0-f0ac-11f1-ac19-ba396f2c2d09%7E3&requestid=20261205220200831311539237&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Z1RAybjGLY8EUA6nZ1OiuZrUjZASFm5_ady1q8X1Vmwbh8i2n5ZsyegExtOL9JVlNKlX1SSntauPplisySJa5AMxIoDQKa01PdxeLWbi3GavPKk7tQKzao_RjLWYPU4QR9CRTRW7kXGiu4TtYF-Ulpn4UvkM6DaVGhG3n0FHecSlUE8eXAvpjPFJ9eG3jEUVJQeJliTdZH7hqU7Q9NZeF87bdoeaqKDNOxjvsjFyifyiVwslDfP2DeMtgbYWpTF0m0CMoA0k5BdBq0jJb07ow8MyNf4LvwMtZB20vW-XsuW7Vv7I2_Wa60cvv01Ar8qypCwyDo1IgKcyi5H49Kba-tYDxQgUe-SePCO74Wi_Ql5OD4Jt-bx0doZvr8PjyOe3FBFu-VppAMSKpOG0L3x3RcHdZRILCSjCA5pkTMy0ulU_68wi_VliSP9pYkt9hEdhLqjRnDTm99gXi44IQswubvj1Ymgj4ZYlcMYqseKl87qoCiG1CFCgyl1s_hMUtCEdVlKCOJBp6AJo14RrwrSSTwYT2GC4huoK"
+    },
+    {
+      "name": "meijoy 초강력 사선 컷팅 테이프 클리너 핸들 세트 + 리필 9p 총 540회분, 1세트",
+      "price": 15900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9617903221&itemId=28718831913&vendorItemId=95659387096&traceid=V0-153-438b850868b6df82&clickBeacon=0f7038d0-f0ac-11f1-be88-dbb906d1c296%7E3&requestid=20261205220200831311539237&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/H2o4z1lb4brRzkISH_VMQFZRweuH2vLlhlcUJnPe3w1xxXLGrFjTgIOEVO67D2wDLUUGQ-3wpuYyXO3w-dhS_Zzaq0crHP2AcUhNAqVNZ2yPk4L1cdQ0LxhA8iW27wPusfDo9MMhfz_NpRTijEnvZALwjeRWgJz10R-_Ryhjdm9X98YAeMjh5ZS2BRv9hAFyxU5wdnhtZ8vmiqjJaDC3DdTxThKGGm3d1KO-zr9wPF-xUVLhWozK4Jpr4GF6mUk4ZQjS_NP1RwfOkSalYyMPfP__EsoX0KrC3TzT6sfu2IugDEml0KCB7uNNAHfecjDmzdfSOy4CYRgj03Dvtxc3UYBP00SDV3f7aiMwZX9wdSw9v3ttfe6PsWbRRcS5rlMQvn23LM-s2Qbnr2VhQbnEMHlYRSYxy0vHcZOiEgGEn4tGBq6PKYb79SG6gSmXBzfxrM6G79UQiCKafT1gpeBIqE158Kon0cPEu7PqMV3NJOhVrnmBgx6HpOIK0_Zwz4aDnsAlisoLMV_gNNgPgFBNB_h30Mp_Op8x3Q=="
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxQLwePB4FnZI-AkVcKyq-ZACKoAAhskAAIPEaBUBl3jyMVGP749BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxQLwePB4FnZI-AkVcKyq-ZACKoAAhskAAIPEaBUBl3jyMVGP749BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxQLwUY_eyAD0CcHkwZmTKfg_4wAAgcUaxsPEaBUFqV5snNm6ocBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxQLwee4G33PiM-hEDJBGzro7WcAAggUaxsPEaBU1WLY1DvrktsBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxQLwNUIyYWgNfSK0WDHdiSJMBoAAgYUaxsPEaBULhe5fiJOGU0BAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 513,
+    "has_photo": false
+  }
+}
