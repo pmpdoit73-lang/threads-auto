@@ -1,0 +1,53 @@
+{
+  "id": "20261205-1401",
+  "created_at": "2026-12-05T14:01:13.697023+09:00",
+  "publish_at": "2026-12-05T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 냉장고 냉동실 아닌 — 전기그릴 아닌 → 실리콘 주걱 아닌 '계량컵 안쪽 눈금(ml·cc·컵 단위)' 아닌 → 페트병 아닌 → 식빵 칼 아닌 '스텐 볼' 아닌 → 채칼 안전 홀더(손 보호 손잡이) 용도",
+  "angle": "채칼 살 때 딸려온 플라스틱 손잡이를 버리고 맨손으로 썰던 습관, 알고 보니 손 다치지 말라고 있는 안전 홀더",
+  "category": "주방",
+  "subject": "채칼",
+  "hooks": [
+    "채칼 30년 썼는데 이 손잡이를 버리고 있었어... (9/10)",
+    "채칼 사면 딸려 오는 이 플라스틱, 뭔지 아는 사람? 뚜껑인가..? (8/10)",
+    "채칼 쓰다가 나 뭐 한 거지?... (7/10)",
+    "얘들아 와, 채칼에 이런 게 들어 있었어? (6/10)",
+    "채칼 오래 썼는데 나만 몰랐어..? (5/10)"
+  ],
+  "text": "채칼 30년 썼는데 이 손잡이를 버리고 있었어...\n뚜껑인 줄 알고 서랍에 굴리다 버렸지ㅋㅋ\n근데 그게 감자·무 끝을 꽂아 잡는 안전 홀더래\n난 이제 끝 3cm 남으면 꼭 끼워서 마저 썰어\n너네 채칼 손잡이 아직 있어..?",
+  "subject_en": "handheld kitchen mandoline slicer (vegetable julienne grater board) with its small plastic safety food holder (hand guard with prongs)",
+  "image_prompt": "A handheld plastic kitchen mandoline slicer with its small plastic safety food holder with prongs is clearly visible in the center of the frame, lying on a Korean home kitchen counter next to a half-sliced potato and a few thin potato slices, slightly cluttered with a dish towel and cutting board nearby, casual phone snapshot taken at home, slightly tilted angle, ordinary indoor lighting, no people, no faces, no text, no logos",
+  "photo_query": "mandoline slicer hand guard",
+  "product_keyword": "채칼 안전홀더",
+  "benchmark_note": "내 글 '국자 30년 썼는데 이 홈을 장식인 줄 알았어...' 첫 줄 고백+말줄임표 형식과 '택배함인가..?' 틀린 추측(뚜껑인 줄) 구조, 마지막 '너네 ~있어..?' 질문을 가져옴",
+  "products": [
+    {
+      "name": "로벨스 6세대 국내생산 3단 채칼 만능 슬라이서 채썰기 김장, 1개, 프리미엄 화이트",
+      "price": 14100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9709957733&itemId=29051364475&vendorItemId=95978203772&traceid=V0-153-6b3840ff0ef9e7cf&clickBeacon=f205afc0-f068-11f1-9d80-0e4ffd6c72fc%7E3&requestid=20261205140135123275353495&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/aghwZL3fK6nddyKAaq5RdVOTk0PrRUaMn0Irjt7qW6ttj8xPdRcjRz77XwUlWUbIj6J9jljx2VJIFXHwz0LAhKnaSNWVC2ODwLuZXa27xsueo6EWd4fMKoWiJLUvG-DdvjNeejNNWpOEUe67YcFl_nziV0hDWUxuj4P0BQc3AuXCHDk-6qRxJb_8yWF6SmLdcrwpb34it6QDO9_6vR1eHpGCpAi3ss0WiNp_qFl1A2Y93NaShyg1aTBk5WqmAaE3PH2Nok2Uktf5t48z_K1jE4lpgtUtLZg8TabHDKT_AXYtA9HwSvkBoMkNlzB36ZfX8w1bSbGctCEWHfnO5zBHgQH0px671HGYymhZvgV9ASSBQz0s3SI1KKX2CSgy_zggbIWydvi_axl8QEXZxbr2-HhMTeyNUFjKssTXBTb7EPm5Z-r057IGPxpXx9PclntxZYEUgwT1G9Fd6WzrMrNPLxgPWkI4JUiOCBaC8SzmZkRe2Y_ZwTjJ0o2EJ4QMZteL2wYhNHbjZ36euqoyM2PNbdMEPrf8YbzN"
+    },
+    {
+      "name": "크로븐 명장 3단 두께조절 만능채칼 SMB-1000 스텐 안전홀더 슬라이서, 1개, 크림화이트",
+      "price": 17900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9781965539&itemId=29285447795&vendorItemId=96201919204&traceid=V0-153-6b3d4eef781d01b7&clickBeacon=f205afc0-f068-11f1-be61-82ea85187412%7E3&requestid=20261205140135123275353495&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/A3-hsAYSJn77KB77Az39flrtddtOH5eqpWDVKgKn4xE-8SO0Fs6y5u16rLh5DVlM9Ypqdk-oCgelZL-st7ONzw-vYezr9e3UAyeyix9NT_0vwIqa0htJUO_0Mv89YFT49mJUMTcNXhaWz39r9OUSA-N0rj3Y_9Uv7RnnnoXwdINoeIYuzQdEpxwymIGoEl12bnquHEKyqGi8LnHMbuWtXE0WQ-EQMpy7KR_XvcuYAMC5awpQTFQS0tWvNJeP5BFzXedWxrIyvsaPRs4n8T5WRGqeP0s1AiXsQ2c55wBEt8QfW-22MLi-Ay6SoDp4rdV7OestMjtlsxDa1k8zpMA20u7jJ2wl9A3NdlSNg-Oac2FhGO08Kx_4tnYcH6wJ7Ckm3BJHZG6jiTLwvnKRZ0a88CkvT1ESLozxfiSczP5YeaYkbU1DJw4UfU4AXdMMPIAHgjbvSiOVqatGGXQqMt4bDQy5NFzok1RjubOs_LK9nBITH7QpaXCL8q6HBaKk5QOPhrf1ZE-dtxvLucChrfj01z0eyYwLK0VZJ0ccAs5BYlZQ8kM56yOFu1VV5BQ6LmnDomp1avhCfcJlIA=="
+    },
+    {
+      "name": "[베르너] V3 만능채칼 안전홀더 손베임보호 안전손잡이 세이프 safe 보호장치",
+      "price": 14900.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7618993069&itemId=20195561750&vendorItemId=3038454669&traceid=V0-153-566610183957ad7f&requestid=20261205140135123275353495&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/YChoMSq4dsY5Y-kfYBs53rgAmRBz2-iEKE7Lfwfb4rjkeRcBFutTL6Wl4QixSOUQu1VkOuyoKlo65hDw7wC_OHTacXAy4Y67o1CtuO7oDPeduSuM3I2XnOrttmsfV5NgTFL1Ba2zdmW9U_WCUnn11rUS30XOmlSdtxlXYNDyD43MwUn92cGk9u1hGdg4DG9FoXcMfVdD5y9sUcNxgneCB95PKFWTOflxNCoIjuPECZw9CkOEMfR8R0xQ_R22w1lThQYYVLQ5jyytxX1Gi-04RFYKSNNfLXXkrMUN69YjFI5UVemaM-m2p59AhUV3ZU-r-8eLJF3l01nMIz2FvIkfUbRJaYATtbAi_hSfVgewo5FtCNV3feQC9BJ2Ury1n30rK6hI3V1j9seCtj6CddIp7NdsTx_dP9tKQhlhV91xZ0awvMtbLXkno6TBBBbNxGU-J5ktK8RabUnYx24G3VMe0LL49gwGI-6sAq4V-G2Ia29ptal2CtODLa-ooTGroxn125DxPgzvyp6ska0HesgFFwE9YM_8HmIYZ46U1zo--CQ="
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 502,
+    "has_photo": true
+  }
+}

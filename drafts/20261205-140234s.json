@@ -1,0 +1,98 @@
+{
+  "id": "20261205-140234s",
+  "created_at": "2026-12-05T14:02:34.384454+09:00",
+  "publish_at": "2026-12-05T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "하루온 군인핫팩 포켓용 대용량 핫팩 160g",
+    "rank": 2,
+    "category": "홈인테리어",
+    "price": 12710.0
+  },
+  "issue": "생활정보: 핫팩 흔들면 더 빨리 뜨거워진다는 오해와 오래 따뜻하게 쓰는 법",
+  "angle": "핫팩을 계속 흔들고 맨살에 바로 대는 습관, 공기 닿아야 데워지고 옷 위에 대야 안전하다는 걸 짚음",
+  "category": "날씨·계절·난방",
+  "subject": "핫팩",
+  "subject_en": "large disposable pocket hand warmer pouch (air-activated iron powder heat pack, rectangular non-woven packet)",
+  "hooks": [
+    "핫팩 뜯자마자 미친 듯이 흔들던 나...(8/10)",
+    "핫팩 이렇게 쓰다가 손등 빨개졌었어..(7/10)",
+    "얘들아 핫팩 흔드는 거 의미 있어..?(7/10)",
+    "30년 겨울 났는데 핫팩을 이렇게 쓰고 있었네...(8/10)",
+    "핫팩 흔들면 빨리 데워지는 거 맞지..?(6/10)"
+  ],
+  "text": "핫팩 뜯자마자 미친 듯이 흔들던 나...\n근데 이유 알고 좀 머쓱했어ㅋㅋ\n핫팩은 공기 닿으면서 데워지는 거라\n난 이제 뜯고 잠깐 펼쳐 두기만 해\n대용량 포켓 핫팩도 맨살 말고 옷 위로!\n너네도 흔들고 있었어?ㅋㅋ",
+  "image_prompt": "A large disposable pocket hand warmer pouch is clearly visible in the center of the frame, resting on a person's open gloved palm. Casual phone snapshot taken at home near a front door in winter, a padded jacket pocket and keys in the background, slightly tilted angle, ordinary indoor lighting, slightly blurry edges, no faces, no text, no logos.",
+  "photo_query": "disposable hand warmer pouch",
+  "product_keyword": "대용량 포켓 핫팩",
+  "tone_check": {
+    "ok": true,
+    "reason": "브랜드·가격·구매 권유 없이 핫팩 사용 팁이 중심이고, 특정 상품을 써봤다는 후기가 아니라 일반적인 습관 고백이라 광고나 지어낸 후기로 보기 어렵다."
+  },
+  "products": [
+    {
+      "name": "하루온 군인핫팩 포켓용 대용량 핫팩 160g",
+      "price": 12710.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8999956513&itemId=26384970939&vendorItemId=95921682746&traceid=V0-113-140b82dd2bf8c561&pt=0&slot=2",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/141596891207253-e010e829-ed6e-45f5-8d31-5f2312a1a68e.jpg",
+      "rank": 2,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "해피데이 포켓형 대용량 핫팩 150g, 60개",
+      "price": 29370,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7746926863&itemId=22586175413&vendorItemId=89627909928&traceid=V0-153-0b49b2713bdd717b&clickBeacon=1eeeb9f0-f069-11f1-b091-f08e1e31553d%7E3&requestid=20261205140250489285053765&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/y0oiaAf4ErXebJloyxUNASxSw2dgMq3WS4h5wKInA7TUOTFvOsHLHgJ4aSRafhyMk9SPZDCAasZdw49tySDQBGUkTabvQqJg3fQ5vuT6F3Yfp3fBDIPZjNd6lJhj2UvkYnW_HssLgrAoNshcPl8giW0knVP8JvaxiJPsqMr3U7nqVQVWLDKj75pJElN3qz2zfHsDAevN8xQxJzka3q3Or6QyTzsZl7dIbGtJNMCrZl-cgBTDM3tbi7utZz1B9yjdlCNp_Myc5ksND86zQS3lbBg_7UienrxzcyDhz0aLF6dbKXjbNz_4i7CZQgeb3m7zLPYChocUKdqpzAI550Fld1tRIyGvN_HY6FNZx90k7LErxVZRcOZxkFIY5Q-ba7Dd3OVMRWsGlShD1t185UHWf_QdmAi3hLxJv4qj7RO-T4j5z7VZBMsdRf7uRyYVJKsvDbvKSOTtqUAsJE6PAipbWK_GdHKw_7t8_poGYofml4EPYRaS_ako3TC8CdyvBzxQYCbEyDANgco="
+    },
+    {
+      "name": "온종일화롯불 화롯불 포켓형 핫팩 100g, 150개",
+      "price": 44910,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9716531366&itemId=29213470152&vendorItemId=96133344767&traceid=V0-153-6baa0fb6c016b943&clickBeacon=1eeeb9f0-f069-11f1-b430-d17bde08204e%7E3&requestid=20261205140250489285053765&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/ocYaGLjdxkdWi5AmoQ3CVCMJzA9hVIii-57aoi37zM4uMfqn9LI7CEkjRVEqPfkFLfvKbm-zdCXN3WKdK3CgOc4z3KV8RFSKxAaSKvxj21L9r9swiKmVahPD7BYvpZiIsCae6wJXzcA_RXlqpWoz_8LuKg9OuxZEynWvxUM9I6hmeC6ZtrlMBB9UldYX-9DWiBvW2W5o8djI9qdSy6C3NACgLDmBPFrxytjTV6qHCH6TxZ6ESROtMWs3u3tPXzr_jS0MshpKJ8PVPgwWzfbWchw87SgiOfsz_IneUg0VLQtPSOed5LFCWS061nDujLAfA2w5C4ytaSOruvFa_78k5_XfD4bMdCl4zEH_Are4-NKZJOg7PaF6BkQVvNhVvtsDZk9vA2ObJ7NP2PqXxKDJ1-74Zkmt3F0w2H_q7I1ynQUcYaK3dzcDneAYttewyPMZ7Po0h3y0b_u7-KW8Kvw9ygdUH1iIkRJYc4NWt9w6sQdCldkRwF-0XTMlbRRf8xndCdQ-i4KaoE9RnDcpyQ=="
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxObh7UQW-tWt4B94cAeYsaK_N4AAo4jAAKGGaBUKeO7vjPy6mk9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: 제미나이 생성 · ✅ 장면과 일치",
+      "장면4: 제미나이 사진 불일치 (녹색 울 외투 주머니에 장갑 낀 손이 베이지색 납작한 )"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxObh7UQW-tWt4B94cAeYsaK_N4AAo4jAAKGGaBUKeO7vjPy6mk9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxObh-Xoee6qLcI2YG88_LkBoMUAAlsSaxuGGaBU4FLAE5_EiRUBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxObh4X6HRFQX05zI4tFPUgHu30AAloSaxuGGaBUX5vXUIdxI8IBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxObh2BFyUlnK5fODHa5gVUZoX8AAlwSaxuGGaBUdUkqK-JpHKoBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 507,
+    "has_photo": false
+  }
+}
