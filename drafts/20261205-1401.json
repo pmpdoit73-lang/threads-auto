@@ -2,7 +2,7 @@
   "id": "20261205-1401",
   "created_at": "2026-12-05T14:01:13.697023+09:00",
   "publish_at": "2026-12-05T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 냉장고 냉동실 아닌 — 전기그릴 아닌 → 실리콘 주걱 아닌 '계량컵 안쪽 눈금(ml·cc·컵 단위)' 아닌 → 페트병 아닌 → 식빵 칼 아닌 '스텐 볼' 아닌 → 채칼 안전 홀더(손 보호 손잡이) 용도",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 502,
     "has_photo": true
-  }
+  },
+  "threads_id": "18149090605584341",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgkOyE-GzT3",
+  "reply_id": "18124075048959006",
+  "published_at": "2026-12-05T21:01:28.760086+09:00"
 }
