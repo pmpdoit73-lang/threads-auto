@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T01:38:55.186485+00:00",
+ "checked_at": "2026-12-05T01:54:32.196465+00:00",
  "token_shape": {
   "length": 46,
   "stripped_length": 46,
@@ -92,7 +92,7 @@
   },
   {
    "date": "2026-11-26",
-   "views": 176,
+   "views": 178,
    "likes": 3,
    "replies": 3,
    "text": "냉동밥 30년 동안 이렇게 얼리고 있었어...\n다 식을 때까지 기다렸다 넣었지ㅋㅋ\n근데 식는 동안 수분 날아가서 데우면 푸석해진대\n난 이제 김 날 때 한 공기씩 담아 뚜껑 덮고 바로 얼려\n너넨 밥 언제 얼려..?"
@@ -302,7 +302,7 @@
   },
   {
    "date": "2026-11-27",
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "replies": 1,
    "text": "가습기 물통 30년 동안 이렇게 채우고 있었어...\n물 줄면 남은 물 위에 그냥 콸콸 붓기ㅋㅋ\n근데 고인 물에 물때·세균이 생기기 쉽대\n난 이제 매일 남은 물 버리고 헹궈서 새 물 채워\n너네 가습기 물 매일 갈아..?"
@@ -488,17 +488,17 @@
     "length": 32
    },
    "R2_SECRET_ACCESS_KEY": {
-    "length": 53
+    "length": 64
    },
    "R2_PUBLIC_URL": {
-    "length": 65,
+    "length": 51,
     "starts_https": true,
-    "is_r2_dev": false
+    "is_r2_dev": true
    }
   },
   "bucket": "threads-media",
-  "upload_ok": false,
-  "upload_error": "R2 401: <?xml version=\"1.0\" encoding=\"UTF-8\"?><Error><Code>Unauthorized</Code><Message>Unauthorized</Message></Error>"
+  "upload_ok": true,
+  "public_url_works": true
  },
  "cloudflare": {
   "account_id_shape": {
