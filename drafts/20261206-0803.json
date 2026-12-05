@@ -1,0 +1,53 @@
+{
+  "id": "20261206-0803",
+  "created_at": "2026-12-06T08:03:01.966891+09:00",
+  "publish_at": "2026-12-06T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 세탁기 탈수를 뭐든 늘 '강'으로 돌리는 습관 (세탁기 온도 글 후속편, 탈수 세기 각도)",
+  "angle": "탈수를 세게 할수록 좋은 줄 알았는데 셔츠·니트는 구김이 생기고 옷감이 상해 다림질만 늘어나는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "세탁기 탈수",
+  "hooks": [
+    "세탁기 탈수 30년 동안 이렇게 돌렸어... (9/10)",
+    "세탁기 탈수 버튼 누르다가 나 뭐 한 거지? (8/10)",
+    "얘들아, 세탁기 탈수에 이런 함정이 있었어? (7/10)",
+    "세탁기 탈수 '강'이 무조건 좋은 거 아니었어..? (7/10)",
+    "세탁기 탈수 세기, 나만 매번 똑같이 눌러? (6/10)"
+  ],
+  "text": "세탁기 탈수 30년 동안 이렇게 돌렸어...\n뭐든 '강'으로 해야 빨리 마르는 줄ㅋㅋ\n근데 셔츠·니트는 세게 짜면 구김 잔뜩, 옷감도 상하기 쉽대\n난 이제 수건만 강, 셔츠는 약으로 돌려서 다림질 거의 안 해\n너넨 탈수 몇 단으로 돌려..?",
+  "subject_en": "front-loading drum washing machine control panel with spin speed selection button (home laundry washer)",
+  "image_prompt": "A front-loading drum washing machine control panel with the spin speed button is clearly visible in the center of the frame. Casual phone snapshot in a small Korean apartment utility room, slightly tilted angle, a wrinkled dress shirt and a towel tossed on top of the machine, plastic laundry basket on the floor, dim ordinary indoor lighting, a bit cluttered, not staged. No people's faces, no text, no logos.",
+  "photo_query": "washing machine spin settings",
+  "product_keyword": "세탁망 셔츠용",
+  "benchmark_note": "벤치마킹 최고글 '세탁기 온도 버튼 30년…'의 '[물건] 30년 동안 이렇게 [했어]...' 셀프디스 첫 줄과 내 국자·압력밥솥 글의 5줄 흐름, 사람마다 답이 다른 '몇 단으로 돌려..?' 끝맺음을 가져옴",
+  "products": [
+    {
+      "name": "티니빠라망 티셔츠 목늘어남& 니트 변형 보풀방지 기능성 돌돌말아 넣어 변형없는 니트 세탁망",
+      "price": 40720,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8127719453&itemId=23075046925&vendorItemId=90108597506&traceid=V0-153-a9d67fe5d677722a&requestid=20261206080342676024749287&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/5dCP4xnLVnd-QKRC5aqlxznTkZ90pdPdS0fyOpBSS15FB71cqiaWClSVOjPM05cUOCFRUXKxU2aNq8KoYKQzBNj8CCctnC4wmHpIj1gHQDFwuyoJlqlVhicve8BtyGqu38TwzZix5HX4FoNnNRR8bjRHPDoUI5dthzN8tfrZZo2mzbTsD5-MJSXrUWZLvOmG5LuLKr4QNaVZGbU9cFdj6EpKk4_PgXtTtQSKUsuyon6tNrTC6zq8otw5mts77_OIz6bfSgz80Tolom5o4lphEuUSImkWLpnyMohnQbOFiSNUA4qWDk4hIhXE7dbjfbdbmpCk13FxV_cxXgfndrWonf9m5bC7YC2Vrl1Oty6J9KJsPealxsv_7YYda1BA5qaLsFSmeEZk5xZb-uQiMORdwEV0fYTR-l0Co94J3TtRRnTZU0n30B6OLyuVZ98mR9nUii7OYIV7Iv9Kp7txIQhh6uw0JxD0GcwguCQC6KbOfTF4JOvb1LTfWLSfzhp5mopPRv5jRVJE89uZ32y3FmdqFLN994DKhmFPwnKdNLnA5dgPZBTGqc7vrzJlXYS-4iZ1HNNYQWWJmttjN-odIO_UhqQTwmSyfeursMSJjgs="
+    },
+    {
+      "name": "코멧 홈 메쉬 사각 세탁망 50 x 60 cm",
+      "price": 3390,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=4523384056&itemId=5456156532&vendorItemId=72755958952&traceid=V0-153-6224c2a4f2f2de62&requestid=20261206080342676024749287&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/FzveUnz3PjT1FI_tF9CrokcmNw04VNIrsqNTWm1XiJqoDxsPDz1KDu3jjrTDPoNczmu10TXdry3JkspGHV_7bCog2B-s_TwxT18zRe7Yp8hKGY92-NFcQVOkuWPAXZ63CqdqbuWCafWmQxKsihXefxV-r9ZaSGPVzc_BgSwoSnGnkwVxUOhAHrlzalPpL2flyT1uic57SoY6wDw_W8dN1WVmgCnqB6W0hs8uyqoW44TI27chqDJzJ_hM7zpUoljnR9GsMM4PSeiQy3OKNaceF6b3Nnt_mTR0Y0KX0MnIOQOESecy2xoG0cDld0Bn9V2BOy4aotnDtaf5rhHf0-LJZj0MrK0xqC13yCR7HeBeeAb2D3y8OH0H8tlSrunsAen2qik7DOv5O3cFFxqwh-XmnkYsunjiO7MMHMmepDgYgn424tU_V5tjaBKb0MpBunCRwrRH5f2yzdALrxgq09-thYelnK8y5a18KIsHZkzcNqD9BS-cC0EGoH_m6oK0hhnKojxte65dpnhtsRUr-BkzlNQa41amPkMPbjLzDO80gJPGWHIRQ_e2kbKqyFE72bJkENBSmgvQ1bP_qYt2"
+    },
+    {
+      "name": "웰티움 고급의류 니트 스웨터 보풀변형 방지 세탁망",
+      "price": 5870,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9701085029&itemId=29020067493&vendorItemId=95913223368&traceid=V0-153-67bcc8af42b68dc2&requestid=20261206080342676024749287&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/rHw_PAXRatUbbJjGrBZxAZHEJoQOGaJgrO9cq-xJ--OBFY4RjbsunflIeGkn-7g7dj3vhdJPR9-g94ueaVRWk0mdbvji0MkxjnVSD3aEehdvl6WIqFEzu3Cc97W9zasZpyANGCKNX3E8dFZQF2QM0nYVXOFFcyDsNV6-o2L2ntbJNNnrT0r2Is-HXmtINRbLHCyRJFuvObBsYrjWGuRaj-NXx8VmCAwt2Sm0xAp4bc1yp42aZx3IymZpcwpMAfv6JbssRMM4HT9c25JHHRQA3_48XXPBT09XDDVchAspnqFkAjxVu_tGpT12VTimgIFupbiOGpS2UKdtb3qgvluNSAy1QVimHJUk4HIs2R_XpudXoPUivvQ744tFoqCsBGkJKh7qE97qq5zUlyqvOPFtNpUlT9HqYP_Xiur3ebTS_Jb_XfHp36FZubCCG51vCGh-4AM9YUPHN0Mg7qNKY1pQqSxpsq6WDQjCgIQrWqLOzlgC8onuvOGtnm6QiP6CDzalUkK1dokHKWiVm5Fq03VWpO3o6gj3hcmWrm68UTylDAW19AUaHntWw6IeinOi5ZNkwe6QxIk9pLhdRw=="
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 514,
+    "has_photo": true
+  }
+}

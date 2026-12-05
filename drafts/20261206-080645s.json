@@ -1,0 +1,98 @@
+{
+  "id": "20261206-080645s",
+  "created_at": "2026-12-06T08:06:45.591027+09:00",
+  "publish_at": "2026-12-06T16:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "크리넥스 안심 3겹 키친타올",
+    "rank": 3,
+    "category": "주방용품",
+    "price": 6820.0
+  },
+  "issue": "생활정보: 튀김 기름 뺄 때 얇은 키친타월 한 장 깔면 튀김이 눅눅해지는 이유",
+  "angle": "튀김 밑에 얇은 키친타월을 대충 깔면 기름이 금방 차서 바닥이 눅눅해질 수 있다는 점, 도톰한 걸 겹치지 않게 펼치면 덜하다는 점",
+  "category": "주방",
+  "subject": "키친타월",
+  "subject_en": "thick 3-ply white kitchen paper towel sheets spread flat on a plate under freshly fried breaded shrimp",
+  "hooks": [
+    "키친타월 깔고 튀김 올렸는데... 바닥이 왜 이래? (9/10)",
+    "튀김 기름 빼려고 키친타월 깔았던 거, 나만 반대로 한 거야..? (8/10)",
+    "키친타월 한 장 깔면 끝인 줄 알았지... (8/10)",
+    "얘들아 키친타월 튀김 밑에 이렇게 깔아? (7/10)",
+    "튀김 눅눅한 거 키친타월 탓이었어? (6/10)"
+  ],
+  "text": "키친타월 깔고 튀김 올렸는데... 바닥이 왜 이래?\n기름 빼려던 건데 오히려 눅눅해지더라고..\n얇은 건 기름이 금방 차서 튀김 밑이 젖을 수 있대\n도톰한 키친타월을 겹치지 않게 펼쳐 깔면 덜 눅눅해\n너네는 튀김 밑에 뭐 깔아?ㅋㅋ",
+  "image_prompt": "Thick white 3-ply kitchen paper towel sheets spread flat on a plain plate in the center of the frame, with a few freshly fried breaded shrimp and pork cutlets resting on top showing small oil stains. Ordinary Korean home kitchen counter, a frying pan and paper towel roll slightly visible in the background, casual smartphone snapshot, slightly tilted angle, natural indoor lighting, no people, no text, no logos.",
+  "photo_query": "paper towel fried food",
+  "product_keyword": "3겹 키친타올",
+  "tone_check": {
+    "ok": false,
+    "reason": "브랜드·가격·구매 권유는 없고 생활정보 중심이지만, '기름 빼려던 건데 오히려 눅눅해지더라고'처럼 직접 겪은 듯한 경험담이 있어 사용 후기로 읽힐 수 있음. 키친타올 링크가 첫 댓글에 붙으면 지어낸 경험이 기만이 될 수 있음."
+  },
+  "products": [
+    {
+      "name": "크리넥스 안심 3겹 키친타올",
+      "price": 6820.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7134558328&itemId=20247515510&vendorItemId=3158599929&traceid=V0-113-1640d8dc2891e05d&pt=0&slot=3",
+      "image": "https://image10.coupangcdn.com/image/retail/images/212202820595125-a3283e0c-7c03-4898-b6ae-731fc724862a.png",
+      "rank": 3,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "모나리자 안심3겹 천연펄프 키친타올, 12개, 140매",
+      "price": 9420,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8653675523&itemId=14104794838&vendorItemId=85191363754&traceid=V0-153-0cc1d0a4ea8285ac&clickBeacon=9eafc750-f100-11f1-91e2-4581dc9b1802%7E3&requestid=20261206080718848004244001&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/sCqcbz5f-WoZDEBXsDFZgCCihV9zzWz6EE4bUG_IZsXcBButyVX63fjqDjCEzxHLtIpdryWzzLiG1Hb7qVvdl57DY3Zbb2OSQ8ETH9V5k-BkKXO12dU8N0YD54kSIOgGj1keL7oe9a3V4f3jeAVd1M2zEThwGQ_OCors2-8votbhTHRIqniZFELTSu7rYBCP5jIcyOeg05uG_kn-4EClPwCYq9CaWZxb8Rc9U1Cyo9ZmEXcr8C76GqQRDpgNyMqhDXMtje9NAD1KwXw2I2mLO2vf0cuN1NqHLL9mk6i-3g-EuuhU6dyHtLrsv_yAR7vT1_UvLSkTXBdvlF2QUUJ4FuMawccGFHndmTvhWsymtC6mxxFKGS1KPolujzScLUTzjSCEdjzPerGdbrUrCcnpNG1ttk3QsisEL9qP-usLOrtPm1iykdQhQ6mTvoNjkzBViMcugO2zFvSsyRCQQN5R4G-dShHl85YtiY0b3KoT5dU9hHhe62mUj9GRZZGaIo9mbj2ZT5YY4Q=="
+    },
+    {
+      "name": "가성비가브랜드다 더도톰한 3겹 뽑아쓰는 식품용 키친타올, 100매, 9개",
+      "price": 10900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7494835182&itemId=19606339009&vendorItemId=95845365544&traceid=V0-153-e7f6a1565dfad364&clickBeacon=9eafc750-f100-11f1-871d-4f0b66b020ed%7E3&requestid=20261206080718848004244001&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/3GX6Zn-58eBBJpL-3Pe3bnkZE7YA4etLDaHobcSBTxTDAW0FnRzWOJCA9jQa4_zsKMcLMHAfLtMUAGxFGWZRJMPMQ4pDGgQhNmltRlZ5QZbpGpj0KBCOewmLDq1GN-jvCHq0lqiAbtjAd286lnZKdM-gTtOT6kPWz3DolzaO7fIaQlkhYmD0O5yCwd7bm96_QSrT0yGxhuVj2uCpDZugAWTooP9l92lyeVuiZamHuSrMD6prAfdFIUuStoAep8QoOIICErqZOKJlYcKwvlcyGKVcteZ4bcgGZyDDYVd5HEy6Sq1VhXspcft9RM0TfNrXRG-hJ5M87lo3RKydEKp2nSBmiYdsE2kjmH0B6iUOb6eCV4-88YYY9lzodW6Vyf6VxqzZFFqvq-LMgjyrhcOXzPrRs1s8MFiYv6A7zths1_LmKOmIxMV-aZSG5YIltOECpyZLJJnH7pRhoxI7hTKesObtc2_JzZrqPTf3FSkGJb5KOwme8WxtiyOCvzB1ykF92g=="
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 브랜드·가격·구매 권유는 없고 생활정보 중심이지만, '기름 빼려던 건데 오히려 눅눅해지더라고'처럼 직접 겪은",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxSZhkF3VaBkb9NwRtm4sQPvv4cAAtklAAIPEaBUS_DU_8TpNvU9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 생성 · ✅ 장면과 일치",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxSZhkF3VaBkb9NwRtm4sQPvv4cAAtklAAIPEaBUS_DU_8TpNvU9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxSZhrxou4bLg-2KWdAHOiXuDiwAAvoUaxsPEaBUuKV2X-LPOmcBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxSZhgu8rH3iRQGp0tKRcnuZgeMAAvwUaxsPEaBUF7bALBHBLCkBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxSZhuiUYendXPtidnKw3jGqp3MAAvsUaxsPEaBUY_Xcj7QPGo8BAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 524,
+    "has_photo": false
+  }
+}
