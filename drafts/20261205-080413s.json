@@ -2,7 +2,7 @@
   "id": "20261205-080413s",
   "created_at": "2026-12-05T08:04:13.183170+09:00",
   "publish_at": "2026-12-05T13:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -94,5 +94,9 @@
   "message": {
     "message_id": 495,
     "has_photo": false
-  }
+  },
+  "threads_id": "18214301752321076",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgjX7mFGh0R",
+  "reply_id": "18050343980834026",
+  "published_at": "2026-12-05T13:02:13.973937+09:00"
 }
