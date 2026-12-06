@@ -1,0 +1,98 @@
+{
+  "id": "20261206-140227s",
+  "created_at": "2026-12-06T14:02:27.066051+09:00",
+  "publish_at": "2026-12-06T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "코멧 손이 편한 위생장갑",
+    "rank": 4,
+    "category": "주방용품",
+    "price": 5280.0
+  },
+  "issue": "생활정보: 김치 버무릴 때 짧은 위생장갑은 손목 위로 양념이 넘어오기 쉬운 이유와 긴 위생장갑 쓰는 요령",
+  "angle": "짧은 장갑+소매 내린 채 버무리면 양념이 손목·소매로 스며드는 걸 모르는 점, 손목 덮는 긴 장갑과 소매 걷기로 해결",
+  "category": "주방",
+  "subject": "위생장갑",
+  "subject_en": "long disposable clear plastic sanitary food-prep gloves (thin polyethylene kitchen gloves reaching past the wrist), not rubber dishwashing gloves",
+  "hooks": [
+    "위생장갑 끼고 버무렸는데 손목이 왜 빨개..? (9/10)",
+    "김치 버무릴 때 위생장갑 길이, 이거 하나로 갈려... (8/10)",
+    "위생장갑 꼈는데도 소매에 양념 묻는 이유가 있었어... (8/10)",
+    "위생장갑은 다 똑같은 줄 알았지..? (7/10)",
+    "무침 할 때 위생장갑, 짧은 거 쓰면 생기는 일... (7/10)"
+  ],
+  "text": "위생장갑 끼고 버무렸는데 손목이 왜 빨개..?\n짧은 장갑은 손목 위로 양념이 넘어오기 쉬워\n소매는 팔꿈치까지 접어 올리고 시작해\n장갑은 손목을 덮는 긴 위생장갑이 덜 새고\n너네는 소매 몇 번 버렸어?ㅋㅋ",
+  "image_prompt": "Long disposable clear plastic sanitary food-prep gloves clearly visible in the center of the frame, worn on hands with sleeves rolled up, mixing red seasoned cabbage kimchi in a large stainless steel bowl on a home kitchen counter. Casual phone snapshot, slightly tilted angle, ordinary kitchen lighting, a gloves box partly visible at the edge, cluttered everyday counter. No faces, no text, no logos.",
+  "photo_query": "plastic food gloves kimchi",
+  "product_keyword": "긴 위생장갑",
+  "tone_check": {
+    "ok": false,
+    "reason": "브랜드명은 없고 광고 문구도 없어 생활정보가 중심이지만, 첫 줄 '위생장갑 끼고 버무렸는데 손목이 왜 빨개..?'가 직접 겪은 경험처럼 읽혀 상품 관련 지어낸 경험이 됨. 또 '긴 위생장갑이 덜 새고'는 근거 없는 단정이라 은근히 구매를 유도하는 느낌도 있음."
+  },
+  "products": [
+    {
+      "name": "코멧 손이 편한 위생장갑",
+      "price": 5280.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8255612928&itemId=23774321269&vendorItemId=90798555812&traceid=V0-113-eedf29f11fed63c4&pt=0&slot=4",
+      "image": "https://image2.coupangcdn.com/image/retail/images/526942403074766-9f48cebd-764c-49c0-b77a-76a38de541f2.jpg",
+      "rank": 4,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "지빈 널널하게 팔 긴 일회용 다용도 만능 방수 비닐 장갑, 50개, 1세트",
+      "price": 13400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8730286499&itemId=25366738382&vendorItemId=95938775068&traceid=V0-153-9eb0b86ca43ddd7b&clickBeacon=5115d480-f132-11f1-9ee3-2fd254a8313d%7E3&requestid=20261206140303534079999907&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/1Ckbwe43tdMT_nWo1G0Rtp6sA6V5QoZqJBfGBK0GgrfojQLPJvG0zjj9a7UYMiJbzT2DcTiDILs3QsZaAbIIX8SFlvlSxonrOaBb96I4mjk4eVwzZBukenH_QuCnCAuDsQV12qVWcN9Xxj6H0Smowg8o3P3FizmTwE26tKQFkMKm-OniIop29ogr7uqOjtJ6sbUrwZ5u08qcSn_pBgosHhsejZYf4nZgRKukQWKA1hfI3fOi3x2x5crFgtppTFznLZbotRQP2_SjyFacURk8TG4QFVj8_mr5UCbTSTAFeBvUoI7A82Y-C2UqyR-S5N40KyWno5JvcqNxCx0IcWH4e642CLxAYIu6rEJ5LpHJAYeIyxMdoMSsxVA1f2USHYUDY9ewAYkkrdU-Yy64MLneF2zErmEev24tWjbu-W4NfY0G0Z8VHle2HrX_K8vw2k4lpuh4L9ryFZtYH5Eq5qLALvsaQPdjGDlltCYXR4jVx8DZ37eFpcUKqxS-NH4mqjM0-nmaz8dPPYij1VjnPg4r332gs5ydcbA="
+    },
+    {
+      "name": "보비라이프 목긴장갑, 1개, 200개입",
+      "price": 6900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9692043369&itemId=28987834385&vendorItemId=95916729127&traceid=V0-153-4d01be55fb56d266&clickBeacon=5115d480-f132-11f1-9195-831a6b159402%7E3&requestid=20261206140303534079999907&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/rzms_Y7Lgh1wZqAOryBpFS6SRYq3i_t-znin6E9JaUUzqgQ2yXotddoDN_vRp3x3w_lYX860NZCUxLO8_Rjy6bwILely9fhzYBEPsZnu3TdFUNZRREqCJ5wI3N6wBgSTa7GS4P47R494slGwmWTCEmPsZ93RDBzAipbYJSj-pOeJbrNYp271slI1pvFGtBEQ334UX0BQguopy1CrKOwTDZi8CO4ALhND1rPJS_p9ns_Pv9oii-M5ZkmSGi5vkoUkVmJFp1fQc0ZxRmW-c6L5JQjvrBFLwTsoO1iHS7SbRiqOjWRmS6S8KNy93747V-yDZYP-T0ybFSiienVBd_mss-CVaiqJoZQj6DcspG1tllkHo71ImQ5eO_583ynxJsP3EoJxKnzKO1-lZj6iLMjIZ_6Irh3Ck560sz_sJkYVgCTlNmIRWVpWYaG8Fqnt-ydYCqnJe529PoZQOxcOvqKwbrdcno13iDFwAzLr7-sVe6EXEa8858deodCXOuu6itiXwBvba_q40g=="
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 브랜드명은 없고 광고 문구도 없어 생활정보가 중심이지만, 첫 줄 '위생장갑 끼고 버무렸는데 손목이 왜 빨개.",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxTtLHK09oNFhUfxhOLCfl75no0AAignAAIPEaBU93VyfEEKbww9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 생성 · ✅ 장면과 일치",
+      "장면2: 제미나이 사진 불일치 (붉은 고무장갑 낀 손바닥에서 고춧가루 양념이 아래 그릇)",
+      "장면4: 제미나이 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxTtLHK09oNFhUfxhOLCfl75no0AAignAAIPEaBU93VyfEEKbww9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxTtLV1tvZAh8XXpTI3Uh2DTM1kAAowVaxsPEaBUzbW-aJh0Zv0BAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxTtLUROYCuDt-AY6QR2MKhp1I0AAo0VaxsPEaBUjgIylpPBmhgBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxTtLe0mpue-cMkEXIyT3Ln19J0AAo4VaxsPEaBUq1EWpoLlpCcBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 532,
+    "has_photo": false
+  }
+}

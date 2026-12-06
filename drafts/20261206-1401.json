@@ -1,0 +1,53 @@
+{
+  "id": "20261206-1401",
+  "created_at": "2026-12-06T14:01:10.986164+09:00",
+  "publish_at": "2026-12-06T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 프라이팬(코팅팬) 빈 채로 센불 예열하는 습관",
+  "angle": "코팅팬을 빈 채로 센불에 달구면 코팅이 빨리 상해 팬 수명이 짧아지는 손해",
+  "category": "주방",
+  "subject": "코팅 프라이팬",
+  "hooks": [
+    "코팅 프라이팬 30년 동안 이렇게 달구고 있었어... (9/10)",
+    "코팅 프라이팬 왜 1년마다 갈았나 했더니 나 때문이었어.. (8/10)",
+    "얘들아 코팅 프라이팬 예열, 너네도 이렇게 해? (7/10)",
+    "코팅 프라이팬 벗겨지는 거 원래 싸구려라 그런 줄 알았는데..? (8/10)",
+    "코팅 프라이팬 빈 팬 센불 예열하면 코팅 상해 (0/10)"
+  ],
+  "text": "코팅 프라이팬 30년 동안 이렇게 달구고 있었어...\n빈 팬 센불에 올려놓고 연기 날 때까지ㅋㅋ\n근데 빈 채로 달구면 코팅이 빨리 상한대\n난 이제 기름 두르고 중불로 1~2분만 데워\n팬 1년마다 바꾼 거 싸구려라 그런 줄..?",
+  "subject_en": "non-stick coated frying pan (black Teflon-style skillet) on a home gas stove burner",
+  "image_prompt": "A black non-stick coated frying pan sits clearly in the center of the frame on a home gas stove burner, slightly worn coating visible on the cooking surface, ordinary Korean apartment kitchen, cluttered countertop edge with a bottle of cooking oil and a spatula, casual slightly tilted phone snapshot, natural kitchen light, no people, no text, no logos",
+  "photo_query": "nonstick frying pan stove",
+  "product_keyword": "코팅 프라이팬",
+  "benchmark_note": "내 글 '국자 30년' 형식의 첫 줄 셀프디스+말줄임표, 3번째 줄 이유 공개, 마지막 틀린 추측 질문(택배함인가..? 방식)을 가져옴",
+  "products": [
+    {
+      "name": "키친아트 뉴 티타늄 코팅 프라이팬",
+      "price": 12800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9171562099&itemId=27031173510&vendorItemId=93999717144&traceid=V0-153-f6e1d94cb50eca80&requestid=20261206140140795125927163&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/hwRj82Pa_ZE82eeWh107hyIW8YfxFBA2Y6ZS8XULv2bSOo4ObrCFP9Oq2IDvrfzX64q6m2vp7K-JMLwVYv1akwwFxi_kg9ZhQi1aTg9fKBUrMnMNOsOFxe-gpP2CCrW0efyvFMREyjGjA_q2noedAT9bDwiumgeOUlacj2IpiuTj6UCMeEU5o2DjWVafQhsDrS24B_tO4ei2GFMVzsM82gVyh89zM-8SiKCy5oyEhcgTjowQJE_beuuDQnqLLCtiKCJQ1ipXxgGbwZcxUBCYLkFV_Si-4jHU-KLmEj-zr3acnWjBFVfNx1A-x3JI5yTzY1Erc1vRS8yfL-a8kzCwLDLV46kNnBzflYHK0m2X_DtmIBwbg90kQBgj0n5lN1DMc5iL0mmYg6LyBMqs7g1mS9XrcGX93ngCntwFXisJTDAibL83_yT3ru-LAeFt9x2riNvuey5thg4_tcBnu0cTpIe4Ao8xXQAMsuI70fth_tqalZd9Xn_rUwqfwW2mbRs_BL-RHnBd7twAp-LS0nhKbrZyQQ=="
+    },
+    {
+      "name": "델라고 인덕션 오일마스터 코팅 프라이팬, 28cm, 1개",
+      "price": 33900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9016487367&itemId=26645383358&vendorItemId=94043054131&traceid=V0-153-7a3997b80c62bb18&clickBeacon=1fc52a70-f132-11f1-987e-e42250a83ff7%7E3&requestid=20261206140140795125927163&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/1ir8i8PTi1-XfR4t1qyRENFPtFHuoMa8J46F6d7hh9V3ThcE8cayNxwaT1FPsyocxktwrwN3dLuzemOusYO0BDY7HA4SH5W01VoLuUNCcFlPFK2v1e3MmkhpoE3-pMzdubIDbE_bPDu6IDs20IJVj5R6-bNTZdvznCSLHzuu6v1Q5rxz3CJwHT_nT-nY1uJNRuNTXeCtT3TUevCwmTbFSj7KYripKIKKulDH5cTe7qeL7H8Wfah12NqwAYZc2dTHh7Q9ynWReBj9SHP5l5TAB2kLsJbteJTpexVpkEJ1PaVjFDxnWGMo-Rrl3Cufqc289N14Oqt54CFJECDVZZfCCHfr4ly_lcxYG1IsT3RVLWEDWAL6w3zToaIBvtMdZrwsCAcjt5CvMKd4kwWxv7lTNAWHEaQAIeRlDyoXUZmBBrlQnR8zsTaJujJRueSmct55EYsE5dLRR4wTN_gVTk3jvuew1Ac7UMkk0adsjKTtBbYkGXNG6Y_NtyamXj5ZM_4mNvEXDbCE5Ye4"
+    },
+    {
+      "name": "로딘쿡웨어 우디 IH 인덕션 후라이팬 궁중팬 냄비 티타늄코팅 세라믹코팅 우드핸들, 후라이팬28cm, 1개, 베이지와 크림아이보리",
+      "price": 18900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8202208763&itemId=23516653885&vendorItemId=94042794472&traceid=V0-153-85c5315a24af0c21&clickBeacon=1fc50360-f132-11f1-a733-5a5b76b9b8e4%7E3&requestid=20261206140140795125927163&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/xQa9RbnPL9dKPpjmxVcQCGEhezIn6Q3JvGFh-Dna0886DnNd6NfwXd6ad1YP-raTwNrfDfoZC0R64_DaNZkTMM6wVLB5EZnuPsIKa4fnhDzn-zjqnHB1buoykI7w1GRqfxeLq-GXAXMXe7bMcIM3G0fi7_b5RLhesv2BB32i9tvZq70fAdGh5D6P9WQjBXULECPAGPgTZYK49TERtfIi_iBLt6hAgWlfnbp_p-ECkWPKCDJGKfXeijGVKDnwotlfX9rHqD7PQgjnUEE5v_2eJjY0kSSPIjVXDEtcgu86gU9TMwsNvPhnlH94Ua3qRD3Huzs2mpv4DX3dtUlLWmQ9YtOGbIVtUkkL_akZiuXytEgw2YXAgunNcmxKESVRyMh7S6nJL32YKOcDmKFtOhRBxl7JZ2JG3GFzQ_R9ZzEYeKh3L8Vi8ogxuUr7JPo0u1aa8q3UJanr9UhGYiRIQQu4OvFM0-se6g5V5VPvN2cz5uf2hJ5yIh7ksKKBO6TFLqlTAMRkwpYHOFYVbZepBOSRB_aDHcYObSs="
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 527,
+    "has_photo": true
+  }
+}
