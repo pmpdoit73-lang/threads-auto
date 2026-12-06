@@ -1,0 +1,98 @@
+{
+  "id": "20261207-080408s",
+  "created_at": "2026-12-07T08:04:08.115998+09:00",
+  "publish_at": "2026-12-07T13:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "이지캔 매직 공용리필 250",
+    "rank": 12,
+    "category": "생활용품",
+    "price": 6990.0
+  },
+  "issue": "생활정보: 휴지통 롤 리필 봉투, 처음 끼울 때 바닥 매듭 묶어 두면 냄새·새는 걸 줄이는 이유",
+  "angle": "롤형 리필 봉투는 바닥이 뚫린 통형이라 끝을 안 묶으면 냄새·국물이 새는데 모르고 그냥 끼우는 집이 많다는 점",
+  "category": "청소·세탁·정리",
+  "subject": "휴지통 리필 봉투",
+  "subject_en": "cylindrical roll-type refill bag cassette for an odor-blocking diaper/trash can (continuous tube film that is knotted at the bottom), mint green",
+  "hooks": [
+    "휴지통 리필 봉투 냄새가 계속 새는 집...(9/10)",
+    "휴지통 리필 봉투, 끼우기 전에 이거 했어..?(8/10)",
+    "냄새 차단 휴지통인데 왜 냄새나지..?(7/10)",
+    "휴지통 리필 봉투 그냥 끼우면 손해라는데...(7/10)",
+    "휴지통 리필 봉투 끝에 비밀이 있었어?(6/10)"
+  ],
+  "text": "휴지통 리필 봉투 냄새가 계속 새는 집...\n통이 문제가 아닐 수도 있어\n롤 봉투는 바닥 없이 길게 이어진 통이라\n처음 끼울 때 끝을 한 번 묶어 둬야 해\n다들 묶어서 써, 그냥 써?ㅋㅋ",
+  "image_prompt": "A mint green cylindrical roll-type refill bag cassette for an odor-blocking trash can is clearly visible in the center of the frame, held next to an open white diaper pail on a home bathroom floor tile, the thin plastic tube film pulled out a little with a simple knot tied at the end. Casual smartphone snapshot taken at home, slightly tilted angle, ordinary indoor lighting, a bit cluttered background with a laundry basket corner, no people faces, no text, no logos.",
+  "photo_query": "diaper pail refill bag",
+  "product_keyword": "휴지통 공용 리필 봉투",
+  "tone_check": {
+    "ok": true,
+    "reason": "상품명·가격·구매 권유 없이 롤 봉투 끝을 묶는 사용 팁이 중심이고, 직접 써 본 경험을 지어낸 표현도 없음. 마지막 질문도 자연스러운 댓글 유도."
+  },
+  "products": [
+    {
+      "name": "이지캔 매직 공용리필 250",
+      "price": 6990.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9803295211&itemId=2381492153&vendorItemId=70867629976&traceid=V0-113-b8439f0577f24246&pt=0&slot=12",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/2020/06/10/16/7/bd1bcb53-0aef-4cec-bfc9-7af603a92a9b.jpg",
+      "rank": 12,
+      "category": "생활용품",
+      "rocket": true
+    },
+    {
+      "name": "대륜이앤티 280시리즈 매직 리필 호환 향균 베이비파우더향, 20개, 27L",
+      "price": 23930,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9735711313&itemId=29135913896&vendorItemId=89119405007&traceid=V0-153-5407e7389b288805&clickBeacon=6839e060-f1c9-11f1-ac16-fd2e79c40356%7E3&requestid=20261207080436363079795916&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/4gaUe8HHsaY1Sebz4hHz4SWegiWfigYbLQ6-YQt7oG_McLZKFGivsWHQs5qR9XMk3rl7MvBuLajOI7wond2rSfvOI2JYzX6uQeBEQGsWAFcTFmP37eZKtWTpu9I_-GLJUG0DZVWZ3xIneasOx1Qy0s-3ym9RoL68E1NCt972iKA-wQFeiEu5cyne1Mc5WZcj7iZN79DPw2BGig9O3AGGQTSTujDmUCOWz4OMLd4vVhUbIoDIIuZ0yJiF2czFmmfUdq9quUqmBYkyKvjT9tTrNPlGWjW8HjlaiWhektELYW9WAVgDkYe1gICT7BAC9NGJpDAmIxhMxhtnqfm-o5ye6a6TnD9jXU6UXJh-AICa0OLCW5WA2qVMXTXbvci2DQxYXyBi40qLIi6tgG1Z99e9_qhRqNQNCW4jcq5rrO8psaSD3Y55I25RMbwHMQe296bjCBzQ8Q6A1MIw76ODm7j3palOtA7c0LmojRbbX9QrdK2nv8m1NTbMxZStulXJSUngb1tS5rZiMN-KAC-0YW7SPn7sRDSZW40="
+    },
+    {
+      "name": "이지캔 매직 공용 리필 280 쓰레기봉투, 10개",
+      "price": 14000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1352914251&itemId=13330538925&vendorItemId=70184244029&traceid=V0-153-c3d7cd9dbf4c95d9&clickBeacon=6839e060-f1c9-11f1-9d4d-fb69b17be794%7E3&requestid=20261207080436363079795916&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/oB0mS5hGqAZPF8xBoFZqRAMt9NVZZTtrcDMprTXXKDKXdY5WffnRcawCbqKOI38PGjL28VGlmay0SW9cgva-A-KVklyfxpQiugWYazRIAJZqS2gupfLv3ptvlQLK1dEWEU_VkGQXIENBL-kTdxotqy7mKb0xwjM6x8ZsPmk6IF6xsBS0EvqqgigYDAMRR7el_cp7OlzyhLL3NdQ-5tTTToskDJSutoHWFgx1x_VOGO3Cot_UIlyzyVZRA54W1R0B5dt4yHj65jBnEpZ_G-bcd-PgH7CICLmTvSB_A10CMjP-fxdrO_6lSNgVof0AGCuNzcg9vO92tMZNFtUNfY0H-WZHp3fGpBQ61bAv6NAnbLRWc9nCgK-eWYSusXsn6fNUs3_i46NsemcAhm3DcxNJZ5NOqXWBgBtyIENNaE-LKvew44zsjWys96V3oKjh_5Ad_oQu_W_TyL2uUI3XDukATGUa5BXDG9GXxMshBmWamO7oiAqgzVysdFfvxjuLzHWPQjQWYArw"
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxXqdhZNKfjQFwnv-buWNqPCk6EAAncsAAIPEahUZ0ujZ0S58ZQ9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 생성 · ✅ 장면과 일치",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxXqdhZNKfjQFwnv-buWNqPCk6EAAncsAAIPEahUZ0ujZ0S58ZQ9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxXqdrTj44YB__4GeYxdcgPcekcAAhIXaxsPEahUaookUM1jtKQBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxXqdlgPDey4sV6O6Lp2onc-0RoAAhMXaxsPEahUETQXKxC6AjMBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxXqdvdjHCw32G97bTffH_PIdvoAAhQXaxsPEahU13vnWSgBDuIBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 543,
+    "has_photo": false
+  }
+}

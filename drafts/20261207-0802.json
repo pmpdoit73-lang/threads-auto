@@ -1,0 +1,53 @@
+{
+  "id": "20261207-0802",
+  "created_at": "2026-12-07T08:02:50.115243+09:00",
+  "publish_at": "2026-12-07T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 세탁세제를 많이 넣을수록 깨끗해진다고 늘 넉넉히 붓는 습관 (세탁기 온도 글 후속편, 세제 양 각도)",
+  "angle": "세제를 많이 넣으면 헹굼에서 다 안 빠지고 옷에 남는다는 점, 계량선만 지켜도 세제값이 아껴진다는 점",
+  "category": "청소·세탁·정리",
+  "subject": "세탁세제",
+  "hooks": [
+    "세탁세제 30년 동안 이렇게 넣고 있었어... (9/10)",
+    "세탁세제 뚜껑 눈금, 나 30년 동안 뭐 한 거지? (8/10)",
+    "얘들아 세탁세제 통 뚜껑에 이런 게 있었어? (7/10)",
+    "세탁세제 많이 부으면 더 깨끗한 거 아니었어..? (7/10)",
+    "세탁세제 한 통이 왜 이렇게 빨리 떨어지나 했더니... (8/10)"
+  ],
+  "text": "세탁세제 30년 동안 이렇게 넣고 있었어...\n많이 부어야 때 빠지는 줄 알고 콸콸ㅋㅋ\n근데 남은 세제가 헹굼에 다 안 빠지고 옷에 남는대\n난 이제 뚜껑 계량선까지만, 빨래 적으면 반만 넣어\n너넨 세제 얼마나 부어..?",
+  "subject_en": "liquid laundry detergent bottle with its measuring cap (household laundry detergent jug, not fabric softener)",
+  "image_prompt": "A plastic liquid laundry detergent jug with its measuring cap clearly visible in the center of the frame, cap half-filled with blue detergent, sitting on top of a home washing machine in a cramped Korean apartment utility room. Casual smartphone snapshot, slightly tilted angle, uneven indoor lighting, a crumpled towel and laundry basket partly in frame. Ordinary everyday look, not an advertisement. No people, no faces, no text, no logos.",
+  "photo_query": "laundry detergent cap",
+  "product_keyword": "액체 세탁세제",
+  "benchmark_note": "내 최고 글 '[물건] 30년 동안 이렇게 ~었어...' 셀프 디스 첫 줄 + ㅋㅋ 실수담 + '난 이제' 경험 + 사람마다 답이 다른 '너넨 얼마나..?' 질문 형식을 가져옴",
+  "products": [
+    {
+      "name": "허글리 초고농축 액상 세탁세제 코튼캔디, 3개, 3L",
+      "price": 27110,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9071926439&itemId=26643131574&vendorItemId=94965757941&traceid=V0-153-18b75655ed4e60bf&clickBeacon=3cac2070-f1c9-11f1-952c-e27a8b215f08%7E3&requestid=20261207080323240229700578&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Mt1dbtn3rEjnOH79MngDFZR5p44xG9pIXrPOzg7F1Ctvgdad2xdjGRphh9KtWWqvS_wjoQXAsfv_eL2vRqDQC8qYI8SPZK7RyuLLFZ5jkIDDbOSCsNj6jkd-EQeUyilX4n0Rh9bn8JbBhnl4H_I9oP7iM2BoYznSm3sI0aMzmA9fwctcFg-Lo0HgQLrgt2SvwSOUQttYKhJOTMXY2brAXj5t8ld6rTAfSNk7qSqekD8Hs4_vkdKvytXvBB1-GUIdjne1laI8v_JS3VFoaRxZhWmpchYvbWwiJoW3-VFbb2RQkpk0Rkd4eVf_OFvDVy8KnjjTCcREb0A3tHCvx9jfmuRyrqkIGd_VKShQN0PVgHuRpp3d7CWwP5zs5yDBqckt1Xtv7ZBoiK3sA1zFkvpVXoxxa30rHuo513p2JynwvKACCnm53JcLHih9d1lWNzgqt5TA2dzIluJVuGHV3li1UczyTh3zqwgH7fwP_L7x2ExKBNYyUCm-0kZrqFMO_ZsCcuAQtAB5JgT9ijBvrfXkZR5qO7_h"
+    },
+    {
+      "name": "허글리 초고농축 액상 세탁세제 코튼캔디, 2개, 3L",
+      "price": 18990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9071926439&itemId=26643131570&vendorItemId=93615833691&traceid=V0-153-18b75655ed4e60bf&clickBeacon=3cac2070-f1c9-11f1-af86-cbc3017c3320%7E3&requestid=20261207080323240229700578&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/JSNwtIUqPGgz-OiRJbQIRUfZltsvykN3_peEW3CsD2pgqUQjcs5d8G5Ae0xu8Q3KPab00mlkx2OCtHIcvAtNb5PhNFtLvWlofwmmT4PC4EHfiDkbpmETroUJ_LOKgzEsNzHZaa0y7o9WRvhxaQaVAgVLhO9Mk-nHe4pca0XAkLU3J12XhDl_OfAzGw9kac5BIG7AhIxrS3MqUcmK9n2iBGc2UEZSDOWbCUq1qLeX9cIY2pvNOr5NpPKU4O6JEgOsrQzTJWbCCoye4QMMINvdcnUZPBYacn3wr35s5ReQF2J1Ad270azoWwEfhLPLoEyZAOUq0_r4lxl8y5S3i4ZlNFkSuivGebiLr23N7uoZenKiVGOJaQpwMs56M_WEN185no6nFbwBjpHlHSmUKoJd1ddg5iP16AcoV1P-zvbo0WStbUVFf_dB7-Ykf6zvwJBL0w68KqcsbnNRxMq5RCqfQ4rfKNM61sWNrSML24k-9IFiQT0IOUXqyeU_sZccRXyBg36mleWsvdAcm7lSwv8DPyWCAIPn7w=="
+    },
+    {
+      "name": "탐사 파워워시 액체세제 본품",
+      "price": 10990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=305732568&itemId=963650372&vendorItemId=5366789544&traceid=V0-153-19cbcea9a24da303&requestid=20261207080323240229700578&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/2rqPeUBixtJ13LEt2r7KJpCME6qFvSaxrZXxxY-tbIXovkYhWXg92lBeuqSlm-sknZbYDdIDOWd5Asz6dh_WFHHF1Ol1axAgFVUsGKWDXHH06LJKKbcyOuIfxra5xLPrZ5GoPouy_EjN1XjeEsapkL78R6RNtt5tBvxqcGgBZdmRPbx6W1J6QaxWmFSqmyEDBQbdXrLxTqGg-2KEa2N2Bhrrmluo-Dm1GkPbLhHbYnwzqFQfFF9BdBScGsnNs_AY2x_0rtv3gKXyQMGKcq0pFADElgaQnaraHTH2IULICqWVODn4WHVcHirU5k6uKoZsembVypl46v-jLclQXoPqz1g_saYm6uf5Ehr6wmk7qSZK4ZNd4WkkYrI7GetkAYJj5MHuwXxJkk3UC0vupCktYI2QcNqTQeI3tcV04oU4A0s4haXA1xeRylR85t_W_TR7OLIpPKhSl0euuy5CVdMflaWYRDG8KQce7be-fGkv8F4bm_2KFcC5tWruH_j9DVLKpEUEn4kVy4zKW0ojuVi8"
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 538,
+    "has_photo": true
+  }
+}
