@@ -1,0 +1,98 @@
+{
+  "id": "20261206-220158s",
+  "created_at": "2026-12-06T22:01:58.234363+09:00",
+  "publish_at": "2026-12-07T08:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "모나리자 스마트 다용도 키친타올 250매",
+    "rank": 4,
+    "category": "주방용품",
+    "price": 11230.0
+  },
+  "issue": "생활정보: 상추·채소가 금방 무를 때 키친타월로 습기를 잡아 보관하는 방법",
+  "angle": "키친타월을 기름 닦는 용도로만 쓰다가 채소 습기 흡수용으로도 많이 쓴다는 걸 몰랐던 점",
+  "category": "주방",
+  "subject": "키친타월",
+  "subject_en": "white paper kitchen towel roll (household paper towel), torn sheets lining a plastic food container with fresh lettuce",
+  "hooks": [
+    "키친타월 기름 닦는 데만 쓰고 있었네... (9/10)",
+    "상추 또 버리다가 키친타월 보고 멈칫..? (8/10)",
+    "키친타월 한 롤, 나 반만 쓰고 살았나 봐... (7/10)",
+    "냉장고 채소칸 열 때마다 한숨이었는데 키친타월이..? (7/10)",
+    "키친타월 이거 주방 말고 어디에 써? 나만 몰랐어? (6/10)"
+  ],
+  "text": "키친타월 기름 닦는 데만 쓰고 있었네...\n상추 물러서 버린 게 벌써 몇 번째인지ㅋㅋ\n알고 보니 채소 밑에 키친타월 한 장 깔고\n밀폐용기에 넣는 사람이 많대. 습기를 빨아 줘서래\n너네는 채소 어떻게 보관해?",
+  "image_prompt": "A white paper kitchen towel roll clearly visible in the center of the frame on a home kitchen counter, next to an open plastic food container lined with a torn sheet of paper towel holding fresh green lettuce leaves. Casual smartphone snapshot taken at home, slightly tilted angle, ordinary fluorescent kitchen lighting, a bit cluttered counter with a cutting board and fridge door partly visible, unpolished everyday look, not an advertisement. No people, no faces, no text, no logos.",
+  "photo_query": "paper towel lettuce container",
+  "product_keyword": "키친타월 250매",
+  "tone_check": {
+    "ok": true,
+    "reason": "브랜드·상품명·가격·구매 권유 없이 키친타월로 채소 보관하는 생활 팁이 중심이다. '상추 버린 게 몇 번째' 실수담은 특정 상품 사용 후기가 아니라 일반적인 살림 경험이고, 방법도 '많대'로 전해 들은 말투라 직접 써 본 척하지 않는다."
+  },
+  "products": [
+    {
+      "name": "모나리자 스마트 다용도 키친타올 250매",
+      "price": 11230.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7572829529&itemId=29365666210&vendorItemId=90271557299&traceid=V0-113-7700177b7e1384f1&pt=0&slot=4",
+      "image": "https://image15.coupangcdn.com/image/vendor_inventory/image_audit/prod/8f120667-db4b-4920-8151-4340a673667a_fixing_v2.png",
+      "rank": 4,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "모나리자 스마트 다용도 키친타올 250매, 250매, 12개",
+      "price": 12730,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7572829529&itemId=29365666210&vendorItemId=90271557299&traceid=V0-153-7700177b7e1384f1&clickBeacon=4d2d5440-f175-11f1-9047-4f6ce54116ba%7E3&requestid=20261206220233157192104743&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/AtnQsSI70v7C5u25AjJswjOhv5sY0HjE9TOdZlU1oAG9_4F5Lboub5PgpSpUN5WhXCxtpzARB8A6aDGQB4vNZt9CsskWm0HiA-hB_kLd8bj395Oz6nic2j6INnqU6gjZITEDR2Ynt7hP6qIbyYlFwUQJoJYwar2KWLv4v0X_jxcCGiAmLtnF5tFZTEX4AiTQp9Jkotd9cOx105QO81EEK989Ndlhs0LuwCM5uFlGQ9YS52_bg5TlIY2ewdgDyW7Y8LPUa-TL3D7geUAT7YFsQPF0EUrhNPvi-oJG8dD_SkpkhocN8nWs1lZrWr8AtWgengrkkl8TWrQ8bzJQs5VHths_5Qrb3N62N7EmSIN1ohVynbeVVVESMvUD-YKARAFIBvrRIloAIDberp4_vIzhKFAPnmtxYzyg9qmZH8cKt4OurcQscsddTIGf5EHSzO_4mueu0LVmzkG_-VAZuxqe-IkxzEOKRBuaXkqI6etiFlmQ7x-ZGqX_WBZo371gtBJJSmGrye6d3jRVhE7NJNEYUEXmNLljUFc="
+    },
+    {
+      "name": "SOOM 100% 천연펄프 무형광 핸드타올 5000매 키친타올 페이퍼타올, 5000개입, 1개",
+      "price": 21970,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9318808229&itemId=20483887234&vendorItemId=89468456030&traceid=V0-153-8faec837c6df715b&clickBeacon=4d2d5440-f175-11f1-9fca-4f225a24a269%7E3&requestid=20261206220233157192104743&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Xasa-6c0jPyZiSFIXRaNkW48rWYWCEDLb5fWVigs0_8l263xgjG8hlFkxM0Xv3CKWEQd2gv12FCrEMAP-ohet2_14Oau1vknecTP3ZT34FYKCj0rJVQOtc608vmpxFoDVQmjHAfoRYM_KlvaG5JfKgcteOyDmbYk-xraCmRvoa1x5uwBwPqG5sg9UGe8raWUw4oOMHn6TcI8T393npbXgO9-F4oAXK3YHFRY_1AnBFIwLxbjrQW4w21YMRZemBEdCUB4tOgBgiAWshi5NX0llmTbd5NWlp34qrkW-8KpLFKH9QpzsyODAmuOkBRSryy2ZtKuCKEop9Grl1jLitcEqqJtLcaO_Eoi_1_Ur3BOd0U94oBBQGSkjTpbvU2YDDvxlRQfB-xgPO2EcvOnU2ledbQ01HgrbzVy8wNkQ684_B640ZIAEA4ZRvZqH-CbN5QjQR3JO1bOPGdd3tHPONoKgcPF_Cziw_eO60wHdbs8qkG8h6UhySMM7ifOWosSP7rRZK0aA2WLeCIy0zlE45tjwzquY8Nymnk="
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxVdbKlAFeYBsatcR1GgwK5LEUIAAt8qAAIPEahU32HBV1PMT9o9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 생성 · ✅ 장면과 일치",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxVdbKlAFeYBsatcR1GgwK5LEUIAAt8qAAIPEahU32HBV1PMT9o9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxVdbCImrl-Hi7ZJqyUWdOPVxq0AAjsWaxsPEahUIZ-BMQ--UlABAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxVdbDWoONNF-_OfTWsE9Ca5E6kAAjwWaxsPEahUv-pbaq7feG8BAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxVdbO6QFHdf1g0KyYG6Bx_Aw-MAAjoWaxsPEahUgtzvNFPMnTEBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 537,
+    "has_photo": false
+  }
+}
