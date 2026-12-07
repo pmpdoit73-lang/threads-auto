@@ -2,7 +2,7 @@
   "id": "20261207-0802",
   "created_at": "2026-12-07T08:02:50.115243+09:00",
   "publish_at": "2026-12-07T11:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": true,
   "issue": "오늘의 대박 공식 글: 세탁세제를 많이 넣을수록 깨끗해진다고 늘 넉넉히 붓는 습관 (세탁기 온도 글 후속편, 세제 양 각도)",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 538,
     "has_photo": true
-  }
+  },
+  "threads_id": "18131426596895281",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgoTucCjsNy",
+  "reply_id": "17997973002118617",
+  "published_at": "2026-12-07T11:01:47.820072+09:00"
 }
