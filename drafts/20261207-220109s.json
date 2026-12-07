@@ -1,0 +1,98 @@
+{
+  "id": "20261207-220109s",
+  "created_at": "2026-12-07T22:01:09.303212+09:00",
+  "publish_at": "2026-12-08T08:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "아띠래빗 일회용 방수 턱받이",
+    "rank": 15,
+    "category": "생활용품",
+    "price": 15900.0
+  },
+  "issue": "생활정보: 외식 때 천 턱받이 젖어서 곤란할 때, 일회용 방수 턱받이 주머니 활용법",
+  "angle": "천 턱받이는 젖으면 가방에 다시 넣기 곤란한데, 일회용 방수 턱받이는 아래 주머니가 흘린 음식을 받아 주고 다 쓰면 그대로 버리면 된다는 점",
+  "category": "청소·세탁·정리",
+  "subject": "일회용 턱받이",
+  "subject_en": "disposable waterproof baby bib (thin nonwoven paper bib with a fold-up crumb catcher pocket at the bottom)",
+  "hooks": [
+    "외식 때 천 턱받이 가방에 넣어 가면... 올 땐 어떡해? (8/10)",
+    "일회용 턱받이 아래 접힌 거, 그냥 접힌 줄 알았지..? (9/10)",
+    "아기랑 외식하면 젖은 턱받이는 어디다 넣어..? (7/10)",
+    "턱받이 하나 때문에 외식 가방이 꿉꿉해지는 이유... (6/10)",
+    "일회용 턱받이 쓰면 바닥 청소가 줄어든대 (0/10)"
+  ],
+  "text": "일회용 턱받이 아래 접힌 거, 그냥 접힌 줄 알았지..?\n외식 때 천 턱받이는 젖으면 가방에 다시 넣기 곤란하잖아\n일회용은 아래를 펴면 주머니가 돼서 흘린 밥알을 받아 줘\n다 먹으면 둘둘 말아 그대로 버리면 끝\n너네는 외식 때 턱받이 어떻게 챙겨?",
+  "image_prompt": "A disposable waterproof baby bib made of thin white nonwoven paper with a fold-up crumb catcher pocket at the bottom is clearly visible in the center of the frame, lying unfolded on a restaurant table next to a baby high chair tray with a few spilled rice grains in the pocket. Casual smartphone snapshot taken at home-style family restaurant, slightly tilted angle, ordinary lighting, a small kids bowl and spoon nearby, no faces, no text, no logos.",
+  "photo_query": "disposable baby bib",
+  "product_keyword": "일회용 방수 턱받이",
+  "tone_check": {
+    "ok": true,
+    "reason": "상품명·가격·구매 권유 없이 일회용 턱받이 하단 주머니 기능을 생활 팁으로 소개했고, 직접 써봤다는 후기 표현도 없어 광고나 지어낸 경험으로 보이지 않음."
+  },
+  "products": [
+    {
+      "name": "아띠래빗 일회용 방수 턱받이",
+      "price": 15900.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8589999357&itemId=18669340263&vendorItemId=85928185196&traceid=V0-113-02f8c67751105a46&pt=0&slot=15",
+      "image": "https://img5a.coupangcdn.com/image/retail/images/141965433370748-e266b62c-bd09-4417-8dd8-969084179b89.jpg",
+      "rank": 15,
+      "category": "생활용품",
+      "rocket": true
+    },
+    {
+      "name": "네이쳐러브메레 일회용 아기턱받이",
+      "price": 4400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8847719903&itemId=25790484878&vendorItemId=92778246762&traceid=V0-153-cf1010a240d197bb&requestid=20261207220141063023279610&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/gXvn3bv05-vWIyiTgXFXOfHcntESyLOg1zoxHR3wyq3uTwcb4HekvOtENf_UrQBt69xcuiLFr9y9TQxurlymVJrcvuoRzqDCGQkqCQ4-1PmrPHkuJme7cpkwTB-NpK5yagNLEj9gLFrH-eXEdqHzmvsBV2M3LAXvTgauvKe5buD-PSAfP-DHmJA-DOEPGDWeL18vcYEJ_rWZbBKs7B3uizz5WhHExOQ4uU20JHTuf5OgFhR2tgKtuR99Ybmf9gQ9Jq1M3EgFetGri7bs7CLdSwxHsLr9wiXHjOasLnPxijBz-QG5owxogDaJR5z8GKxFpclea8ri5OUBQR01YeMo50_3YGOgnwrqD6FaFDC4YOpjqfJI8s1JS1bXEKp4U_mS_VR8tkvTyfecUablBA3ZKt1P_xpkA10Y3Ru9A2QmZpCBQDfQg3c958GUmkoXMYrDL_BqNtqj3pbxJGCt0FcMHf228kq_mgN42I4ZduXMRWooXLcskjYATwGTbSYzIzqh0jFroBGNTB9qDXTncBkHMhfzb0O-vdVGgGYKiwnpRpZ-_Du-VyrEZbPKkAHzoGR5Cs-9IN6XDt_l0Q=="
+    },
+    {
+      "name": "아띠래빗 일회용 방수 턱받이",
+      "price": 15900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8589999357&itemId=18669340263&vendorItemId=85928185196&traceid=V0-153-02f8c67751105a46&requestid=20261207220141063023279610&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/TJviu6TUPeS4zQ3dTFy-xHW35DOx1tb4DhuGl5YCp6uD2YH2zYml1uBR1XtbhxJxSfZihQeVFRdjQDHFhQKKDdzH0l5eOK2w0zfiKc1gM9PrCyVmZST4_2teEVD6DV-qpK_L08BXxkyUWc_Q6A-9PYv2CO2i8ccezIqcRpbKMJQOpamIJvUK4FWYMRWWfsDOdz7TaJnmY0-avpbjleHK7gauxI1_1RwsuwOgy1PaDtkazmvSbVmrpxbdEI9oRWXzjS6oczx6RokBaknEC6VHb7akiNMRr4FyJj7cttd2_Qma1U-6QslyuUYV1kb-rCNjDavTyhw8Ec0Du3gVFGdXUS5FJEKG1Tdg_OxjExLWbYa80OmesIWZfNHB7eWThJ2H0Y473F-Hcvajq43B_tHMEN2zh1smo3u4EdCZrrWzIV9ZxSqw7wyIyrr6Masj9-2ItaUkgmUDMYcgOnVxSg4gpN3N6SC3bZZ3VnVBuxULPZ-ifES2ZmSaPZQuoJ4yPfbCHuqyfdyub9wanUdCMyVlPHvBR9uygjgsGMBqiUhr5EIcEn47bzqTxdULjt0KOPpXd7mvZZ9J-Qc3k6A="
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxau63abo7N3SRmUKi-et1E_TasAAn0uAAJ4ZrlUhBXeFkNyn_k9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치",
+      "장면2: 제미나이 생성 · ✅ 장면과 일치",
+      "장면4: 제미나이 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxau63abo7N3SRmUKi-et1E_TasAAn0uAAJ4ZrlUhBXeFkNyn_k9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxau62e7CKsp0MsCw84rL23b-nMAAooWaxt4ZrlUfFCdkJk50YwBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxau60igYDbiL8fuWAZW0tIo3qMAAokWaxt4ZrlUuGXBj1K489UBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxau66cfLniCSZEtz7uNep4iZIgAAogWaxt4ZrlUqYHOkCBxPhwBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 559,
+    "has_photo": false
+  }
+}
