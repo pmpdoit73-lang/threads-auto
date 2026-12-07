@@ -1,0 +1,53 @@
+{
+  "id": "20261208-0801",
+  "created_at": "2026-12-08T08:01:06.428382+09:00",
+  "publish_at": "2026-12-08T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 냉장고 야채칸 습도 조절 레버를 산 날 그대로 두는 습관 (세탁기 온도 글 후속편, 숨은 설정 각도)",
+  "angle": "야채칸 레버가 습도 조절용이라 잎채소와 과일에 맞춰 바꿔야 한다는 걸 몰랐던 점",
+  "category": "주방",
+  "subject": "냉장고 야채칸",
+  "hooks": [
+    "냉장고 야채칸 레버 30년 동안 이렇게 뒀어... (9/10)",
+    "냉장고 야채칸 정리하다 나 뭐 한 거지? (7/10)",
+    "얘들아 냉장고 야채칸에 이런 기능이 있었어? (7/10)",
+    "냉장고 야채칸 레버, 원래 장식인 줄 알았는데..? (8/10)",
+    "냉장고 야채칸 상추가 왜 맨날 무르나 했더니... (8/10)"
+  ],
+  "text": "냉장고 야채칸 레버 30년 동안 이렇게 뒀어...\n뭔지도 모르고 산 날 그대로ㅋㅋ\n근데 이게 습도 조절이래. 닫으면 촉촉, 열면 건조\n난 이제 2칸 중 상추 칸은 닫고 사과 칸은 열어 둬\n너네 야채칸 레버 어느 쪽이야..?",
+  "subject_en": "refrigerator crisper drawer with a small sliding humidity control lever (vent slider) on the drawer front, inside a home fridge",
+  "image_prompt": "A refrigerator crisper drawer with its small sliding humidity control lever is clearly visible in the center of the frame. Casual phone snapshot taken at home with the fridge door open, drawer pulled halfway out, some lettuce and a couple of apples inside, slightly tilted angle, ordinary kitchen lighting from the fridge light, a bit cluttered and unpolished, not an advertisement. No people, no faces, no text, no logos.",
+  "photo_query": "refrigerator crisper drawer humidity",
+  "product_keyword": "냉장고 야채실 정리 용기",
+  "benchmark_note": "내 최고 글 '세탁기 온도 버튼 30년 동안 이렇게 눌렀어…' 첫 줄 고백 형식과 사람마다 답이 다른 마무리 질문 구조를 가져옴",
+  "products": [
+    {
+      "name": "[로켓프레시] 호주산 소고기 샤브샤브용 (냉동)",
+      "price": 11550,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8461448367&itemId=24478053274&vendorItemId=91491517254&traceid=V0-153-575fdb369b363b7e&requestid=20261208080141080114055486&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/m0GfY748Hz0B-_Z8m4h3QfhZKLZ3YypJ9BUGaalWctVfO736OadJZq6P2copwH3PXizcluEJVVwGus_qudkn1bRH-xvJLBZ95D3F-HEV5tTlIGdbCFkVvrLSa7lzUyQA-34UCktuUez_qrnqX4E3UwMcQbqY2aE1yHol3yQIVPaxZZnuqhZyWKwR6taWw0fv_No_CUF22sL1ospbwkNS15Vr_Qq6UKceqIJpZFK_DMtOURB55Ky1p91vuoTzX7PGrD12MRQ4ojtXQ5eqkRJs6c-0peQTXUyQ5kLR0r6d7XIkfHEgb23uNCezQ5TzC4shldT0BDxc1QG3uQ_2Ocix2u7G8l66ePJL1NL0cY6yJuurWnwRJal_QQzcO-DcOPXHBrtFeZOTVKz2ukiZYnKjmNWiQFCnAmPTGRSYiN8YZ9nBu2zZjXfNVQ01nBchIzGaUOvwpFyD9z89BQ4DmgTUUaM9Ji0Sln3Z7g-E7TD-7qi2rsrCxJzg3zwOg3C-Ji093KiO6qgFzKRyxjaDturJ"
+    },
+    {
+      "name": "[로켓프레시] 무치고 국내산 시래기",
+      "price": 3030,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9052613636&itemId=26570671206&vendorItemId=93544223192&traceid=V0-153-3aefec2b071913fd&requestid=20261208080141080114055486&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/kBtET8_OBBvDZUjgkL4-5XO0TNjMhNV-aEH1aCA-rfLlnzZ3VLzlC1RNoZqb98OvWp41Gie9LwhfokV-fLqyJymAH35X5XMrLesRIHKSPs4fokNcBp05fzm2I-S0krapul5_hG_s8s7gUblCZj6IPtx0xr9Dgqoutm8cTTQ8D7kiilRh_EtpWYXcW1fJpgfgPNfYmcbrCS3m4JlSxhs5-_h80ZNeoGwXhSzx84VjG13FOqnKIVN3rZFkSOZ0eDGM-rUbbcM_gFtcWxBPt2k34skZhKs2BZur1zTT_SnyefodPYzSG6nUnnFi6fWzar60vztpQVbNV5Gq-hVwmyoRFa-2vo8_tZc5SMKRBRiNKatxidOp0bUepWMcgvTSGqWaeVwG_lpbQgxCOFy7kys0XOhIctaDbrb1oCkzdpnNkBFgvhBZujVTNSsVNmYpAz6imkIR6OJ2u0LLikIPhiPvkTR9zAB2ggDXRo7vvCdzROdN7Oyzztap2UubBvcXdg1ZMaUtm729i7SsfMjMvps="
+    },
+    {
+      "name": "리빙코코 냉장고 계란 트레이 30구 국내생산",
+      "price": 8400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9510230421&itemId=28487957552&vendorItemId=95438008412&traceid=V0-153-ca8f1fd3d515e6d8&requestid=20261208080141080114055486&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/6oHRinemvS58IZkI6iL7UoOPZ0ZesOGBhJAL6_q89_3ovl8JgVSn2lgI7VACT1If_NGVE_CA-OOCqNM2d15TBMar3jnPpbqKzE5mNIciBSqfDEYGCrNG5sdWcUEnXpFblJdy_cNP0AxTJLsFpmTKHFazPu3ESGBheQICLNRWeHqFEKvQATPbaEiXYgCQRyhuTpg9dmrWT_S0p7aXyr8bgpUZiEqkYKv_tcmUWE2xKdU6sDAFgR5WGiyhMm80n3uvpeYLr9-3FF_vinq5C6jMi16cee5y9nPLtr3RX7DNIpKdK4MYUNeOSDRA_lNAfFR1sDQWEf0eW1ffMleUuHp-TYPSsM3M7XqHyngKoZ9x-QHm-Q8mCc-9rhvqTVuoi1DnbZdbtI6H1OaJqM9AEleODfaxjS-I1Yxtw7huV1Xu53yGPOexjjMmMpsHOmcgxGWs_fyn3sCpw_PPbk8YUkwXOab4h5ecY5oWYFWKvt88-PETSy4551GlBbo1fNwplG1g8kv8-uq5Om4MgTBpb6NLSwKtq3BzhILSHj2qYY19Zg=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '창가 쪽에 물건이 어지럽게 쌓여 있는 좁은 방 안 풍경'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 562,
+    "has_photo": true
+  }
+}

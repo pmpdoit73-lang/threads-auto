@@ -1,0 +1,98 @@
+{
+  "id": "20261208-080638s",
+  "created_at": "2026-12-08T08:06:38.675016+09:00",
+  "publish_at": "2026-12-08T16:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
+    "rank": 8,
+    "category": "홈인테리어",
+    "price": 6590.0
+  },
+  "issue": "생활정보: 주방저울 TARE(영점) 버튼으로 그릇 무게 빼고 바로 재는 법",
+  "angle": "그릇 무게 따로 재서 머릿속으로 빼는 번거로움, TARE 버튼 하나로 해결된다는 걸 모르는 사람이 많다는 점",
+  "category": "주방",
+  "subject": "주방저울",
+  "subject_en": "small flat stainless steel digital kitchen scale with backlit LCD display and TARE button (1kg capacity)",
+  "hooks": [
+    "주방저울 TARE 버튼, 은근 안 쓰는 사람 많대... (9/10)",
+    "주방저울에 버튼이 두 개뿐인데 하나는 뭐하는 거지..? (8/10)",
+    "주방저울 올리기 전에 다들 이거 눌러..? (7/10)",
+    "주방저울 계산기 옆에 두고 쓰는 집 있지... (7/10)",
+    "주방저울 TARE는 끄는 버튼인 줄 알았는데..? (8/10)"
+  ],
+  "text": "주방저울 TARE 버튼, 은근 안 쓰는 사람 많대...\n근데 알고 나면 계산기 필요 없음ㅋㅋ\n그릇 먼저 올리고 TARE 누르면 0g부터 다시 시작\n밀가루 넣고 또 누르면 설탕만 따로 재져\n그릇 무게 따로 재서 빼는 사람 많지?",
+  "image_prompt": "A small flat stainless steel digital kitchen scale with a backlit LCD display and TARE button is clearly visible in the center of the frame. It sits on an ordinary home kitchen counter with a plain white bowl on top holding some flour, a bag of sugar and a spoon nearby, slightly cluttered background with a cutting board and dish towel. Casual smartphone photo taken at home, slightly tilted angle, natural indoor lighting, a bit messy and unpolished, not an advertisement. No people's faces, no text, no logos.",
+  "photo_query": "digital kitchen scale bowl",
+  "product_keyword": "스테인레스 디지털 주방저울",
+  "tone_check": {
+    "ok": true,
+    "reason": "주방저울 TARE(영점) 버튼 사용법이 중심인 생활정보 글이다. 상품명·가격·구매 권유가 없고 '써봤다' 식의 지어낸 경험도 없다. '안 쓰는 사람 많대'는 출처 없는 전언이라 살짝 걸리지만 후기로 보이진 않는다."
+  },
+  "products": [
+    {
+      "name": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
+      "price": 6590.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1541104559&itemId=2249520008&vendorItemId=70246910450&traceid=V0-113-b1d4661f7e1becc5&pt=0&slot=8",
+      "image": "https://image3.coupangcdn.com/image/retail/images/18729388757488-1b49d1fe-0678-4996-83e9-e9724f137255.jpg",
+      "rank": 8,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "스테인리스 디지털 주방 저울",
+      "price": 15670,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9790319146&itemId=29311750296&vendorItemId=96226908002&traceid=V0-153-1b6a65b8358b5e74&requestid=20261208080707053280976945&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Q643OJ2Nh_W1FMRkQ8PcDuMNa4ifVp2A1-tmWh90vsratmdUObLC9VqmfoDlTuVRV9NvAa7pf5tTQrkZj4XESdKWonQfGkoWz0bAnTd2zu1ujGSDFFjnvsoFgM0kcHzmAkiStGyDnMrnaeQVhM9KC8Z2g08zDeuWz3rZEiDB7TCeRa_1RPoQPqiqYiks8XvTpLKj85ymy-YiIZYVOIWSrKVZcO4UViIc8TNEi9ozzmesC09Cw2W08ZljJLS5gB9uhSSd1L-MoZO6gNLWSZi4bqNFEjFrezZ-LMN2Izylz8zE9lvwkAKGoVV6BwdvG-1KchCBdJnhRPl2F3aHv1g2spGubFd6Euj3xcdNj_HAUS4MNO0_P9PDEcNJv0yuz_gWD721TxhJgzeJvlL3KbiLw9au4zMY6NjuxJmRX-hmlKs6YpsTvWpm64uo4685lR1Hgfkx4hfTdOSaJUwKR0ucyjCOORF-dAZKhWKNWxH2F9CGBbCa7xgrg5E12_OVfQPKekWNfTkHVwTfNhPmAaJfFggPvpm2Fz5-Fpqd-mH1Dw=="
+    },
+    {
+      "name": "카스 CAS 0.1g 올스텐 초정밀 디지털 주방저울 CKS-1300",
+      "price": 24800.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9631732336&itemId=28770326846&vendorItemId=95708218682&traceid=V0-153-c8b17d8ea3fd26c8&requestid=20261208080707053280976945&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/SrzociD-ac5QRae9St-ik9gmvArOAgIOns9uRhHUf3znP_cFADbgB-4N8ilieD8Fvl2m9oeZBbjMq7Wlqdab9SKQkN8pT8YbDGDok0isJsFvGhawM7evPAjNKgcWF0LKR8Ss_rFLJh9Xgzm6wavCp0NLP1DGE0woxSHXhqbeMaJGpuyxQbLFjbJfeg1PCx0hEhCR6ZZLIPzLoV2Zz73yzN6SoniqQoPsTT7QJ97puSuFFEuOhtS3vO-n8mtf30zl5yNPywiiFCXWWRTFvw2L7odp8jdmpsdwpcRE_l4qWhG-9jDY_ZfiXAN_z3bz1678nCKnOlGPOtK8zakEQB7gj4dUfarbFpOtqxMbJefjhd_zD9HNccFA3oOBUBVUsFkBhpLrw0jd7g2JnUFwZo2fA6z3FqDGl3jvemvKmc6PsFjlcWjMx6Q_h9ZA_93ozbKISvjakOeJWFg9XH_ATld-fkh-tSkxCizu1x4LJBTi4vsU1NLZiwqawZfpZauIBVXNCnEoOOsKj4V1Q1UVywOzX-z65j3L85KFdqo50JAkzXaS"
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxc8x8qHCBJ5oBd_G4D-RdfvItYAAtUfAAJ4ZsFUvdMv8h200sI9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: 제미나이 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxc8x8qHCBJ5oBd_G4D-RdfvItYAAtUfAAJ4ZsFUvdMv8h200sI9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxc8x0SiQ7TfwWBjdWWLiZC2O-UAAoQRaxt4ZsFUsdcwF-FFwUEBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxc8x744iYU1ZeU504AEhh9xOQwAAoIRaxt4ZsFUta0lJ5y-HicBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxc8x23QRh_Wplyb8IA1BlNijikAAoMRaxt4ZsFUy8b0iJP1hkUBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 572,
+    "has_photo": false
+  }
+}
