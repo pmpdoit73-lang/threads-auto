@@ -1,0 +1,98 @@
+{
+  "id": "20261207-140253s",
+  "created_at": "2026-12-07T14:02:53.264005+09:00",
+  "publish_at": "2026-12-07T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "베이비베어 가제무지 면 손수건 10p",
+    "rank": 12,
+    "category": "생활용품",
+    "price": 5990.0
+  },
+  "issue": "생활정보: 가제손수건, 아기 용품 말고 주방·살림에서 두루 쓰이는 이유",
+  "angle": "아기 침 닦는 용도로만 알던 가제손수건이 얇고 빨리 말라 주방 면보·안경닦이 등 살림용으로 손해 없이 쓰인다는 점",
+  "category": "청소·세탁·정리",
+  "subject": "가제손수건",
+  "subject_en": "thin white cotton gauze baby handkerchief (muslin square washcloth), not a terry towel",
+  "hooks": [
+    "가제손수건 아기 거라고만 생각했지...? (8/10)",
+    "애들 다 컸는데 가제손수건 서랍에서 못 버리는 이유... (9/10)",
+    "가제손수건 쓰다가 나 뭐 한 거지? (7/10)",
+    "얘들아 가제손수건 이렇게도 쓰는 거였어? (7/10)",
+    "가제손수건 얇아서 쓸모없는 줄 알았는데..? (8/10)"
+  ],
+  "text": "애들 다 컸는데 가제손수건 서랍에서 못 버리는 이유...\n아기 침 닦는 거라고만 알았지?\n얇아서 금방 마르니까 난 이제 두부 물기 짜는 면보로 써\n안경·그릇 물기 닦기도 딱이고ㅋㅋ\n너네 집 가제손수건은 지금 어디서 일해?",
+  "image_prompt": "A thin white cotton gauze handkerchief is clearly visible in the center of the frame, slightly crumpled on a home kitchen counter next to a block of tofu in a small stainless bowl, with water droplets on the cloth. Ordinary Korean apartment kitchen, cluttered background with a dish rack and sponge, casual smartphone snapshot, slightly tilted angle, natural indoor lighting, no people, no text, no logos.",
+  "photo_query": "white gauze handkerchief",
+  "product_keyword": "가제손수건 10매",
+  "tone_check": {
+    "ok": true,
+    "reason": "가제손수건을 두부 물기 짜기·안경·그릇 닦기에 쓰는 생활 활용 팁이 중심이고, 상품명·가격·구매 권유가 없어 광고처럼 읽히지 않음. '난 이제 ~로 써'는 일반 살림 경험 말투일 뿐 특정 상품을 써봤다는 후기가 아님."
+  },
+  "products": [
+    {
+      "name": "베이비베어 가제무지 면 손수건 10p",
+      "price": 5990.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=26148164&itemId=101530350&vendorItemId=3188953819&traceid=V0-113-cc1756588e94f457&pt=0&slot=12",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/2017/07/06/15/1/9e5330af-9d0e-4c5a-8cd4-eaad0f8ccde8.jpg",
+      "rank": 12,
+      "category": "생활용품",
+      "rocket": true
+    },
+    {
+      "name": "국산 순면 100% 가제 면손수건 5개",
+      "price": 8800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9681575187&itemId=29110990800&vendorItemId=96035711346&traceid=V0-153-aae7f847e050641c&clickBeacon=7e038040-f1fb-11f1-a155-e9f7a9d87a4a%7E3&requestid=20261207140307725200334629&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/bU6Rx9zOlb3hDKt5bV53yZioM_KqhlTz7zBUHFL7_zP8rZIOwY_QTDwc14nGhblCRk4HWOeuWQVFPDxp54TOAiV-iOr_-0BJwTtUMgWrYB3txlPP3EWrQlugRwFsEPk676L7KHaalgikA6MsHkhM3fviFLVOP7BUyLKsm8y9uHK2reZ4twKGbHo_IQsIITEQvbdP0M3ylrKuPUVXYJhOWbBziqJ05RehH79MTHW0SAnoneGhQwg-rsMxoee44W94Q7S7DH6whYpjbbKUNMupfqRiK2-DQkNN_q2msYuXC25P5qPFBzwFuO3iT2gcCvwBTaHstVYZphZDrvNMTc9YE309QJQCET86Es0_csQhoQeQe30rl-H_3zNvzOEADMk9LmATq5O8cgCe9CC2YJ9SpMI5LfMCIekdsjzTkC7DtnkmTMeYWNFTMaH9E1MusEyKPhZD_0khjyO_p9O0PxASMx9-_b6U6CCRTJTfmrC6r_OJ071IPTKmfOelMWxMuopGdBZ6BapHLBCN8CPdWP23ho-NhcTIObc="
+    },
+    {
+      "name": "오즈맘 유아동용 가제손수건 10p",
+      "price": 5400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=116693219&itemId=20637640563&vendorItemId=87711267371&traceid=V0-153-cc310a1e72c693ac&clickBeacon=7e03a750-f1fb-11f1-8119-48e47375f922%7E3&requestid=20261207140307725200334629&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/QwyWtcAioVhqfe8cQ2VvUW20bYovgYV9gJUvsqUXJ30tYmSte4YBQrLpzZtCCCnpQIC-4u8v6EKb637WES7vUNpgwN3GAeFI8zOk0QzC0NvnRALIzwUYDL4rWSVOoFae75qzVFRuNr6Fs92NhXw-40W4WtHcDcXP38xGdhDhVhYWsbwSElFGy6aiSm0qnJZvHfTD7r7eKSGlw6lZxvN_X1qyAhBmhk2CfSVPGB7qJWyQ0Am-VkW28htBtXoyegwD0jBitzsdFAVV08L1IjlQTjSGtGb6wKMCzujv_P2R-Z3tuwtYm9yfxR4DXcoqsFX9EngsLSTbz40cRGyrVaRkZkk9zAkI5HQqN-37uu6_E4JXM2tZ-HzGi9x1zFUGOSVN5gI_fhvhELWCIs8jbpjIBXynFo2YoTin-FBsBROznWfVc4iRzjj-Nj9Yvff-h850l9qLoc161kVBLfwQJPnLOL7qnUuBzx_D-hiad2vkrtDmQhKT9OE9xRPiYHC3peAzwJKCohaKWVeGAy1LAd9twOfSXBpgQfe24jMExnyR"
+    }
+  ],
+  "has_photo": true,
+  "photo_ok": true,
+  "image_note": "쿠팡 상품 사진 · ✅ 상품과 일치 확인",
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxY-h98AAenV0hdnZC9RPrUYZlIbAAJzLAACeGa5VKe3GLgMYuTjPQQ",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxY-h98AAenV0hdnZC9RPrUYZlIbAAJzLAACeGa5VKe3GLgMYuTjPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxY-hwTvmEmeSEYxAo6XtXjairgAAhgSaxt4ZrlUNmLgu5ai4tMBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxY-h5WlU4xlTA5c-Y-mZcvGaoYAAhkSaxt4ZrlUYHxdQ_oRNGEBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxY-hxXrltg_0n6WIgqAUItAaVIAAhcSaxt4ZrlUF2biA2exy0ABAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 554,
+    "has_photo": false
+  }
+}

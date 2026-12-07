@@ -1,0 +1,53 @@
+{
+  "id": "20261207-1401",
+  "created_at": "2026-12-07T14:01:50.842059+09:00",
+  "publish_at": "2026-12-07T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 샤워기 헤드·필터 말고 — 빨래집게 양쪽 다른 홈 아닌 → 행거 아닌 → 고무줄 아닌 → '쌀통·계량컵' 아닌 → 깎아 먹던 사과 아닌 → 감자칼 아닌 → 병따개 겸용 '와인 오프너 칼날' 아닌 → 캔 뚜껑 고리(풀탭) 구멍 용도",
+  "angle": "캔 음료 따개(풀탭) 구멍을 그냥 장식으로 알고 넘기는데, 따고 나서 돌리면 빨대 고정 홀더가 된다는 숨은 기능",
+  "category": "주방",
+  "subject": "캔 따개",
+  "hooks": [
+    "캔 따개 구멍 30년 동안 이렇게 생각했어... (9/10)",
+    "캔 음료 따다가 나 뭐 한 거지? (7/10)",
+    "얘들아 캔 따개에 이런 기능이 있었어? (7/10)",
+    "캔 따개 구멍, 그냥 손가락 거는 덴 줄 알았는데..? (8/10)",
+    "캔 마실 때 빨대 자꾸 떠오르는 집... (6/10)"
+  ],
+  "text": "캔 따개 구멍 30년 동안 이렇게 생각했어...\n빨대 꽂으면 자꾸 둥둥 떠서 손으로 잡고 마셨지ㅋㅋ\n근데 딴 뒤 따개를 반 바퀴(180도) 돌리면 구멍이 입구 위로 와\n거기 빨대 끼우면 안 떠오르고 딱 서 있어\n이 구멍 손가락 거는 용인 줄 안 거 나만이야?",
+  "subject_en": "aluminum soda can pull tab (ring-pull opener on top of an opened beverage can) rotated over the opening holding a drinking straw",
+  "image_prompt": "An opened aluminum soda can with its pull tab rotated 180 degrees over the drinking hole, a plastic straw inserted through the tab's hole, clearly visible in the center of the frame. Casual phone snapshot taken at home on a slightly cluttered kitchen table, a bit crooked angle, ordinary indoor lighting, a few crumbs and a dish towel nearby. No people's faces, no text, no logos or brand labels on the can.",
+  "photo_query": "soda can pull tab straw",
+  "product_keyword": "구부러지는 빨대",
+  "benchmark_note": "내 글 상위 '○○ 30년 동안 이렇게 생각했어...' 첫 줄+ㅋㅋ 셀프디스+줄자 글의 '고장/용도 오해 나만이야?' 틀린 추측 마무리 형식을 가져옴",
+  "products": [
+    {
+      "name": "제이디팩 자바라 빨대 7*250mm 검정 벌크포장 10,000개, 20개, 500개입",
+      "price": 53900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8428192456&itemId=24438500915&vendorItemId=91396079652&traceid=V0-153-02ed52198ce39aa3&clickBeacon=5e6070e0-f1fb-11f1-b513-7e5f7fee7792%7E3&requestid=20261207140214697071615002&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/qZhETZzr-EOFygzTqcvG5GlG0CRxebyoam1xJVtmGme1W-lXHfhxJtP-0uiOUxDNRTPyGQXy_GMlMQdATIX-LEtg8V-gGV8v5s1ghf4fY2SWZgY6VV7CjppsVkeOuL_fLNn07gRJfwhMRsxnO8P6buOuMhQfbEMoUkTtZRODJjxS8jeLLNpX_cMml_CAIh3OJca4zdu94a-xVG3ROS2WkZee0lxxic7g1Ci7OUI_Xju2r3cQflrbYa0A46HaujMohRQfCz2b85ietHtZImajhgpCmqKeiJnlJJwGo-WjzAsfAYXyF3C9oYBEVwc-TOPKfLqaHLmMQnoDW-ciKBe_JuZJoc4GsL5bNqdlFhCligzEQqgaICzsXwmQ05qMZA1g_7O22wvsHYpq2DLONoAFPq8nPvjjjFlnQ1F5Vh6vIsSsk6VbD3cMY01MqrZMzNNAvVx2-XoP4rLhVjJDxZ61-L4vn25MMIiTwUdMfkdFdJ0et-3U310TQVliJwaEhoUJNb533vcye9ShVJugWmgKq4Zzmb_FfFnOJxFNJ0PUFN91zeJ8iWIducG6FKGXSE5AAR6WKN7j8vqNFjQ="
+    },
+    {
+      "name": "에밀든 30cm 구부러지는 실리콘빨대 물병, 소프트베이지, 1개, 500ml",
+      "price": 16900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8616404041&itemId=24995223782&vendorItemId=91669768561&traceid=V0-153-c8d364d201812a4d&clickBeacon=5e6070e0-f1fb-11f1-8900-d9b97c586b57%7E3&requestid=20261207140214697071615002&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/p7WiB34ByuOYvzJLp64zn9yhIg9gB2jj3RTlxUFwPFw9DuL-towXfR1zHGSTDedSJzq75n-X6Kd-uYDryotteQmG9_VQDGJsHOVZ8K23wo3LFGg8A-EU8p0pxhDtJI1gMDWCIwcrRWcbnXZMjBLI1BPC5XbigMoCQ83LIrLpo0Z8EM68C-jx7gPjD3HsIWKIfqBoUM3pSz0Nh02wzEbXon1BZBvQXMDXoVhUVvrsS7hD-RIlSXyCjOT7Vnpbug1DDQAP_BeNp_y11bzLDy3hC-8w_DwAbwEJiHMrkQ_cAtUDffcW9mjemidZbkTYKRK-nhLVtpFdOnAHi-P_UP9aMflbLtO3e11OfWslz5on81b7WzclwbAv06Bz1EHmWCCARvR2CRPGwXwDGVw1ILwpCSSFSmDJVPest4e9dm8aUeyd79vbIx1lAdJSktvVq-F8RXa8dFOTo65bs-b9SZ5Uo9JkPK2UMS3zX7J0gWMSWtOry2iIc94kATHkngxjVLd-wv19aQu8kVt0OdPH5zjenS2KvQYFidc="
+    },
+    {
+      "name": "영스타 자바라 빨대",
+      "price": 4450,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9278918364&itemId=3585079250&vendorItemId=71570880652&traceid=V0-153-a7442e2ff95b5be1&requestid=20261207140214697071615002&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/tX4WtW6wVKSHZs9KtdkLwSlJZFbawG4ab-MG-nYxyewF0G79r2FdcWnJ_ac7v1yajiVO2LkdqHouax39PV33MgvtXBC8mK8fC1Aov1YhaX7TNGg6ij0ua4UwTfiGpaDZhno-d--wCriRscjZ70k48FvSU4W9l66UcU2A1t6enSuELGr2YF1pwk1-r9vEZO2yHg2S6xWa356ubFdRV8PGGWwgC0QlpWQFzcc5IGux_8lc2bFTN7GaUxmtiCnCLdjipfQMM46KXWC6jd4ZouuiZD92GpC7vCR_HReRKh1wH30fIFMABGTPjFRnfPdF45r1MRnIj1nRhM3Rn5lPefE3znCsuAy7YYmgOK7C_qDrItNgwOMPMZ1wo350rfTMa5PHXRE9WgVZg2wvPDeXqIhr9JjBYSnxNpFXtzHw4dIPkHLgU_T6ESv1WETky1ZtJ4H4Y7UXacvlhy3ylop6pd8y4Ccuv5M0_TbP2hmyZhXC-9OoWn5v7KeyBmwrc17YOa3sl0AVp39X1ry9YhfcOLW0TPZJsfSB_004XJ6LeCkN1n9bPQ=="
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 549,
+    "has_photo": true
+  }
+}
