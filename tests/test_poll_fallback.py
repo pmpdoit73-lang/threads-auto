@@ -70,3 +70,12 @@ def test_all_hosts_fail_raises_uploadfailed(monkeypatch):
     monkeypatch.setattr(hosting, "HOSTS", [("a", boom)])
     with pytest.raises(hosting.UploadFailed):
         hosting.upload_temp(b"\x89PNG", "x.png")
+
+
+def test_media_wait_does_not_hold_best_post_for_approval():
+    """12-05: 미뤄 둔 영상 글이 '영상 실패'로 잘못 승인 대기에 걸려 재시도가 멈추던 문제."""
+    import draft
+    d = {"best_of": {"name": "x"}, "error": f"{draft.MEDIA_WAIT_NOTE} (1번째, 20분 뒤 다시 시도)"}
+    assert draft.review_issues(d) == []
+    d["error"] = "상품 영상 만들기 실패"
+    assert draft.review_issues(d)
