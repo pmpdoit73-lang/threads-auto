@@ -2,7 +2,7 @@
   "id": "20261207-1401",
   "created_at": "2026-12-07T14:01:50.842059+09:00",
   "publish_at": "2026-12-07T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 샤워기 헤드·필터 말고 — 빨래집게 양쪽 다른 홈 아닌 → 행거 아닌 → 고무줄 아닌 → '쌀통·계량컵' 아닌 → 깎아 먹던 사과 아닌 → 감자칼 아닌 → 병따개 겸용 '와인 오프너 칼날' 아닌 → 캔 뚜껑 고리(풀탭) 구멍 용도",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 549,
     "has_photo": true
-  }
+  },
+  "threads_id": "17969355654247653",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgpYX6glkwM",
+  "reply_id": "18172545103468317",
+  "published_at": "2026-12-07T21:01:29.049036+09:00"
 }
