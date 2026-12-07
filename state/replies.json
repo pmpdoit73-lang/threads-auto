@@ -896,10 +896,12 @@
    "reply": "나도 늘 둥둥 뜨는 게 거슬렸어ㅋㅋ 다음 캔 딸 때 반 바퀴 돌려서 꽂아 봐",
    "suggest_skip": false,
    "reason": "",
-   "status": "auto",
+   "status": "sent",
    "created_at": "2026-12-07T22:20:50.999429+09:00",
    "auto_ok": true,
-   "message_id": 561
+   "message_id": 561,
+   "reply_id": "18358282651280097",
+   "sent_at": "2026-12-07T22:41:04.343478+09:00"
   }
  }
 }
