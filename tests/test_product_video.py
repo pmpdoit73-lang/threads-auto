@@ -7,6 +7,9 @@ import pytest
 from PIL import Image
 
 import editor
+import tempfile
+from pathlib import Path
+_TMP = Path(tempfile.mkdtemp())
 
 needs_tools = pytest.mark.skipif(editor._font_path() is None or not shutil.which("ffmpeg"),
                                  reason="ffmpeg·한글 폰트 없음")
@@ -50,7 +53,9 @@ def test_pick_best_skips_recent(monkeypatch):
 
 def test_make_product_video_sets_media(monkeypatch):
     import draft
-    monkeypatch.setattr(draft.coupang, "download_image", lambda url: _jpg())
+    monkeypatch.setattr(draft.coupang, "download_image", lambda url: pytest.fail("쿠팡 사진은 안 씀 (12-07)"))
+    monkeypatch.setattr(draft, "path", lambda i, ext="json": _TMP / f"{i}.{ext}")
+    monkeypatch.setattr(draft.images, "get_checked_image", lambda d, prefer_free=False: (_jpg(), "생활 사진", True))
     scenes = [{"caption": "문제", "narration": "a", "photo": "bag in a backpack", "photo_subject": "가방", "photo_subject_en": "bag"},
               {"caption": "이유", "narration": "b", "photo": "thin plastic", "photo_subject": "비닐", "photo_subject_en": "plastic"},
               {"caption": "해결", "narration": "c", "photo": "product", "photo_subject": "", "photo_subject_en": ""},
@@ -190,8 +195,10 @@ def test_coupang_photo_checked_against_product_name(monkeypatch, tmp_path):
                                                                   "info_ok": True, "reason": "", "fix": ""})
     monkeypatch.setattr(draft.writer, "check_photo",
                         lambda img, subj, en, text: seen.update(subj=subj) or {"match": True, "seen": ""})
+    monkeypatch.setattr(draft.images, "get_checked_image", lambda d, prefer_free=False: (b"life", "생활 사진", True))
     d = draft.create_best({"name": "일회용 아기턱받이 30매", "url": "u", "image": "i"}, video=False)
     assert seen["subj"] == "일회용 아기턱받이 30매" and d["photo_ok"] is True
+    assert (tmp_path / f"{d['id']}.png").read_bytes() == b"life"  # 12-07: 글 사진은 쿠팡 사진이 아니라 생활 사진
 
 
 @needs_tools

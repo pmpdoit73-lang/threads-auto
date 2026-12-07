@@ -87,3 +87,9 @@ def test_text_left_after_retries_gets_light_blur(monkeypatch):
                                                             "text_boxes": [{"x0": 0, "y0": 0, "x1": 0.3, "y1": 0.3}]})
     data, note, ok = images.get_checked_image({"subject": "주전자", "image_prompt": "a kettle"})
     assert ok is True and data != a and "글자 살짝 흐림" in note
+
+
+def test_coupang_photo_not_used_in_posts():
+    """12-07 gil: 쿠팡 사진은 광고처럼 보여서 글·영상에 안 씀 (링크는 첫 댓글만)."""
+    import draft
+    assert draft.USE_COUPANG_PHOTO is False

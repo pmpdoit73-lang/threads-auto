@@ -464,6 +464,9 @@ def apply_edit(d):
 
 # ---------- 쿠팡 상품 사진 → 재미있는 짧은 영상 ----------
 
+# 12-07 gil: 쿠팡 상품 사진을 글·영상·넘겨 보기에 쓰면 광고 글로 보여 조회수가 안 나옴 → 안 씀 (링크는 첫 댓글만).
+# 상품이 맞는지 검수하고 글쓰기 참고로 보는 데만 쓴다. True로 바꾸면 예전처럼.
+USE_COUPANG_PHOTO = False
 PRICE_IN_VIDEO = False  # gil 결정(12-04): 홍보가 아니라 생활정보처럼 → 가격 도장 안 넣음
 CAROUSEL_PHOTOS = 3  # 영상과 함께 올릴 사진 수 (상품 사진 + 장면 AI 사진, 같은 사진은 한 번만)
 SCENE_AI_PHOTOS = 3  # 장면용 AI 사진을 최대 몇 장 만들지 (무료 한도·검수 비용 아끼기)
@@ -506,11 +509,16 @@ def make_product_video(d):
     product = chosen_product(d)
     if not product:
         raise RuntimeError("쿠팡 상품이 없어요")
-    image = photo_bytes(d) if d.get("best_of") else None  # 생활정보 글은 검수한 사진을 그대로
-    if not image:
-        if not product.get("image"):
-            raise RuntimeError("쿠팡 상품 사진이 없어요")
+    image = photo_bytes(d)  # 글에 쓰는 검수한 생활 사진을 '물건 장면' 사진으로
+    if not image and USE_COUPANG_PHOTO and product.get("image"):
         image = coupang.download_image(product["image"])
+    if not image:  # 12-07 gil: 쿠팡 사진 대신 생활 사진을 새로 만듦
+        d.setdefault("image_prompt", f"{d.get('subject_en') or d.get('subject') or product['name']} "
+                                     "being used naturally at home")
+        _fill_photo(d)
+        image = photo_bytes(d)
+        if not image:
+            raise RuntimeError("영상에 쓸 생활 사진을 못 만들었어요")
     scenes = writer.product_video_script(d["text"], product)
     pics, extra, notes = _scene_images(scenes, image)
     print("[draft] 장면 사진: " + " / ".join(notes or ["모두 상품 사진"]))
@@ -528,7 +536,7 @@ def make_product_video(d):
              else "")
     out = editor.product_video(image, scenes, price, wav, scene_images=pics, voice_wavs=wavs)
     wav = wav or wavs
-    # 넘겨 보기 글: 영상 + 상품 사진 + 장면 AI 사진 (같은 사진은 빼고)
+    # 넘겨 보기 글: 영상 + 물건 사진(생활 사진) + 장면 AI 사진 (같은 사진은 빼고)
     items = [("video", media._check_video(out))]
     items += [("photo", x) for x in _unique([image] + extra)[:CAROUSEL_PHOTOS]]
     note = ("🎬 쿠팡 상품 영상 미리보기" + (" (AI 목소리)" if wav else " (목소리 없이 자막만)")
@@ -675,13 +683,14 @@ def create_best(product, video=True, slot=None):
     except Exception as e:
         print(f"[draft] 쿠팡 검색 실패: {e}")
     d["products"] = [product] + others[:2]
-    if image:
+    if image and USE_COUPANG_PHOTO:
         _use_photo(d, image, "쿠팡 상품 사진" + (" · ✅ 상품과 일치 확인" if v else ""), True if v else None)
     else:
-        _fill_photo(d)  # 쿠팡 사진을 못 받았을 때만: 무료 생성 사진 + 검수
+        # 12-07 gil: 쿠팡 사진은 광고처럼 보여 조회수가 안 나옴 → 글 사진은 생활 사진(AI·무료)만. 쿠팡은 첫 댓글 링크로만
+        _fill_photo(d)
         if d.get("photo_ok") is False:
             _log_best(now, product, "")
-            raise SkipProduct("쿠팡 사진을 못 받았고 무료 사진도 글과 안 맞아요")
+            raise SkipProduct("생활 사진이 글과 안 맞아요")
     d["benchmark_note"] = ("💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 "
                            + ("✅ 통과" if d["tone_check"]["ok"] else f"⚠️ {d['tone_check']['reason'][:60]}"))
     d["format"] = default_format(d)

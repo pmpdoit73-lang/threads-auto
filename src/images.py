@@ -216,8 +216,8 @@ def blur_text(data, boxes):
             if box[2] - box[0] < 2 or box[3] - box[1] < 2:
                 continue
             region = img.crop(box)
-            # 12-05 gil: 너무 뿌옇게 말고 '글자만 안 읽힐 정도'로 살짝 (예전 //4 → //12)
-            radius = max(3, min(region.size) // 12)
+            # 12-05·12-07 gil: 진하게 뭉개지 말고 '글자만 안 읽힐 정도'로 흐리게 (//4 → //12 → //18)
+            radius = max(3, min(region.size) // 18)
             img.paste(region.filter(ImageFilter.GaussianBlur(radius)), box)
         out = io.BytesIO()
         img.save(out, fmt, quality=92) if fmt == "JPEG" else img.save(out, fmt)
@@ -356,7 +356,7 @@ SCENE_STYLE = (
     "in the center and fully visible, a little real-life background. "
     "Square 1:1, no text, no logos, no watermarks, no human faces. "
 )
-SCENE_TRIES = 2       # 장면 사진 하나당 (처음 + 고쳐서 다시 1번)
+SCENE_TRIES = 3       # 장면 사진 하나당 (처음 + 고쳐서 다시 2번) — 12-07 gil: 글자 없는 사진이 나올 때까지 한 번 더
 _gemini_down = False  # 제미나이가 결제(402)·한도로 막히면 이번 실행에선 다시 안 부름
 
 
