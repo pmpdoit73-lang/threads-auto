@@ -2,7 +2,7 @@
   "id": "20261208-1401",
   "created_at": "2026-12-08T14:01:07.641111+09:00",
   "publish_at": "2026-12-08T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 칼 쓰다 도마가 미끄러져 곤란한 상황 — 도마 밑에 젖은 행주·키친타월 깔고 쓰는 습관",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 573,
     "has_photo": true
-  }
+  },
+  "threads_id": "18003142310830557",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/Dgr9LPEoG2h",
+  "reply_id": "18130554247892096",
+  "published_at": "2026-12-08T21:01:39.023695+09:00"
 }
