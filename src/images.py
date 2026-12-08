@@ -177,9 +177,12 @@ def get_image(image_prompt, photo_query):
 
 # ---------- 글과 사진이 맞는지 검수 ----------
 
-GEMINI_TRIES = 3   # 제미나이: 처음 + 고쳐서 다시 2번
-CF_TRIES = 2       # Cloudflare: 처음 + 고쳐서 다시 1번 (무료 한도를 아끼려고 적게)
-PEXELS_CHECKS = 5  # 무료 사진: 최대 5장까지 검수
+# 2026-12-08 gil: "API를 적게 쓰는 방식으로" — 사진 한 장에 검수를 최대 4번까지만 (예전엔 2+3+5=10번까지)
+# 맞는 사진이 나오면 그 자리에서 바로 끝난다(조기 종료). 여기 숫자는 '안 맞았을 때 다시 해 보는 횟수'만 줄인 것.
+GEMINI_TRIES = 2   # 제미나이: 처음 + 고쳐서 다시 1번
+CF_TRIES = 1       # Cloudflare: 처음 한 번만 (무료 한도·검수 비용 아끼려고)
+PEXELS_CHECKS = 2  # 무료 사진: 최대 2장까지 검수
+MAX_PHOTO_CHECKS = 4  # 사진 한 장에 쓸 Claude 검수 총 횟수 상한 (소스 합쳐서)
 
 
 def _verify(data, subject, subject_en, text):
@@ -317,28 +320,39 @@ def get_checked_image(d, prefer_free=False):
         sources = [_try_cloudflare(d, CF_TRIES), _try_gemini(d, GEMINI_TRIES), _try_pexels(d, PEXELS_CHECKS)]
     first = None  # 끝내 맞는 사진이 없을 때 쓸 첫 사진
     texty = None  # 물건은 맞지만 글자가 남은 AI 사진 (다시 만들어도 글자가 남으면 이걸 살짝 흐려서 씀)
+    checks = 0    # 지금까지 쓴 검수 횟수 (MAX_PHOTO_CHECKS에서 멈춤)
     for source in sources:
+        if checks >= MAX_PHOTO_CHECKS:  # 검수 예산을 다 썼으면 다음 소스로 넘어가지 않음
+            break
         try:
             data, note = next(source)
-            while True:
-                v = _verify(data, subject, subject_en, text)
-                if v is None:
-                    return data, note, None
-                if v["match"]:
-                    if _has_ai_text(note, v):  # 물건은 맞지만 글자가 보임 → 글자 없이 다시
-                        if texty is None:
-                            texty = (_ai_clean(data, note, v), f"{note} · ✅ 글과 일치 확인 (글자 살짝 흐림)", True)
-                        try:
-                            data, note = source.send(TEXT_RETRY)
-                        except StopIteration:
-                            return texty
-                        continue
-                    return _ai_clean(data, note, v), f"{note} · ✅ 글과 일치 확인", True
-                if first is None:
-                    first = (_ai_clean(data, note, v), f"{note} · ⚠️ 검수 불일치: 사진에 '{v['seen']}'이(가) 보여요", False)
-                data, note = source.send(v)
         except StopIteration:
-            pass
+            continue
+        while True:
+            if checks >= MAX_PHOTO_CHECKS:  # 예산이 끝났으면 이미 본 사진 중 첫 장으로 마무리
+                break
+            checks += 1
+            v = _verify(data, subject, subject_en, text)
+            if v is None:
+                return data, note, None
+            if v["match"]:
+                if _has_ai_text(note, v):  # 물건은 맞지만 글자가 보임 → 글자 없이 다시
+                    if texty is None:
+                        texty = (_ai_clean(data, note, v), f"{note} · ✅ 글과 일치 확인 (글자 살짝 흐림)", True)
+                    if checks >= MAX_PHOTO_CHECKS:
+                        return texty  # 다시 만들 사진을 검수할 예산이 없으면 지금 것을 살짝 흐려서 씀
+                    try:
+                        data, note = source.send(TEXT_RETRY)
+                    except StopIteration:
+                        return texty
+                    continue
+                return _ai_clean(data, note, v), f"{note} · ✅ 글과 일치 확인", True
+            if first is None:
+                first = (_ai_clean(data, note, v), f"{note} · ⚠️ 검수 불일치: 사진에 '{v['seen']}'이(가) 보여요", False)
+            try:
+                data, note = source.send(v)
+            except StopIteration:
+                break
     if texty:
         return texty
     if first:
@@ -356,7 +370,7 @@ SCENE_STYLE = (
     "in the center and fully visible, a little real-life background. "
     "Square 1:1, no text, no logos, no watermarks, no human faces. "
 )
-SCENE_TRIES = 3       # 장면 사진 하나당 (처음 + 고쳐서 다시 2번) — 12-07 gil: 글자 없는 사진이 나올 때까지 한 번 더
+SCENE_TRIES = 2       # 장면 사진 하나당 (처음 + 고쳐서 다시 1번) — 12-08 gil: 검수 호출을 줄임 (예전 3회)
 _gemini_down = False  # 제미나이가 결제(402)·한도로 막히면 이번 실행에선 다시 안 부름
 
 

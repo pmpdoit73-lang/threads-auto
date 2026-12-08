@@ -220,21 +220,40 @@ def test_no_gemini_key_falls_back_to_cloudflare(cf_env, monkeypatch):
     assert len(cloudflare) == 1
 
 
-def test_cloudflare_mismatch_retries_with_fix_then_pexels(cf_env, monkeypatch):
+def test_cloudflare_mismatch_goes_to_next_source(cf_env, monkeypatch):
+    """12-08 gil: 검수 호출을 줄이려고 Cloudflare는 한 번만 시도하고, 안 맞으면 다음 소스로 넘어간다."""
     fake_gemini(monkeypatch, error=RuntimeError("429"))
     cloudflare = fake_cloudflare(monkeypatch)
     fake_pexels(monkeypatch)
-    # Cloudflare 2장 모두 불일치 → Pexels 사진이 일치
-    fake_writer(monkeypatch, MISS, MISS, MATCH)
+    # Cloudflare 사진 불일치 → Pexels 사진이 일치
+    fake_writer(monkeypatch, MISS, MATCH)
 
     data, note, ok = images.get_checked_image(make_draft())
 
-    assert len(cloudflare) == images.CF_TRIES == 2
-    first, second = (c["json"]["prompt"] for c in cloudflare)
-    assert "IMPORTANT" not in first
-    assert "IMPORTANT" in second and "밥솥" in second and "Show the electric kettle itself." in second
+    assert len(cloudflare) == images.CF_TRIES == 1   # 다시 그리지 않고 한 장만 검수
+    assert "IMPORTANT" not in cloudflare[0]["json"]["prompt"]
     assert data == b"PEXELS:https://pexels.test/0.jpg"
     assert ok is True
+
+
+def test_gemini_retries_with_fix_prompt(monkeypatch):
+    """글과 안 맞으면 제미나이는 '무엇이 잘못 나왔는지' 알려 주고 한 번 더 그린다 (품질 유지)."""
+    monkeypatch.setenv("GEMINI_API_KEY", "g-123")
+    prompts = []
+
+    def gemini_image(prompt, must_show=""):
+        prompts.append(prompt)
+        return PNG
+
+    monkeypatch.setattr(images, "gemini_image", gemini_image)
+    fake_writer(monkeypatch, MISS, MATCH)
+
+    _, note, ok = images.get_checked_image(make_draft())
+
+    assert images.GEMINI_TRIES == 2 and len(prompts) == 2
+    assert "IMPORTANT" not in prompts[0]
+    assert "IMPORTANT" in prompts[1] and "Show the electric kettle itself." in prompts[1]
+    assert ok is True and note.startswith("제미나이 생성")
 
 
 def test_cloudflare_failure_falls_back_to_pexels(cf_env, monkeypatch):

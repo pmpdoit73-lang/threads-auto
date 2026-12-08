@@ -2,14 +2,18 @@
 
 import base64
 import json
+import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import anthropic
 
-# 모델 나눠 쓰기 (2026-11-24, gil 요청: 낮은 모델로 돼도 되는 건 바꾸기)
-MODEL = "claude-opus-5-5"         # 글쓰기 (초안·조회수 공식·리메이크·다시 쓰기) — 조회수에 직결돼서 최고 모델 유지
-LIGHT_MODEL = "claude-sonnet-5-5"  # 단순 작업 (사진 검수·캡처 읽기·댓글 답글) — 비용 약 절반
+# 모델 나눠 쓰기 (2026-11-24 gil 요청: 낮은 모델로 돼도 되는 건 바꾸기)
+# 2026-12-08 gil 요청 "API를 적게 쓰는 방식으로" — 글쓰기까지 Sonnet으로 내리고(Opus는 같은 토큰에 몇 배 비쌈),
+# 사진 검수·캡처 읽기·톤 검수·댓글 답글 같은 단순 작업은 Haiku로 내린다.
+# 품질이 아쉬우면 저장소 Variables에 THREADS_MODEL / THREADS_LIGHT_MODEL을 넣어 코드 수정 없이 되돌린다.
+MODEL = os.environ.get("THREADS_MODEL") or "claude-sonnet-5-5"        # 글쓰기 (초안·조회 공식·리메이크·다시 쓰기)
+LIGHT_MODEL = os.environ.get("THREADS_LIGHT_MODEL") or "claude-haiku-5-5"  # 단순 작업 (사진 검수·캡처 읽기·톤 검수·댓글 답글) — 가장 싼 모델
 USAGE_LOG = Path(__file__).resolve().parent.parent / "state" / "api_usage.jsonl"
 USAGE_KEEP = 3000  # 사용량 기록은 최근 이만큼 줄만 남김
 PERSONA = (Path(__file__).resolve().parent.parent / "prompts" / "persona.md").read_text(encoding="utf-8")
