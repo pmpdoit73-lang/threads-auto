@@ -1,0 +1,98 @@
+{
+  "id": "20261209-080211s",
+  "created_at": "2026-12-09T08:02:11.600537+09:00",
+  "publish_at": "2026-12-09T13:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "크린랩 롤백 25cm x 35cm",
+    "rank": 5,
+    "category": "주방용품",
+    "price": 7270.0
+  },
+  "issue": "생활정보: 롤 비닐봉지 한 장씩 뜯을 때 끝이 말려 한참 헤매는 이유와 깔끔하게 뜯는 법",
+  "angle": "롤 봉투가 끝에서 말려 뜯기 어려울 때 쉽게 뜯는 요령과 한 장씩 쓰는 보관 팁을 몰랐던 점",
+  "category": "주방",
+  "subject": "롤 비닐봉지",
+  "subject_en": "roll of clear plastic food storage bags on a perforated roll (kitchen roll bag, 25x35cm, 500 sheets)",
+  "hooks": [
+    "롤 비닐봉지 뜯다가 왜 항상 이 모양이야...? (8/10)",
+    "롤 비닐봉지 한 장 뜯는데 5분 걸렸다니까...? (7/10)",
+    "롤 비닐봉지 이거 원래 이렇게 뜯는 거래...? (9/10)",
+    "롤 비닐봉지 끝이 안 보이는 거 나만 그래? (6/10)",
+    "롤 비닐봉지 다들 어디서부터 뜯어? (5/10)"
+  ],
+  "text": "롤 비닐봉지 이거 원래 이렇게 뜯는 거래...?\n근데 방법 듣고 좀 허무했음ㅋㅋ\n끝이 말려 안 보이면 롤을 살살 굴려서\n한 장 끝만 살짝 빼 두면 된대\n낱장 점선 따라 쭉 당기면 깔끔하게 뜯겨\n다들 어디서부터 뜯어?ㅋㅋ",
+  "image_prompt": "A roll of clear plastic food storage bags (kitchen roll bag, 25x35cm) sits in the center of the frame on a kitchen counter next to a cutting board with a few sliced vegetables. One bag end is slightly pulled out and curled. Plain home kitchen, taken casually with a phone, slightly off-center, ordinary room lighting, no people, no text, no logos.",
+  "photo_query": "roll plastic food bags kitchen",
+  "product_keyword": "크린랩 롤백 25x35 500매",
+  "tone_check": {
+    "ok": false,
+    "reason": "글 자체는 광고 링크 없이 살림 팁 형식이지만 '방법 듣고 좀 허무했음', '대상은 크린랩' 식으로 특정 제품을 기준으로 체험한 듯 말하는 어조가 있어 지어낸 경험처럼 읽힐 수 있음. 또한 '원래 이렇게 뜯는 거래'는 전달받은 정보라 기만 후기는 아니지만, 정확한 사용 경험 표현은 피해야 함."
+  },
+  "products": [
+    {
+      "name": "크린랩 롤백 25cm x 35cm",
+      "price": 7270.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7825654282&itemId=22919691638&vendorItemId=86693839978&traceid=V0-113-504c52a37707b820&pt=0&slot=5",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/392545394552626-29401e94-bf64-47f1-b757-343fa07496fe.jpg",
+      "rank": 5,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "크린랩 롤백 25cm x 35cm, 중(M), 500개입, 1개",
+      "price": 7270,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7825654282&itemId=22919691638&vendorItemId=86693839978&traceid=V0-153-504c52a37707b820&clickBeacon=753c0fc0-f35b-11f1-8f7c-16e4eeb159fb%7E3&requestid=20261209080235875037655998&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/1pUCiZuCiWF8Svxd1ha40xv9XawwCYWY7z51xWZGo3IfnP7jF90JM-GhqQy27osasxwlsN8do1HT5_cJkUIssTMEEKISiowcim-HlaPE38owWC-l7E4q7G-sXEpPEXmgNZHkXeljNWlt1F3Vb6BSNHT4uW8P1gEbZ3Pm6UhtcKLuy-t5BxC8RZzIufaz1bxu6TmWyJVLyd_6gKPr3lAxJ_ANId6TTNyLvgZbllt-KHrYwy2I5P9-V8qmzbfVacC22bc_3zKnfOpuv6iMzSjiFmHa5CttVpvaiGvYI40r8dxD2QXFM2QPGrM14JP7CCoB4gas_KGytR2ELz64TC3PSYSuQ9QY05W3H2k14zuYf3xfjEkWcz0jBLb2K6xILZEVaJbE180Jthvzyw3fctUTgC0CgSORG6xIj5Bu73Pfsrq-WhY93uWt6YWu3iWXE1ysXyWHtm3veVFtIZSAkr4eev4cAfCiNlMMKYuYWZG7mXKQJFTYQ8CEYOoL41afgqx7gzn1JFyXf_I="
+    },
+    {
+      "name": "크린랩 크린백 롤타입 25cm x 35cm, 중(M), 500개입, 2개",
+      "price": 14040,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7852093970&itemId=21404390070&vendorItemId=88460966200&traceid=V0-153-aad3856f7f1eefe1&clickBeacon=753c0fc0-f35b-11f1-8c03-a46e4b30fae4%7E3&requestid=20261209080235875037655998&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/gC6dofp9685evADegPSoe-062DIypamU1_UBnjHwxfaGjliCw3aS8g7DOEnrjIZopA4L1Ta5h2VBvSagD0zWJLZS9YwLgXZpXqcElwKRuUIKmfrD8Tm0qr2nK4YXJyVhQyyDNjWx6hjq4i6eDOEBVtjuph2TOleMFi0y7bXz5OEe57G7eFXiIttMRtqII6CVvJpjMiFSN7Q6F-JUdAkTHQ1vxq-oVIFL7Jae2YCS7PVYS64QoPNseV0Sx0OhXa40UbVKaVyTSBdbwHGBUDBw8mphLq46wqsP1SKrJtr9_M8ymXWmhfzCWZfZv1pNDFnzbbsjlNV3azv-PnHIYjtaHcOWhKyXBM512psSoYfd8MO0hpcT1lhPDhLYSCKhynOkhGpClNr57TcV-l9kOBNGdeJVlTd-XNsnXXN-jwrLpae0ahLRzdDsaNiDDb1piLQA3q1W8Hqmq4_MLKJXVlyi6r0XLJLn8DhvEMXGJvnq_45d2guxjsEowb2SO8N_p92CdEvojVrFwRwb"
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 글 자체는 광고 링크 없이 살림 팁 형식이지만 '방법 듣고 좀 허무했음', '대상은 크린랩' 식으로 특정 제",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxiNGKvLuD-qq-GDeBd-ld8-uyAAAsIjAALz4clUH_iwGWj4CNI9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxiNGKvLuD-qq-GDeBd-ld8-uyAAAsIjAALz4clUH_iwGWj4CNI9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxiNGHM2cgU8ezo-A_Hhqr9UQBEAAkUSaxvz4clU8mGqXimYo5IBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxiNGPCXUrR5tsd21T8K8Dm7KN8AAkQSaxvz4clU3j5ix-JDsZEBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxiNGICpOIbc3_i1QOXO1mcuTl0AAkMSaxvz4clUythrF1fck78BAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 589,
+    "has_photo": false
+  }
+}

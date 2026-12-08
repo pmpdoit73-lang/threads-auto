@@ -1,0 +1,53 @@
+{
+  "id": "20261209-0801",
+  "created_at": "2026-12-09T08:01:05.567791+09:00",
+  "publish_at": "2026-12-09T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 전기장판 아닌 — 김치냉장고 아닌 → 에어컨 필터 아닌 → 전기밥솥 '예약' 버튼으로 밥 지을 때 쌀을 물에 오래 불려 두는 습관",
+  "angle": "밥솥 예약 취사 때 쌀을 물에 담가 둔 채 몇 시간 방치하면 쌀이 불어 밥맛이 떨어진다는 걸 모르는 손해",
+  "category": "주방",
+  "subject": "전기밥솥",
+  "hooks": [
+    "전기밥솥 예약 취사 30년 동안 이렇게 눌렀어... (8/10)",
+    "전기밥솥 예약 걸어 놓고 자는데 아침 밥맛이 왜 이런지 몰랐네ㅋㅋ (7/10)",
+    "얘들아 와, 전기밥솥 예약 취사에 이런 함정이 있었어? (6/10)",
+    "전기밥솥 예약 취사, 원래 이렇게 누르는 거 아니었어..? (7/10)",
+    "전기밥솥 예약 눌러놓고 쌀 불린 나 뭐 한 거지? (8/10)"
+  ],
+  "text": "전기밥솥 예약 취사 30년 동안 이렇게 눌렀어...\n밤에 쌀 씻어 물 가득 붓고 자기ㅋㅋ\n근데 예약 시간 동안 쌀이 계속 물을 먹어서 퍼진 밥이 될 수 있대\n난 이제 불림 시간 30분쯤 계산해서 맞춰 둬\n너네는 예약 몇 시간 걸어?",
+  "subject_en": "electric rice cooker with a delay-start (reserve) button on the control panel",
+  "image_prompt": "An electric rice cooker is clearly visible in the center of the frame, lid closed, with its control panel buttons showing on a kitchen counter. Looks like a casual phone snapshot taken at home in the evening: a plain Korean apartment kitchen, a bag of rice and a measuring cup beside it, slightly crooked framing, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "electric rice cooker control panel",
+  "product_keyword": "전기밥솥",
+  "benchmark_note": "국자·드럼세탁기 글의 '30년 동안 이렇게 ~했어...' 첫 줄, ㅋㅋ 섞은 실수담, 난 이제 ~해 경험 말투, 사람마다 답이 다른 마지막 질문 형식만 가져옴",
+  "products": [
+    {
+      "name": "쿠첸 마이컴 보온 밥솥 6인용, CJE-B0601, 혼합색상",
+      "price": 98000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1581693&itemId=6910728&vendorItemId=3009170365&traceid=V0-153-bfa32a25cd8ddfa4&clickBeacon=52cf3200-f35b-11f1-b317-e005bdb20530%7E3&requestid=20261209080138174266747480&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/wXtr5ZJ5aEVV62hwwRKi8512QN6aB5F200zgg4PTq8V840__EdyN2FspWm5u0db29jHGi8s6IR9y6pUzEwcFRo_TE0whW7ZM5zEWSl1bvDyfVWqDUB_pfVvDqklQ0jmHYNH62jEFLkHxHt78XAXRRbjSDa41NvSIcwDPlM7I7TDzwIvln0rCMdxDkuR1hOKIaXICBzC97iheUD7O0unrCxtYephnjqvN-qcZ6vxU7Bv5jnCVH_niJYzuB84UFSUYxpWjFw7bpPdflfa8hxAjnLTInj2EuSE7_Y4GqrLRj5mE2Htp4UmTFpof4oSKIYcqK8zc1J-fnm96-HQByrzFyPyxLjjGSE3IndbIV387-wa_UmHC1P6MeU8dXEEztPWSNo_J3BV7sZURZBJNuQfopODxCV_3Pk9Hq0aRbCiA-9vI5NGvlsfw61ZjQ4tV6lWukb4Va1zVAtIlZwyflKg6XZEI5TNjSSmZb_XGt_9q0rbOp9pXhPFf4hB5j2CiRW13F0j3OsDDmCMqnBkOpvI1RdAgLm8VwEIvAXy2WsPG"
+    },
+    {
+      "name": "대웅 모닝컴 취사 보온 전기밥솥 4인용, DW-RC320, 혼합색상",
+      "price": 30900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8327026885&itemId=24038750793&vendorItemId=94472405909&traceid=V0-153-ab503409312065c8&clickBeacon=52cf3200-f35b-11f1-b420-fe96cde2eee4%7E3&requestid=20261209080138174266747480&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/-ZMEssnYPi_LBxxJ-ZjChdP3D9GmOGdP9dJpO2FJXtSMwIM5_1UjxhEcE2pwhekmcARWBH0i36sHsFdDi-DLNOigpJ4hYbHbBjW_jSFsLW-LVQvKgJ_4VIvCe5pVnV296dfmJ0xN8jPjHhDexGQxD3Wx4zmmWGU2J0q8O32-9h4u-0LDmlyRxRQg4SzF91wmJhu4VUpo2ME66SGDfH3QjPl3JroPnGw3TOQJxLIybm7Pw5kA-J5zz5LDU82uXwLbIyEPNEjFeK99EtFdg6gYkoE4Eo3Tfq3fC0InI7zGaO6vnMj1EcBsAeZrjIXwU92-HOH3u1rqx2_7suG1L7yW6sWQsn6O3eygJ2rkDFwTcX8Df-PXIswcGAyMoxWG0j4A4HCB7RAwjcw0g4_WfbnpZ8kG0_OLvgZT4w154sTqHtAf6xnDCrbAJqF72U5T3Vv38DR0GoLTKjY3LG1-v1ut5984jGZ7NwMi2Ob-rI8qOatwHgkHT-igyaUny-a3ngHdeXheCZAFzyA="
+    },
+    {
+      "name": "쿠쿠 전기보온 에그밥솥 6인용",
+      "price": 65430,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1868813621&itemId=3176343489&vendorItemId=71163814309&traceid=V0-153-ff2745999eb05cd5&requestid=20261209080138174266747480&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/J3iwP_EowMpXz95TJ8bUcKLT4z0qpzOphbukPe8HsjjIaeY4aPqujHWzGsA3BaLv_pkJv-dYwwB35rU6UaxL8hSPB5xZJqwWZUF9GicRO_s4fysrPQNeNBOzjvtHd0R40HaSb4aoHdeU-brFyhf4PXsxaD7EcS7CALsYWJlL1YAy-I7tDWs2KNFhbWM-h5cUMF8VbgHt26tdbg2FiUNW4qbmCv4we68sJ2RJjfQ_DrriS9dxrXi4ZuUfJAGjyv5CM_7rS31vk0-Qpdfynxrku60BrvyZThbz6js0UCu1c-j1gXzWtuEHsjVkmOD8lIwdqaSUtk5yEyScieBlDfiBwiIzcEMptK6Xe76jqtBrF1rEdDcPD4RhPGhcYyD6RJniY5PfTGpXRp8ezJZQDQ3x1iNKkf4IOuqct5Ocq8PTfCFvZ0H2uqAWdCHzYClDZhrXVJ-ETSqRAdnKRPNTr-kQbwAmPgZd-XMHLm6kScswDGeE-_-7A90PxZ0bJCZuIccetiizQtFcb3cCovMjp68gTKSv1c6MnWOOC39vYGZ3yK9cx9LD"
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 584,
+    "has_photo": true
+  }
+}
