@@ -1,0 +1,53 @@
+{
+  "id": "20261208-1401",
+  "created_at": "2026-12-08T14:01:07.641111+09:00",
+  "publish_at": "2026-12-08T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 칼 쓰다 도마가 미끄러져 곤란한 상황 — 도마 밑에 젖은 행주·키친타월 깔고 쓰는 습관",
+  "angle": "도마가 미끄러져 손 다칠 뻔한 위험과 불편을 몰랐던 점을 집음",
+  "category": "주방",
+  "subject": "도마",
+  "hooks": [
+    "도마 30년 썼는데 나 뭐 한 거지...? (8/10)",
+    "도마 밑에 이걸 안 깔고 썰고 있었어...? (9/10)",
+    "얘들아 도마 밑에 깔면 미끄럼이 싹 없어져? (7/10)",
+    "도마 쓰다 손 나갈 뻔했는데 이유 듣고 소름... (8/10)",
+    "도마 미끄러질 때 접시 받쳐 쓴 거 나만 그래..? (6/10)"
+  ],
+  "text": "도마 밑에 이걸 안 깔고 30년 썼어...\n양파 썰다 도마가 쓱 밀려서 식겁했지ㅋㅋ\n근데 젖은 행주 한 장만 깔면 안 밀린대\n난 이제 물에 적셔 꽉 짠 행주 깔고 썰어\n너네 도마 밑에 뭐 깔아..?",
+  "subject_en": "wooden kitchen cutting board on a kitchen counter with a damp dish towel folded underneath it",
+  "image_prompt": "A wooden kitchen cutting board sits clearly in the center of the frame on an ordinary home kitchen counter, with a folded damp dish towel underneath it and a few cut onion pieces and a kitchen knife on top. Casual phone snapshot taken at home, slightly crooked framing, ordinary indoor lighting, a bit cluttered counter, no people, no text, no logos.",
+  "photo_query": "wooden cutting board kitchen towel",
+  "product_keyword": "원목 도마",
+  "benchmark_note": "내 글 '국자 30년 썼는데' 형식(첫 줄 이름+30년+말줄임표, 경험 말투, 숫자는 없지만 끝 질문 '너네 ~어디에..?')과 벤치마킹 글의 셀프 디스 구조를 가져옴",
+  "products": [
+    {
+      "name": "ONDO 양면 스텐304 원목 나무 도마, 1개, 혼합색상",
+      "price": 58000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9693499504&itemId=28992885918&vendorItemId=95921562961&traceid=V0-153-65b73dbe2e7a077b&clickBeacon=79fcf9d0-f2c4-11f1-9c59-241b9823885c%7E3&requestid=20261208140149845285058279&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/HN_bQ1aln9WNV0iAHDK19tiUzZN4BOD4BDnvrJnfF5wssvRhGSHgHxTNk91vgHAE6TtKxhEP0fItwFZlyxvM4dxckxdChwmR1-f3QpkJ-i-HjburMBk0j4Z6UeswG4maKlkm_aWPXb5JOGcpYWDLuGYxkmodcJ9T7lHO6Y9gwDkEkzdzf-C3O9kpFjAA-eBED8Ve1Q2I52HwGYJQHQ0Dny475fL1xPerW-oZezIWH8RHPIeXk3gl-NPgs7ffCvsND5gqLARbfDbGDepojPsSvTzun2kIXNUWp5Rq7TBefPt0v3FDlgQTjyneqHhv4ZrS9ARy5iXia7XvWiqsnUSJqtF7DSl1qc7POFNW10axdvJOldjF1xfD7l_hpsGnhb7INmhv8DOyUVjg8vVnYbQaCvyG3HS8lnCBXhKFTssltPB1xPRGARbl_cMYXSKWkAqxYJ5Gmm_7x8876E6yg5SQrHJD7OcuYbXztR_8LZtqbBJtO4jCryvB6y8ujYcwXtEHaQuMZ3YnyTTeiB7t5R88ns5Vmj13YKB5"
+    },
+    {
+      "name": "엔드그레인 도마 패키지 항균 나무 원목 도마 4종세트, 대도마, 1세트",
+      "price": 59900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8787738085&itemId=25574599961&vendorItemId=92565654724&traceid=V0-153-09881dc26514a773&clickBeacon=79fcf9d0-f2c4-11f1-bc24-4e721ec055c6%7E3&requestid=20261208140149845285058279&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/p-NxHaGYafifWdYQp063ppr9y_x_5QIDsEFPiKR4rt2dwh-l5DMYKA6JZcs-SmahYSLFiQbWSfbRnb8ltfu2F09POzB0XGzIAzlrd9A71XQVTTeYv_4k3nHa4aL7erH0vT4-u-I0SbYNDUjk4ZpceW_Q0EcKNCLCKQob4e1l_suOIBRWvTx8EA6BQn0kkMYFLNa1fkB4DS9XsUAiCErpir2Z1_XBeLOUnX-5R80_ESBVyI6ygpW310FTtVrKCyd6yF_kuHlR5ufcYXjEYc1svhPkRS6ww2m276dwGuJRNobxPVWoQ9Kw5wh83gZYYa_qHKU6lrUCzCXjS6TUl4he8-Z4GnfW_3SNu9qopu2UMCtIYooMzSiXNsgvjE_on4ooXSqDaFxvcH-AfSpD5-Dnvy85SRI_en0n73uZdBKdtuJkh-7xDEJD5DA1xNcCYMIDch5yqqPKLbxfeziZ8sZ8xK94PMr_pSbxqK47SgwrHA3aXNtzK5FU41vx1A-nzgJcyL1LFbfqLDz8tgk2qCSCMI0QYm5TM0UC"
+    },
+    {
+      "name": "WHH 무봉제 원목 걸이 가능 고급 원목 도마",
+      "price": 17990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9699622841&itemId=29015057985&vendorItemId=95943065492&traceid=V0-153-1f67a74c337e78a6&requestid=20261208140149845285058279&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/N-ETYCiHgBj1aa76N_MsNqNVEhGZDCodbQ1bV-F8OR7UIE1QPqeXT1jdCRN4LQFZbKgRczqDtyIlohbw5GKZ-iGTdx1e0YWky2RpuJqtnjzbDZh-uNeJkacVQLVCBELubZfuhmhORjM64JNocgoQfuOaX65I7SS6lyAvDoHh-l892Npq-oQG7ts3Hq8eSGYQor48E5DhX7Lz8p8Q2_-ei6DIPVMSeKT6GISC2zxzHf_Z16KjdGL6ZzhjBeKBkv0xiE8Bv6VrUWlyU8PIKq6Y6-7b22ToRb9dqPfYTCFniv_ALWD0CVumHMD0ujarr2lK_RAjrWPMF6Ung-PTlR_nnPFOIyo7TOopUuSpVFkKJplh0I_REosn6UnpD8LZYeXc23AERjo-vj3wppIbMre-6eYg1tkPAjPtA5yrqWSQWXtAwHVa0_D2k--NiNFUF5UCybqomexEcbMzSnOrL1h3iJTOhDpKmLp961UYzcDux_0h6WGKzT-c1YEuVeau-Oxgdy0fRns9BXhIBhwkVjhYvR2c5VKsm2BwExMIt9E_g3sg2xEz"
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 573,
+    "has_photo": true
+  }
+}
