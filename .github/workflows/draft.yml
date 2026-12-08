@@ -59,6 +59,9 @@ jobs:
           BENCH: ${{ inputs.bench }}
           BEST: ${{ inputs.best }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # 비용: 비우면 글쓰기 Sonnet·단순 작업 Haiku (src/writer.py 기본값). 저장소 Variables로 코드 수정 없이 바꿈
+          THREADS_MODEL: ${{ vars.THREADS_MODEL }}
+          THREADS_LIGHT_MODEL: ${{ vars.THREADS_LIGHT_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
