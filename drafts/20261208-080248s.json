@@ -2,7 +2,7 @@
   "id": "20261208-080248s",
   "created_at": "2026-12-08T08:02:48.145954+09:00",
   "publish_at": "2026-12-08T13:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -94,5 +94,9 @@
   "message": {
     "message_id": 567,
     "has_photo": false
-  }
+  },
+  "threads_id": "18140658022637453",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DgrGUGagKOV",
+  "reply_id": "17918498874471764",
+  "published_at": "2026-12-08T13:02:14.485521+09:00"
 }
