@@ -64,6 +64,12 @@
 제미나이가 한도(429)에 걸렸을 때 한 번 더 시도해 보는 자리로, 넣지 않으면 지금처럼 바로 Pexels로 넘어갑니다.
 토큰은 Cloudflare 대시보드 → My Profile → API Tokens → Create Token → **Workers AI** 템플릿(계정 읽기 + Workers AI 실행)으로 만듭니다.
 
+## API 비용 (2026-12-08 gil 요청: "API를 적게 쓰는 방식으로")
+- 모델: 글쓰기 `claude-sonnet-5-5`, 사진 검수·캡처 읽기·톤 검수·댓글 답글 `claude-haiku-5-5` (`src/writer.py`)
+  - 바꾸고 싶으면 코드를 고치지 말고 저장소 **Settings → Variables**에 `THREADS_MODEL` / `THREADS_LIGHT_MODEL`을 넣습니다 (예: `claude-opus-5-5`).
+- 사진 검수: 사진 한 장에 Claude 호출은 최대 `MAX_PHOTO_CHECKS`(4)번까지만 (`src/images.py`). 맞는 사진이 나오면 그 자리에서 끝납니다.
+- 호출 기록: `state/api_usage.jsonl` (모델·토큰 수만, 글 내용은 안 남김). 한 줄에 `date`·`task`·`model`·`in`·`out`.
+
 ## 바로 시험해 보기
 Actions 탭 → **초안 만들기** → Run workflow → 텔레그램에서 `🚀 지금 게시`
 → Actions 탭 → **버튼 확인 및 게시** → Run workflow (기다리기 싫을 때)
