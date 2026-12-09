@@ -1,0 +1,98 @@
+{
+  "id": "20261209-220227s",
+  "created_at": "2026-12-09T22:02:27.030461+09:00",
+  "publish_at": "2026-12-10T08:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "코멧 니트릴장갑 화이트",
+    "rank": 8,
+    "category": "주방용품",
+    "price": 7290.0
+  },
+  "issue": "생활정보: 양념·기름 만진 손 냄새, 일회용 니트릴장갑 끼는 일반 팁",
+  "angle": "양념 만진 손 냄새가 비누로 몇 번을 씻어도 남아 불편한 점, 얇은 일회용 장갑으로 손에 안 묻히는 방법",
+  "category": "주방",
+  "subject": "니트릴장갑",
+  "subject_en": "box of 100 white disposable nitrile gloves, powder-free, medium size (thin single-use gloves, not rubber dishwashing gloves)",
+  "hooks": [
+    "김치 버무리고 비누로 세 번 씻었는데...? (7/10)",
+    "나 손 냄새 때문에 밥상 앞에서 뭐 한 거지? (8/10)",
+    "니트릴장갑 끼면 된다는 말, 나만 몰랐어? (6/10)",
+    "양념 무친 손, 세 번 씻어도 냄새나던 이유 (7/10)",
+    "니트릴장갑 얘기 듣고 웃었는데 내가 그러고 있네 (9/10)"
+  ],
+  "text": "니트릴장갑 얘기 듣고 웃었는데...\n나도 양념 무친 손 세 번 씻고 있네\n그래도 냄새는 한참 가더라ㅋㅋ\n이럴 땐 얇은 니트릴장갑 끼면 편하다더라\n양념 안 묻히고 무치면 되니까\n너네는 손 냄새 어떻게 빼?",
+  "image_prompt": "A box of 100 white disposable nitrile gloves in medium size sits front and center on a kitchen counter, a few gloves pulled out beside it. Behind it, a bowl of seasoned vegetables and a plastic container of red pepper paste. Ordinary home kitchen, shot casually with a phone, slightly crooked framing, plain overhead lighting, no people, no text overlay, no logos.",
+  "photo_query": "disposable nitrile gloves box",
+  "product_keyword": "니트릴장갑 100매",
+  "tone_check": {
+    "ok": false,
+    "reason": "상품명(코멧 니트릴장갑 화이트 관련)을 간접 언급하며 추천 톤이라 광고처럼 읽히고, '나도 양념 무친 손 세 번 씻고 있네'는 직접 겪은 듯 지어낸 경험이라 기만 광고 소지가 있음. 살림 꿀팁 정보로서 생활 요령도 구체적 근거가 부족함."
+  },
+  "products": [
+    {
+      "name": "코멧 니트릴장갑 화이트",
+      "price": 7290.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5471859034&itemId=8410641923&vendorItemId=75698278665&traceid=V0-113-1921e79483ddc1ad&pt=0&slot=8",
+      "image": "https://image12.coupangcdn.com/image/retail/images/1346809547486-d04d6dbe-92ce-4539-9857-a16e1756b25c.jpg",
+      "rank": 8,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "아이즈핸즈 니트릴장갑 일회용 식품용 위생 청소 100개입, 1개, L, 화이트",
+      "price": 6500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9627119370&itemId=28752023760&vendorItemId=95690922687&traceid=V0-153-ffac1d1bf7681a1c&clickBeacon=d81de120-f3d0-11f1-893e-2c87cd9e43a4%7E3&requestid=20261209220252863073436792&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/iupSrZchZSqdO0YUiu1GKFeg6eSZP3_v--LK8uAjkgm6V4kQBwAO4k1DScv8kCkqdF-shlHGa3QXvY3fRVdZ683Azbf1p5_DF2WppUxIj44UKLAubVoh0QCKf6DBT-MPnawHLCSydnoUzVsWTsM8bqCRbBc2PLuM8zlRg_dpWuF8s5S4nqVxtdfb7Ids8KMnEIk2dGGjfeHGNzRENTLyXvILOytXkFkDnUpIEn5OK6hI89I6QMlYLVRPQt9PgFbbIxp_XiSNnuuiUO0f_LoNGNO3gh8vi-QhSL18mUnH0SF2bTfbwoBgu_ms3pZtGJFyykxNKhVlwDYmczfI-8h3E8xBBEkdVSbjxt5P_80ckFsRLwj8uWNIbgzhFJrfsRxjxl30FttCRHgxClHw8Q5n3u6QMv2it86wihm3oNhCLLf3duWFPG3g7HhEKLdMC-3CvyeBzkQK38sSI0mPkP_7FMnwMghGXSPEqxeNoDr-5-7rwthZniTQCWBSPZljYBogYlc6azsMy3sJQsOWTsTSSHuddSkYZFzc"
+    },
+    {
+      "name": "퓨리트 프리미엄 다이아 두꺼운 니트릴장갑 정비/세차 겸용 미끄럼방지 100매 고중량, 블랙, XL, 1개",
+      "price": 18500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9715341686&itemId=29070457612&vendorItemId=91929706629&traceid=V0-153-0e8550f5bdeb7461&clickBeacon=d81de120-f3d0-11f1-98fb-f35cb4991e81%7E3&requestid=20261209220252863073436792&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/U2xvcPw0FbBYHPNFUzSuQ5Qitg1YIeJvQcwxVv09hoK-sNICWm6adZNBro8oqxxErsCavSK9nHYRkf10OObyOiU6U6ZosGbL1MdDP2ahl2-6N2ByjyhVKzwR1jI8ELlgdJnCRgHStS6I5-a4vX01SxnDYH5Zg_LsdWXAGbmMeBez7-iHmLfGnDAiuNfokAtXHMnu_AAAqH1FMsr_gXUdYJDEaMaf5pNqaPwnRXCIEPXqxt2yFxTXR8mTSNyHKHqw-Tmq8gBJqAhyFYP6qHocoCQpnS_pxD1LGVTsdAvTOQDHNXCBSuut6LPfmiDGGZIDT_XSuAWtsVmE12o1dZRQbUBuCYIU7IhwAxLf09OO6eMiFMss6u3r5aXYiV-l5Y3Y_OFGUkGcA_nB6Blalzggj5JD1zT987LWbntZzqxrWtFSF7CpzXR8bpEmDBSoaDkRIUAQW7h1QVpBbIJOkRtciinYs-oFjUiL9C_fRONuBnDBjAqoqUoDX6V-6YOb0hNZynboV8N4_ScJEu2GYccU7rmawE9xd_xo"
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Kafeel Ahmed) · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 상품명(코멧 니트릴장갑 화이트 관련)을 간접 언급하며 추천 톤이라 광고처럼 읽히고, '나도 양념 무친 손 세",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxlSCxUjAAHo8uSmLjx59e4wtleRAAL6JQAC8-HJVHvPfbJ-DlfwPQQ",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: 제미나이 실패"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxlSCxUjAAHo8uSmLjx59e4wtleRAAL6JQAC8-HJVHvPfbJ-DlfwPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxlSCyawG_shKfpmMcqnQ0e1mKIAAuwTaxvz4clUIeKiASjDmqcBAAMCAAN4AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxlSCyxzPU3Add6wnnlr3vrSzScAAu4Taxvz4clUFoDeD7FOMfcBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxlSC9-yOd5PmZ0fQLUpHDXG5gEAAu0Taxvz4clUyX4WoOlhLDkBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 605,
+    "has_photo": false
+  }
+}
