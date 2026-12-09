@@ -1,0 +1,53 @@
+{
+  "id": "20261210-0801",
+  "created_at": "2026-12-10T08:01:25.690429+09:00",
+  "publish_at": "2026-12-10T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식: 에어컨·가전 말고 — 전기오븐 아닌 '전자레인지'로 음식 데울 때 늘 최대 출력·시간 길게 돌리는 습관",
+  "angle": "전자레인지를 늘 한 번에 길게 돌려 음식이 가장자리만 타고 속은 차가운 채 다시 돌리는 손해",
+  "category": "살림템·가전",
+  "subject": "전자레인지",
+  "hooks": [
+    "전자레인지 30년 동안 이렇게 돌렸어...(9/10)",
+    "전자레인지 데우다 나 뭐 한 거지?(7/10)",
+    "얘들아 전자레인지 이거 몰랐어?(6/10)",
+    "전자레인지 늘 3분씩 돌리는 사람 나뿐이야?(7/10)",
+    "전자레인지 가운데만 차가운 이유 알아?(6/10)"
+  ],
+  "text": "전자레인지 30년 동안 이렇게 돌렸어...\n밥이든 국이든 무조건 3분 한 번에 ㅋㅋ\n근데 한 번에 길게 돌리면 가장자리만 끓고 속은 차갑대\n난 이제 1분 돌리고 한 번 휘저어서 또 1분 해\n너네는 몇 분 돌려..?",
+  "subject_en": "household microwave oven with a bowl of rice and soup inside on a kitchen counter",
+  "image_prompt": "A household microwave oven is clearly visible in the center of the frame, door open, with a bowl of leftover soup inside, taken casually with a phone in an ordinary Korean home kitchen, slightly crooked angle, everyday clutter on the counter, plain natural lighting, no people, no text, no logos",
+  "photo_query": "microwave oven soup bowl",
+  "product_keyword": "전자레인지 뚜껑 용기",
+  "benchmark_note": "내 최고글(국자·보풀제거기)의 '30년 동안 이렇게 ~했어...' 첫 줄, 5줄 구조, '난 이제 ~해', 마지막 '너네 ~..?' 질문 형식만 가져옴",
+  "products": [
+    {
+      "name": "로벨스 국내생산 전자레인지 용기 찜기 그릇 덮개 커버, 1개, 그레이카키",
+      "price": 12000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9681695097&itemId=28951244495&vendorItemId=95881872135&traceid=V0-153-69b6ebdc1dbebca2&clickBeacon=8688ac60-f424-11f1-9d86-98804149edf0%7E3&requestid=20261210080153762013894248&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/ZtRrzeS_m_Rf_PiSZv-f6xodGb6_AzolNcCBTKe-5Vi1xFAH0mTGQTL7r6gXIgmZC68h3pu-z2YIS48Mq14b-S_DwfV2d-jNT0l6GAdBaTG3KoIn4-lL004RayxvNGgLGf6AcynJLDVttQs6GywfLGJvRjtuQHmfpsFOsvLlBAqAFy-0BJCFlNGzkRfcSCIhSjj3VV6LAl6Ad7oqlfVcUNWwKw_IfxNbx5hkaXCWfy4GrzLNVwtqJ4gX0-5ObIl8Kc9ZdM-NN1oQ7u9i01-mU5w1pjKmPbRB7mDtTV6XYooBYGPiwOEyEoWdNBCJJwGL4Bcgxx7VSVb1aFII5dckLc1jwlBg5-tSm0f52hNG_iKIWF3wRoKVzYEqpEvdO0AqelcnDAb-Q10DqZPfWvBNTXgmZVP0sTsY6jWgnnDaTadMJQZB4ODmAXzbEAIUEVfa5mndasJZgd6x3V6AUE9THpB3xM-aVuqwjeeRw3KOzudHbJODG9LrxWJQA4o4F4yRGL0xtI6ezyw5bQkj5YjOEZaWSezK4HHe"
+    },
+    {
+      "name": "국내생산 벨로튼 전자레인지용기 전자렌지용그릇 푸드커버 환경호르몬 불검출, 1개, 애쉬 그레이",
+      "price": 11800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9333600405&itemId=27675048790&vendorItemId=94638849756&traceid=V0-153-2633eeca0b1db071&clickBeacon=8688ac60-f424-11f1-8172-51197a3471ca%7E3&requestid=20261210080153762013894248&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/EyMo3w9oq7XGyn0tExAlp02mg7ilLjOBy4PvLvTwS-NvqIFm0oENz_oB19QF2QG5L3jDbQnP_L-p4VJev-phN8r0mZWSayIwCgy66eUTCcADZJJiFH7Okz7lcAjVLiBTAGG0xb9pEdUFbgo3tW0ONYsWfJaMa2P9Po30rn_hICpmJKatnp1Zg0gPtDNgMl6jeSJs1YhPRdaqh00aoGyy0dGkMHIjkRvnDpjC36cnnKGZXKfrrrULsYPUqxjFrT-82VS0O7cpyuWKXZzmDfQNBAxBoPC6TdKjyZrXpAdRwYtOoALnxydJWshEfa_HDeyLBh8cfM2cs6A5tI_SHjFiSlLCmFioC3jKyvfQqevAfIu4QkDZgyLQe76XXTtyRQRv7cBzmUbhcRlvrGXFiqt5AhepBrP1ZHXp1nXa4o2B1wXPOWHhsKpYfb-eMNr1WJOgHB_zaceIQ6sr0BWjwf9WlvHetoyQe1AQmRi9vDp6dTG_XRfxqcX4VmRTVIImEAQJNjJyK22VXUXDiuuKMJgweDPQe9r6Ywn3"
+    },
+    {
+      "name": "레몬글라스 전자레인지용 음식덮개 푸드커버 플랫 3종 세트 BPA FREE 국내생산",
+      "price": 9900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=279861108&itemId=888354578&vendorItemId=89048492080&traceid=V0-153-8f20cb4098e23752&requestid=20261210080153762013894248&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/hMfNeqwisykGQOduhCpgHsrFP1eEZsr3BTChhcToyZesGnGOvEPJDnff97imowP3DhTn5ij1lQcqW-rfBfxnSHSjw8L3Oqbn4a0egZ_wfrrNcfBVhSRWniytDRDTAhUi37X_6bNsevRh2JBFkskxgLc0pB3k-BH2tgazBE8jYznC_YYiskHPLZuDHVC8SBRB48D9YxKmOL7Vc9PcBiwEvMVHfLJ_8g0Mp2thL10cNH0g-nOgCTckqQaBiljsDZjEMizrlmycDndbZDRAUb-YGb5wqmJdwAc5wIyzDyj4HKMyUkDElqcP7rPyQs5V9-vx41yjRWsfPNbBN7pwGWo6AZG4O-ULCDySnmSQOlcWc93lJPpA7HotqqWY5TNrKA9dAZZeR7J5lOusIrmlhwfI5yf1b4joQfHiqng5pqx5iV4whc1Ahx17yT1nWw1a26Mr7lMP5OIMrr_BX6EA3ItzlFRqSy-SEYovGWiE9uPt7Wo5X4KEWpvIklXb0xfjkrWPdMuP6TxY0D_anHsaf52ldPN6E0729XHeRE6-mCZEkIM="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Hakim  Santoso) · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 618,
+    "has_photo": true
+  }
+}
