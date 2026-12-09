@@ -18,8 +18,8 @@
   ],
   "text": "홈짐 프로젝터 이거 케틀벨인 줄 알았잖아..?\n근데 불 켜니까 거실 바닥에 기차길이 깔려ㅋㅋ\n코인 먹으면서 뛰는 게임처럼 운동하나 봐\n난 집 운동 사흘 하면 끝인데 이건 될까?\n너네는 이런 거 사면 며칠 가?",
   "product_keyword": "홈짐 프로젝터 케틀벨",
-  "has_photo": false,
-  "image_note": "남의 사진·영상 제거 (AI 생활 사진으로 교체 예정)",
+  "has_photo": true,
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '책, 캔, 페트병, 유리병, 상자 등 일상 잡동사니가 놓인 책상과 창가 방'이(가) 보여요",
   "credit": "",
   "products": [
     {
@@ -41,11 +41,43 @@
       "image": "https://ads-partners.coupang.com/image1/MqjkYiJTbakbog8nMpsrYBNotJNggqV-rcj5kj6nqEvGFjGWTmP1lWC5soRUGCnK_8lmPrBFDi01DYghXCjARQ4WHDfG9C1jEyNVBy0_3LKR-fZqUIwwPYHXVCetjKz5nxTOVIf13x3VgLh-I95E9gR3tSU2F3b7xAA6FsYCBJY1aF3ODUevpbJMaCYwt6iVuc2Dn3CWT8n_TCEX_u6uL8tO29rIKQqINmWYf-VVPrxIqecMMdCbggxhqH3l3386uJlDzySVef-2ah11IIDG4VLZHGCPfpAeAUUFm4J3ukv13nNPN-vaYvZvMMN3vsdPiyg9X07p1C6WIEuJvxah5GpIRWpeSAjcnDAXB3p_0dBRGGNxeEmy5g3mClK_GO9YH9GL-nqWpEdqQa2HfkWZhqsEngSw5nwwuz2TQZLlXy0WPUSCk-3oMoD1_0WK5Pu5-31EyI8cc3jVbzlt02lDC-Vt1hmd0SZ5vvEHSaWqdHba7pnN_ErvcwNXtvhzFM4xHSr8t5wLAtJXfSeGp_84zuUy8k62RdWkD47WlWHacasKoDI="
     }
   ],
-  "format": "both",
+  "format": "coupang",
   "message": {
-    "message_id": 610,
-    "has_photo": true
+    "message_id": 617,
+    "has_photo": false
   },
   "photo_ok": false,
-  "image_prompt": "a kettlebell-shaped fitness projector on a living room floor at home, projecting a colorful game track onto the floor, casual phone snapshot"
+  "image_prompt": "a kettlebell-shaped fitness projector on a living room floor at home, projecting a colorful game track onto the floor, casual phone snapshot",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxlsutMAAan3FQaqtJrBczeZ5n_QAAI7JgAC8-HJVPkjwysRk1CqPQQ",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 2,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxlsutMAAan3FQaqtJrBczeZ5n_QAAI7JgAC8-HJVPkjwysRk1CqPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxlsulraYet1w0dZpOAbnnK1TwUAAkwUaxvz4clUrW_JPWXGJBgBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxlsut1dEb9EAvKtWbLgjReXixYAAk0Uaxvz4clUlWo860osKlkBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxlsujn67zrgkk87aUcpf6ZRRY4AAk4Uaxvz4clU4ji3XTFfvGcBAAMCAAN5AAM9BA"
+      }
+    ]
+  }
 }
