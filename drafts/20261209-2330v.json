@@ -18,27 +18,8 @@
   ],
   "text": "홈짐 프로젝터 이거 케틀벨인 줄 알았잖아..?\n근데 불 켜니까 거실 바닥에 기차길이 깔려ㅋㅋ\n코인 먹으면서 뛰는 게임처럼 운동하나 봐\n난 집 운동 사흘 하면 끝인데 이건 될까?\n너네는 이런 거 사면 며칠 가?",
   "product_keyword": "홈짐 프로젝터 케틀벨",
-  "has_photo": true,
-  "album": [
-    {
-      "type": "photo",
-      "file_id": "AgACAgUAAxkBAAICXmsZZMev4QXdX4D5V2JrzZmnu7PVAAIYFGsb8-HJVMBTVNVfUieEAQADAgADeQADPQQ"
-    },
-    {
-      "type": "photo",
-      "file_id": "AgACAgUAAxkBAAICX2sZZMfORlwVEH7Jj926LnbNDdQqAAIaFGsb8-HJVJPJ6_WQ9UjgAQADAgADeQADPQQ"
-    },
-    {
-      "type": "photo",
-      "file_id": "AgACAgUAAxkBAAICYGsZZMcAAe1C08TrWOIrF5Ss23FqxAACGRRrG_PhyVRrGEFRK8_yswEAAwIAA3kAAz0E"
-    },
-    {
-      "type": "video",
-      "file_id": "BAACAgUAAxkBAAICYWsZZMfU6XhkfFusR_KVAgzADzUaAAIvJgAC8-HJVOHbUDmxmZAlPQQ"
-    }
-  ],
-  "media_group_id": "14374610493197157",
-  "image_note": "gil이 보낸 사진 3장 + 영상 1개 (넘겨 보기)",
+  "has_photo": false,
+  "image_note": "남의 사진·영상 제거 (AI 생활 사진으로 교체 예정)",
   "credit": "",
   "products": [
     {
@@ -65,5 +46,6 @@
     "message_id": 610,
     "has_photo": true
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "image_prompt": "a kettlebell-shaped fitness projector on a living room floor at home, projecting a colorful game track onto the floor, casual phone snapshot"
 }
