@@ -64,5 +64,6 @@
   "message": {
     "message_id": 610,
     "has_photo": true
-  }
+  },
+  "photo_ok": false
 }
