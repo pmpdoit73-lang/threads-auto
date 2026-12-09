@@ -1,0 +1,53 @@
+{
+  "id": "20261209-1401",
+  "created_at": "2026-12-09T14:01:35.702769+09:00",
+  "publish_at": "2026-12-09T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "가전 소식 없음 → '이거 몰랐네' 흔한 사용 실수: 오래 쓴 행주·수세미 말고, 냄비 삶을 때 쓰는 계량 대신 '라면 물 눈대중' 습관 → 전기포트 아닌 '냄비 물 양을 눈대중으로 맞추는 습관' 대신 종이컵으로 재는 법",
+  "angle": "라면 물을 눈대중으로 맞춰 끓이다 면이 퍼지거나 짜게 되는 손해를 종이컵 기준으로 줄이는 법",
+  "category": "주방",
+  "subject": "라면 냄비",
+  "hooks": [
+    "라면 물 30년 눈대중으로 맞췄는데 나 뭐 한 거지...(8/10)",
+    "라면 끓일 때마다 맛이 들쭉날쭉했던 이유 알게 됐어...(7/10)",
+    "라면 냄비 물 맞추는 거 나만 대충 했어?(6/10)",
+    "얘들아 라면 물 양에 이런 기준이 있었어?(7/10)",
+    "라면 물은 냄비 눈금이 정답인 줄 알았는데..?(8/10)"
+  ],
+  "text": "라면 물 30년 눈대중으로 맞췄는데 나 뭐 한 거지...\n매번 짜거나 싱거워서 스프만 탓했지ㅋㅋ\n근데 봉지 뒤에 물 양이 적혀 있더라, 보통 550ml래\n난 이제 종이컵(약 185ml) 3컵 딱 맞춰 부어\n너네 라면 물 어떻게 맞춰..?",
+  "subject_en": "instant ramen noodle cooking pot (small aluminum ramen pot with a pack of instant ramen on a stove)",
+  "image_prompt": "A small dented aluminum ramen pot sits right in the center of the frame on a home gas stove, a paper cup and an instant ramen packet beside it on the kitchen counter. Casual phone snapshot taken at home, slightly tilted angle, ordinary kitchen lighting, a bit messy, no people, no text, no logos.",
+  "photo_query": "aluminum ramen pot stove",
+  "product_keyword": "라면 냄비",
+  "benchmark_note": "짜장면 글의 '나 뭐 한 거지...' 셀프 디스 첫 줄과 내 국자 글의 줄 나눔·끝 질문('너네 ~어떻게 해..?') 형식만 가져옴",
+  "products": [
+    {
+      "name": "[특허] 신박한 고화력 라면냄비 사각 세라믹(가스용 유리뚜껑있음) 1인용 2인용 겸용 편수 한손 라면 전문 냄비, 1개, 베이지, 17cm",
+      "price": 28400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9614066125&itemId=28705295489&vendorItemId=95646261643&traceid=V0-153-4dff8c176648b154&clickBeacon=b0349390-f38d-11f1-8709-2fe068af305e%7E3&requestid=20261209140209668281232433&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/GLVOl3qV43sHNDDrGGUQH3a3t6w3XbKKYXyg14NG3QiJCckv8l-U1x1C1aCD8b4RLneuLjqYBYuYHiK-fx35FARNzHIvCcgydTfRb4Ph1MtYlH0StnQvn132BQgP_Q4zuUSXgDeFVGINNZVpUzzq2EDNnP1ZIxTX4gswFh7QMfm2eodbYPjsH5BT9-ZW6lgC5gv1_2wOddIHV-wcENKyUOlOcVrA7QyI_lUBq3Z7WowwSp4FonB33rhdqQcgNx9eP-jarGBgjJm00SFdPtlxTe3wdlPUT5ueUMIjVLPiMz9Bxxw_98TP6qiEPLkMWKQH5iLe5c9cRPymJ_Zxamq7PL6jUh8rFd3hXipS7LeiCGljy8BZ3Us5xtSV0GUZnaNUxcbUWuAv1gWn27uF2H7hkYpPPGTxwm3QAxb_pwcBvuEhI8IfOOAPKQAlIoeo0stO-vU4FP53jOgvrbQSQySiSmYiMQ4I9wfMLwHJhkgP5Z8UAO3tSiSvf7enoujm0zfLdsZO8Ci0BuTF5C1QkziN8r9moKnvPwQ="
+    },
+    {
+      "name": "AURURA 냄비 이유식냄비 라면냄비 인덕션 가스레인지 겸용 세라믹코팅 주방용 조리기구, 1개, 흰색, 18cm",
+      "price": 28800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8710244385&itemId=25295583440&vendorItemId=92290934623&traceid=V0-153-914d5264c3f45c4e&clickBeacon=b0349390-f38d-11f1-b2de-e2307509b922%7E3&requestid=20261209140209668281232433&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/gy0lxtmnPBUVgDYkg1Hb2dqjR5sYFEBcc13nwvlr0ouB-KbEztCGtuzii1QT0yFrOatM5EXfL7kqMQ9K9-El9gODuZlzfam8dpbepWdUPgXAiEEgMFSU6JiPnGlVFHQ3i-JuitSLzfVtr-zN33WkPwN8a8PS0cddkAP0Maf0iMpmVF9Wp5OVB9VNPiU7fQ06RuqFl_MoyYOwMcNxZgQRjg3YJTwkcVqL70Dr-_PRpa0-9wXxrEFJdSSeRTbKKo6q-XHWUG11A33YfJVo2ART5BlEyLM9_KYjpfxgx7c8L8dBiuJmZXZ74_BOWvIB5RwOMC6_buRCvmkYGkHzNuXUrn2tw91PHb9ZUNk26uBLr7i7oUBzWqNi8naKK64oyFb_w7iUtQ9-5-kRD3_4b4O-zKQ_rSXLSv7pZjuh0Hx8P-ZECkeNSNAFzfSGBN_gffsZZE5wRouUSwO61lvQCVUGgNFAYjZlik7EejTeCNFR2xC_-e_gW00jrw2Q9mukDjgPR1-e0MjR0V7KzJLiYTxz3Y_j_E8LdQ=="
+    },
+    {
+      "name": "코멧 국내생산 편수 노란 양은냄비",
+      "price": 8990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7912121925&itemId=21713514954&vendorItemId=88762887241&traceid=V0-153-5690ee6aa3605b3b&requestid=20261209140209668281232433&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/gTwod0ulhHFZ8Bdhgfx2eI3PXuD5SbS7IKqYBNv3BjaELLiAegVbPJ4FTJNzKUlbxmR05J3jH1uYa-2DQqE4zT269sGb3TLu8hHnXvjI3I9G0nPzJhtW4PkIDVHFjWYKwiOP2dGehjOZYZfZlSEcoFeQwXel6bLS7GVP2N29WSxsfBhWhl3pJ6zVIArcjLAG4EEmeRFjp17WSCRsfyPO9iVkPZz768ixJ6RBxPB9YR25jXYLCNpCkou2AooYozZjw1xZeLIhqqjDB98e_nqU6jIRjVkEXGWI59e1nakpe5IJbWuyfhXH-QlGt0sFHr2-IG-SdW1J7y7RGfJrEBq5D7bfnDBFSyTUsOA3L0FU4M4FK9_NnXc4tpoCR9JEU5AT-g5mfJ-ipRueemPIZSkTzimmI5cpYqtKT6vGUvDfb3Z7zJ_QSXC7C3Nvyy3Zh7FRshnn_aiUzSFs2Aw0CTucwbYwugdErTrgsAAHOHx8FVM3lMGe1q1t0GE9ZZxn-pYhCG5AuDZq8TcC6fTuEXawn1JU38khXQVMPoICobp3RGJirRlxA6WAMkRhlviE"
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 595,
+    "has_photo": true
+  }
+}

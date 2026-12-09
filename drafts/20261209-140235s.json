@@ -1,0 +1,98 @@
+{
+  "id": "20261209-140235s",
+  "created_at": "2026-12-09T14:02:35.548910+09:00",
+  "publish_at": "2026-12-09T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "코멧 천연펄프 키친타올 롤형 2겹 130매",
+    "rank": 3,
+    "category": "주방용품",
+    "price": 3990.0
+  },
+  "issue": "생활정보: 튀김·고기 기름 묻은 프라이팬, 행주로 닦으면 행주에 기름 배는 문제와 롤형 키친타월 활용법",
+  "angle": "기름 묻은 팬을 행주로 닦아 행주에 기름때·냄새가 배고 빨아도 잘 안 지는 손해를 짚음",
+  "category": "주방",
+  "subject": "키친타월",
+  "subject_en": "roll of 2-ply white paper kitchen towels (kitchen paper towel roll pack of 6) on a kitchen counter",
+  "hooks": [
+    "키친타월 두고 행주로 팬 닦다가 멈칫했어... (8/10)",
+    "기름 묻은 행주 빨다가 나 뭐 한 거지? (7/10)",
+    "행주가 자꾸 꿉꿉한 이유, 키친타월이랑 상관있었어? (7/10)",
+    "30년 살림했는데 기름 팬을 행주로 닦고 있었어... (9/10)",
+    "기름 팬 닦은 행주 어디에 두는지 알려줘 (5/10)"
+  ],
+  "text": "30년 살림했는데 기름 팬을 행주로 닦고 있었어...\n근데 이게 은근 손해더라ㅋㅋ\n기름 밴 행주는 빨아도 냄새가 남기 쉬워\n기름은 롤형 키친타월로 먼저 닦아 버리면 편해\n너네는 기름 묻은 팬 뭘로 닦아?",
+  "image_prompt": "A pack of six rolls of white 2-ply paper kitchen towels sits right in the center of the frame on a home kitchen counter, next to a used frying pan with a little leftover cooking oil and a gray dish cloth. Casual snapshot taken with a phone at home, slightly crooked framing, ordinary kitchen lighting, no people, no text, no logos.",
+  "photo_query": "paper kitchen towel roll",
+  "product_keyword": "롤형 키친타월 2겹 130매",
+  "tone_check": {
+    "ok": false,
+    "reason": "상품명·브랜드 없이 종류(롤형 키친타월)만 언급해 광고 티는 안 나고, 직접 써 본 후기도 없음. 다만 글이 100자 안팎으로 짧고 셋째·넷째 줄에 숫자(시간·횟수 등)가 없으며, 첫 줄이 '팬'으로만 되어 있어 가전·주방 이름이 약함."
+  },
+  "products": [
+    {
+      "name": "코멧 천연펄프 키친타올 롤형 2겹 130매",
+      "price": 3990.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8724035718&itemId=25343354825&vendorItemId=92337871553&traceid=V0-113-4d430879689b6479&pt=0&slot=3",
+      "image": "https://static.coupangcdn.com/image/retail/images/4653423856146-7b6d57f6-73ca-4816-8fbf-421dd8cfcdd8.jpg",
+      "rank": 3,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "브론디 알뜰 천연펄프 키친타올, 130매, 4개",
+      "price": 3890,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8702605046&itemId=25272272764&vendorItemId=92267985864&traceid=V0-153-ee347b97eee0fd3b&clickBeacon=d0ac7f20-f38d-11f1-b717-2a1561a28d88%7E3&requestid=20261209140304106318172276&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/3xNV1vBkcwMiEFE53w9p9KYW-tXcKQoHAwSH1DR1pChUEm-0Mha-SEWjV8KcPfiXmQt8HyzOykq_4lSARoHc_9mfGsh0Wfo0zH5b2f0MZyVcPuYTIL_4F8c3fH_fyMWMruORNgbQfZG0Ym-RTYtcn-sdLVhHDP6_FFsmCBBEuZIH9hlkRDgEEqvRX0gyjnnVk_f4UoziON2HLEomtZ2ZVSliY-K03D9HGdNm4_RO128AdQJ28Ajnz6BoM94I-CU_PBZrxsTk4Jv0J-kQW0pUQPvTXgZv7kg50nB3xndCJJcJevwgs0iC8UqhuqBvJtekjG5yb6_RNi2QK2J0EU7MguL5xaKW4u8hePuIUQN8QUdYSnAxSqRTA-ve8udcryj7rpkyhlSNcjFNQxBtXCgq6_2RhJuLeYRCnbG_gKNeE0mfE3fcAoL0Dt-tpuF6gfW_ZItakpHNkdCpNyJn9tUKJbUICugonhsXt1WQIPq_TvQpiYih9cjF5OEJk7nxMLLuLgagNXVzkw=="
+    },
+    {
+      "name": "100% 천연펄프 키친타올 겸용 핸드타올 리필용 2000매, 100매, 20개",
+      "price": 16500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7230586317&itemId=18346159922&vendorItemId=70561145354&traceid=V0-153-ef4d5861dad0f8e0&clickBeacon=d0ac7f20-f38d-11f1-9c9f-4fea02e9ff73%7E3&requestid=20261209140304106318172276&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/zC_JUDWtKP0YtAZwzKY3xFfU4CFdTXSDDyMXsurd19ZW3QvumqLZ9IFTveQAO1IwFH5QKhjDGfdJbGlN45Zx16CQvFkRvXHdqZZ5rFHMi7riwk7VjZVMdTxL4_4KTutSO1tNr56g289Zaujtpb2wDif4DxH2TCiOSjSp7e1cUn-Fl77tacEsomCK2zHhKkRl2K1xurj37rOxui3Ur3N2YHq0QCr4bF6TwGj030b9dmUcKHJ91sJ5aZV6NBWie9ix2Y-18dbdK-S_g0R18y22EKZh_lQGlpaa2eRZ1cjN4ByiKK2AX9xfYSL2XHWDj43lqNPARm4O1lVCyz4foMZqOkaC3DxUyVRCMAk6Gi9PlPv9R8gUbSiuV0VKasmNtKEsg8tUqKagyGZ0EVQ8lbyrKETrXZyodrJl9P_TNKGr8aF0vsQApWm3v78itrPnsKN3fHaDmzu6DV39bp0cMGVL1fxqUX9nGRTBvUBLfSFOgMVk3sH0F6T7eem1rob7-b8EWUFpeYPyzHHSpccRaJ5l7NEZDQq7PECJ5qOA1VEItqGUvl-VMVa8RvguuRgSO0x0c8IGmq-JmhQl"
+    }
+  ],
+  "image_note": "제미나이 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 상품명·브랜드 없이 종류(롤형 키친타월)만 언급해 광고 티는 안 나고, 직접 써 본 후기도 없음. 다만 글이",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxjhjwvmzlbbfaM3KojTpBrUq9UAAswkAALz4clUwvwQ9_IedB09BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: 제미나이 사진 불일치 (수건처럼 보이는 천이 수전 위에 걸려 있고, 얼룩이 있)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxjhjwvmzlbbfaM3KojTpBrUq9UAAswkAALz4clUwvwQ9_IedB09BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxjhj8RBbk-C1le9nyunpeWKbkEAAiITaxvz4clU6MRJsc9yQEwBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxjhj2GYINvYggdcxF1SFtWw0DwAAiETaxvz4clUrJvBMKd-GA4BAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxjhj1wKu05CdGfgG1RT__V3rkoAAiATaxvz4clUHR6UsLJYcp4BAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 600,
+    "has_photo": false
+  }
+}
