@@ -1,0 +1,53 @@
+{
+  "id": "20261210-1401",
+  "created_at": "2026-12-10T14:01:01.424298+09:00",
+  "publish_at": "2026-12-10T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "가전 소식 없음 → '이거 몰랐네' 숨은 기능: 주방 계량스푼 손잡이 끝 구멍(걸이 홀) 용도",
+  "angle": "계량스푼 손잡이 끝 구멍을 장식이나 구멍 난 불량으로 알고 지나치는 손해(스푼 찾느라 서랍 뒤적, 양념 묻은 채 서랍 속 뒹굴기)",
+  "category": "주방",
+  "subject": "계량스푼",
+  "hooks": [
+    "계량스푼 손잡이 끝 구멍 30년 동안 불량인 줄 알았어... (8/10)",
+    "계량스푼 끝에 구멍이 왜 있는지 알고 나 뭐 한 거지? (7/10)",
+    "얘들아 와, 계량스푼 끝 구멍에 이런 용도가 있었어? (7/10)",
+    "계량스푼 끝 구멍 그냥 장식인 줄 알았는데..? (8/10)",
+    "계량스푼 서랍 속에서 맨날 엉키는 이유 알아...? (6/10)"
+  ],
+  "text": "계량스푼 손잡이 끝 구멍 30년 동안 불량인 줄 알았어...\n서랍에서 맨날 엉켜서 짜증 났지ㅋㅋ\n근데 그 구멍에 고리 하나 끼워 걸어두라고 있는 거래\n난 이제 링 하나에 4개 묶어서 걸어둬, 찾는 시간 확 줄었어\n이 구멍 원래 장식인 줄 알았던 거 나만이야?",
+  "subject_en": "stainless steel measuring spoon set with a hole at the end of each handle, stacked on a ring",
+  "image_prompt": "A set of metal measuring spoons with holes at the end of the handles is clearly visible in the center of the frame, tangled together on a kitchen counter next to a flour-dusted cutting board. Taken casually with a phone in a normal home kitchen, slightly crooked angle, natural window light, no people, no text, no logos.",
+  "photo_query": "measuring spoons handle hole",
+  "product_keyword": "계량스푼 세트",
+  "benchmark_note": "국자 글처럼 '30년 동안 장식인 줄 알았어...' 첫 줄, 셀프 디스 실수담, 마지막 '나만이야?' 질문 형식과 줄 나눔·길이를 가져옴",
+  "products": [
+    {
+      "name": "이홈베이킹 스텐 계량 스푼 4종 세트",
+      "price": 3550,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5387722235&itemId=8024252938&vendorItemId=75312944289&traceid=V0-153-b7472c0187a29b6f&requestid=20261210140124700003382802&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/i50_ZeW8wVwgksVLi9A_TzJ8zQX7XAPKgIw9D5tKIzLIj34c0DEy3fm1mRtpbm6OLro-SGnQMoHH7KoXHzWzybwkit-7e_l7wCVyyKnQ9wj0e_vXXKzXO8GvOEgNQIuonB_pZVvjNsWokn5DyqkHLktXAPPIr-530qMI0NCjzreUe0eT7bVu-qb7uzB9WPkAKGskzfERwzHNSnjT_ti9o4XzMVNju3wc9JPPl2-VXB8oocIO5Hv9nfxzuF-y0j3Pk4JVp3EzhMXXMVGS1vS3W963otTI5nYqlw8sJEzyIK-BSgR-9xkpty84O8IVRm6uXULhNknTuG9gbW1kHi-U9RMXHht0AzQl5vH5F4E_4QlxJl0s_euw2BPty2kt2jiVOg7UkIjDj6PlDXfdXJjbossg7yttkTPVqD-sjyBM-gNRf6Ia92ykxgApoCmYMeQGTtKxSr2H6vwFGB0az2p5F9vocB0B9kWukP8MRghZqCc1bQzWvtAt65-BZie7oMMzQDcvZAGqtR_QiyfofZLmlZ_gURkx_bFu5w9Y2rWKEk535ac="
+    },
+    {
+      "name": "인글로우 스테인리스 주방 베이킹 계량 스푼 세트, 1세트",
+      "price": 6500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8686543673&itemId=25217661600&vendorItemId=92214071764&traceid=V0-153-4f52b83c8b14c6ce&clickBeacon=bfd2e3f0-f456-11f1-8440-0bc45b7a66d6%7E3&requestid=20261210140124700003382802&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/3KQD8fOw0XyZdEWL3DnY4ouqYNhp9o15lP9M3faWHs8vk7zbKju97UBpTzvDydR948ZePEL-hrksT261hu5gvMAGiTEQJIJShtjTklHkgzWyQIU7-MwODoHMZZ30SOAdJ3EmbfjeT8kNrMR5WCVUgjPSYY-6RTXLs4X_2cxButjBJ3xSjYLMGR4pCgVBKIWrbHLt5Z0NEMeiq3dBs7Fcts2edKwmUXvEEJ_MJ2vs1AXOVDDYa7WROeU164Ixq45QotET00QJrrFLQFBGecskga_VmY8tK14rSMSkRndZAHaBy0vaDSmL8Z10Y03Y7K-g8W8cVdyg3dg2Dw7NEewZZP8H73VsMaE3dvd827JnzkKi4rdR9pSvA8XFYNEi6SDYD9xjWTGNpcVGRcga3kiOMd-Bf4BSvRb82THK8f2tNEZG0XWbls8wlFKckHaHUhoGEHqrcQH2Dsyg4czgBblTJDBQFfwL5tXK4fFFUjMjPoSSSlrxQU7iWk4-B_fIMIt_OsrXMSsmbw=="
+    },
+    {
+      "name": "인글로우 스테인리스 주방 베이킹 계량 스푼 5종 세트, 1개",
+      "price": 5400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8705839203&itemId=25282352513&vendorItemId=92277909192&traceid=V0-153-d6c42f90e6c643b2&clickBeacon=bfd2e3f0-f456-11f1-b13d-e07fbb432e20%7E3&requestid=20261210140124700003382802&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/mFr1TR5FwbOSCjaAmJgotp6WPeohHbRHuB-U9UKv9zMFJE6ou21nF0c1-rmuTb6VmQr3uXg8QmRjpqeI6QopYyQ8XuX2Tz80E61BwwVXEWuFPxL8eahk7Bu67pX2BvHtGtmLEFLBiIUaOBZIRdl-c5tKCi7A4PKB2Q_0nc0_1FTH5R_4qnvdrLcSuIlSn1ydTIlrGPB4BysvhkJjtC5erkV3NwPjJZvxHt-fbsRTuRxaD9tf-VcdBguxlowTjQZZ03gt1R3ElToVVkFGZp4j_zDof2yEJpwigZg-Zi-Kb_cZVpN4wTXKohbqLs7sH0gJ0USOfjnk9Dls6ecSmtul9qEQ9DaJSiNuuh21ikj5wM8S4S4kmCC5tT8qg5WCo8CWtB8KdLjThk5RImU5981QUFLk0VNApet_fH6EKUNPi7hYMYUC4RDq3Z2t4s_n6cSTXGN8bbfgaHTQn3h1V_r25qFvvMtSYqGLou2L2sLdfDApxQTH8qj9MbYO566AQpu_nDvIu5E2P3U="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '커피머그(컵), 식기 건조대 등이 섞인 생활용품 방 풍경 (계량스푼 없음)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 620,
+    "has_photo": true
+  }
+}
