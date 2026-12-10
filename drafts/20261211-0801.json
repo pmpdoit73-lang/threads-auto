@@ -1,0 +1,53 @@
+{
+  "id": "20261211-0801",
+  "created_at": "2026-12-11T08:01:28.457751+09:00",
+  "publish_at": "2026-12-11T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 건조기 먼지필터를 몇 번 돌리고 한꺼번에 비우는 습관",
+  "angle": "건조기 먼지필터를 매번 안 비우면 건조 시간이 늘어 전기요금이 더 나오는 손해",
+  "category": "살림템·가전",
+  "subject": "건조기",
+  "hooks": [
+    "건조기 먼지필터 30년 동안 이렇게 썼어...(8/10)",
+    "건조기 돌릴 때마다 시간이 자꾸 늘더라, 나만 그래?(6/10)",
+    "건조기 필터 안 비우고 세 번 돌린 사람 나야 나ㅋㅋ(7/10)",
+    "건조기 필터 장식인 줄 알았는데..?(6/10)",
+    "얘들아 건조기 필터에 이런 게 있었어?(5/10)"
+  ],
+  "text": "건조기 먼지필터 30년 동안 이렇게 썼어...\n빨래 마르는 시간이 자꾸 늘어서 고장인 줄 알았지ㅋㅋ\n근데 필터에 먼지가 쌓이면 바람이 막혀서 더 오래 돈대\n난 이제 한 번 돌릴 때마다 꼭 비워, 10초면 끝나\n너네는 필터 몇 번 돌리고 비워?",
+  "subject_en": "household tumble dryer lint filter pulled out with gray lint on it (clothes dryer lint screen)",
+  "image_prompt": "A household clothes dryer lint filter with a thick layer of gray lint on it sits right in the center of the frame, held over an open dryer door in a laundry room. Casual smartphone snapshot taken at home, slightly crooked framing, plain indoor lighting, no people faces, no text, no logos.",
+  "photo_query": "dryer lint filter",
+  "product_keyword": "건조기 먼지필터 청소솔",
+  "benchmark_note": "내 글 국자·줄자 글의 '30년 동안 이렇게 ~했어...' 첫 줄, 셋째 줄 이유 공개, 마지막 '너네는 ~?' 질문 형식만 가져옴",
+  "products": [
+    {
+      "name": "홈닛 건조기 세탁기 틈새 먼지 청소도구 세트",
+      "price": 10990.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9657366016&itemId=28868378608&vendorItemId=95801795547&traceid=V0-153-596a97f1f43adfa5&requestid=20261211080153770123005620&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/52WIbv99Eo8tJEWp54ZDLR0lI-443_a2LHvIHOs4zEPk-b1i5CZVcT9Ye_T_VugoTw5KUJ2LjxvxPWAujjcaOCmhuCc02R01OUcYCdEzLzLCASuLACDJLCnIei_omlWiM81CD9vXKSOVoEyL7VbIiWi8L_4rQZ5B-moG45CFUnx7iMEc6w39bFG9wZyh98WrBUfblsqYWJBPB5Ivoa6Vzxe6hgnVbvmVkuZfjiTWdDXIfzpR3txUP9R46yo2MsSX5Q64Viz1Mw1vwfyH09Qo9CAwmbu2XkeETTRtNw0tuUjUMCAstb5N62fOKs1fKjApqu0mfEFfRSeVoK-w8nwqUY-c3BG8FIbMvTvmerLbV-g0X-B6uiIsLZ9gEOeJGHXePeuXlMUEQNk46lPxsNdiz8wfruAn1M0sVOQj1NHP8UUt_9D3pSDNJwxUjdxH9YS3OFWuk42hBW9vbHgxuwXjdlX8pGz5kbuH7iJg5W5qzrv0Zezt8CT_aew43t7w3GqXn-0VG8CHDNa89gP4hTA-nrqq2hqrIpPtggz9MnWx9DoY"
+    },
+    {
+      "name": "틈브릭 드럼세탁기 건조기 틈새 튼튼한 2026년형 8세대 먼지제거 청소솔 브러쉬 5종 세트",
+      "price": 7800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9585358995&itemId=28613221438&vendorItemId=95556605096&traceid=V0-153-4d6db6d4e85f6fe4&requestid=20261211080153770123005620&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/uQpKujjAnMAJ733buRehhIILVACNNfK2h7BKKhMXKlyuFHZ6zOFPeawen0zABMgq9Cym2ByFpl6kgDgqY62kRp-VZjYQc1kS-YT00ah3dLZ4HC72E955DCPM4sfu95XAsoXbulcFTTkxHD31imS-yWOVmOLds8Ea0yt8ZkepdveClTGxY8yuIIgppu8FjHtd2IZFmsziAm2koZWxgg7pjIn8C3FK0mkTrQr5e_Imwox0Hs4nz-WiEFhsaJgVKiGoVr4JWx2AykauDC-j9G3l0XZ9D_niLbsR7mZTVLn4P5apcztvuOtS-neGQ0q6oeJ80bR859txYGi1H9kQ2_6lDL1ADEh52PUqIymBCZkCjAqYwrJr8CMqE4GOXRPBjSOgtZDSdtzbhRzY8eqixhoStqjVckaXgFuz9rjtKEwo1YY2zMPANpruETsyTy_ccooTlu_JszU5R-XA9h39MxmCqnborZoWlV-HtVKWA-LmxdxWMLkNDSIQoVZh_x6RgMlhiC3JBWEgXMYhJ6P2Y4CYJme8qY5jANsut7VSYFrcDiYyNt5Xt7IbOLPUkQr8gveP3t_5pPyY5EcKxbZ1mwC2V-o="
+    },
+    {
+      "name": "코멧 홈 360도 풍성한 핸들 먼지떨이 스타터팩 + 리필 15p 세트",
+      "price": 8690,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7523133902&itemId=19735596817&vendorItemId=86839417980&traceid=V0-153-7e35ddbf38f8461c&requestid=20261211080153770123005620&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/giLKqUI1Lpdh4gwPgqnky5739JB5WERjv1OVohOpIxpqh2ZfslYTjosxkfK1067TcWDyriNJn9q70XwodGs3njdejZVWCXUODg5m2hl1jkd9yolwa8MPUaEtL9bgPM5h3zANjDPie2bkhbHF8a5a7RiGZlzZPk3u1QF3HWg-c4HOH7DrEtGxglZtqWpSO2Wh94VoMBg3DGTZPaDq6vpbVBuI9Rxh9HiVtqu_5QacxOHPK6LHN7yGsNxr-ZB1AWIp3HEBPynrgquR8E7ItMegGCqinwuhe7i1apjZL1MZydIuwUv2symqdbPayK__BwpIIK-C7DAVnoWZ56WC8RX8IWYocWMLtVYeMOIoAW9lE2PELWCRT9iWTLgULJMZuepUzhOPmBrPOg1pTNWgQ88xLxQBz6gKVYLnEOgxWQCxg-yRacAPrCAXceEPkoBiSyMEWPbanYC5c42Olhxy5kZI33GdMsqvcoQ5ZI1eloimQJhJmrqE2q1FJXPr4uWDHeTG7CgUG0t5nfelqabCCFiP"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '집 안 여러 물건이 쌓인 풍경(상자, 생활용품 병, 과자 봉지, 노트북, 커튼)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 628,
+    "has_photo": true
+  }
+}
