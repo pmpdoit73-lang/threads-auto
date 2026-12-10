@@ -755,3 +755,4 @@
 {"t": "2026-12-10 18:03", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3288, "out": 641, "cache_r": 0}
 {"t": "2026-12-10 18:04", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2495, "out": 744, "cache_r": 0}
 {"t": "2026-12-10 18:04", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2495, "out": 594, "cache_r": 0}
+{"t": "2026-12-10 19:01", "task": "사진 글", "model": "claude-sonnet-5-5", "in": 22383, "out": 488, "cache_r": 0}
