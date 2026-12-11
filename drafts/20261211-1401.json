@@ -1,0 +1,53 @@
+{
+  "id": "20261211-1401",
+  "created_at": "2026-12-11T14:01:35.687956+09:00",
+  "publish_at": "2026-12-11T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기밥솥·세탁기 말고 — 냄비 뚜껑 손잡이 아닌 → 주전자 뚜껑 옆 작은 구멍(김 빼는 구멍) 용도",
+  "angle": "주전자 뚜껑 작은 구멍을 장식·불량으로 오해해서 막아 두거나 모르고 쓰는 손해",
+  "category": "주방",
+  "subject": "주전자",
+  "hooks": [
+    "주전자 뚜껑 구멍 30년 동안 불량인 줄 알았어... (8/10)",
+    "주전자 뚜껑에 왜 구멍이 났나 했는데 나 뭐 한 거지? (7/10)",
+    "얘들아 와, 주전자 뚜껑 구멍에 이런 역할이 있었어? (7/10)",
+    "주전자 뚜껑 구멍 원래 그냥 장식인 줄 알았는데..? (8/10)",
+    "주전자 뚜껑 구멍 테이프로 막은 사람 나뿐이야? (6/10)"
+  ],
+  "text": "주전자 뚜껑 구멍 30년 동안 불량인 줄 알았어...\n물 따를 때마다 뚝뚝 새서 행주로 막았지ㅋㅋ\n근데 그 구멍이 공기가 들어가라고 뚫어둔 거래\n막으면 물이 울컥 쏟아져서 난 이제 구멍 열고 따라\n이거 원래 장식인 줄 알았던 사람 나만이야?",
+  "subject_en": "stainless steel stovetop kettle (whistling tea kettle) lid with a small steam vent hole",
+  "image_prompt": "A stainless steel stovetop kettle with its lid showing a small vent hole is clearly visible, centered in the frame, sitting on a gas stove in an ordinary Korean home kitchen. Casual smartphone snapshot, slightly off-center framing, normal indoor lighting, a dish towel and a few dishes in the background, no people, no text, no logos.",
+  "photo_query": "stainless steel kettle lid",
+  "product_keyword": "스테인리스 주전자",
+  "benchmark_note": "내 글 상위작(국자·줄자)의 '30년 동안 ~했어...' 첫 줄, 셀프디스 실수담, 마지막 '나만이야?' 질문 형식을 가져옴",
+  "products": [
+    {
+      "name": "네오플램 스텐 304 인덕션 차망 주전자 2L, 스테인레스, 1세트, 2L",
+      "price": 29900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9857928724&itemId=29525969695&vendorItemId=93225572279&traceid=V0-153-93c288203ff348fd&clickBeacon=01fb21b0-f520-11f1-bc8a-28da507c8e70%7E3&requestid=20261211140204557072245856&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/RT635mBOGEtmnZyBRdgurfaKjraqTh-1KMTiH0mQXfegtxvhok1eI38r6Y3wWj6_JXt6wpr5w96R_yTvY6_Hs8ClyYdIjmrNPeA3NNZyZ5pHP-djFZtauO1KgMzrmSB91gXIcNB2aolWBFZJEgqa0NrgQKvHXnsDLq7vETOwJz0t04yfheEqx_C_wYqfia8a5kVK8XMCwAS6yAL7xsgFQMORufmOqhXryNCg_PY6rWtET24ZkC8YiTKOwvAhku2lFNlm1fzU2MUuVmtQkiMWKgId_iVXsmdsDPGwxs9IpdgJJp70RbmMTpoYd3lq5UeH4oqG6692fjp2gNm04FOfnMNoXJuk1KQdQDeApscpa5BmriZDH8E30iJlR2hG1SCs4DFpdKA734iLOvMV9qWANrp5Vv-LbeWQXAxOAOwx3F3kpALaQxBbaYBgejcppVQVBthANROEpPnh2Y9q_DgY_BGtC9pJVYU6AfFQ743W8n9Jjx6geIY1fjrtnNJGSMCQnKJkLsBC7tKXdV1RgSa8nZqJcTln"
+    },
+    {
+      "name": "홈즈 뉴 휘슬 하모니주전자, 7L, 혼합색상, 1개",
+      "price": 16900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5498459395&itemId=8534593960&vendorItemId=82294998380&traceid=V0-153-4db3d88319c7766f&clickBeacon=01fb21b0-f520-11f1-ae23-4444f05730ac%7E3&requestid=20261211140204557072245856&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/6WZ7bVdJePo24ao36YJpq2Cjm6a6rOZsme67XBJdAahRan3_uXR5gOyffGHQq5xAwEJJ-j50X74i5TE6hwVB7ZjKP-VuZEVjb6rcwFvoThv8sF2XU7YpZEFNpYDlBPBBE3Sn3T3FloUc-vQT0FkPj0c_YYKXzpmLqesQQEIJt3nAx8hyO3A2JL7xhx1dKiff2euHIZgk1X_QRU3Vq06yqmjwthVU3kfsOuEM_7tXZyLiO9RBOfWxrA3Ba1T9ALceRz5rKVL2vD0kRhJk7dzcn4tFXPbLkPXDTdK3jWyhJw29WXSGQWSl3Gn1YQqc-k0XA7T6EeNwBo3WJ7AkqZiiNvmCSKeSK2rGq6SA55V1mZVZcjInyOebu3jWWHBzCORm2b-mXJ-325vdl6h4bMVM-eM1JFMFZos8BmSsUIlo9dKYoS6rWe2OVz68hNcSi88twJc4XhWLlzYoceD687_6YSyb8ZIhnc88ymV-uzR-QhD8Wh6dwW4afhIOFVWb7bV445tEKasn"
+    },
+    {
+      "name": "키친플라워 뉴그레이스 건강 차 망 주전자",
+      "price": 15800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6676161774&itemId=15377400205&vendorItemId=92497902888&traceid=V0-153-54ac4128e1c8f315&requestid=20261211140204557072245856&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/tvcMvtVEvriPTbhmtg-oHKBsl_snS89RG5dv7rcegA4CwH-gS5XAsv-yuvPUhHGCzN2-hO28Tk_NnqzWSg0X9UNYrBtRp4a8CNl5iHNTWBB0QhdKTCqd_x1j9-zzkxHWFnR8c4e83Wa59IBIygYe1n7WmviScov1cl47rWiKmoMpUHNwttaF4Bm_omhEA3BpyKE3UBQ1ND3SgPReNb-xDNytRHTUuVXGpWoO0X2UR4H-10dHIe7Bo6AD_6wkW1Rv3Xdd8OR1cmPaONtAbPjA_y-Rz0PQJbvGi7dl3B4UPFIqsH1o56mZpiEUBpKY42yTWOOE0i5DP0jhWI3zB0-haOhLnJZzSG3--XgK2FgYxoDSRsXp4ttEdYZC_6ee-tloH4lHmDy5fpJcqbhwNXoRRW52ubioHWBzOCh6zjf1NgGdonNTLP_etEUABXJhQKWDH9fOgEJvJTG-xe0HHXQd23MF9TzkXdpLFKmcJZalSfxBuAw_jJGt5970qtJA89vjFIUKDHb-j_C5m1ohVER2r1mYT2Xj-RUJE9izJUlSN0vrMjUd"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '주방 수납장 선반에 놓인 식료품·생활용품 (영양제 통, 우유병, 과자 봉지, 시리얼 상자 등)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 630,
+    "has_photo": true
+  }
+}
