@@ -1,0 +1,53 @@
+{
+  "id": "20261212-0800",
+  "created_at": "2026-12-12T08:00:57.735456+09:00",
+  "publish_at": "2026-12-12T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식: 가습기·전기포트 말고 — 세탁기 '표준' 대신 에어컨 아닌 '청소기'로 — 무선청소기 아닌 '전기매트' 아닌 → 건조기 '건조 후 바로 안 꺼내고 방치하는 습관'",
+  "angle": "건조기에서 빨래 다 돌았는데 바로 안 꺼내고 몇 시간씩 두면 주름이 깊게 잡혀 다림질·재건조로 전기와 시간을 더 쓰는 손해",
+  "category": "살림템·가전",
+  "subject": "건조기",
+  "hooks": [
+    "건조기 다 돌았는데 나 이러고 있었어...(8/10)",
+    "건조기 빨래 30년 동안 이렇게 꺼냈어...(9/10)",
+    "건조기 끝나고 몇 시간 뒤에 꺼내면 어떻게 되는지 알아?(7/10)",
+    "건조기 소리 나도 안 꺼내는 사람 나만 있어?(6/10)",
+    "얘들아 건조기에 이런 설정 있었어? 주름 때문에 두 번 돌렸네(7/10)"
+  ],
+  "text": "건조기 빨래 30년 동안 이렇게 꺼냈어...\n삐 소리 나도 저녁까지 그냥 뒀지ㅋㅋ\n근데 다 마른 뒤 식으면서 주름이 깊게 굳는대\n그래서 구겨진 걸 또 10분 돌리고 있었네\n난 이제 소리 나면 바로 털어서 꺼내\n너네는 건조 끝나고 몇 분 뒤에 꺼내?",
+  "subject_en": "household front-loading tumble dryer with the door open and a pile of wrinkled warm laundry inside",
+  "image_prompt": "A household front-loading tumble dryer is clearly in the center of the frame, door open with a tangled pile of slightly wrinkled clothes and towels still inside. Plain apartment laundry room, a laundry basket on the floor beside it, flat indoor lighting, casual smartphone snapshot slightly off-center, ordinary and unstyled, no people, no text, no logos.",
+  "photo_query": "tumble dryer open laundry",
+  "product_keyword": "건조기 볼",
+  "benchmark_note": "내 계정 최고글 '30년 동안 이렇게 ~했어...' 실수담 첫 줄과 '너네는 몇 분 뒤에 꺼내?' 사람마다 답 다른 끝 질문, 국자·줄자 글의 'ㅋㅋ 고백→근데 ~래→난 이제' 줄 흐름을 가져옴",
+  "products": [
+    {
+      "name": "코멧 홈 건조기 양모 울드라이어볼 6p 세트 파우치 포함",
+      "price": 7450,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7871746353&itemId=21505796318&vendorItemId=88559345524&traceid=V0-153-fe4c705081fbf466&requestid=20261212080117530311185161&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/WbMi27A4FpwpqcdMWfPrRQJ58UU3kFl_DJx4Es2zdF2durKULr5J-ft_Wpqba7yJvOGLJ_CuvBuvZP0x9Z7opMaCP254mvCuauHppBCo__YxY36dLkhd5LkS6gWX-IvuaWAuW64cJ-IdCWfuXJOXrbQA_MLaOOq7Av7GPu18oScz5aH_mftf7bhrOmFv3SjO5x2a3paVgDTVCARZcMqMbIjtA-KJmX2_XjH6GRZEs3yCmo99DsqKqsIz8FFBXguM7vfZY5rIJuE4D7ZPSikA4uHGpF9my55w8JSLDd93ZHl74Ac6TJsw30NRlh6sfcBH8EXfCRJLv9ziz_jKs760TVT1Rs2z2DmSD___9W9KaE2AoGN--JTkT89J05CqUQNPmSeEp7CAQ_swabjFH9_p3VzRSBWOnJgi28wwBnebjVVBVNWDq8lAllvYBIElsOCT67iDhHx7_UfXDhYB-o5oHYcFoYWvyUAR9FfP2mGIVk0bAVxid6gYKG7PS4zkPXxDTvR81FJq2RUmxhjsw-VSOXCm0ium5p9KN9ICyrqpusGo9KqR9oUOyUpv2Q=="
+    },
+    {
+      "name": "에이팩스 엉킴 방지 실리콘 대형 세탁볼 빨래볼 건조기볼, 10개, White",
+      "price": 8900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9692390572&itemId=28989084335&vendorItemId=95917907976&traceid=V0-153-430bfe52870ff5ab&clickBeacon=c5c1ee30-f5b6-11f1-ae3a-48a50da25797%7E3&requestid=20261212080117530311185161&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/IfC41cMz7jtj5TnSIQlesP2CCS-gBN3CYZmyy2TBrQoE08Ag8_i0UFzqknwO1AzpnhG8daslOsL84LAHk3-K_EeW4ByVjKq19jwTynDPxQIzx09KkzY-7LOQWK4jaMk0m4SSCrtbbyW6pXx_dFvW8_ABQSA0emM7A2CTh_I9cWGfcD63Zy_j2jqsG_S7tkz2PboSX4CMRnaUhUDovwSDyiJO61OXLGwOLCFqnSF4x6kC5Jf7-Z5IWC77rVWE8o_P4n8-xWKcXQDNWoplP0jkLl-LE8LrtEPDIuHAmH4I8QM4LS7WmOSVWocrqs96D_nrQfJVVkAHYgSf6dg6WbRzVCURFsgiMA0Sax6MSwnehp1daUk0hfii2R9Pe0xVYk6TUau9mWZBEN3vAoEB_plL3VVnd2KfCRpAIzMxvkcQwNggFCU3aA-TpNeEFGOf4IygxCZlo8-6ip5wLX9ev7Rfrgnl_vvByvY6KKfdKkOjmHFwVFNVlH-XCwCg7D-WxK63-Nr8ADVy-NtuclkDePqhw3TIiiCD"
+    },
+    {
+      "name": "아던홈 THE 건조기 양모 울 드라이어볼 파우치포함 화이트+그레이, 1세트, 화이트+그레이6P",
+      "price": 8780,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9791218147&itemId=29314818451&vendorItemId=96294771467&traceid=V0-153-9f7d232b7ed93d7e&clickBeacon=c5c1ee30-f5b6-11f1-97c3-bc483b5425c9%7E3&requestid=20261212080117530311185161&token=31850C%7CMIXED&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/Jky82koS8h_4VG0-Jh7Yp8R9OYuDmVwnAXehUDoBvc9hbvCXPqt_W8qxnFQbkQ0m8DqeUalFo22e862-bS4FWum6SQt3NsT5YdQ0ysjQgT6p7UM0DD_XzxovN43VWhueEIVwZLcrcRoEo_aGALQkz5DXzwo7vMDMqs5sZSkzURWZ40Al1CWA5Gk4CQRiUSwINpIF0hvsf-Dl5l-8u5bHPoNwIL0eI91YwLqkYOOrjfAVhKUAd0YoF3UrnkvaotQeaySlQYeab1cYbzybKFAwn2NNo2yeuLslTvWWvsVlWTky0R0mPBii40RFf_Zh5dIF7zeCSrFh1sqEzGeXdveV5pD5a3XWafL5KMPGo3zTR5ArT7cDNVvc01zFfA97aIwGHNbKPP8YlFz5A1mNlz2FTbKeF9H3H1913GgDYgouCnYa1Op7MciAWKlPR8v3O8ph-14lFL8ryQ5qvX7QSOD9BR340mIERyLYzzPlEM-VVkGUut8i1wHVKmiz8CkEB-b56CRLr8n92ktxiFSNJJCx_53R9STW"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '건조기가 아닌 방 안 정리 장면 (선반, 생활용품, 세제·우유병 등 잡동사니)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 636,
+    "has_photo": true
+  }
+}
