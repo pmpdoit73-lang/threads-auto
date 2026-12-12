@@ -1,0 +1,53 @@
+{
+  "id": "20261213-0801",
+  "created_at": "2026-12-13T08:01:22.323030+09:00",
+  "publish_at": "2026-12-13T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 수건 세탁 후 건조기 대신 널 때 구겨진 채 말리는 습관 말고 — 수건을 빨 때 섬유유연제 넣는 습관",
+  "angle": "수건에 섬유유연제를 넣으면 물을 덜 먹어 뽀송함이 떨어질 수 있다는 점 (세탁기 온도 글 후속편, 수건 각도)",
+  "category": "청소·세탁·정리",
+  "subject": "수건",
+  "hooks": [
+    "수건 빨 때 섬유유연제 30년 동안 이렇게 넣었어... (9/10)",
+    "수건이 왜 점점 물을 안 먹나 했더니 내가 범인이었네? (8/10)",
+    "수건 섬유유연제 넣는 사람 나만 있어?ㅋㅋ 이유 알고 소름 (7/10)",
+    "얘들아 수건 부들부들하게 빠는 법 알았어, 나 반대로 했네 (6/10)",
+    "수건에 유연제 넣으면 좋은 줄 알았는데..? (7/10)"
+  ],
+  "text": "수건 빨 때 섬유유연제 30년 동안 이렇게 넣었어...\n향 좋고 부드러워서 당연한 줄 알았지ㅋㅋ\n근데 수건 섬유에 막이 생겨서 물을 덜 먹는대\n난 이제 수건 빨 땐 빼고, 헹굼 1번 더 돌려\n너네는 수건에 유연제 넣어?ㅋㅋ",
+  "subject_en": "stack of folded white bath towels (cotton terry towels) on a shelf",
+  "image_prompt": "A stack of folded white cotton bath towels sits front and center in the frame on a plain wooden shelf in an ordinary Korean apartment bathroom, with a bottle of fabric softener slightly out of focus beside it. Taken casually with a phone, slightly crooked framing, normal indoor lighting, no people, no text, no logos.",
+  "photo_query": "folded bath towels stack",
+  "product_keyword": "면 수건 세트",
+  "benchmark_note": "내 최고 글 '세탁기 온도 버튼 30년' 형식(첫 줄 고백+말줄임표, 이유 3~4줄째 공개, 각자 답이 다른 질문으로 마무리)과 국자 글의 '난 이제 ~해' 경험 말투를 가져옴",
+  "products": [
+    {
+      "name": "라브릭 먼지없는 프리미엄 호텔 수건 고급 타월, 10개, 챠콜",
+      "price": 149000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9373269691&itemId=27821216826&vendorItemId=94780985785&traceid=V0-153-882ca4d275b3e32b&clickBeacon=058e1380-f680-11f1-9d3f-158d4b51e7b7%7E3&requestid=20261213080153368235384905&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/7j0PtVYZbcMCISm37ifsMuG6Y6Ml436b1I9h2JGMf0TCygy7KJBhHbi6_cy__CXE2mlAicp7IgJ2_J76EdIOFi72GXcfkUYy_iLKBmH1eQblS84tBkMhd5r4YZwm8GJM0plByvSQU3BHcO8xo-sxUFN9YsNcoFysbEkZv6MdUxLMCnjXwYtgIn_U-I53I23s8CcXocFWsmthBY1fNWmSojuuECTkXdrWAeBUS99-Ywl8X6r4N4tQAVLVB2XLYEOyT8o6W5Zr00kdv1l2xkcG2_j13ub4_GeQTpK61GGv_lALnAPaItPMQRW9HjMAe8ZfdrFc2et4ipXEekarryDyJXLRKBQLNZDoZZKQXKqlI6qpmVsKeWU13hsWPSKB03q26ZLD1ALlqS5Pa7VCxmA4FXqiXrgyLTuycatnuuT1tAOOamTT6JfhlOEEVpjMd6Pv9KSV0Zf7fgW6YyInI8vgtVfTRcHlGD70G2TgunLYf76B6Lwku4L5bRzvp4App8U-jYXIy1cgKuYQblGtvX7KGWY5RjJbLFeh"
+    },
+    {
+      "name": "LUNOO 프리미엄 40수 수건 오코텍스 인증을 받은 호텔 수건 세면 타올 집들이 선물 타월 수건, 그레이, 10개",
+      "price": 24100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8990034857&itemId=26332684450&vendorItemId=93316796896&traceid=V0-153-a1c183a921e28e35&clickBeacon=058e3a90-f680-11f1-8778-7e72474bb25e%7E3&requestid=20261213080153368235384905&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/ZMyl5g7D9sY_zgjKZOllOKzKdYFBEy8jYy_lraamenlYdGxmFKXNPwK0hQ0TE6mm4u7Ek7zOeUnfTUalEc0hFCRvaHmMo_K98EYxTyWVO6J79aEbYkhPvKHG4PyYXyLroIyo9c5qNZOWSXBZ6KyuxabPYcOIMpWSs5TyEua7XtAuTVP6qkX7co4bPW3qXmnUcd5V4jzWIRtqqvWBIF_97Y7PU38sVkKlDBcAyU_mWVkB7NIQv5vqpCcMqzkgPQWSiHqSyflzaqAb2VQyhOrUcwWXNgvnGrbsapBCKOxaCU1stk0zmJEUKsgI8wno7TTDpakl2MAA0yT-QDUhziFfU_7XmtDEexg9FdcL90l7nPsKAnUxIRNOLf5m8Cd4o7wPHjJAqDH4iQgKBxZp84SovIJ4BloB7QHr7HX8kBG30EJI31QTO-VsQfpqd_eo9P0SvJCCZziqdKlPQ9ewYInDO24Wz4m_cedCOpTSxVS9NpXJyjXyqxPzgBR3oyLL5eiiWTEKj5Qtd9MWnhGeU4soaW_00-EOMMc="
+    },
+    {
+      "name": "소프트터치 라인보더 호텔수건 150g 30수 면사",
+      "price": 14000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8528288053&itemId=913760667&vendorItemId=5282400475&traceid=V0-153-3ef103ce10a23c6e&requestid=20261213080153368235384905&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/3JMfdzUz9yNAjXsk3L5y0ZnwdtJKUMz4FUAIWov1CJPr7CYBroblSjXBcD_lfrc2PfnFyBLtz9sh19jgSowxYXlGE7A18E-UT47jmbK2EvUtIeAjos16hwMj7SXO3KoTOa5zAM2KLxAAKs-Go1HVn-LKGG6HO5Jl-c6eELyE5pnXszLzOIcR6VZrqzrhkvV7zyAuVouIOYJC2nq0xgCqyTi8dN8MqR9GPoWlm4hQ-WPMq3WzvLktdkobUQPLl_G770L5PhG46wcTp3ZrK_K0786tIGgJH6U4s67NxyVxhh1HQe11pZ-SR1lugn1xPoUyPuoGAZQpZ3hLCNwTz_nvS6JgFFf14NMaTE_fK5J-hgMhR52ZFvmk1iY129ErgbLVwopwtMS6nP9MOCfx4MXZC944d79qaykgc60QKd01pCXPOZvKrRhX2H-CRpmbPQ8yfqHus03HSAQqRwYU4zeniafNgsdMbyuuOWpkKHuvm6pMK_iljLfJiKolt1ojzBeRACug717kYNizLudYAMkuhH17zI1Jpdo_2LjJqe-rUAionj4="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Dmitriy Steinke) · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 645,
+    "has_photo": true
+  }
+}
