@@ -1,0 +1,53 @@
+{
+  "id": "20261212-1401",
+  "created_at": "2026-12-12T14:01:19.391988+09:00",
+  "publish_at": "2026-12-12T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 압력밥솥·에어프라이어 말고 — 토스터기 아래 빵 부스러기 트레이(크럼 트레이) 용도",
+  "angle": "토스터기 바닥 부스러기 트레이를 고장 부품 같다며 한 번도 안 비운 실수와 비우는 주기",
+  "category": "주방",
+  "subject": "토스터기",
+  "hooks": [
+    "토스터기 밑에 달린 이 서랍 30년 동안 뭔 줄 알았게...(9/10)",
+    "토스터기 바닥 서랍 장식인 줄 알았어..?(7/10)",
+    "토스터기 안에서 타는 냄새 나던 이유 알았어...(6/10)",
+    "토스터기 서랍 뽑아보고 나 뭐 한 거지?(8/10)",
+    "토스터기 부스러기 이렇게 쌓인 거 본 적 있어?(5/10)"
+  ],
+  "text": "토스터기 밑에 달린 서랍 30년 동안 뭔 줄 알았게...\n나는 그냥 고장 부품인 줄 알고 안 건드렸어ㅋㅋ\n근데 빵 부스러기 받는 트레이래\n안 비우면 탄 냄새 나서 난 이제 일주일에 한 번 털어내\n너네 토스터기 서랍 열어본 적 있어..?",
+  "subject_en": "pop-up bread toaster with the crumb tray slid out from the bottom",
+  "image_prompt": "A pop-up bread toaster is clearly in the center of the frame on a kitchen counter, its bottom crumb tray pulled out and full of burnt bread crumbs, taken casually with a phone in an ordinary home kitchen, slightly crooked framing, natural indoor light, no people, no text, no logos.",
+  "photo_query": "toaster crumb tray",
+  "product_keyword": "토스터기",
+  "benchmark_note": "내 글 '국자 홈 장식인 줄 알았어' 형식: 첫 줄 이름+말줄임표, 오해 고백, 마지막 '너네 ~ 어디..?' 열린 질문",
+  "products": [
+    {
+      "name": "[제조사,본사] 국산 AS가능 구스쿠커 번 토스터기 빵 굽는 기계 맘스터치 프랭크버거 bhc",
+      "price": 1680000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8691116049&itemId=25233436197&vendorItemId=92229594709&traceid=V0-153-2c5816be67709877&clickBeacon=23e39ae0-f5e9-11f1-b843-73eab912e07a%7E3&requestid=20261212140150292248385432&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/s-IeUOBms2apCf6Ds80dcRTr7FBdO7VwgkSKIarexag7IZwEm0mQkM_TfLOBIdY8sVayOd_uCiNeBsm4MmKi4lFW1wrfIRJCXxUvR6AzA-zxRN_WWc3ZUFMDfGF0PhFD01VL1EvlsydVed9O6ws-LL1iZoyjxmYeYOy14SohQ9GqDI_3Fs2OBpvBunVGRucBW48URqyzQDfDZdLsRD5AdrzKPcbX448mJeKFB8mLp7CTu0kZqnWIRssVYgKGyE03PsYrIOhet0tW3J3xjiiIWRo0W6vGKWP0p_2kMnYN0ZQqzfFOmEZJ3PSGj6Rq-fukrS6aSs8I0CTyNh75Xcs6QrGxI_5elc69IU6ZcLPjkFRAE6nu5_Yh4yHJFRPaY-TN8j5sMHg0A2DRJFS7QTZEmF2DTmsQwn3QwFrpg40VPy3HXvt6QCZuf_Xzt7pYpiOTR3PjkaWy-fD6ucbsnR3Ni2qnt1ZQkH0_16FZazrLuyYKu66j_vCiXFwGM6AQlCF087_oI7mQ5MgFSlOJlQ=="
+    },
+    {
+      "name": "드롱기 아이코나 캐피탈 토스터기 CTOC2003, CTOC2003.W_시드니화이트",
+      "price": 118900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1639016576&itemId=2795107559&vendorItemId=91273268823&traceid=V0-153-06cd8ec5564f4a7e&clickBeacon=23e39ae0-f5e9-11f1-a2e0-797dc16d06b7%7E3&requestid=20261212140150292248385432&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/82eTNeRMivtjzHhD8yvpx7XwmvJrj_EC4erKd1hL_J825volrY7tYgi_atVck-EEwEof_wMZswTcF6gxu04-HULmXGIRtwS9DL2NSBUpWNU0P1omrFrah5BwPn1yDGQXvo6dyD7Zl92yN0cFjLcfHbJJJBct5aRwdHsbpwccdT3ZoYMh8XMfAOpGy4snbu9kaOvuSScuH_ZTjZhbzPXXnSryE_HB6JstRSxby6PD5JzdBi-WBMjtSKt1M264YvbFfl3mgL5w7XcY7aIjhpnYfgMlcG4rvOiY5l4NMctG2CLll6i1m0uYMuoO6D9CAIiYTgJuBiDi3_u1sOEzT8tItUfd9EJFgIhfBg0xJXXFUpW87SuWMcRfAbXAqVDjuRzRPnuxAErh_kang-tWX_lK7M93sQfI8w3PizP5Z40Qmkn_A5YPuqoNImhRzopSC3PDzZHHpzTVwm0OHoblcxsENmsngMybtmB-4-QsSwsNLwIs5Qn2tuKlXnfkothlEG-L-7PSQAVD0HNHq7ymRrjNbLstnY66vKrCGw=="
+    },
+    {
+      "name": "필립스 토스터기 데일리 컬렉션 시리즈 화이트",
+      "price": 25520,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=286139632&itemId=907371568&vendorItemId=3191354432&traceid=V0-153-48d6843202dc1df8&requestid=20261212140150292248385432&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/6AiXm20EhKCfx-rJ6Ay4_Gu66nK7zpkNNZIkmq7_99-OJp6vHv187Iu8_GSIJd7u2PppWQmfFYS5uoA_DO_KElvMX2Vq1gXkDL9YCSht3-hJVRFOEmTilhWcRcbvM1kCcsWNgu51hcbZL6Xi42nDVaE_8adxetOq9C4yIQ1KEWPoOHzRQAvxiNx_SL0JCFUYDI1IqE-sPGkHC-AYDtWcN2O8kYUkcGWnf79VpjwNQKC96O57uCfjlBnsaCopvm68a7sBPL-EU-W26y4giqd3plL_PHDCb_F2I-SSw3z-1x-Yyugd34Z5KsgyvNRjdKeK_XVnglatRqLPB_Ipv0aGoxdNgCtyTVEQJcjAqfwefcvpKHcXMRGb7QHWFOD_d9vQiTjwyoPMrLsdOIPeeKF_bZ5dM9-byh7jLc-WfwUMyfRJenXpOTzfO8yHOCKLOwWMYjNe7az0d8hplFj8m6b4JZOa2Dx0eJHLsQGBuhzkBtt7Gk0P7UGJeHYafGNdZo594IPRNDgeqrlPcwB2lAoAg3kP"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '냉장고 옆 조리대 위에 쌓인 식품·생활용품 잡동사니(우유팩, 과자 봉지, 약 상자, 세제 통 등). 토스터기는 보이지 않음'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 638,
+    "has_photo": true
+  }
+}

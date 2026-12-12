@@ -1,0 +1,94 @@
+{
+  "id": "20261212-140207s",
+  "created_at": "2026-12-12T14:02:07.764135+09:00",
+  "publish_at": "2026-12-12T16:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "헤트라스 대용량 디퓨저",
+    "rank": 11,
+    "category": "홈인테리어",
+    "price": 16600.0
+  },
+  "issue": "생활정보: 디퓨저 향이 이상하게 섞이는 이유, 냄새 나는 자리에 그대로 두는 습관",
+  "angle": "쓰레기통·신발장처럼 냄새 나는 자리에 디퓨저를 그냥 올려두면 냄새와 향이 섞여 오히려 이상해지는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "디퓨저",
+  "subject_en": "reed diffuser: amber glass bottle with black fiber reed sticks and a metallic cap (room fragrance diffuser, not an electric aroma diffuser or humidifier)",
+  "hooks": [
+    "디퓨저 향이 왜 이상하게 섞이지...? (8/10)",
+    "나 디퓨저 놔두고 왜 방이 더 퀴퀴했지? (9/10)",
+    "디퓨저 놓은 자리가 문제였다고...? (7/10)",
+    "디퓨저 향 섞인다는 말 나만 겪었어? (6/10)",
+    "디퓨저 냄새 나는 데 그냥 올려둔 사람? (7/10)"
+  ],
+  "text": "나 뭐 한 거지...? 디퓨저 놔뒀는데 향이 이상해\n\n냄새 나는 데를 그대로 두고 향만 얹었더라ㅋㅋ\n쓰레기통·신발장 냄새랑 섞이면 더 퀴퀴해져\n\n냄새 원인부터 치우고 환기한 뒤에 디퓨저 두면 훨씬 나아\n너네도 이런 적 있어?",
+  "image_prompt": "A reed diffuser with an amber glass bottle and black fiber reed sticks is clearly visible in the center of the frame, standing on a shoe cabinet near the entrance of an ordinary Korean apartment. Casual phone snapshot taken at home, slightly off-center framing, a bit of clutter like shoes and an umbrella nearby, natural indoor lighting, no people, no text, no logos.",
+  "photo_query": "reed diffuser black sticks",
+  "product_keyword": "대용량 디퓨저",
+  "tone_check": {
+    "ok": false,
+    "reason": "글이 특정 제품(헤트라스 대용량 디퓨저)을 직접 두고 쓴 듯한 셀프 경험담처럼 읽혀 지어낸 후기 느낌이 강하고, 제품명을 본문에 넣어 광고처럼 보일 수 있으며, 첫 줄 주제도 살림 정보보다 제품 사용기에 가까움. 정보 자체(냄새 원인 제거 후 환기)는 무난함."
+  },
+  "products": [
+    {
+      "name": "헤트라스 대용량 디퓨저",
+      "price": 16600.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6991217590&itemId=24809129025&vendorItemId=81740760139&traceid=V0-113-30192501060a4ba3&pt=0&slot=11",
+      "image": "https://image10.coupangcdn.com/image/retail/images/636709283207030-83fbfee7-5de4-4764-b01e-0b4771cd283f.jpg",
+      "rank": 11,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "나메 대용량 프리미엄 디퓨저 스틱 세트, 5개, 500ml, 프리지아",
+      "price": 39700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9262398558&itemId=27407404886&vendorItemId=94373054421&traceid=V0-153-da8ff05beb33063a&clickBeacon=3d763c60-f5e9-11f1-ad28-5f4874aab97a%7E3&requestid=20261212140233132123000045&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/HrJBesPHA-DPTkjIHjeso6CubnnyoMOv9-KyGqVNVAm_IZI8kwn5fqCyvoA6Roz6jC26LN-2IJzMLTTOIxjKn3-ih9rEXn_8SLvrsA1skkWW8wh-ZF7gfijHCCgEvyd8PsmSUENYJCPC3_y8y0nkvKRVFIhnTFzMBS6fTPgh1BwMr9Ch6OjnoidMf4wEsRbwTloVXmU4kK149pArQGcvBYIQDB1hEjCa8l-IS6DpN1W88YoduwMnixViMGcIREfG7MLgG9kSvR9kpfoiBbtObRNTLiKSMbiWSefpcXlLCtIR4BSR4rbQMTVxa0qBRrEGMDNySkJtUs8-AVsG80WeVzKl49w30KKTesbDUx3ZL5ywANNj5sbCVKDB9TnkcvcM2D87R8iANUF_YCcSDP2cNFLw69bP1M8tFfpQzR_RQXMpS0mAA-WSXc_gkeW0bAcBxsUkwg-7l6hO43ipYRXrPi5BeZBWMJ18aoR2xMga03emcSlCaqusEoT2mcwIa4_nufYpsRXz1bPf3o80tjkforjzrXP2G7w="
+    },
+    {
+      "name": "헤트라스 대용량 디퓨저",
+      "price": 16600,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6991217590&itemId=24809129025&vendorItemId=81740760139&traceid=V0-153-30192501060a4ba3&requestid=20261212140233132123000045&token=31850C%7CMIXED&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/bjgViSQyl5htCuP6bq6XWS7DIzEoG38fUwr5trLM37PXu_DMsZZgEi2gouBFDNV0vMka3yP00Hk0dkEQqSjfyEFSglETy2X_dqLJ8MxCpwkmkkQwAUQ_BNFarCAS7s8J8er7_Y-a2QDPlxwKpczLCo5-xzyhOXP6OG6CtcORLb69BB82AwYj4y2K5ADyOlAETm7FZadgWvOYTiHrHRonuX1B6_RRwMZIZdBGixxZtW-mt-BNUYTs9hKPTSTXqn3s1OcE_3xT4VfGkwcWrXfq_k8iK-igo8VzMKU-jDcuzT3PWHs27HxoRXIQ76V9_VAy3Ht5sGXkSQoVNomGwIWh_Jr8NupC2RpUKfziIbH-Jq9BPlg1Eu4ucc7IqK2uHmi8NW0wIfqOhTLV39roQGz-wv4wjxEdyoDRpkOo67EI9daVH_igzO2yrl_58eTr8Z0Fv4l7g31R-U1PTj6-pvQ7nJbE-kmT413ALSEbGAK_c_0bRvCLAt4mN6FQEWH4KCM58AP_2uoOqm8GutpmF8OSS81jNg=="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Evi) · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 글이 특정 제품(헤트라스 대용량 디퓨저)을 직접 두고 쓴 듯한 셀프 경험담처럼 읽혀 지어낸 후기 느낌이 강하",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaxzVva27aCL8Eiy9wKPn-ocAAaT3AAJRIQACewXgVKu73SeFQPdvPQQ",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 실패",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 사진 불일치 (신발장(철제 선반형 슈랙)과 창가 전경, 신발 여러 켤)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaxzVva27aCL8Eiy9wKPn-ocAAaT3AAJRIQACewXgVKu73SeFQPdvPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxzVvZ2UCAWnAqYqOh6YYpym5aIAApQVaxt7BeBUH7ouGGRCwIABAAMCAAN4AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaxzVvV6WgoM7s-6MCf4QcpCLaj4AApUVaxt7BeBUytP8uBYYdyMBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 642,
+    "has_photo": false
+  }
+}
