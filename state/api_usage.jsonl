@@ -908,3 +908,12 @@
 {"t": "2026-12-12 14:03", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3111, "out": 435, "cache_r": 0}
 {"t": "2026-12-12 14:03", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3097, "out": 410, "cache_r": 0}
 {"t": "2026-12-12 14:03", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3097, "out": 444, "cache_r": 0}
+{"t": "2026-12-12 18:01", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 6471, "out": 522, "cache_r": 0}
+{"t": "2026-12-12 18:01", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3025, "out": 602, "cache_r": 0}
+{"t": "2026-12-12 18:01", "task": "생활정보 글", "model": "claude-sonnet-5-5", "in": 23077, "out": 665, "cache_r": 0}
+{"t": "2026-12-12 18:01", "task": "톤 검수", "model": "claude-haiku-5-5", "in": 3175, "out": 466, "cache_r": 0}
+{"t": "2026-12-12 18:01", "task": "생활정보 글", "model": "claude-sonnet-5-5", "in": 23268, "out": 707, "cache_r": 0}
+{"t": "2026-12-12 18:02", "task": "톤 검수", "model": "claude-haiku-5-5", "in": 3188, "out": 976, "cache_r": 0}
+{"t": "2026-12-12 18:02", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3260, "out": 703, "cache_r": 0}
+{"t": "2026-12-12 18:02", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2467, "out": 342, "cache_r": 0}
+{"t": "2026-12-12 18:02", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2467, "out": 287, "cache_r": 0}
