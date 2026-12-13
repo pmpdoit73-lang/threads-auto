@@ -220,20 +220,39 @@ def test_no_gemini_key_falls_back_to_cloudflare(cf_env, monkeypatch):
     assert len(cloudflare) == 1
 
 
-def test_cloudflare_mismatch_goes_to_next_source(cf_env, monkeypatch):
-    """12-08 gil: 검수 호출을 줄이려고 Cloudflare는 한 번만 시도하고, 안 맞으면 다음 소스로 넘어간다."""
+def test_cloudflare_mismatch_retries_then_goes_to_next_source(cf_env, monkeypatch):
+    """12-14 gil: Cloudflare도 한 번 더 그려 보고, 그래도 안 맞으면 다음 소스로 넘어간다."""
     fake_gemini(monkeypatch, error=RuntimeError("429"))
     cloudflare = fake_cloudflare(monkeypatch)
     fake_pexels(monkeypatch)
-    # Cloudflare 사진 불일치 → Pexels 사진이 일치
+    # Cloudflare 사진 2번 모두 불일치 → Pexels 사진이 일치
+    fake_writer(monkeypatch, MISS, MISS, MATCH)
+
+    data, note, ok = images.get_checked_image(make_draft())
+
+    assert len(cloudflare) == images.CF_TRIES == 2   # 처음 + 실패 사유 반영해 다시 1번
+    assert "IMPORTANT" not in cloudflare[0]["json"]["prompt"]
+    # 2번째 프롬프트에는 무엇이 잘못 나왔는지와 고칠 점이 들어간다
+    assert "IMPORTANT" in cloudflare[1]["json"]["prompt"]
+    assert "Show the electric kettle itself." in cloudflare[1]["json"]["prompt"]
+    assert "MUST be exactly: electric kettle" in cloudflare[1]["json"]["prompt"]
+    assert data == b"PEXELS:https://pexels.test/0.jpg"
+    assert ok is True
+
+
+def test_cloudflare_second_try_matches_stops_there(cf_env, monkeypatch):
+    """재시도에서 맞으면 그 자리에서 끝나고 다음 소스는 부르지 않는다 (검수 낭비 없음)."""
+    gemini = fake_gemini(monkeypatch, error=RuntimeError("429"))
+    cloudflare = fake_cloudflare(monkeypatch)
+    fake_pexels(monkeypatch)
     fake_writer(monkeypatch, MISS, MATCH)
 
     data, note, ok = images.get_checked_image(make_draft())
 
-    assert len(cloudflare) == images.CF_TRIES == 1   # 다시 그리지 않고 한 장만 검수
-    assert "IMPORTANT" not in cloudflare[0]["json"]["prompt"]
-    assert data == b"PEXELS:https://pexels.test/0.jpg"
-    assert ok is True
+    assert (data, ok) == (PNG, True)
+    assert note.startswith("Cloudflare FLUX.1 schnell 생성")
+    assert len(cloudflare) == 2
+    assert gemini == []   # 맞는 사진이 나와 Cloudflare에서 끝남
 
 
 def test_gemini_retries_with_fix_prompt(monkeypatch):
@@ -254,6 +273,17 @@ def test_gemini_retries_with_fix_prompt(monkeypatch):
     assert "IMPORTANT" not in prompts[0]
     assert "IMPORTANT" in prompts[1] and "Show the electric kettle itself." in prompts[1]
     assert ok is True and note.startswith("제미나이 생성")
+
+
+def test_check_budget_covers_two_tries_per_source(cf_env, monkeypatch):
+    """검수 예산은 Cloudflare 2 + 제미나이 2 + Pexels 2 = 6회까지 (재시도 몫까지 남아 있음)."""
+    assert images.MAX_PHOTO_CHECKS == images.CF_TRIES + images.GEMINI_TRIES + images.PEXELS_CHECKS == 6
+
+
+def test_style_prompt_asks_for_clean_room(cf_env, monkeypatch):
+    """12-14 gil: 'real lived-in clutter' 때문에 잡동사니만 그려지던 것을 'a clean ... apartment'로 완화."""
+    assert "clutter" not in images.STYLE
+    assert "a clean ordinary Korean apartment" in images.STYLE
 
 
 def test_cloudflare_failure_falls_back_to_pexels(cf_env, monkeypatch):
