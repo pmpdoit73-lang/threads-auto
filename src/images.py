@@ -28,8 +28,8 @@ STYLE = (
     "NOT an illustration, NOT a stock or studio product photo. "
     "Natural everyday indoor light or window light. Careless one-handed framing: "
     "the camera is visibly tilted about 5-15 degrees, the subject is off-center and partly cropped at an edge, "
-    "shot from a casual high angle as if looking down while standing, mild phone-camera noise and true-to-life colors, real lived-in clutter "
-    "in an ordinary Korean apartment, realistic textures and small imperfections. "
+    "shot from a casual high angle as if looking down while standing, mild phone-camera noise and true-to-life colors, "
+    "a clean ordinary Korean apartment, realistic textures and small imperfections. "
     "No dramatic lighting, no bokeh-heavy look, no oversaturation, no perfect symmetry. "
     "Square 1:1, no text, no logos, no watermarks, no human faces. "
 )
@@ -177,12 +177,14 @@ def get_image(image_prompt, photo_query):
 
 # ---------- 글과 사진이 맞는지 검수 ----------
 
-# 2026-12-08 gil: "API를 적게 쓰는 방식으로" — 사진 한 장에 검수를 최대 4번까지만 (예전엔 2+3+5=10번까지)
+# 2026-12-08 gil: "API를 적게 쓰는 방식으로" — 사진 한 장에 검수를 정해진 횟수까지만 (예전엔 2+3+5=10번까지)
 # 맞는 사진이 나오면 그 자리에서 바로 끝난다(조기 종료). 여기 숫자는 '안 맞았을 때 다시 해 보는 횟수'만 줄인 것.
+# 12-14 gil: "사진불일치로 안 올라갔을 경우 재시도하거나 제미나이로" — Cloudflare도 한 번 더 그려 본다.
+#   (실패 사유를 프롬프트에 넣어 다시 그리고, 그래도 안 맞으면 다음 소스로)
 GEMINI_TRIES = 2   # 제미나이: 처음 + 고쳐서 다시 1번
-CF_TRIES = 1       # Cloudflare: 처음 한 번만 (무료 한도·검수 비용 아끼려고)
+CF_TRIES = 2       # Cloudflare: 처음 + 실패 사유 반영해 다시 1번
 PEXELS_CHECKS = 2  # 무료 사진: 최대 2장까지 검수
-MAX_PHOTO_CHECKS = 4  # 사진 한 장에 쓸 Claude 검수 총 횟수 상한 (소스 합쳐서)
+MAX_PHOTO_CHECKS = 6  # 사진 한 장에 쓸 Claude 검수 총 횟수 상한 (Cloudflare 2 + 제미나이 2 + Pexels 2)
 
 
 def _verify(data, subject, subject_en, text):
