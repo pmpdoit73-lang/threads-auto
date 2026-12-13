@@ -1,0 +1,53 @@
+{
+  "id": "20261213-1401",
+  "created_at": "2026-12-13T14:01:00.334564+09:00",
+  "publish_at": "2026-12-13T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털렸다 (계기만 참고) → 택배·배달 받을 때 쓰는 살림템: 현관문 택배 송장 개인정보 가리는 습관",
+  "angle": "택배 박스 송장에 이름·주소·전화번호가 그대로 적혀 있는데 박스째 버리거나 재활용 내놓는 습관 때문에 개인정보가 새 나갈 수 있다는 점",
+  "category": "청소·세탁·정리",
+  "subject": "택배 송장",
+  "hooks": [
+    "택배 송장 30년 동안 이렇게 버렸어...(8/10)",
+    "택배 박스 버릴 때 나 뭐 한 거지?(7/10)",
+    "택배 송장 이거 그냥 뜯어 버리면 되는 줄 알았는데..?(8/10)",
+    "얘들아 택배 송장에 이런 게 다 적혀 있었어?(6/10)",
+    "택배 송장 떼는 거 귀찮아서 박스째 내놨는데...(9/10)"
+  ],
+  "text": "택배 박스 귀찮아서 송장째 내놨는데...\n근데 거기 이름·주소·전화번호 다 있더라ㅋㅋ\n난 이제 송장 떼서 손으로 잘게 찢거나\n글씨 부분만 매직으로 쭉쭉 3번 그어 버려\n너네 송장 어떻게 버려..?",
+  "subject_en": "parcel shipping label with printed name, address and phone number stuck on a cardboard delivery box",
+  "image_prompt": "A cardboard delivery box with a white shipping label stuck on its top, centered in the frame on a living room floor next to a pair of scissors and a black marker. Casual smartphone snapshot taken at home, slightly crooked angle, ordinary indoor lighting, no people, no readable text, no logos.",
+  "photo_query": "cardboard box shipping label",
+  "product_keyword": "개인정보 보호 롤러 스탬프",
+  "benchmark_note": "국자·줄자 글의 '30년 ~했어...' 첫 줄, 'ㅋㅋ' 실수담, 구체 숫자 후 질문형 마무리 줄 나눔을 가져옴. 내용은 안 베낌.",
+  "products": [
+    {
+      "name": "플러스 개인정보 유출방지 롤러 스탬프 케시퐁 IS-520CM-KR 블루",
+      "price": 12400.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5186061595&itemId=7187447389&vendorItemId=92462321759&traceid=V0-153-e5c6aa270b32340e&requestid=20261213140129497248384804&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/lW5oi-Vtnij6bnuPlZGA0F5iqJGz1C6qt6OXtC_OLn71vonLcg5u-iDDG0xKIUa9cdUUHnYEvFa741T_URbV_pSV377jiHlTd6vEq1yX6ANSoHOMgq83H5VkJZCc4XpEgEQhRy_Zyq0IsTpG3SRSvMMFQYM2MfVENxktuLI3EwP3MN23M4xQrxNwZc5M6Zc4mKPezq59Cy4eAFOEzgNBlAgjLFpOZfbYvveOMZ8eKnJDNMLRCsFXhenwiT41wHTP5Qm848532nUVP56cpMXr9dKDRUa6N33LCQwSPaTPOPB4rDB6lylPG5sZ_4SN2FEHMR2jFw6ZodmOH5JPv7gt7YZuVNFhYs77GHcNVo3zONlUXNFJKZkrsozDvn5QK9eceXLosR0ERPNguOedJWu3-UkeTPFL1AyPKx6IaA_rs_oousRCR5GiKyzYj5FQGLskr-fjSyjocjAHTeqnURi1YcurLqGIpok7yn6fm_fbX_e3HGnUWIGEA8EUz9M36scpIejW_q8NvUOCSAI9IXXRllKCjWsgTa8i5WWq-O78ZHfyCcg="
+    },
+    {
+      "name": "개인정보보호 와이드 롤러 스탬프 택배송장 지우개 2개 세트, 1세트, 검정색과 흰색",
+      "price": 19800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9801675838&itemId=29350523616&vendorItemId=96263696102&traceid=V0-153-f5f63c4a82a28d98&clickBeacon=41f1e720-f6b2-11f1-a032-0e46d1b79c77%7E3&requestid=20261213140129497248384804&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/JpSx-ZBvsLj7nRMuJp-IxHA9fepmnfxxcgo_kYwnNmLpEmfcek_AjkOxg5vlv3lgKLtTVp0Ce23AvSZ3EI-Tw3oeQfxFWYzJK_GjHfwmGuNUny9F1zbOHWDMSLKUyksqLSTcsLROfGUXjAGl1e3HGZnKD75VnDErTZEmutUEp31xHIrffj6oA8aFKXCnhk_MFF4gO5BGPPVmoV23TVrzr6iW0qxEBz6ycGIgJEH-QfOTXqP-24w7WEBMBQdiTvL7H1ivyrYooIy8S8lblWN1BNPtJ3CbNUhjubpUENgLBzBVmhI9m4ICTsjaNq1ssbHLVf4B4TzFBwonGXf0cfb8_G9PiKWCTIAb82dECnHrM05kLYaJS9KA-jZ_T85_PoDV7rAAEhHdGB-CZH-lTmSeWdS02EE5ZYkNPWtpyYIuqrVkohFHF4aMUQWnp329llOzPZ9Wkto_v3_TkxV_J52aMYryYDZohW0qH6zOLiDq2LNNuniVgvM-G0wfHjVOcgjcZjGM_3cE5S3pvbKsrdvdV7PDJ9CYGbo="
+    },
+    {
+      "name": "택배 송장 지우개 개인정보 유출방지 보호 스탬프 롤러 문서 운송장 리필",
+      "price": 990.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6790834019&itemId=15998353276&vendorItemId=96336720271&traceid=V0-153-6ea05a6fefdb5208&requestid=20261213140129497248384804&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/DX4Y60NFMDmJJtrdDREYLYF2L_odJ5nLuuFyFJX-qlMJoRRX62v2z7jahRexP4yiQZxROOK4cxOJm3OS6aCXYUP0nGP7jt2kHqzU57p-apFyb0hSmrLyMK39IQ8w3vwcPPmC694WfngYwUWOI_h7UGap2jc_S13-9piAb3IYEvrwbOnRQ3l90uLGCq9axdeZw6USOi9wqqI6137bDBzTqVH--6rHtiJ41GiSPux44BaZnZL3c_xxgqQlnXzGyMbEV3qeOpqcg36K5hXKRHl0Argt0rtXSBe4_KKnh4IjYR1KdbXzSzDpsD-hJM0sbJnZClomTM6Z7cjuIr6ctq3aKJ1bBlcXpaCOF6TSxBsOlDkKPRiYNWhuno2eIh8tNXeGeuobHI32esMZF-ysSUEq2vmS7T8iFnFP39sCwbcz2KX1K6y3ED2JEdcml__gd6YP97Q5INlHpqJsL-lHqof50rus0bJXKbYeT_lBF7nq_bZRoKrt1PfCnI7EkKazDT4Rmf8SAkKmJPk-x0m6s8NRHk4hIv8mKLsYjHsEkZDZc9F_XjkH"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '가정용 생활 공간 선반과 협탁 위의 약병, 상자, 식기 등 일상 물건들 (택배 송장 아님)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 647,
+    "has_photo": true
+  }
+}
