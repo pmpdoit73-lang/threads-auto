@@ -996,3 +996,7 @@
 {"t": "2026-12-14 14:01", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3255, "out": 620, "cache_r": 0}
 {"t": "2026-12-14 14:01", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2462, "out": 407, "cache_r": 0}
 {"t": "2026-12-14 14:01", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2462, "out": 403, "cache_r": 0}
+{"t": "2026-12-14 14:40", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2462, "out": 329, "cache_r": 0}
+{"t": "2026-12-14 14:41", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2462, "out": 297, "cache_r": 0}
+{"t": "2026-12-14 14:41", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3255, "out": 747, "cache_r": 0}
+{"t": "2026-12-14 14:41", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3255, "out": 610, "cache_r": 0}
