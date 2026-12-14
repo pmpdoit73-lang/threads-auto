@@ -1,0 +1,53 @@
+{
+  "id": "20261215-0801",
+  "created_at": "2026-12-15T08:01:40.226548+09:00",
+  "publish_at": "2026-12-15T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 에어컨·세탁기 말고 — 냉장고 아닌 → 건조기 '건조 시간' 아닌 → 전기밥솥 '보온' 아닌 → 세탁기 '삶음' 코스 말고 '속옷·양말 한꺼번에 몰아 빠는' 습관",
+  "angle": "세탁기 '삶음' 코스를 수건·속옷 빨 때 늘 눌러 전기료·옷감 손해 보는 습관",
+  "category": "청소·세탁·정리",
+  "subject": "세탁기 삶음 코스",
+  "hooks": [
+    "세탁기 삶음 코스 30년 동안 이렇게 눌렀어...(9/10)",
+    "세탁기 삶음 코스 누르면서 나 뭐 한 거지?(7/10)",
+    "얘들아 와, 세탁기 삶음 코스에 이런 게 있었어?(6/10)",
+    "세탁기 삶음 코스 원래 수건용인 줄 알았는데..?(6/10)",
+    "세탁기 삶음 코스 눌러놓고 안심했는데...(7/10)"
+  ],
+  "text": "세탁기 삶음 코스 30년 동안 이렇게 눌렀어...\n찌든 때 걱정되면 무조건 삶음만 눌렀지ㅋㅋ\n근데 이게 온도 올리느라 전기도 더 먹고\n옷감도 빨리 상한대\n난 이제 속옷·수건만 가끔 눌러\n너네는 삶음 코스 얼마나 자주 눌러?",
+  "subject_en": "front-loading washing machine control panel dial with boil wash (heavy-duty hot wash) cycle selected",
+  "image_prompt": "A front-loading washing machine control panel with the dial and buttons clearly visible, boil wash cycle option shown in the center of the frame. Shot casually on a phone in an ordinary Korean apartment laundry room, slightly crooked angle, plain indoor lighting, a laundry basket and detergent bottle nearby, no people, no text, no logos.",
+  "photo_query": "washing machine control panel dial",
+  "product_keyword": "드럼세탁기 세탁조 클리너",
+  "benchmark_note": "세탁기 온도 버튼 글의 '30년 동안 이렇게 ~했어...' 실수담 첫 줄과, 사람마다 답이 다른 마지막 질문 방식을 가져옴",
+  "products": [
+    {
+      "name": "아이앤어스 3챔버 세탁조클리너 10개입, 140g, 30개",
+      "price": 129000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6973939946&itemId=29200468393&vendorItemId=96120883449&traceid=V0-153-f120912460da33e5&clickBeacon=60df1b10-f812-11f1-b92b-3b9814e416a4%7E3&requestid=20261215080204283250105162&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/yFpuRlEWEERZn20ByHJbIi--LYuvcuxwijl77NsNN_N1HaF6593hUKbqtpq9fQHbfqTY5dloTx07qjHO6OQanE9gfPkmVDz9VZ5y2Stuv1_gUBQANDJji7mLVv9_fmWURovwsVJwA8tWyKpxrhQEHu-atiozDp18LYBTUZXgBjVnr19Wrv3zJInpUD_JBomsvAVxv0jlilnvuRdSHKg5FVBd2r6Z5mh6vsexct8Q-259DABaBRhDssUi4MHhVRt7QzHZK_HUJEqnFBd2HyoURQufqaqu5v7sfG-kDVHH9i1hXjGJbH1o_OSOM4mm2B5vmEZDH2XktcM_bN07uKILSzG0XJkdawa4Eglhuvl9YL_LZbBlvAQx-wAsaDTo5T7qMz-vy6achdNb_E8VvJN-2rVbNeNJGcGhRy3zdB2M1RH9VlTNxhdGK7xAqquTdw28wa2EtSfJWsKT2nW0U_w7s9pdYi-fmEGX1RDywLhvaL5h_4SL4aQv4SlAqEVvT4_V3Bj9tfAdRrBIStx0"
+    },
+    {
+      "name": "[1년 9900원] 링크앤 초강력 세탁조 클리너 드럼 통돌이 겸용, 16개, 15g",
+      "price": 49500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9792713124&itemId=29320189657&vendorItemId=96234793079&traceid=V0-153-ce01d41a8a32c425&clickBeacon=60df1b10-f812-11f1-b5eb-f54e9775eff2%7E3&requestid=20261215080204283250105162&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/tTw5LSvqNyBDAq_Ltewm4yLCUKwoLpm-96UJvR6owOHbYOovgNdPksTsJV7b20ViXr0l_5Mn1_u_mhPjNgWok7QhALJm6OMqPmw-yJHKTePpfzOKBmhemlOn3Vx_6Jc4rPWuL_MrqkiAFQwNdctLz2Bc_OFCu0AscPEwr57u_d0x9lfxBHsZdYz4BrONTCXjeZhqZVFsHki3cAM6ymoOEh6IJvGrpD77KtnYzmPZOODaqAwiTB2a0EvNYg-tVuKuw_Zl7qh7l31jqzXi3Fu04bc9L2wG6wzhqzs_16HDGaf1We3RYxjsdm4948TiFWF9n0qJ6_ElBS3C_gdSnXzFfPxfRBp8SOFDaCBDnHIQB1S5L9t0ga5inUoF2bNdUwPqC3BmPosuyH87wDr7uOhpIaxSxj0bxyCRfe3wEJAFOQS-NLk1rKlqcA2fCgLRbZ4yacmgktqYOGHyJLQiXCRsKvqG5ICKmnvAlW8RrhvGO9XxHV-lO0X2H8OTDBBfb9rP9lu1vtrpLgw_abaSr7TrVhbnjbNojm4="
+    },
+    {
+      "name": "[강력발포세정] 드럼닥터 세탁조 크리너 세탁기 통세척세제",
+      "price": 5900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9720569678&itemId=29089770483&vendorItemId=96015287847&traceid=V0-153-621d8946ba3bf083&requestid=20261215080204283250105162&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/gbFpDRrx6O1bpp1xgWtGYnxP9hXLLAC0rb2hVP8U5p9tNUuk8-MEOSOibTBkoZAWhGTILjAQMtkssFkWpGLuSAqZFq5CZF4oRYAB2vbTwIGBKvOjK9oOgQB0rZIOtggEiaFngTOtugNefzjEl5fbcYZXftSN5q7jKmL8K_l3IXZIO4iIOTxlB4AQ7frp9u7leSkzJ2XjDtKdKR2WE8gGJbnmY5P3z8uXgAv9btAKmBZNOFJb2Kgm6eER8j8zeupA2012f6vkUDR0-jD0nSG-qGkWuL_XlQePErqkLOxdk8Jl5bPz14k2B8yV_zHHug0rlZpDZXXNjvhQWten6oqoc7KvO2pUQX7gSzqQ3Vg3FAKg5fGk5WkezsiR7knta2VqiMpUu8MeEtCMcj3i8tY8dw7sryBA_vA_f4j7IP50JnOwXtlSFwIXiKCIiNFpFhB2eJQAyt_owrClEKuR8Sl40zmXCODs8_SI4wVAXIaqYgmP2ebtIZUwdWZsqtJ6EaUaCKJMP9CFsmU9ws_BJM-sYASTsTrv3SD1UhROEI0EPPcLcQ=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '과자 또는 간식 상자(노란색·흰색 포장)를 들고 휴대폰을 보는 사람'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 658,
+    "has_photo": true
+  }
+}
