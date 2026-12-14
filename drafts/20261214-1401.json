@@ -1,0 +1,53 @@
+{
+  "id": "20261214-1401",
+  "created_at": "2026-12-14T14:01:01.015340+09:00",
+  "publish_at": "2026-12-14T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "가전 소식 없음 → '이거 몰랐네' 흔한 사용 실수: 청소기 먼지통을 꽉 찰 때까지 비우지 않는 습관",
+  "angle": "먼지통을 가득 채워 쓰면 흡입력이 떨어지고 전기도 더 쓰는 손해를 콕 집음",
+  "category": "청소·세탁·정리",
+  "subject": "청소기 먼지통",
+  "hooks": [
+    "청소기 먼지통 30년 동안 이렇게 비웠어...(8/10)",
+    "청소기 흡입력 떨어졌다고 새로 살 뻔했는데...(9/10)",
+    "청소기 먼지통 나 뭐 한 거지?(6/10)",
+    "얘들아 청소기 먼지통에 이런 선이 있었어?(7/10)",
+    "청소기 먼지통 꽉 찰 때까지 비우는 거 아니었어..?(8/10)"
+  ],
+  "text": "청소기 흡입력 떨어졌다고 새로 살 뻔했어...\n근데 이유 듣고 소름ㅋㅋ\n먼지통에 MAX 선이 있었는데 꽉 채워 썼지\n난 이제 그 선 70% 쯤 차면 바로 비워\n흡입력 돌아와서 새 청소기 값 아꼈어\n너넨 먼지통 언제 비워..?",
+  "subject_en": "handheld cordless vacuum cleaner dust bin with MAX fill line, full of dust",
+  "image_prompt": "A cordless stick vacuum cleaner dust bin full of gray dust and hair is in the center of the frame, held over a household trash bin in a living room. Casual smartphone snapshot taken at home, slightly crooked framing, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "vacuum cleaner dust bin full",
+  "product_keyword": "무선청소기 먼지통",
+  "benchmark_note": "높았던 글의 '30년 동안 ~했어...' 열린 고리 첫 줄, 짧게 끊은 줄 나눔, 마지막 '나만이야/너넨 ~해..?' 질문 끝맺음 형식만 가져옴. 낮았던 글처럼 보관 자리 얘기는 피함",
+  "products": [
+    {
+      "name": "다이슨 청소기 V7 V8 V8 slim SV10 SV11 호환 먼지통+필터1개, 먼지통, 1개",
+      "price": 24450,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8242788829&itemId=23720318994&vendorItemId=90745165677&traceid=V0-153-afa6e0683193d664&clickBeacon=677bca00-f77b-11f1-9c54-2541b8948616%7E3&requestid=20261214140121365306856045&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/bgT3L4gb4CPwAb0qbj_3bhXY0vnAIc4YWJekIwi1sidsRGhytDZ6xKkXZJlzrbZPiknYxY0VQc30tILta1LFSyUiAbajH2NiFsRHmyVmEQ2eGFe9BKIBvfJNZ4OhhNcD1WzuZaPH020mBoXga1Nmd5h3NbkNsZ8jiXCuHo2RI4Yk3Oy7mSdcz8vExe89E5iDLY22i2Q4_swNikzJ4SYBgMU7xdRRAoN74LFoOeo0ClGjcRMrv_pCA9nuJre_ciPAshsifV7rAtBUUvBZ818_m53RhtIc_V0Fah9BLgDcHQdcQNQKCFL1lCPlJa-uCZVoBT2SV-Ldeu6VVFIdZ6wwNFHigPjkXUVDIJCQMw7iuRj4nyX4IT2iRUns3S8NrokzcGI2iljwfEpYIA7jEsPIpgnqaYL9NGSTEwfyxGjaX3czWh18IEtsxL5YzROonbQ1S4n4PySmL-Xgj8KOVclK8C63d7mNb30kuwl8jvuBQfhlUHq9YXUpQAv5JevRprO-Yqms9aH-J-FIRH9BIi-MU2ze8RWy0GU="
+    },
+    {
+      "name": "호환용 삼성 청소기 비스포크 제트 먼지봉투 더스트백, 10개, 호환먼지봉투",
+      "price": 15190,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9349757060&itemId=27736451652&vendorItemId=94697622925&traceid=V0-153-0ab6e90b4144e3e5&clickBeacon=677bca00-f77b-11f1-961e-aab22ee69600%7E3&requestid=20261214140121365306856045&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/71L8rklPD_ooP7Xl7yU0y_BlUSRiXz-SkqycMe-CSr5RK0sG_Gwzsco7jNmH7GSSKGWWVRmlPj9qVfmyozI35PYUHw24tIn-vBL2jeZFRs1xcfrUEUC0v87fUBu0T6Dr3X2TS0rYjwqg-STWSSTSyq9HS6-IB_ym6ijCH4g7YkL5JqnpLRqYeXrztMCOeWShgxkj-gveH6dgacw5F0xP57zQJ4HHLJoEiciqeOKj_9gI3K0G-jU_1dF-W39nosTTaOfJHwc6JGq3ZIFCPKEsSZM7qmV-6ad9_zeTXf-_W1w3tCi8v4b1xqQc_B9cp0CAUi5hBkzW5REOH5a3x7uTuvsg8dPz2fUf_MtbbcMxtJuvaCOKe8yi21803Q75mD39hZZlHlV2XaHTztuXCeRLDvMhzBeWtJvN-ZlUIeh9akC9diVxYPKd-oCtKdzfgUYx1dp15Cxp4dTWS3XGuCgVyOlhycz-2e7IXNEgKt-OhZk3i6br228NLeKbiEuBM4kY_ayFS7muAYm9zMYu4E8bnm-Ndr-qAh0="
+    },
+    {
+      "name": "아이룸 무선청소기 전용 먼지통 부속품 부품(모델명 확인)",
+      "price": 16000.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8593396454&itemId=24916415414&vendorItemId=91922777876&traceid=V0-153-cfd0118ecdedd16a&requestid=20261214140121365306856045&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/YwVWSW8P5e5Xs322Y-MnNhiiHwq1q9RdEMqM1sHK035Pp3hfsYj0OwerGm8KakBXgl7kEGURQP6PAHdJhmI3qyINqFr-Y9jl3YwDyk4dZAwUqIVQvJYQFC03mWhgo6WbpjxIJUKAUwWuG-pVzlC6dW62Rc2lWysnl1BTE20SA4pk2AlMcOY2ZrQBl_hH6TDVcjnlTHvt5eqf0RsuvzIMqYx69YSElBDGfprBgO0msePdkl68xkz5X7ecJt9sLTzsu-_p9WI9htsew-FxUVICml8he2BfqQic-31ZRt_mvUm7qxWRwUo5b_1YoYHCTbXlIrm_oL1A8yjb9n5WqhVwm315asa_dKXVPdsJpigO1TPpyrWR0wOYsczmhx3obGCHwGxb_KWZEpoaLoc70hijlc5hfnd5pNhprv8AfKHoaLTT_XhsaaX56nVOao-KVMX96V93PoWRW-8aVBqj8cNSAeuy6f2usWE6vjopkeCWVJPUPC4sBWkdq292k5v5pcVAlEBtGXXrD2gctTggOEEJhZlPAbjGhUdUTQ7q9wj0BgpvP3ck"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '창가 테이블 위의 포장 상자들, 우유팩, 유리병, 화분, 파란 과자 봉지 (청소기 먼지통 없음)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 653,
+    "has_photo": true
+  }
+}
