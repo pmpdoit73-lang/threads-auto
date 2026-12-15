@@ -16,7 +16,7 @@ import requests
 GEMINI_IMAGE_MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
 # Cloudflare Workers AI: 무료 사용량이 넉넉한 FLUX.1 schnell
 CF_IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell"
-CF_STEPS = 4           # FLUX.1 schnell 기본값 (최대 8)
+CF_STEPS = 8           # FLUX.1 schnell 최대 스텝(8): 객체 형태·일치율·선명도 향상
 CF_PROMPT_MAX = 2048   # 모델이 받는 프롬프트 최대 길이 (넘으면 잘라서 보냄)
 TIMEOUT = 90
 
@@ -43,6 +43,14 @@ NO_TEXT = (
 )
 
 
+# FLUX.1 schnell 전용 간결 스타일 (앞부분에 물건이 먼저 오고, 사람·상자·크롭 오작동 단어를 뺀다)
+CF_STYLE = (
+    "Shot on a smartphone in an ordinary clean Korean apartment, natural everyday indoor light, "
+    "authentic real-life texture, slightly casual angle, subject centered and fully visible, "
+    "plain blank surfaces, NO TEXT, no watermark, no people."
+)
+
+
 def _must_clause(must_show):
     if not must_show:
         return ""
@@ -51,17 +59,18 @@ def _must_clause(must_show):
 
 
 def _photo_prompt(prompt, must_show="", style=None):
-    """Gemini·Cloudflare가 함께 쓰는 지시문 — AI 티가 나지 않는 생활 사진으로 만든다."""
+    """Gemini가 쓰는 지시문 — AI 티가 나지 않는 생활 사진으로 만든다."""
     return (style or STYLE) + NO_TEXT + _must_clause(must_show) + "Subject: " + prompt
 
 
 def _cf_prompt(prompt, must_show="", style=None):
-    """FLUX.1 schnell이 받는 2048자 안으로 — 규칙과 '찍어야 할 물건'은 두고 주제 설명 끝만 줄인다."""
-    head = (style or STYLE) + NO_TEXT + _must_clause(must_show) + "Subject: "
-    text = head + prompt
-    if len(text) <= CF_PROMPT_MAX:
-        return text
-    return (head + prompt[:max(0, CF_PROMPT_MAX - len(head))])[:CF_PROMPT_MAX]
+    """FLUX.1 schnell 전용 — 앞쪽 토큰에 핵심 물건(must_show + Subject)을 먼저 두고 스타일은 뒤에 붙인다."""
+    head = (f"Realistic smartphone photo clearly showing {must_show} in the center. "
+            if must_show else "Realistic smartphone photo. ")
+    tail = " " + (style or CF_STYLE)
+    budget = CF_PROMPT_MAX - len(head) - len("Subject: ") - len(tail)
+    subj = prompt if len(prompt) <= budget else prompt[:max(0, budget)]
+    return f"{head}Subject: {subj}{tail}"[:CF_PROMPT_MAX]
 
 
 def gemini_image(prompt, must_show="", style=None):
@@ -251,9 +260,9 @@ TEXT_RETRY = {"seen": "visible letters or writing on objects",
 
 
 def _retry_prompt(d, v, must):
-    """검수에서 틀린 사진을 받았을 때: 무엇이 잘못 나왔는지 알려 주고 더 구체적으로 다시."""
-    return (f"{d['image_prompt']} IMPORTANT: a previous attempt wrongly showed {v['seen']}. "
-            f"{v['fix']} The photo must clearly show {must}.")
+    """검수에서 틀린 사진을 받았을 때: 무엇이 잘못 나왔는지 앞쪽에 넣어 더 구체적으로 다시."""
+    return (f"IMPORTANT: {v['fix']} The photo must clearly show {must}, NOT {v['seen']}. "
+            f"{d['image_prompt']}")
 
 
 def _try_gemini(d, tries):
