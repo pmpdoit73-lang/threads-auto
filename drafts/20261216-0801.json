@@ -1,0 +1,53 @@
+{
+  "id": "20261216-0801",
+  "created_at": "2026-12-16T08:01:36.849351+09:00",
+  "publish_at": "2026-12-16T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 건조기 건조 후 먼지 필터 안 비우고 다음 빨래 돌리는 습관 (세탁기 온도 글 후속편, 건조 효율 각도)",
+  "angle": "건조기 필터를 안 비우고 돌리면 건조 시간이 길어져 전기요금이 더 나가는 손해",
+  "category": "살림템·가전",
+  "subject": "건조기",
+  "hooks": [
+    "건조기 먼지 필터 30년 동안 이렇게 썼어...(9/10)",
+    "건조기 돌릴 때마다 시간이 왜 늘어나나 했더니...(8/10)",
+    "건조기 필터 나만 안 비우고 썼어?ㅋㅋ(6/10)",
+    "얘들아 건조기에 이런 필터가 있었어?(5/10)",
+    "건조기 한 번에 두 시간 걸리는 이유 알아?(6/10)"
+  ],
+  "text": "건조기 먼지 필터 30년 동안 이렇게 썼어...\n빨래 마를 때마다 한 시간 반씩 걸리더라ㅋㅋ\n근데 필터에 먼지 쌓이면 바람이 막혀서 더 오래 돈대\n난 이제 돌릴 때마다 한 번씩 비워\n너네는 필터 얼마나 자주 비워..?",
+  "subject_en": "household tumble dryer lint filter pulled out of the dryer door, covered with gray lint (home laundry dryer)",
+  "image_prompt": "A household tumble dryer lint filter covered with gray lint is clearly in the center of the frame, held over a small trash can next to an open dryer door in a regular apartment laundry room. Casual phone snapshot, slightly off-center, ordinary indoor lighting, no people faces, no text, no logos.",
+  "photo_query": "dryer lint filter",
+  "product_keyword": "건조기 먼지 필터 청소 브러쉬",
+  "benchmark_note": "내 계정 고조회 글(국자·줄자)의 '30년 동안 이렇게…' 첫 줄 고백, 2줄째 ㅋㅋ 실수담, 마지막 '너네는 ~어디다/얼마나..?' 개인별 답 질문 형식을 가져옴",
+  "products": [
+    {
+      "name": "픽투픽 건조기 열교환기 필터 청소솔, 1개, 메탈실버",
+      "price": 6300,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9828578339&itemId=29438329104&vendorItemId=96347931736&traceid=V0-153-de2468733378f88d&clickBeacon=8a5a0e40-f8db-11f1-b21d-ba55ae87e34c%7E3&requestid=20261216080202725128644304&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/GTWMXjButZWJeOoCGd9lXZC04kQplHhmm8FGW8KoZ5NL7dn_PBv2ie6s94TR5IaKjJ5pLuTYLEZmj8E4vCJtdDu5KFt3vnHn1mhx-8rY5cJlsEBUzUhH-Jp6XPAVIytOe2SFKGmx-6fAWteByyMZ4_jaMR_XAZNms4_TmoTF04KETYziQiaRDqsioZDN3hAbSue5azRaJGoNrQXziForAnfONEa1mKO5VZGUL5oJSb6VivrwQRjJ9ReK0pkF2vUhDPlK7QJVdYwXooCuJrKe5kgLyXuHKn8TNHmXKXU1dmH5JTZxlELwe0HvmfNxgbX5SKUTyzSjM-lTS2wEEpaupg82jmcCilw1Vkp_sJ1_7YhzrdoAf3AiqvOYLeGWPHEEAjjJQbDTuZKKcljTxo-34DqNxpJmU3T2XwDGSOG4YMkDqAWaWx8pVPxQqVM0QZSQ31A6fpxx4QTQiVtTnj_-2zF9FsWhkx5jFg85oeXwJJF6Yun1qO-n6iZCSEFDHs8XjI3RRpCAT3_Mqwc_K9gqM-C-BRTwnrk="
+    },
+    {
+      "name": "플로우데이 건조기 에어컨 열관리기 콘덴서 틈새 스텐 청소솔, 실버, 1개",
+      "price": 5980,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9785580970&itemId=29297829202&vendorItemId=96213833274&traceid=V0-153-ac8dcdb79d16a9cb&clickBeacon=8a5a0e40-f8db-11f1-af0a-077a8ebccf94%7E3&requestid=20261216080202725128644304&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/mALXSWRNztaOP4W_mFu0jxufZsa1Kq_AgaMm8li0eMet5r-LrZL4OCU6BuYyrVGn0tPoQsBCeHYY5elLhwJI-hUmq8YVnufI4y2QMpliMgEmGHQlplBzOBpnMsxfLyvTAwyjIzy4mEEkmbwhoVIo9iJE-I6TodqCHAls47qRRjr84rR6IVcqJpt2P4wn0_BDYDN62qXaOSJffYdyoIAOw5Dy_uTA17oK0ggb8D9358dnXfG1p8Xfgt9emiGhLAB5WeTmiBRgawzl6LbxEcEoUWOyEPDp6nE6SPYp-llRqO4DqmKgg3U_yzVBXzAIkC3rr_fsXjh8vAQpydjAWjBhAN7LZrTRmSQTf4-vuYzr3YrmZd8imRKmyK7ovfEyZ7oQ3nu7T3eWxivl5udVF3N-WgFugveQ18IgVE6fOcc_DgxxD_N8-HDd6C205k_fJW6VmiV_LVCEBmuundREb7EPL_i9QFZs66lahYZ-9ZkT4_cljjpCMET9RJzOUivSA0Rj35Na4jKe7X0vruaOJFTLMDjzDDZ_sDu1og=="
+    },
+    {
+      "name": "삼성 의류건조기 청소 브러쉬 청소솔 DV90M53B0QW 등",
+      "price": 10650,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9638918223&itemId=28798879161&vendorItemId=90809233625&traceid=V0-153-46f3b04b31f05812&requestid=20261216080202725128644304&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/1Haeil3QZ2_rfjOq1KpfI5pU2bqKWGFxOqwWXLjNu-CJowhjeSS_LLVfJY2qr5--2c21AfH18vGwWbXM0DOAxfG8PnjLfXm9S0S09159ABkAlUtrWTkJud17nEvFgGX4zwl2FG7dqcjb-IyISHMNumhuy9B_BIEDszpPgckmfuvXfmkQL7MbYhZ5-oago7JfPoGI5G8BBkXnqTQz76fonYMGUBGVvQxfS6AJJRSs6Dn1_sRegZbQ_gTzIzvCL0nQUsSHhMlpKlc8mf2g1-g8yb-CrbrglA517AF2Rp8dYAMLd41x4GY20NjPmAPDWGZC6yKMSZhpp3Uk3KoLbThR7FQW4c6-a812BZWEM-63Kky7z1dbgdA6WsoYGSSRDV3_6dv8-nJOiPTXUwQNRPbCRmMT7Jqj_cWbhx6ZSNjmZPkTXXyDr7DVp4EBD9B0-AkB0a13s3g3uyndfHnv-_nF177A7B8IYmfR4VcOO0oQm9Ur7fnX5htRO0VIviE5XAh6ziDCuq5sLrVdcK7zKeNVcuUB2A9JKV-Hq8Nf1MVrynALL2Y="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "message": {
+    "message_id": 664,
+    "has_photo": true
+  }
+}
