@@ -1,0 +1,53 @@
+{
+  "id": "20261215-1401",
+  "created_at": "2026-12-15T14:01:24.913777+09:00",
+  "publish_at": "2026-12-15T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기주전자 아닌 — 에어프라이어 아닌 → 믹서기 아닌 '채반' 아닌 → 계란 삶는 냄비 아닌 '국물용 멸치망' 아닌 → 스텐 국자 아닌 '체(채망)' 손잡이 걸이 용도 아닌, 수세미 거치 → 설거지 '수세미 거치대' 아닌 → 싱크대 '배수구 뚜껑' 아닌 → 압력솥 아닌 '냄비 집게' 아닌 → 숨은 기능: 가위 아닌 → 주방 '계란 껍질 까기' 아닌 → 토스터 아닌 → 주방 '체(채망)' 테두리 걸이 고리 용도",
+  "angle": "체(채망) 손잡이 끝 고리를 장식이나 구멍으로 알고 지나치고, 그릇 위에 걸쳐 물 빼는 용도인 줄 모르고 쓰던 몰랐던 점",
+  "category": "주방",
+  "subject": "체",
+  "hooks": [
+    "체 손잡이 끝 이 고리, 30년 동안 뭔 줄 알았게...? (8/10)",
+    "체 쓸 때마다 나 뭐 한 거지...ㅋㅋ (7/10)",
+    "얘들아 와, 체 손잡이에 이런 게 달려 있었어? (6/10)",
+    "체 이 고리 원래 걸이 장식인 줄 알았는데..? (7/10)",
+    "체 쓰다 손목 나가는 사람 나만이야? (5/10)"
+  ],
+  "text": "체 손잡이 끝 이 고리, 30년 동안 뭔 줄 알았게...?\n난 그냥 걸어두는 구멍인 줄 알았지ㅋㅋ\n근데 그릇 테두리에 걸쳐 두라고 있는 거래\n난 이제 볼 위에 걸쳐서 물 빼니까 한 손이 자유로워\n너네는 체 어디다 얹어 둬..?",
+  "subject_en": "stainless steel kitchen strainer (fine mesh sieve with a long handle and a hook at the end of the handle)",
+  "image_prompt": "A stainless steel fine mesh kitchen strainer with a long handle and a small hook at the end of the handle is clearly visible in the center of the frame, hooked on the rim of a steel mixing bowl on a home kitchen counter. Casual phone snapshot taken at home, slightly off-center, ordinary indoor lighting, a bit of everyday kitchen clutter nearby like a dish towel and a cutting board, no people, no text, no logos.",
+  "photo_query": "stainless steel kitchen strainer",
+  "product_keyword": "스텐 체 채망 손잡이",
+  "benchmark_note": "국자 글의 형식을 가져옴: 첫 줄 '30년 + 말줄임표'로 이름만 밝히고 이유 숨기기, 장식인 줄 알았다는 셀프 디스, 3줄째에 이유 공개, 마지막 줄은 '너네 ~ 어디다 둬..?' 열린 질문",
+  "products": [
+    {
+      "name": "데일리픽 스텐 반자동 이중 베이킹 채반 밀가루망, 단일색상, 1개",
+      "price": 6280,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9046682498&itemId=26550905791&vendorItemId=93524789852&traceid=V0-153-e436467c669ef423&clickBeacon=a358dad0-f844-11f1-822d-e52e7e3888b5%7E3&requestid=20261215140150644260144174&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/13msLLL1Fuo0azBs10smIsIHe07TrtzvIFNCiJ5xx5p59rc88exourCW1WPcgbqP9XkOL1pmSfNgYP8mS5uTMqlSMoZpe6C7Vf9ehtQoxL2ezU8cyYuPZCFYCMPrfXVn-Uzk7MWV1uT1PCO94qo03ql6xmLtjYonVbWMQPn1xZWREUkwoQxMZAUDItJuj-HXDRsABxX3cHYF3vQKBIZzVN1wslOxGxwe93pRRkjKmsMufWG7TKSp_kMUEEmKOJrn-Eg9cs4jPONAcFviqXICXcOUFr6AylsaBAsQ-WnA3iikHs_iKXh62sx-lkwAX_U91CfmGc_heJrwlNRXOYB_2z8Wny-hrzaesrZ_la_eKxDW0mmz8uMCQDoqXhWK01j1-Rh84WK1iMzz_LunBlbhXbvdnObBhCeLtHG8LidtUXzeybHqNRKri7KSyofMd0du0WU0fDM8iAhL7Dp5CEHNz_jkyJ7dKgExrsA2ioe4_9gQN13wI1YJOw98uH2ymIEYK08RoSCOOA=="
+    },
+    {
+      "name": "올스텐 프리미엄 미세 304 YOL 거름채망 3종 세트, 1세트",
+      "price": 11800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8736783706&itemId=25391605934&vendorItemId=92385311502&traceid=V0-153-c2c84f60f1dad05d&clickBeacon=a358dad0-f844-11f1-ab34-fa1bec69460d%7E3&requestid=20261215140150644260144174&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/6pkBHYNkh43MWBz_6uUWgeU-EBAvwFrXsO06OyfNJeYcPnifIpwLbWXyr8hQ8ussg9qkUwFym8shbZzc3jIHRbDUpNa-9MncpWQActi7mRxVo12iNvncCs3BqEwzCQRJ2L0pDbiQ_LNozskb5EDTYlSmMLTeYLs4phG5IrKxg5YE6iuVpmhaIHrJF05H7paxQWTy2QL9HVJRgQvxPDI7yBckpgPm4ODPr1uWTMRtxcFxa8Vhxe-voHygu4vzcYQ73qeb7L9C83tu1bKiYkFDsAUOpq84xkv5XOxzWWGvyXJ7z2sLlDRaDpB1I9nLQ4RxF10UuDGXSBoTuZ21ZHHM-OOo75PXnITFE5NpMpROh71SfAE5OfeX34S_Py5qE14qyZOjoPT_aZMLpUOrmcEUo3lhtmApCA0nA1KVM9ArcasPdkUAShj8GAJ0U85pb7yigpImnRZKvrY1GaWIECBKdHgHl-q5f5iCeU2lvIX82Zfdtbq2lm9vypS1rRTBcpxNUTR8rdFeIFo="
+    },
+    {
+      "name": "살림의기술 304 촘촘한 올스텐 거름망 불순물 분리 국자 실버",
+      "price": 4350,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8412951310&itemId=24326552384&vendorItemId=91342231396&traceid=V0-153-9745dfdd9aae0c35&requestid=20261215140150644260144174&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/o_OokOKJw4z4RWLwo4jDJgnZkzy9KT-kIiobukWjLsYs3rFv0P4PMu-kjnudZeI6ti5Zlns459g7GpcBJSwxdgavctu9ZChtUSHX-NrrFxuBactQtBwgwJ5KudoBjW-Gl5hueILeGn-eIo56bUXmMQSTR7r8jm9v6Vn_IskY5hLCwbDFLJw4kaV8XENbiKO1fhMdR7s7FgHYh0eaiLpvYCStPqSV4KrM6oD6fKkhaMs6eS5BbxcftKtgFI8y2U-rrfIr8ulBSTWOfqiCEYQzN3HbLwDo4DYT4YQkmjjcxOA_vjFGDWZzySi1NqBOVLnaZi1I_Jv6nHE6wHIf_fhBWI03EO2b6aaPgWHP7TSr9TFh5-DdjlyqAP2I_vOE2ILAKGTIGkiRCLpeY_V2grAngI5Dnmay8d0cmmiDaDogcLmkXIso8NjqhQ15DztPwK5nX2G-DB2ByPdJEdoQn8bPlPxRUeJyumD6PRqbBKynC1iQbgjiA2oF7sDj-Bv7kqn6N4xUFvPyezHjiDx8bYVEr6fJ8g=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '포장된 식품 봉지, 흰색 상자, 물병·유리병, 밀폐 용기, 선반 위 책 등 주방·생활 용품들. 체(스테인리스 고운 망 체)는 보이지 않음'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 660,
+    "has_photo": true
+  }
+}
