@@ -768,13 +768,13 @@ MEDIA_WAIT_NOTE = "사진·영상 업로드가 안 돼서 게시를 미뤘어요
 
 def review_issues(d):
     """검수에서 걸린 이유 목록. 하나라도 있으면 자동 게시하지 않고 gil의 승인을 기다린다
-    (gil 결정 12-04: 기본은 자동 게시, 검수에서 문제가 된 글만 승인)."""
+    (gil 결정 12-04: 기본은 자동 게시, 검수에서 문제가 된 글만 승인).
+    12-15 gil: 사진 불일치·실패일 때는 default_format이 사진 없이(text/coupang) 잡히므로
+    승인 대기로 막지 않고 예정 시간에 글만이라도 자동 게시한다."""
     issues = []
     tone = d.get("tone_check")
     if tone and not tone.get("ok"):
         issues.append(f"글 톤 검수 불합격 ({(tone.get('reason') or '')[:50]})")
-    if d.get("photo_ok") is False:
-        issues.append("사진이 글·상품과 안 맞아요")
     # 12-05: '업로드 안 돼서 게시를 미뤘어요' 안내는 영상 실패가 아님 → 이걸로 승인 대기에 걸리면 재시도가 멈춤
     if d.get("best_of") and d.get("error") and not d.get("error", "").startswith(MEDIA_WAIT_NOTE):
         issues.append("상품 영상을 못 만들어서 사진 글이에요")
