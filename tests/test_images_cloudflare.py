@@ -118,10 +118,10 @@ def test_cloudflare_request_matches_official_spec(cf_env, monkeypatch):
     assert call["headers"] == {"Authorization": "Bearer tok-123"}
     # 이 모델이 받는 입력은 prompt·steps 둘뿐 (seed를 보내면 400)
     assert set(call["json"]) == {"prompt", "steps"}
-    assert call["json"]["steps"] == 4
+    assert call["json"]["steps"] == 8
     assert "an electric kettle" in call["json"]["prompt"]
-    assert "MUST be exactly: electric kettle" in call["json"]["prompt"]
-    assert "NOT AI art" in call["json"]["prompt"]
+    assert "clearly showing electric kettle" in call["json"]["prompt"]
+    assert call["json"]["prompt"].startswith("Realistic smartphone photo clearly showing electric kettle")
 
 
 def test_cloudflare_prompt_is_cut_to_model_limit_but_keeps_subject(cf_env, monkeypatch):
@@ -129,10 +129,10 @@ def test_cloudflare_prompt_is_cut_to_model_limit_but_keeps_subject(cf_env, monke
     images.cloudflare_image("k" * 5000, must_show="electric kettle")
     prompt = calls[0]["json"]["prompt"]
     assert len(prompt) == images.CF_PROMPT_MAX == 2048
-    # 넘칠 때 줄어드는 건 주제 설명 끝부분뿐 — 고정 규칙과 '찍어야 할 물건'은 남는다
-    assert prompt.startswith(images.STYLE)
-    assert "MUST be exactly: electric kettle" in prompt
+    # 핵심 물건이 프롬프트 맨 앞에 오고, 꼬리 스타일 규칙도 보존된다
+    assert prompt.startswith("Realistic smartphone photo clearly showing electric kettle")
     assert "Subject: " + "k" * 100 in prompt
+    assert prompt.endswith(images.CF_STYLE)
 
 
 def test_cloudflare_image_needs_both_env(monkeypatch):
@@ -235,7 +235,7 @@ def test_cloudflare_mismatch_retries_then_goes_to_next_source(cf_env, monkeypatc
     # 2번째 프롬프트에는 무엇이 잘못 나왔는지와 고칠 점이 들어간다
     assert "IMPORTANT" in cloudflare[1]["json"]["prompt"]
     assert "Show the electric kettle itself." in cloudflare[1]["json"]["prompt"]
-    assert "MUST be exactly: electric kettle" in cloudflare[1]["json"]["prompt"]
+    assert "clearly showing electric kettle" in cloudflare[1]["json"]["prompt"]
     assert data == b"PEXELS:https://pexels.test/0.jpg"
     assert ok is True
 
