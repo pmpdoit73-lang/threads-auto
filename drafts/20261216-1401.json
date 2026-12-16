@@ -1,0 +1,53 @@
+{
+  "id": "20261216-1401",
+  "created_at": "2026-12-16T14:01:09.140314+09:00",
+  "publish_at": "2026-12-16T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 에어컨 아닌 — 전기장판 아닌 → 전자레인지 접시(회전판) 아닌 → 멀티탭 아닌 → 가습기 아닌 → 후라이팬 아닌 → 밥주걱 아닌 → 압력솥 아닌 → 다리미 '스팀 버튼' 아닌 → 다리미 옷 다릴 때 물 꽉 채우고 바로 켜는 습관 아닌 → 청소기 '강' 모드 늘 켜는 습관",
+  "angle": "무선청소기를 늘 '강' 모드로만 돌려 배터리가 빨리 닳고 소음만 커지는 손해",
+  "category": "살림템·가전",
+  "subject": "무선청소기",
+  "hooks": [
+    "무선청소기 30년 동안 이 버튼만 눌렀어... (6/10)",
+    "무선청소기 '강' 버튼 나만 장식인 줄 알았어? (7/10)",
+    "무선청소기 배터리 자꾸 나가서 새로 살 뻔했어... (9/10)",
+    "얘들아 와, 무선청소기 '자동' 모드에 이런 게 있었어? (7/10)",
+    "무선청소기 배터리 고장 난 줄 알고 새로 살 뻔했네ㅋㅋ (8/10)"
+  ],
+  "text": "무선청소기 배터리 고장 난 줄 알고 새로 살 뻔했어...\n근데 범인이 나였대ㅋㅋ\n난 늘 '강'으로만 돌렸거든\n보통 먼지는 '자동'이나 '약'이면 되고, 강은 카펫 구석 때만 쓰면 사용 시간이 확 길어진대\n너네는 어느 모드로 써?",
+  "subject_en": "cordless stick vacuum cleaner with mode selection button on the handle",
+  "image_prompt": "A cordless stick vacuum cleaner is clearly visible in the center of the frame, leaning against a wall in a normal Korean apartment living room, with the power mode button on the handle in view. Casual phone snapshot taken at home, slightly uneven framing, natural indoor lighting, no people, no text, no logo.",
+  "photo_query": "cordless stick vacuum cleaner",
+  "product_keyword": "무선청소기",
+  "benchmark_note": "높았던 글(국자·줄자)의 '30년 고백 첫 줄 + 이유 숨기기 + 난 이제 ~해 경험말투 + 너네는 어디다 ~? 질문' 형식만 가져옴",
+  "products": [
+    {
+      "name": "최신형 비브르 무선 스틱 청소기 BLDC 흡입력 좋은 진공 청소기 + 다양한 구성품 V25000, 화이트",
+      "price": 168000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7706232248&itemId=20645329542&vendorItemId=88421220703&traceid=V0-153-ee90934a4efc9536&clickBeacon=c0b53c30-f90d-11f1-b419-21354a9e49ce%7E3&requestid=20261216140128787207137101&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Fm5fR8_bA-MgFuhqFmWwin_-kOC4ZXxMvp3s7BS8fV3YLFCqt8gshjjV9HSanjgQ9u3Ld4x6jJ7cDNcpqrHC5QBXbIKoUu3zn23dpTqDd-ZdZyUM7YhnIkAMh6cJnTg2cE9gx4T02jJ2d3QRBFokblZopA2XiwMLXGJyAYuY2iZuQdKXM4a9H2JDrEOTgoVOHmU_3mjHogTCHQVWKvT0y1qGwt1ApASmtv4aOK1SXlIZRzR3rElfr2mvojyEkxYzvNbXJMx5gq7d6uoQh9F55H-JATwmtUSiDtzLQH7UukwXUoGdwSYZ6ErmYz3E47dZ8kerPS0jFbVXOv6-mvvUSwz_nmubcG-rkB6YhVTagAFuy5rlD_ckmrHxyxkKC0mKgulpmLdWzIvVEB5u1LsY7AVrmPADAQ85piVg8GezfUuPJcbL-xABNxoZP4o8t4uX_Z_Z2EhIdslUpLnPoa7fO1BqZiCcCBB4kFqWYoB8TaPGvawcem0VzeCrQfWMhRFfpPwNmUhxFG_zVnZFZrLnfLahrEyOvAs="
+    },
+    {
+      "name": "최신형 차이슨 AI 자동 충전 먼지 비움 올인원 스마트 타워 무선청소기, AI TOWER 청소기 + 물걸레키트, 화이트",
+      "price": 210000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9126460962&itemId=26849445326&vendorItemId=93860944233&traceid=V0-153-8a0e64bc06f80bb9&clickBeacon=c0b53c30-f90d-11f1-b226-7e1006cabaad%7E3&requestid=20261216140128787207137101&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/N778kkiZt-Ic_WvQN3-oEQV_W0WY76g1hQE-KbW3IPAhD0lfHA3m8WHePnr-OVVSYU4r2vM2bKtZRFllNAJWtdPSzRlOcVOzQrxYAEPlzeOcT6g67efDLyr712r4NnyGB_ww6ce9tsVFrOhdoMLMaooMgwErKS8U53nCVdJs9GhXe0VdahpekpXnhBbb8l7-7bx1A8sPOSsVK6dNPaHfNtg8ffUvK3-bkEiSdVu9VcLz4uLoSep_jlNuTe1Me7nz-FUNGvo0Bxh6SZg2oftEukdMKm0QQJZqxRGdjJ-WblXd2tmXKPQ0o-G5FASEr55m-ZCuDGZF261Lh2uvUR12BioNsW8IIRPNK19z93MyRieQ-maXQaowM1VMQtWSiKNljCH3vvTNHkMh8P_nEMvMYx2vMkdn2iGomA2fJpkK_RmeACPc9lCSH2F6DBFQRxI7qUumJcfUxIlnPyWUfrIpAILOTfNSY1-q1sfhiZfd5aqz-x4EoaQEwsGB0Yz1gW_w2qKP5evYrSgk3CjB7wI46d7ducAtkcM="
+    },
+    {
+      "name": "비브르 스톰파워 무선청소기 + 물걸레기트 + 스탠드거치대 + 브러쉬4종 + 필터2개",
+      "price": 159000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7920407663&itemId=21757582997&vendorItemId=90172110494&traceid=V0-153-3576e4795a6120a8&requestid=20261216140128787207137101&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/BvtfQxXscP9WE7uUBjNHiGVQW6MtTxoasWRmJS47IJrT3QewDDUdHztnys2SPNUrnWGRN0hA4eGoEs9VznzoKjArbGsWwYad3XDWAIOiBgw1SHOCLISWLBgMbDw_6n_xHPUzMd1QK70uRQB5kiS-gEIxCPpTvWE3hEnWtfjDjNV9ibDbRkqFJF6gMQxvGiM9cXiD8x5waaOlO3aemGki-bv6SSBR8gDTdmjdaCJaKB88U4_48m4wjnyux2oURx9CYC7leq6oX2CqfHUbNSGgX4YmtGmkpTi4FdQDhSXoMl_JvxnLmbtHG2h1vLsVDwk7FZciwn-E45v-GJEo81erPaYzaXIxZTGkbqShV4m6qInwTNxSZSirkBH-lfrm4LyUgAVIjFlIl77RSc5Dsh6JXCOVXuh6jqQluun6L_fiVyblzzuBTFoepvqv6rw5sUVUdQ1BBebluqWmj6RgGnn8Hl_IQVN_43C1rurZ2IMUVPofymzZuwGcIm2Ll8pCeqkdwfUG5G4jtZbv7N66-i5TWknF9W1SLw-OQiUJ-j7a0VTq_Q=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 666,
+    "has_photo": true
+  }
+}
