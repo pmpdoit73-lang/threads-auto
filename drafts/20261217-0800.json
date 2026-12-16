@@ -1,0 +1,53 @@
+{
+  "id": "20261217-0800",
+  "created_at": "2026-12-17T08:00:56.525626+09:00",
+  "publish_at": "2026-12-17T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘의 대박 공식 글: 김치냉장고 문을 자주 열고 닫으며 꺼내 먹는 습관 (세탁기 온도 글 후속편, 김치 맛·전기요금 각도)",
+  "angle": "김치냉장고를 하루에도 몇 번씩 열어 김치를 꺼내 먹는 습관이 김치 맛과 전기를 손해 보게 한다는 점",
+  "category": "살림템·가전",
+  "subject": "김치냉장고",
+  "hooks": [
+    "김치냉장고 문 30년 동안 이렇게 열었어... (8/10)",
+    "김치냉장고 열 때마다 나 뭐 한 거지? (7/10)",
+    "얘들아 와, 김치냉장고 이렇게 쓰는 거였어? (6/10)",
+    "김치냉장고 김치 꺼내는 거 나만 이렇게 했어..? (7/10)",
+    "김치냉장고 문 하루 몇 번 열어? 나는 10번... (9/10)"
+  ],
+  "text": "김치냉장고 문 하루 10번씩 열었어...\n반찬 그릇에 덜 때마다 열었지ㅋㅋ\n근데 열 때마다 찬 공기 빠져서 김치 맛도 전기도 손해래\n난 이제 3~4일 먹을 양만 통에 덜어 냉장고에 둬\n너네는 하루 몇 번 열어?ㅋㅋ",
+  "subject_en": "Korean kimchi refrigerator (top-opening or front-opening kimchi fridge) with the door open showing kimchi containers",
+  "image_prompt": "A Korean kimchi refrigerator with its door open sits front and center in the frame, showing a few stacked kimchi containers inside. Taken in an ordinary apartment kitchen, casual smartphone photo, slightly crooked angle, normal indoor lighting, a bit of everyday clutter nearby. No people, no text, no logos.",
+  "photo_query": "kimchi refrigerator open door",
+  "product_keyword": "김치냉장고 김치통",
+  "benchmark_note": "내 최고 글 '세탁기 온도 버튼 30년' 형식: 물건+습관 고백 첫 줄, ㅋㅋ 섞인 짧은 줄, 숫자 넣은 공개, 사람마다 답 다른 질문 마무리",
+  "products": [
+    {
+      "name": "김치통 16리터 김치락 튼튼 클립형 잠금장치 김치냉장고통, 2개, 16L",
+      "price": 31960,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9454172521&itemId=28127873267&vendorItemId=88137837442&traceid=V0-153-cfea42f56b6a2a84&clickBeacon=99531df0-f9a4-11f1-a0c4-992763beca66%7E3&requestid=20261217080116680282895488&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/BtjPrtxqF4PDgQNNBlw7JgVQrXbx-UcPxx2bf_GVmZWAB6WexJ6u_62ackwymeq6lUrmS0RVMH7WdEB2SPn7hiitVKa3SASoLVItLn_5WE0POTo-SbrW78_OfacrTA5OKctGTLwECRtRKBRoHsk5tvZQFE8Cj59DVa2JgXAaIetJ6UbzcVogONfIrD_bti-9UYLmswcy9iD_cKxwRXVoUCwFGNjIEX-6tbcU0bz5k23GzOJmPJ_kQXNDABJb2p67tcfyVi_5KfFoC31B_tfx7SMxHbixL_DcK8INXV2KZq6yjRl6Rd_F7eTctwORqbZgpu9VWY7FC5nCE0pp35xlOKvoka0Etg0wzB9oGVoG1njE14VdiR1Es5F1bRsxMDyF_7BY2xwrXvMYofReaKrM33M2Fbaii8EH-t11cTqlSRX-3QfUeOMiofNl1ZKRyKbVU0Y8bkFxff6ylLkxg_-8djb4D1FIo4iG3ye1bGVKKZ9N4Nl0SV55zDVEUJ57t7afR6ygJ_IdyPoLXNdlOVt5-xgSbdYV"
+    },
+    {
+      "name": "김치통 14리터 튼튼 잠금장치 김치락 김치냉장고통 밀폐용기, 2개, 14L",
+      "price": 28950,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7667285589&itemId=26781321824&vendorItemId=87251867060&traceid=V0-153-3bacf12abb8abc82&clickBeacon=99531df0-f9a4-11f1-a905-d69d5676a469%7E3&requestid=20261217080116680282895488&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/722bSF1KdLa9TL8E78IfniNH2ZXD0_4s2DDuDF2Rx3krY5QRjSGqzNOrC-bCqrMIIf8Zui7paGMadyCVuEDH0TOICmXzEo0IH1B46oDlykA8wnXzyaREATUZORBzTKgXJrEYb9xrUe32aYGzukhS166zVWPw-IlnvFHaHWO5k7jywKNynUxJNHFGwDuYNY6ybiAu8s9icgF-gdfeOM8VGFKbgG7FBgrS9IvxsloedIcqm7Tfc0NAJbuAT0emRFx5_aGFpwJT583_hfkkqp9j_4E6WzJa7oe96QlzVa6ry6gVhK5X0Qw23caqkF3blkWRY8S2e3DQW589SfADFcupVXezMxmmAcZ6lgg1pUxArMbgtV1PrFmp_W2cdHY63JILOoOgIGd3kLGijXcongKrknrytkYqi39XS_iyxT-KDh7eAU043je0qUPDvIPCSfqPQWX44UirunEsHcs4GhbsmdXec8tq1eGqKw78SLhq_WCGJmuC1qX6u_1dftYABuG0ubvgmOz02aLphnxbeeYeojKmzTY8C87UVg=="
+    },
+    {
+      "name": "튼튼 잠금장치 김치통 밀폐용기 김치냉장고 겸용",
+      "price": 17900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7667285589&itemId=20476495099&vendorItemId=95083495933&traceid=V0-153-3bacf12abb8abc82&requestid=20261217080116680282895488&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/26GoIOBhfqCnzxe62yRveYrLwk0E7PN4L1k_n_7Ir3G2s3xsaw7l1ZyLJqiplGZyIpy19nnz3ydM80jJcBe59-IOvN2NIYDq9ez8q92BUFQyqabKgUs4sdt59IzCIxxHngOGftpdDxaZEkyvrPdW4A2f3KoKlErmawmHUjoLi-FPdU5xnQmO9lbgsTUxHHHXZYrpTBkmDMm2YG68NTQJvy1103VvZJBq8m1vFLMAut8jcNA9QZY_rOtffD7VCZaes-nutPbpBktPQLma8bm1wsxohm9HZ_dOsJOE_K-wfHAdpn58Dupj6HlUXLI4xqFFZoO6ul1syhVFmXMrZZPUd7pEIqPD0Azjxfmyh0HJJB2vjoqQkDjvzvPSwNTHYblDasSAhRLg2JIKO8wTFXZDKH0TBYbqbLfMr5xhI902CAT_Ygm9i-19-ZH7Yd1Fq127bjSlGqO0ZsNEDuwqax3kbbbDwkty47cXmGiTb6M5iSz9ryQzWs750p0eagHNnZ6KimbCOdNWsdcdJY227JxngVboiArdMsbqBYB_pJ5O4DkY"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '문이 열린 양문형 냉장고 같은 가전 (안에 김치 통 3개가 보임, 하단 그릴과 상단 디지털 표시창 있음)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "coupang",
+  "message": {
+    "message_id": 670,
+    "has_photo": true
+  }
+}
