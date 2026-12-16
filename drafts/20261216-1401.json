@@ -2,7 +2,7 @@
   "id": "20261216-1401",
   "created_at": "2026-12-16T14:01:09.140314+09:00",
   "publish_at": "2026-12-16T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 에어컨 아닌 — 전기장판 아닌 → 전자레인지 접시(회전판) 아닌 → 멀티탭 아닌 → 가습기 아닌 → 후라이팬 아닌 → 밥주걱 아닌 → 압력솥 아닌 → 다리미 '스팀 버튼' 아닌 → 다리미 옷 다릴 때 물 꽉 채우고 바로 켜는 습관 아닌 → 청소기 '강' 모드 늘 켜는 습관",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 666,
     "has_photo": true
-  }
+  },
+  "threads_id": "18409596892206149",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhAjhXhID6D",
+  "reply_id": "18085471091425304",
+  "published_at": "2026-12-16T21:01:32.010338+09:00"
 }
