@@ -2,7 +2,7 @@
   "id": "20261216-0801",
   "created_at": "2026-12-16T08:01:36.849351+09:00",
   "publish_at": "2026-12-16T11:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": true,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 건조기 건조 후 먼지 필터 안 비우고 다음 빨래 돌리는 습관 (세탁기 온도 글 후속편, 건조 효율 각도)",
@@ -49,5 +49,9 @@
   "message": {
     "message_id": 664,
     "has_photo": true
-  }
+  },
+  "threads_id": "18126477854283986",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/Dg_e2PXDM6s",
+  "reply_id": "18113562254356551",
+  "published_at": "2026-12-16T11:01:33.380342+09:00"
 }
