@@ -25,5 +25,20 @@
   "image_note": "AI 생성(images 명령) · 주방 조명 스마트폰 실사 · 스텐 냄비 안쪽 무지개 열변색과 물방울 · ✅ 글과 일치 (read_file 육안 검수)",
   "has_photo": true,
   "photo_ok": true,
-  "format": "photo"
+  "format": "both",
+  "products": [
+    {
+      "name": "세소비 스테인레스 연마제거 탄냄비 찌든때 묵은때 물때 기름때 세척제, 1개, 350g",
+      "price": 18300,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7879436288&itemId=21545231686&vendorItemId=89171914624",
+      "image": ""
+    },
+    {
+      "name": "스테인리스 세정제 찌든때/기름때/물때 초강력 제거 주방 냄비 후라이팬 싱크대용 만능 클리너",
+      "price": 14900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9766830539&itemId=29232758796&vendorItemId=96243370428",
+      "image": ""
+    }
+  ],
+  "coupang_note": "쿠팡 파트너스 API로 예전에 받아 둔 같은 파트너 태그(AF7859835) 상품 링크 재사용 (이 실행 환경에는 COUPANG_ACCESS_KEY가 없어 새 검색은 못 함) · 첫 댓글에 링크 + 대가성 문구 자동 게시"
 }

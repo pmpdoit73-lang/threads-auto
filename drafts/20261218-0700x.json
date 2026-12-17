@@ -11,19 +11,38 @@
   "subject": "창문 뽁뽁이",
   "hooks": [
     "얘들아 와, 창문에 뽁뽁이 붙였더니 진짜 다르네 (9/10)",
-    "한 장에 2천원인데 밤에 덜 추워짐 (9/10)",
+    "한 롤에 만 원도 안 하는데 밤에 덜 추워짐 (9/10)",
     "근데 유리에 딱 붙였더니 물이 고여 있음;; (8/10)",
     "다들 유리에서 띄워서 붙여? 그냥 붙여? (7/10)",
-    "이거 붙이는 방향도 따로 있더라 (7/10)"
+    "붙이는 방향도 따로 있더라 (7/10)"
   ],
-  "text": "얘들아 와, 창문에 뽁뽁이 붙였더니 진짜 다르네\n한 장에 2천원인데 밤에 덜 추워짐\n근데 유리에 딱 붙여서 붙였더니\n뽁뽁이 뒤에 물이 고여 있어서 깜짝 놀람;;\n다들 유리에서 띄워서 붙여? 그냥 붙여?",
+  "text": "얘들아 와, 창문에 뽁뽁이 붙였더니 진짜 다르네\n한 롤에 만 원도 안 하는데 밤에 덜 추워짐\n근데 유리에 딱 붙여서 붙였더니\n뽁뽁이 뒤에 물이 고여 있어서 깜짝 놀람;;\n다들 유리에서 띄워서 붙여? 그냥 붙여?",
   "subject_en": "clear bubble wrap taped over the inside of an apartment window with condensation trapped behind it on a winter morning",
   "image_prompt": "Vertical portrait smartphone photo (4:5) of a Korean apartment window on a cold winter morning: clear plastic bubble wrap taped over the inside of the window glass as insulation, water condensation and droplets trapped behind the bubble wrap, cold bright daylight glowing through the bubbles, the window frame and curtain edge at the left, high contrast, realistic phone photo, no people, no text, no logos",
   "photo_query": "bubble wrap insulation window condensation winter",
   "product_keyword": "뽁뽁이",
   "benchmark_note": "@dain__cha '얘들아 와 제주도에 이런데가 있네?' 발견감 도입 + 셋째 줄 안에 가격 숫자 + @softlyongoing '바로 사서 써봤는데 생각보다 놀람;;' 실사용 후기 흐름 · 마지막 줄 A/B 질문",
-  "image_note": "AI 생성(images 명령) · 겨울 아침 창문 실사 · 뽁뽁이 뒤로 맺힌 결로와 창틀 · ✅ 글과 일치 (read_file 육안 검수)",
-  "has_photo": true,
-  "photo_ok": true,
-  "format": "photo"
+  "image_note": "영상 3장면 모두 AI 생성(images 명령) · 스마트폰 실사 · 창문 뽁뽁이 + 결로 매크로 + 해질녘 · ✅ 글과 일치 (read_file 육안 검수)",
+  "format": "coupang",
+  "has_photo": false,
+  "media": {
+    "kind": "video",
+    "url": "https://drive.google.com/file/d/1aYiE3v0cYRxNyhkgt8LY731gZyQWwcQv/view?usp=drivesdk"
+  },
+  "video_note": "6초 9:16 (720x1280, 30fps) · 첫 1.7초 훅 자막 '창문에 뽁뽁이 붙였더니 / 밤에 덜 추워짐' · 3.8~6초 자막 '유리에 딱 붙이면 물이 고임;;' · 장면 3개(창문 뽁뽁이 → 결로 매크로 → 해질녘 창문) · 구글 드라이브 공개(링크 있는 모든 사용자) 링크 · images 생성 이미지 3장을 ffmpeg로 이어 붙임",
+  "products": [
+    {
+      "name": "뽁순이 3중 뽁뽁이 단열에어캡",
+      "price": 9980,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=34357682&itemId=128179610&vendorItemId=3265409185",
+      "image": ""
+    },
+    {
+      "name": "딱포미 물없이 붙는 창문 단열 뽁뽁이 더블 7중 1 x 10 m 블라인드, 1개",
+      "price": 34900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9205358367&itemId=27184372430&vendorItemId=96001786241",
+      "image": ""
+    }
+  ],
+  "coupang_note": "쿠팡 파트너스 API로 예전에 받아 둔 같은 파트너 태그(AF7859835) 상품 링크 재사용 (이 실행 환경에는 COUPANG_ACCESS_KEY가 없어 새 검색은 못 함) · 첫 댓글에 링크 + 대가성 문구 자동 게시"
 }
