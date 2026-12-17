@@ -2,7 +2,7 @@
   "id": "20261217-1606",
   "created_at": "2026-12-17T15:56:36+09:00",
   "publish_at": "2026-12-17T19:10:00+09:00",
-  "status": "approved",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "주방 수세미 교체 주기 — 삶아서 쓰는 집이 많은데 삶은 물 색을 보고 놀라는 비교 실험 글",
@@ -25,5 +25,8 @@
   "image_note": "AI 생성(images 명령) · 스마트폰 사진 느낌 · 헌 수세미 vs 새 수세미 + 삶은 물 비교 · ✅ 글과 일치",
   "has_photo": true,
   "photo_ok": true,
-  "format": "photo"
+  "format": "photo",
+  "threads_id": "18037646399888876",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhC82bGlmyE",
+  "published_at": "2026-12-17T19:21:08.231280+09:00"
 }
