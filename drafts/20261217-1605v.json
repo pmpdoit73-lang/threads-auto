@@ -1,0 +1,28 @@
+{
+  "id": "20261217-1605v",
+  "created_at": "2026-12-17T15:56:36+09:00",
+  "publish_at": "2026-12-17T16:10:00+09:00",
+  "status": "approved",
+  "product": 0,
+  "extra": true,
+  "issue": "겨울 아침 차 앞유리 성에 — 스크래퍼 대신 비닐봉지에 미지근한 물 넣어 밀어내기 (오늘 오전부터 스레드에 성에 글이 몰리는 중)",
+  "angle": "성에를 긁으면 유리에 흠이 나고, 뜨거운 물은 유리가 깨진다는 걸 알지만 방법이 없어 히터만 트는 사람에게 '비닐봉지 하나'라는 대안을 6초 영상으로 보여 줌",
+  "category": "생활꿀팁",
+  "subject": "차 앞유리 성에",
+  "hooks": [
+    "성에, 긁으면 유리에 흠 난대서 비닐봉지 꺼냄 (9/10)",
+    "앞유리 성에에 매일 10분 날리다가 방법 바꿈 (8/10)",
+    "뜨거운 물 붓지 마세요, 유리 깨집니다 (8/10)",
+    "성에 밀어내는 데 스크래퍼 필요 없더라 (7/10)",
+    "비닐봉지 하나로 성에 10초컷 (7/10)"
+  ],
+  "text": "아침마다 앞유리 성에에 10분 날림;;\n스크래퍼로 긁자니 유리 긁힐까 봐 무서움\n비닐봉지에 미지근한 물 넣고 쓱 밀어봤더니\n성에가 한 번에 밀림 (뜨거운 물은 금지, 유리 깨짐)\n다들 성에 어떻게 없앰?",
+  "subject_en": "hand sliding a sealed ziplock bag of lukewarm water down a frost-covered car windshield",
+  "media": {
+    "kind": "video",
+    "url": "https://drive.google.com/file/d/1adJ7WAxYLxaJBLgzCoYJTpLlT_17fr5i/view?usp=drivesdk"
+  },
+  "video_note": "6초 9:16 (720x1280) · 첫 1.7초 훅 자막 '성에, 긁으면 유리에 흠 / 비닐봉지 하나면 끝' · 구글 드라이브 공개(링크 있는 모든 사용자) 링크",
+  "format": "text",
+  "benchmark_note": "@_quiett_ 계절 하소연 3줄+'다들 어떻게 없앰?' 질문형 + @jun_life_zip 성에 글의 반전 팁(뜨거운 물 금지) + @oneroom.make 릴스처럼 9:16 짧은 영상에 같은 내용을 글에도 남김"
+}
