@@ -1,0 +1,53 @@
+{
+  "id": "20261217-1401",
+  "created_at": "2026-12-17T14:01:37.771560+09:00",
+  "publish_at": "2026-12-17T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "가전 소식 없음 → '이거 몰랐네' 흔한 사용 실수: 일회용 아닌 주방 행주를 삶을 때 냄비에 세제 넣고 오래 끓이는 습관 대신, 전기밥솥 아닌 '실리콘 오븐장갑' 말고 — 에어프라이어 종이호일 깔고 돌리는 습관",
+  "angle": "에어프라이어 종이호일을 바닥 구멍 다 막게 깔면 열풍 순환이 막혀 덜 익고 시간이 더 걸리는 걸 몰랐던 점",
+  "category": "살림템·가전",
+  "subject": "에어프라이어 종이호일",
+  "hooks": [
+    "에어프라이어 종이호일 30년 차가 이렇게 깔고 있었어...(8/10)",
+    "에어프라이어에 종이호일 깔다가 나 뭐 한 거지?(8/10)",
+    "얘들아 와, 에어프라이어 종이호일에 구멍이 왜 있는 거야?(7/10)",
+    "에어프라이어 종이호일 바닥에 꽉 깔면 좋은 줄 알았는데..?(9/10)",
+    "에어프라이어 종이호일 통으로 깔면 안 되는 거였어?(7/10)"
+  ],
+  "text": "에어프라이어 종이호일 바닥에 꽉 깔면 좋은 줄 알았는데..?\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n바닥 구멍을 다 막으면 열풍이 못 돌아서 덜 익는대\n난 이제 음식 크기만큼만 깔고, 구멍 뚫린 호일 써\n너네는 호일 어떻게 깔아?ㅋㅋ",
+  "subject_en": "air fryer basket lined with parchment paper liner (perforated paper liner)",
+  "image_prompt": "A air fryer basket with a perforated parchment paper liner sitting right in the center of the frame, with a few pieces of chicken on it, on a kitchen counter at home. Shot casually on a smartphone, slightly off-center, ordinary indoor lighting, a bit messy countertop, no people, no text, no logos.",
+  "photo_query": "air fryer parchment paper liner",
+  "product_keyword": "에어프라이어 종이호일",
+  "benchmark_note": "국자 글처럼 '30년 썼는데' 고백형 첫 줄과 4~5줄 짧은 끊김, '난 이제 ~해' 경험 말투, 마지막 열린 질문 형식만 가져옴 (낮았던 글의 숫자 없는 질문 마무리는 피하고 숫자는 줄 안에 넣음)",
+  "products": [
+    {
+      "name": "유니트리 무표백 에어프라이어 종이호일, 1개, 100개입, 23cm",
+      "price": 6700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9472572477&itemId=29571974684&vendorItemId=95150240565&traceid=V0-153-751b67ae5e7c1fb5&clickBeacon=041e8570-f9d7-11f1-8081-a581b85a6237%7E3&requestid=20261217140210627036248276&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/23gEuFPkN14GQ2_82145zQ5ycJE1i1kuwGKw-sfcCX3hjkycoMz_su3Vi1W3od39tOT5Ve7GcZweVIkIdfLk1yajdLa0r38LpVGzj-1IAFc19d48SLpdP8_o5s_CQIvqUnugTCMYxyFB6STtu48wqm5udwilk7ThRDjnHb-Ndbl5Q5yZXyGfDpvcuKSaGgENyb_dNX_Zf42OhCZgV80vp0OEceWQGKac9VDsa6jsJEvZJ1C_y6Edwe1vSElX1kv0qWUVO9IJXQZ0F4QCjq0fWdFbj9LTEXq_9XvLMpzN_gsATNE7q2FZoZ9GFq9HPE4MII8rKU5XvWAiQvKVglokwLt8TkmBgmzMIlZwAS1DlljPFT2n5lDx4MD3L8wbfKDOYkb6hzTnB1ansym7vzgB5hIGt6KzAtMW4YdMCaabHySNxjwBGa4U9UHO67oQqRUBirgQx9R_4vDhHlCwZ6qBENHwLi_yZVuyEaVX7ywX9gSQosTJ6Embzb2E3JOYbwE0jEte187nBg=="
+    },
+    {
+      "name": "에어프라이어 종이호일 일회용 기름흡수 종이주방용기름종이 튀김방지 시트, 100개, 1개, 20cm",
+      "price": 10500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8923452036&itemId=26523970962&vendorItemId=93504267656&traceid=V0-153-642914d2e261e629&clickBeacon=041e8570-f9d7-11f1-ba95-adf06c816943%7E3&requestid=20261217140210627036248276&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/vdCCv2NxGkwPD7QtvfK4ghgUO5otwZgfRVetiioajejnXoekK-kyx3UKucrMigg03QfoqPNAdYeOvAkEju5huh05rDOft_WXy3IldwmIwf02vUypoKGvcDkpTV_Jgwhm3RXDk8Qx9-H2BynjJ63nj8nkxx2PxyT5L7Vdb7aoHqePGMi94QXiCgavoUfBpf3KyIeOc551Y7gnmQAUNZOnoTf95asylB9KrYlUXf0OF1lyj4OYq89MScys3nIQ-jgiaTxI4Z2CCrNDaPbdzA6IAl-Rj-9S32JPVclfb0eAniavoM_Mi7ds-WEOhiiSKaHh_zp2c_9oXJPh8TmxmkiUFCTW8ONxS6yuI2wm_ju2KGegI9qxCtpW5KcpaUReob0f8fTAaHf62HLr_gFrmY8dG2aHaY8ILgh9dwHGhA95HWCJ60SBHK4kQ7O8V93z5dUomx01vsQzTdsDCB6NpYydeKRCiVWWf3xnDk2RQA-7mu_iV510R5rMFsgwChhyjSqJeuXGlbJ4QGN5ZLLNckUzse1d3mAp9iY="
+    },
+    {
+      "name": "코멧 에어프라이어 종이호일 대형 23 cm",
+      "price": 6990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7404855707&itemId=19173701142&vendorItemId=86291811694&traceid=V0-153-34dcde51eb766eef&requestid=20261217140210627036248276&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/2tW7Aoy-zPW1JxSC2uJpfL2u-uPhm4w7cn3dg-G_LWbQFLj35UQ6C0TRbM38MDwDv-Ew5rjYWKTN72s5yIzseSDtz08XgGHZiAOCOSUr1v-A8I0_Uw1ojoGZJ94McnCG9yjWz3CjOHyoA0NM4ER5V_GjjSQiovFeNHDP5zBOZH0x-5B5dz00MzKsDj764Tg1ZEgW03FZPIfjx6C_XVFW1H4bmgJ4Y8dKee1JzbiwGvQaFen0dvdp6JwGBEic1rlKg1S3Cx5fdgLaYnNZnuPpFjgheCfs2ho3hlhbp2ybELpAfFs10VTd-e1s1j2TF11cvJabP62_aWs5V7OYljOcTLs4rE-Hffz-a52tvfULmzZUJjNAIRonjb31rT3x95YEuoJEBK3Umi6n9cCrmYnBBzCQpeQG6Mm_FiqRkxXltRJReyYMW3hauvJpZ8P6ds5oYaOz0TQUZLSjLPQMSnUrKuFRB8cFVluFRlirOS29nMB9Z5CBJsFK1vRhrk1w23sZc9EwbHQ8J-ISqPWpcDh-746YCg=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 672,
+    "has_photo": true
+  }
+}
