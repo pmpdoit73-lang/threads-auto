@@ -2,7 +2,7 @@
   "id": "20261217-2305x",
   "created_at": "2026-12-17T23:08:00+09:00",
   "publish_at": "2026-12-17T23:05:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "냉동실 서랍이 안 닫히는 이유가 성에(서리) — 바닥에 얼음이 쌓여 서랍이 걸리는 집이 겨울에 많음",
@@ -25,5 +25,8 @@
   "image_note": "AI 생성(images 명령) · 플래시 켠 스마트폰 실사 · 성에 낀 냉동실 서랍과 얼어붙은 반찬통 · ✅ 글과 일치 (read_file 육안 검수)",
   "has_photo": true,
   "photo_ok": true,
-  "format": "photo"
+  "format": "photo",
+  "threads_id": "18107576207529583",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhDW9DqGx0s",
+  "published_at": "2026-12-17T23:09:12.629565+09:00"
 }
