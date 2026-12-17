@@ -44,5 +44,6 @@
       "image": ""
     }
   ],
-  "coupang_note": "쿠팡 파트너스 API로 예전에 받아 둔 같은 파트너 태그(AF7859835) 상품 링크 재사용 (이 실행 환경에는 COUPANG_ACCESS_KEY가 없어 새 검색은 못 함) · 첫 댓글에 링크 + 대가성 문구 자동 게시"
+  "coupang_note": "쿠팡 파트너스 API로 예전에 받아 둔 같은 파트너 태그(AF7859835) 상품 링크 재사용 (이 실행 환경에는 COUPANG_ACCESS_KEY가 없어 새 검색은 못 함) · 첫 댓글에 링크 + 대가성 문구 자동 게시",
+  "link_source": "coupang"
 }
