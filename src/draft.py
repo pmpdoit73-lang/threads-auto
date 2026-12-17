@@ -30,6 +30,12 @@ FORMATS = {
     "coupang": "🛒 쿠팡만",
     "text": "📝 글만",
 }
+FORMATS_TOSS = {  # 첫 댓글이 토스쇼핑 쉐어링크인 글의 버튼 이름 (값은 그대로 씀)
+    "both": "📷+🛍 사진+토스",
+    "photo": "📷 사진만",
+    "coupang": "🛍 토스만",
+    "text": "📝 글만",
+}
 STATUS_LABEL = {
     "pending": "⏳ 선택 대기 중",
     "approved": "✅ 승인됨 (예약 시간에 게시)",
@@ -39,6 +45,9 @@ STATUS_LABEL = {
 }
 
 COUPANG_NOTICE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+# 토스쇼핑 쉐어링크가 '링크 복사'에 넣어 주는 공식 대가성 문구 그대로 (2026-12-18 확인)
+TOSS_NOTICE = "✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+TOSS_POOL_FILE = Path(__file__).resolve().parent.parent / "state" / "toss_links.json"
 
 
 # ---------- 저장 ----------
@@ -231,6 +240,7 @@ def create(slot):
         "product": 0,
     }
     _fill_content(d)
+    assign_link(d)
     d["format"] = default_format(d)
     save(d)
     return d
@@ -243,6 +253,7 @@ def rewrite(d):
     others = [x for p in DRAFT_DIR.glob("*.json")
               for x in json.loads(p.read_text(encoding="utf-8")).get("rejected_issues", [])]
     _fill_content(d, avoid=list(dict.fromkeys(d["rejected_issues"] + others)))  # 다른 초안에서 거절한 이슈도 피함
+    assign_link(d)  # 주제가 바뀌었으니 첫 댓글 링크도 다시 고름
     d["format"] = default_format(d)
     d["product"] = 0
     save(d)
@@ -358,6 +369,7 @@ def create_remake(original):
         print(f"[draft] 쿠팡 검색 실패: {e}")
         d["products"] = []
     _fill_photo(d)
+    assign_link(d)
     d["format"] = default_format(d)
     save(d)
     log = _remake_log()
@@ -389,6 +401,7 @@ def create_bench(focus):
     }
     _fill_content(d, focus=focus)
     d["benchmark_note"] = f"🧪 벤치마킹 시험 (@{focus.get('author', '')} 형식) · {d.get('benchmark_note', '')}"
+    assign_link(d)
     d["format"] = default_format(d)
     save(d)
     return d
@@ -422,6 +435,7 @@ def attach(d, item):
         print(f"[draft] 쿠팡 검색 실패: {e}")
         d["products"] = []
     d["product"] = 0
+    assign_link(d)
     d["format"] = default_format(d)
     save(d)
 
@@ -693,6 +707,7 @@ def create_best(product, video=True, slot=None):
             raise SkipProduct("생활 사진이 글과 안 맞아요")
     d["benchmark_note"] = ("💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 "
                            + ("✅ 통과" if d["tone_check"]["ok"] else f"⚠️ {d['tone_check']['reason'][:60]}"))
+    assign_link(d)  # 상품과 맞는 토스 링크가 있을 때만 토스, 아니면 쿠팡
     d["format"] = default_format(d)
     save(d)
     if video:
@@ -791,7 +806,197 @@ def wants_photo(d):
 
 
 def wants_coupang(d):
-    return d["format"] in ("both", "coupang") and d.get("products")
+    return d["format"] in ("both", "coupang") and d.get("products") and link_source(d) == "coupang"
+
+
+# ---------- 첫 댓글 제휴 링크 (쿠팡 파트너스 ↔ 토스쇼핑 쉐어링크) ----------
+
+def link_source(d):
+    """첫 댓글에 다는 제휴 링크 종류: 'toss' | 'coupang' | None(링크 없음).
+
+    예전 초안에는 link_source가 없으므로, 상품이 있으면 쿠팡으로 본다 (지금까지와 같은 동작).
+    """
+    src = d.get("link_source")
+    if src in ("toss", "coupang"):
+        return src
+    return "coupang" if d.get("products") else None
+
+
+def toss_links(d):
+    """이 초안에 붙인 토스쇼핑 쉐어링크 목록."""
+    return [x for x in (d.get("toss_links") or []) if isinstance(x, dict) and x.get("url")]
+
+
+def toss_link(d):
+    links = toss_links(d)
+    return links[d.get("product", 0) % len(links)] if links else None
+
+
+def wants_toss(d):
+    """첫 댓글에 토스쇼핑 쉐어링크를 다는 초안인가 (형태가 '글만'이 아니고 링크가 있어야)."""
+    return d["format"] in ("both", "coupang") and link_source(d) == "toss" and bool(toss_link(d))
+
+
+def first_comment(d):
+    """첫 댓글 문구 (없으면 None). 직접 넣은 affiliate_comment > 토스쇼핑 > 쿠팡."""
+    if (d.get("affiliate_comment") or "").strip():
+        return d["affiliate_comment"].strip()
+    if wants_toss(d):
+        return f"{toss_link(d)['url']}\n\n{TOSS_NOTICE}"
+    if wants_coupang(d):
+        product = chosen_product(d)
+        if product:
+            return f"{product['url']}\n\n{COUPANG_NOTICE}"
+    return None
+
+
+def first_comment_label(d):
+    """텔레그램에 보여 줄 첫 댓글 이름."""
+    return "토스쇼핑 쉐어링크" if wants_toss(d) else "쿠팡 파트너스"
+
+
+def format_label(d):
+    """형태 이름 (토스 링크 글은 '쿠팡' 대신 '토스'로)."""
+    return formats(d)[d["format"]]
+
+
+def flip_link_source(d):
+    """첫 댓글 링크를 쿠팡 파트너스 ↔ 토스쇼핑 쉐어링크로 바꾼다 (텔레그램 버튼)."""
+    if link_source(d) == "toss":
+        if not d.get("products"):
+            d.pop("link_source", None)
+            d.pop("toss_links", None)
+            d["format"] = "photo" if (d.get("has_photo") or d.get("album")) else "text"
+            return "쿠팡 후보가 없어 링크 없는 글로 바꿨어요"
+        d["link_source"] = "coupang"
+        msg = "첫 댓글을 쿠팡 파트너스로 바꿨어요"
+    else:
+        item = toss_link(d) or pick_toss_link(d, allow_zone=True)
+        if not item:
+            return "토스쇼핑 링크 풀이 비어 있어요 (state/toss_links.json)"
+        if not toss_links(d):
+            d["toss_links"] = [item]
+            _mark_toss_used(item["url"])
+        d["link_source"] = "toss"
+        msg = "첫 댓글을 토스쇼핑 쉐어링크로 바꿨어요"
+    if d["format"] == "text":  # 댓글이 없던 글은 다시 링크(사진 있으면 사진+링크) 글로
+        d["format"] = "both" if (d.get("has_photo") or d.get("album")) else "coupang"
+    return msg
+
+
+def formats(d):
+    """이 초안의 형태 버튼 이름 (링크 종류에 따라 쿠팡/토스)."""
+    return FORMATS_TOSS if link_source(d) == "toss" else FORMATS
+
+
+def toss_pool():
+    """state/toss_links.json — 살림·주방 주제별 토스쇼핑 쉐어링크와 지면(쇼핑 홈·선착순특가) 링크."""
+    try:
+        data = json.loads(TOSS_POOL_FILE.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        data = {}
+    return {"links": [x for x in (data.get("links") or []) if x.get("url")],
+            "fallback": [x for x in (data.get("fallback") or []) if x.get("url")],
+            "updated_at": data.get("updated_at")}
+
+
+def _save_toss_pool(pool):
+    data = {"updated_at": pool.get("updated_at") or datetime.now(KST).isoformat(timespec="seconds"),
+            "notice": TOSS_NOTICE, "links": pool.get("links", []), "fallback": pool.get("fallback", [])}
+    TOSS_POOL_FILE.parent.mkdir(exist_ok=True)
+    TOSS_POOL_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def _mark_toss_used(url):
+    """링크 풀에서 몇 번째로 썼는지 기록 (골고루 돌려 쓰려고)."""
+    pool = toss_pool()
+    hit = False
+    for group in ("links", "fallback"):
+        for item in pool[group]:
+            if item.get("url") == url:
+                item["uses"] = int(item.get("uses") or 0) + 1
+                item["last_used"] = datetime.now(KST).isoformat(timespec="seconds")
+                hit = True
+    if hit:
+        _save_toss_pool(pool)
+
+
+def _topic_text(d):
+    return " ".join(str(d.get(k) or "") for k in ("subject", "product_keyword", "category", "issue"))
+
+
+def pick_toss_link(d, allow_zone=True):
+    """이 글에 붙일 토스쇼핑 링크 하나.
+
+    글의 주제(상품·분류·이슈)와 키워드가 겹치는 상품 링크를 먼저 고르고(덜 쓴 것부터),
+    맞는 상품이 없으면 지면(쇼핑 홈·선착순특가) 링크로 대신한다.
+    allow_zone=False(상품 영상 글처럼 특정 상품을 다루는 글)면 지면 링크를 쓰지 않는다.
+    """
+    pool = toss_pool()
+    text = _topic_text(d)
+    scored = []
+    for item in pool["links"]:
+        hit = sum(1 for k in (item.get("keywords") or []) if k and k in text)
+        if hit:
+            scored.append((hit, -int(item.get("uses") or 0), item))
+    if scored:
+        scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        return dict(scored[0][2])
+    if allow_zone and pool["fallback"]:
+        return dict(sorted(pool["fallback"], key=lambda x: int(x.get("uses") or 0))[0])
+    return None
+
+
+LINK_SOURCES = ("coupang", "toss")
+
+
+def _previous_link_source(slot):
+    """이 회차보다 앞서 나간 글 중 마지막으로 제휴 링크를 단 글의 종류."""
+    prev = None
+    for p in DRAFT_DIR.glob("*.json"):
+        try:
+            x = json.loads(p.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+        if x.get("status") in ("skipped", "failed") or not x.get("publish_at") or not x.get("link_source"):
+            continue
+        at = datetime.fromisoformat(x["publish_at"])
+        if at >= slot:
+            continue
+        if prev is None or at > prev[0]:
+            prev = (at, x["link_source"])
+    return prev[1] if prev else None
+
+
+def link_turn(slot):
+    """이 회차에 달 제휴 링크 — 직전 글과 번갈아 쿠팡 ↔ 토스쇼핑."""
+    prev = _previous_link_source(slot)
+    if prev == "coupang":
+        return "toss"
+    return "coupang"  # 직전 글이 토스였거나, 앞선 글이 없을 때
+
+
+def assign_link(d):
+    """새 초안에 첫 댓글 링크를 정해 넣는다 (쿠팡·토스 번갈아).
+
+    상품 영상 글(best_of)은 특정 상품을 다루니 그 상품과 맞는 토스 링크가 없으면 쿠팡 그대로 둔다.
+    """
+    if not (d.get("products") or toss_pool()["links"]):
+        d.pop("link_source", None)
+        return
+    if _no_coupang(d):  # 21시 글은 링크 없이 (인스타 홍보 댓글) — 링크 돌리기도 건너뜀
+        d.pop("link_source", None)
+        d.pop("toss_links", None)
+        return
+    if link_turn(publish_time(d)) == "toss":
+        item = pick_toss_link(d, allow_zone=not d.get("best_of"))
+        if item:
+            d["link_source"] = "toss"
+            d["toss_links"] = [item]
+            _mark_toss_used(item["url"])
+            return
+    d["link_source"] = "coupang"
+    d.pop("toss_links", None)
 
 
 INSTA_HOURS = {21}  # 쿠팡 없는 21시 글엔 인스타 홍보 첫 댓글
@@ -804,7 +1009,7 @@ INSTA_COMMENTS = [  # 매번 같은 문장이면 광고처럼 보여서 날마�
 
 
 def wants_insta(d):
-    return publish_time(d).hour in INSTA_HOURS and not wants_coupang(d)
+    return publish_time(d).hour in INSTA_HOURS and not wants_coupang(d) and not wants_toss(d)
 
 
 def insta_comment(d):
@@ -836,8 +1041,11 @@ def caption(d):
            "'🖼 다른 사진'을 누르거나, 그래도 쓰려면 사진 형태를 고르세요."] if photo_mismatch(d) else []),
         *([EDIT_NOTE] if d.get("edited_media") else []),
         *([f"🙏 {d['credit']}"] if d.get("credit") else []),
-        f"📦 형태: {FORMATS[d['format']]}",
+        f"📦 형태: {format_label(d)}",
         *(["🔥 오늘의 대박 공식 글 (모두 쓰는 가전 + 의견 갈리는 질문)"] if d.get("viral") else []),
+        *([f"🔗 첫 댓글: {first_comment_label(d)} — {toss_link(d)['name'][:34]}"] if wants_toss(d) else []),
+        *([f"🔗 첫 댓글: {first_comment_label(d)} — {chosen_product(d)['name'][:34]}"]
+          if wants_coupang(d) and chosen_product(d) else []),
         *(["📷 첫 댓글: 인스타 홍보"] if wants_insta(d) else []),
     ]
     products = d.get("products") or []
@@ -871,7 +1079,7 @@ def keyboard(d):
     if d["status"] != "pending":
         return []
     if d.get("media"):
-        rows = [[_btn(d, "🛒 쿠팡 댓글", "f", "coupang", d["format"] == "coupang"),
+        rows = [[_btn(d, f"🛒 {first_comment_label(d).split()[0]} 댓글", "f", "coupang", d["format"] == "coupang"),
                  _btn(d, "📝 댓글 없이", "f", "text", d["format"] == "text")]]
         products = d.get("products") or []
         if products:
@@ -886,12 +1094,13 @@ def keyboard(d):
         return rows + [
             [_btn(d, "🔁 글만 다시", "a", "retext")]
             + ([] if d.get("extra") else [_btn(d, "🎬 영상 빼기", "a", "nomedia")]),
+            [_btn(d, "🔁 링크 쿠팡↔토스", "a", "flip")],
             [_btn(d, "✅ 승인", "a", "ok"), _btn(d, "🚀 지금 게시", "a", "now")],
             [_btn(d, "⏭ 건너뛰기", "a", "skip")],
         ]
     if d.get("extra"):  # gil이 보낸 사진 글: 사진은 그대로, 쿠팡만 고름
-        rows = [[_btn(d, FORMATS["both"], "f", "both", d["format"] == "both"),
-                 _btn(d, FORMATS["photo"], "f", "photo", d["format"] == "photo")]]
+        rows = [[_btn(d, formats(d)["both"], "f", "both", d["format"] == "both"),
+                 _btn(d, formats(d)["photo"], "f", "photo", d["format"] == "photo")]]
         products = d.get("products") or []
         if products:
             rows.append([_btn(d, f"상품 {i + 1}", "p", str(i), d.get("product", 0) == i)
@@ -899,14 +1108,15 @@ def keyboard(d):
         return rows + [
             [_btn(d, "🔁 글만 다시", "a", "retext")]
             + ([_btn(d, "🎬 상품 영상으로", "a", "pvideo")] if products else []),
+            [_btn(d, "🔁 링크 쿠팡↔토스", "a", "flip")],
             [_btn(d, "✅ 승인", "a", "ok"), _btn(d, "🚀 지금 게시", "a", "now")],
             [_btn(d, "⏭ 건너뛰기", "a", "skip")],
         ]
     rows = [
-        [_btn(d, FORMATS["both"], "f", "both", d["format"] == "both"),
-         _btn(d, FORMATS["photo"], "f", "photo", d["format"] == "photo")],
-        [_btn(d, FORMATS["coupang"], "f", "coupang", d["format"] == "coupang"),
-         _btn(d, FORMATS["text"], "f", "text", d["format"] == "text")],
+        [_btn(d, formats(d)["both"], "f", "both", d["format"] == "both"),
+         _btn(d, formats(d)["photo"], "f", "photo", d["format"] == "photo")],
+        [_btn(d, formats(d)["coupang"], "f", "coupang", d["format"] == "coupang"),
+         _btn(d, formats(d)["text"], "f", "text", d["format"] == "text")],
     ]
     products = d.get("products") or []
     if products:
@@ -914,6 +1124,7 @@ def keyboard(d):
                      for i in range(len(products))])
     rows += [
         [_btn(d, "🔁 같은 이슈로 다시", "a", "retext"), _btn(d, "🆕 새 이슈로", "a", "rewrite")],
+        [_btn(d, "🔁 링크 쿠팡↔토스", "a", "flip")],
         [_btn(d, "🖼 다른 사진", "a", "photo")]
         + ([_btn(d, "🎬 상품 영상으로", "a", "pvideo")] if products else []),
         [_btn(d, "✅ 승인", "a", "ok"), _btn(d, "🚀 지금 게시", "a", "now")],

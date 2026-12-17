@@ -115,14 +115,15 @@ def _finish(d, post_id):
     d["threads_id"] = post_id
     d["permalink"] = threads_api.permalink(post_id)
 
-    if draft.wants_coupang(d):
-        product = draft.chosen_product(d)
-        comment = f"{product['url']}\n\n{draft.COUPANG_NOTICE}"
+    comment = draft.first_comment(d)
+    if comment:
+        label = draft.first_comment_label(d)
         try:  # 본문은 이미 올라갔으니, 댓글이 실패해도 '게시 실패'로 두지 않음 (다시 게시하면 글이 두 번 올라감)
             d["reply_id"] = threads_api.post(comment, reply_to_id=post_id)
+            d["reply_source"] = draft.link_source(d)
         except Exception as e:
-            print(f"[poll] {d['id']} 쿠팡 댓글 실패: {e}")
-            d["error"] = f"본문은 올라갔지만 쿠팡 댓글은 실패했어요: {e}"
+            print(f"[poll] {d['id']} 첫 댓글({label}) 실패: {e}")
+            d["error"] = f"본문은 올라갔지만 첫 댓글({label})은 실패했어요: {e}"
     elif draft.wants_insta(d):
         try:  # 쿠팡 댓글과 같은 이유로 실패해도 게시 완료로 둠
             d["reply_id"] = threads_api.post(draft.insta_comment(d), reply_to_id=post_id)
@@ -183,10 +184,10 @@ def handle(callback):
     if kind == "f":
         if value in ("both", "photo") and not d.get("has_photo"):
             return "사진이 없어요. 🖼 다른 사진을 먼저 눌러 주세요"
-        if value in ("both", "coupang") and not d.get("products"):
-            return "쿠팡 후보가 없어요"
+        if value in ("both", "coupang") and not d.get("products") and not draft.toss_links(d):
+            return "링크 후보가 없어요"
         d["format"] = value
-        msg = f"{draft.FORMATS[value]} 선택"
+        msg = f"{draft.format_label(d)} 선택"
     elif kind == "p":
         d["product"] = int(value)
         msg = f"상품 {int(value) + 1} 선택"
@@ -196,6 +197,8 @@ def handle(callback):
     elif value == "undo":
         d["status"] = "pending"
         msg = "승인 취소"
+    elif value == "flip":
+        msg = draft.flip_link_source(d)
     elif value == "skip":
         d["status"] = "skipped"
         msg = "이번 회차는 건너뛸게요"

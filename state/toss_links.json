@@ -1,0 +1,51 @@
+{
+  "updated_at": "2026-12-17T23:59:00+09:00",
+  "notice": "✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "links": [
+    {
+      "name": "디어커스 원데이 수세미 에코컷, 그레이, 100매, 6팩",
+      "url": "https://toss.shopping/_m/VObsJ99t",
+      "keywords": ["수세미", "설거지", "냄비", "스텐", "주방", "세척"],
+      "uses": 0
+    },
+    {
+      "name": "한예지 클린터치 위생장갑, 도톰형, 200매, 2팩",
+      "url": "https://toss.shopping/_m/dvG7lvJl",
+      "keywords": ["장갑", "위생", "설거지", "청소", "주방"],
+      "uses": 0
+    },
+    {
+      "name": "블루나 본 물티슈 퓨어 캡형 저자극 대용량, 100매, 10팩",
+      "url": "https://toss.shopping/_m/BHsa6fby",
+      "keywords": ["물티슈", "청소", "닦", "먼지", "행주", "주방", "욕실"],
+      "uses": 0
+    },
+    {
+      "name": "수뜰리에 퍼퓸 고체 탈취제, 데이지향, 310g, 2개",
+      "url": "https://toss.shopping/_m/dOSYq7pf",
+      "keywords": ["냄새", "탈취", "방향", "냉장고", "냉동실", "곰팡이", "욕실", "신발", "실내"],
+      "uses": 0
+    },
+    {
+      "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 2개 + 뚜껑",
+      "url": "https://toss.shopping/_m/tjmhvQ8D",
+      "keywords": ["전자레인지", "라면", "용기", "주방"],
+      "uses": 0
+    }
+  ],
+  "fallback": [
+    {
+      "name": "토스쇼핑 쇼핑 홈",
+      "url": "https://toss.shopping/_m/tv1Vb0pp",
+      "keywords": [],
+      "uses": 0
+    },
+    {
+      "name": "토스쇼핑 선착순특가",
+      "url": "https://toss.shopping/_m/TBKNREYm",
+      "keywords": [],
+      "uses": 0
+    }
+  ],
+  "note": "토스쇼핑은 2026-12-02부터 상품 검색 API가 없어 sharelink.toss.im 추천 링크(카테고리별 인기 상품·지면)에서 발급한 링크를 풀로 돌려 쓴다. 풀을 새로 채우려면 sharelink.toss.im → 추천 링크 → 카테고리에서 '링크 발급'(클립보드 복사) 후 여기에 url·keywords를 추가한다."
+}
