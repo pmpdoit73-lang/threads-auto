@@ -1,0 +1,29 @@
+{
+  "id": "20261217-2305x",
+  "created_at": "2026-12-17T23:08:00+09:00",
+  "publish_at": "2026-12-17T23:05:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "냉동실 서랍이 안 닫히는 이유가 성에(서리) — 바닥에 얼음이 쌓여 서랍이 걸리는 집이 겨울에 많음",
+  "angle": "서랍이 뻑뻑한 줄 알고 힘으로 밀어 넣던 내 실수를 먼저 고백하고, 성에 사진 한 장으로 원인을 보여 준 뒤 '그냥 두는 파/긁는 파'로 댓글을 모음",
+  "category": "살림템·가전",
+  "subject": "냉동실 성에",
+  "hooks": [
+    "냉동실 서랍이 자꾸 안 닫혀서 열어봤더니 (9/10)",
+    "바닥에 얼음이 3cm는 깔려 있었음;; (8/10)",
+    "문이 뻑뻑한 줄 알고 힘으로 밀었는데 (8/10)",
+    "다들 냉동실 성에 그냥 두는 파? (7/10)",
+    "이거 성에인 줄 모르고 문만 고장 난 줄 (7/10)"
+  ],
+  "text": "냉동실 서랍이 자꾸 안 닫혀서 열어봤더니\n바닥에 얼음이 3cm는 깔려 있었음;;\n문이 뻑뻑한 줄 알고 힘으로 밀어 넣고 있었는데\n그게 다 성에 때문이었더라\n다들 냉동실 성에 그냥 두는 파? 긁어내는 파?",
+  "subject_en": "thick white frost and ice buildup on the bottom of an open freezer drawer with a frost-covered plastic food container",
+  "image_prompt": "Casual smartphone photo taken with flash into an open Korean apartment freezer drawer: thick white frost and icy buildup covering the bottom and metal rails of the drawer, one frost-covered plastic food container stuck in the ice, cold blue-white tones against the dark freezer interior, harsh flash light, visible ice crystals, slightly tilted hand-held angle, realistic phone photo, high contrast, crisp focus, no people, no text, no logos",
+  "photo_query": "freezer frost ice buildup drawer",
+  "product_keyword": "냉동실",
+  "benchmark_note": "@daily007002006 '짜장면을 시켰는데.... 나 뭐 한 거지?' 셀프 디스 실수담 + 결과는 사진으로만 보여 주기 + @ceo.scarlett '이게 ... 무슨경우야?' 짧은 감탄형 도입 · 숫자(3cm)는 둘째 줄 · 마지막 줄 A/B 질문으로 댓글 유도",
+  "image_note": "AI 생성(images 명령) · 플래시 켠 스마트폰 실사 · 성에 낀 냉동실 서랍과 얼어붙은 반찬통 · ✅ 글과 일치 (read_file 육안 검수)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo"
+}

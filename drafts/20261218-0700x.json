@@ -1,0 +1,29 @@
+{
+  "id": "20261218-0700x",
+  "created_at": "2026-12-17T23:08:00+09:00",
+  "publish_at": "2026-12-18T07:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "겨울 창문 단열 — 뽁뽁이(에어캡) 한 장 붙였더니 방이 덜 추워졌지만 유리에 붙여서 결로가 고인 집",
+  "angle": "'얘들아 와' 발견감으로 시작해 값(2천원)과 체감(밤에 덜 추움)을 숫자로 보여 주고, 유리에 딱 붙였다가 물이 고인 실수를 덧붙여 '띄워서 붙이는 파/그냥 붙이는 파'로 댓글을 모음",
+  "category": "생활꿀팁",
+  "subject": "창문 뽁뽁이",
+  "hooks": [
+    "얘들아 와, 창문에 뽁뽁이 붙였더니 진짜 다르네 (9/10)",
+    "한 장에 2천원인데 밤에 덜 추워짐 (9/10)",
+    "근데 유리에 딱 붙였더니 물이 고여 있음;; (8/10)",
+    "다들 유리에서 띄워서 붙여? 그냥 붙여? (7/10)",
+    "이거 붙이는 방향도 따로 있더라 (7/10)"
+  ],
+  "text": "얘들아 와, 창문에 뽁뽁이 붙였더니 진짜 다르네\n한 장에 2천원인데 밤에 덜 추워짐\n근데 유리에 딱 붙여서 붙였더니\n뽁뽁이 뒤에 물이 고여 있어서 깜짝 놀람;;\n다들 유리에서 띄워서 붙여? 그냥 붙여?",
+  "subject_en": "clear bubble wrap taped over the inside of an apartment window with condensation trapped behind it on a winter morning",
+  "image_prompt": "Vertical portrait smartphone photo (4:5) of a Korean apartment window on a cold winter morning: clear plastic bubble wrap taped over the inside of the window glass as insulation, water condensation and droplets trapped behind the bubble wrap, cold bright daylight glowing through the bubbles, the window frame and curtain edge at the left, high contrast, realistic phone photo, no people, no text, no logos",
+  "photo_query": "bubble wrap insulation window condensation winter",
+  "product_keyword": "뽁뽁이",
+  "benchmark_note": "@dain__cha '얘들아 와 제주도에 이런데가 있네?' 발견감 도입 + 셋째 줄 안에 가격 숫자 + @softlyongoing '바로 사서 써봤는데 생각보다 놀람;;' 실사용 후기 흐름 · 마지막 줄 A/B 질문",
+  "image_note": "AI 생성(images 명령) · 겨울 아침 창문 실사 · 뽁뽁이 뒤로 맺힌 결로와 창틀 · ✅ 글과 일치 (read_file 육안 검수)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo"
+}
