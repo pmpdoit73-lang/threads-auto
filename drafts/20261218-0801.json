@@ -1,0 +1,76 @@
+{
+  "id": "20261218-0801",
+  "created_at": "2026-12-18T08:01:27.781448+09:00",
+  "publish_at": "2026-12-18T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 에어컨 필터 아닌 — 전기요금 각도로 건조기 아닌 '전기밥솥 아닌' 세탁기 '표준 코스' 대신 빨래 양 적을 때 '소량·절약 코스' 안 쓰고 늘 표준으로 돌리는 습관",
+  "angle": "빨래가 적은데도 늘 표준 코스로 돌려 물과 전기를 더 쓰고 있었다는 몰랐던 손해",
+  "category": "살림템·가전",
+  "subject": "세탁기 표준 코스",
+  "hooks": [
+    "세탁기 표준 코스 30년 동안 이렇게 돌렸어... (8/10)",
+    "세탁기 빨래 두 장 넣고 표준 코스 눌렀다가 나 뭐 한 거지? (7/10)",
+    "얘들아 와, 세탁기 코스 버튼에 이런 게 있었어? (6/10)",
+    "세탁기 표준 코스, 원래 이거 하나만 쓰는 줄 알았는데..? (7/10)",
+    "세탁기 코스 30년 눌렀는데 이 버튼 장식인 줄... (6/10)"
+  ],
+  "text": "세탁기 표준 코스 30년 동안 이렇게 돌렸어...\n수건 두 장 넣고도 늘 표준만 눌렀지ㅋㅋ\n근데 빨래 적을 땐 절약·소량 코스가 따로 있대\n난 이제 3kg 안 되면 그 코스로 돌려, 물이랑 시간이 줄더라\n너네는 빨래 적을 때 무슨 코스 눌러?",
+  "subject_en": "front-loading or top-loading washing machine control panel with course selection dial (standard wash course button)",
+  "image_prompt": "A household washing machine control panel with the course dial and buttons is centered and clearly visible in the frame. Taken casually with a phone in a plain Korean apartment laundry room, slightly off-center framing, ordinary indoor lighting, a few towels in a laundry basket nearby, no people, no text, no logos, not styled like an ad.",
+  "photo_query": "washing machine control panel",
+  "product_keyword": "세탁망 빨래망",
+  "benchmark_note": "내 최고 글의 '30년 동안 이렇게 ~했어…' 실수담 첫 줄과 각자 답이 다른 질문 마무리, 국자 글의 짧은 줄 나눔·ㅋㅋ 말투만 가져옴",
+  "products": [
+    {
+      "name": "도크민 이중필터 세탁망 6종 세트 무형광 아기빨래, 6개, 웜베이지",
+      "price": 43000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9409772324&itemId=27958320947&vendorItemId=94976837421&traceid=V0-153-2e7e583a5e3402bf&clickBeacon=dfd6c690-fa6d-11f1-a41b-c6ea221ec8f2%7E3&requestid=20261218080203732144568833&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/M1nVc8GDWSVToV9yM1LAh0EEesGCqNLAfq66DmRFGW8h6s6pUjyTjrG3MmbVNcszV0JtAZZP4xuMWMaBscYn62sKG1NUytKU76e8liD_BOM1L0493koWKUWrQn9yq6QvlDtqN3xAgD9eatPcs7-0xMmi11DbD2T3pSGlnEp9eGfHXnHJWb0uTL3jTczJk4VPyHjsAmp9DrM-ZhFRp06YO330kSOH4uK5hcoubr1ZQ7IYa9whV8qfMDT7liQNBYswSmT2KPUuCvE4FeIoJgDArquA_tYdCaCy_nTs6T2Tjl6tDW99uqY6droDyznxeWCEJUR96rX_8-J1WC_eCUH0ZralYyTprDqKTERH-ZcQkWn9BGtokLkq8YIpvfDClogAD15MCLxVKzbZXwf9WD_YiHP9xeABWYePWP5qCkFdI2ZJk7-MMUrNqA8PJXpqIch7VVgRwVGItgYoXLYREaD5QpjMTBjrhthc9Hko7z8FluqT9w-VRt93dWsLPq7mZsKiEJ83bwi1SUFsiIEDArGwluWIIPLnvBRW1g=="
+    },
+    {
+      "name": "[국민필터] 4세대 운동화세탁망 신발세탁망 신발빨래망특대형 드럼세탁기운동화세탁망 신발운동화세탁망 위생세척 1/짝, 6개, RightGray",
+      "price": 59360,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8233132427&itemId=25423522947&vendorItemId=94863422177&traceid=V0-153-894aacb60dee5498&clickBeacon=dfd6c690-fa6d-11f1-8a26-df107ceea697%7E3&requestid=20261218080203732144568833&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/-WpyGc0ihk6OFXyl-eiekM4iXjJOOsFAsZpISMea9LZOvN-5AnUd8iIVKaEpbhd1W9jym9G6_c7y74ol5VFoPBuze2T_pnCXMjT9BlVsdXf7dLe5xqjdxnsQ-B6axShtxopRUxLU7sK4eT2r8dJQuIcmil05bk5NPLnhh36sgnh9Fr_RaJLgjKpJAzeParrpX2-cqt4NUV6Q108IfWEmqS0weK-s3mmD8B9k6cfjhwApX-lpBKcDH54Sm_20NTVHkWpuR8GjNhkl1F1gQmeJ3ZquHKCDORYaxzQuOvRTAonWLLLnCLUd3JQ5UkX7mFx5th7OOkzrdnxDQ7yWvteiOscG9QF5xH2T5KjxhpCrLabOoMLVdlFri-1vlD-fJZeqm7OJI3X1grYZ0e6ca0vc_Lraou-AzFagZ2T46KOMsxWd5Irsp_5xuwz3J14exsk0T1t9Lq6YIjJFkRN-UDA3v7m2s20N5krGM2E5V9SVhKJITuZj7aXN1B3mL452WFgvh1f8jQl01A068fLvkT_9Kt4ywRG83w=="
+    },
+    {
+      "name": "코멧 홈 메쉬 사각 세탁망 50 x 60 cm",
+      "price": 4830,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=4523384056&itemId=12557793722&vendorItemId=79826079013&traceid=V0-153-6224c2a4f2f2de62&requestid=20261218080203732144568833&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/JWzxPNJiC9sKiFCLJWREaPaz_VLhW1PYFHZBAqtDRJMYDvk_Vu8ZY0vuLTswpgF1hXm9vbM9Lmi6_GrG6x-hq_4vFNzoC3d2VyHQs7U1UFsaY0OjnDYFZo5g1Q_ItBO_6q2LXOGRyUub4VKj0iMHEG2enNJSc3k5mYRdchnny67h5xitx5BbzG-fE8yRKRElJToDpwsZ58KIvmsT2u87fVhyQysQ8q1CEnr5QJMX_DdZ6qj_BT9WP47_zPHkpZXcHY__RVD4Gho3RDxr8e1couSNeHsMiQ4JIkEpGKhfy_Pl0SFoGW0ENpA_quiRE2aAnjQgT7Vgo8uMUdsizZA8D98Q_c-4YXGhhEb_B37c_UB1cxi4cLtO4Y-DmUo_RDrJ_rpy7lLB4ax5j_T0jABQThk-0xgMy9sm-XgepBVc2_8PZhL_yzJCDsc839x2r2IuOFLltowqBjO1ZwJk3vwgmy5tcySRjQNjBHdOfw9Ej6jroQ0yGE0CKdQ86cZphQmZ73v4WZXlLLIyURLqgjMrNaToU0Go"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "toss",
+  "toss_links": [
+    {
+      "name": "수뜰리에 퍼퓸 고체 탈취제, 데이지향, 310g, 2개",
+      "url": "https://toss.shopping/_m/dOSYq7pf",
+      "keywords": [
+        "냄새",
+        "탈취",
+        "방향",
+        "냉장고",
+        "냉동실",
+        "곰팡이",
+        "욕실",
+        "신발",
+        "실내",
+        "세탁기",
+        "건조기",
+        "에어컨",
+        "김치냉장고"
+      ],
+      "uses": 0
+    }
+  ],
+  "format": "both",
+  "message": {
+    "message_id": 677,
+    "has_photo": true
+  }
+}
