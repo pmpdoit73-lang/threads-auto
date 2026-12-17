@@ -783,10 +783,12 @@
    "reply": "오, 맞아 그거 중요한 포인트야ㅋㅋ 빈 호일 예열하면 뜨면서 열선에 붙을 수 있구나. 다음부터 음식 올려 놓고 돌릴게",
    "suggest_skip": false,
    "reason": "",
-   "status": "auto",
+   "status": "sent",
    "created_at": "2026-12-17T21:21:14.440628+09:00",
    "auto_ok": true,
-   "message_id": 675
+   "message_id": 675,
+   "reply_id": "18053288228821946",
+   "sent_at": "2026-12-17T21:41:05.787793+09:00"
   }
  }
 }
