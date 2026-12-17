@@ -2,7 +2,7 @@
   "id": "20261218-0700x",
   "created_at": "2026-12-17T23:08:00+09:00",
   "publish_at": "2026-12-18T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "겨울 창문 단열 — 뽁뽁이(에어캡) 한 장 붙였더니 방이 덜 추워졌지만 유리에 붙여서 결로가 고인 집",
@@ -45,5 +45,10 @@
     }
   ],
   "coupang_note": "쿠팡 파트너스 API로 예전에 받아 둔 같은 파트너 태그(AF7859835) 상품 링크 재사용 (이 실행 환경에는 COUPANG_ACCESS_KEY가 없어 새 검색은 못 함) · 첫 댓글에 링크 + 대가성 문구 자동 게시",
-  "link_source": "coupang"
+  "link_source": "coupang",
+  "threads_id": "18131132470676328",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhEM_WUJPuZ",
+  "reply_id": "18113118418947426",
+  "reply_source": "coupang",
+  "published_at": "2026-12-18T07:01:55.256974+09:00"
 }
