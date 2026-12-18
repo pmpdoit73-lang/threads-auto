@@ -2,7 +2,7 @@
   "id": "20261218-220110s",
   "created_at": "2026-12-18T22:01:10.023337+09:00",
   "publish_at": "2026-12-19T08:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -92,5 +92,10 @@
   "message": {
     "message_id": 685,
     "has_photo": false
-  }
+  },
+  "threads_id": "18142625818729784",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhG44c8mzDP",
+  "reply_id": "18134312062873699",
+  "reply_source": "coupang",
+  "published_at": "2026-12-19T08:03:35.049689+09:00"
 }
