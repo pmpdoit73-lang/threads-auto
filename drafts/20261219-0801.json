@@ -1,0 +1,55 @@
+{
+  "id": "20261219-0801",
+  "created_at": "2026-12-19T08:01:08.552749+09:00",
+  "publish_at": "2026-12-19T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 건조기 건조 후 빨래를 바로 안 꺼내고 한참 두는 습관 (세탁기 온도 글 후속편, 구김·냄새 각도)",
+  "angle": "건조기 끝나고 빨래를 몇 시간씩 통 안에 두면 구김이 굳고 눅눅한 냄새가 배서 다시 돌리게 되는 손해",
+  "category": "살림템·가전",
+  "subject": "건조기",
+  "hooks": [
+    "건조기 다 돌고 나서 나 30년 동안 이랬어... (7/10)",
+    "건조기 끝났다고 알림 오면 일단 모른 척했거든ㅋㅋ (8/10)",
+    "건조기 안 빨래 꺼내는 타이밍, 나만 늦었어..? (7/10)",
+    "얘들아 건조기 끝나고 1시간 넘게 두면 생기는 일 알아? (6/10)",
+    "건조기 문 열었는데 수건이 다시 눅눅했던 이유... (9/10)"
+  ],
+  "text": "건조기 문 열었는데 수건이 다시 눅눅했던 이유...\n나만 몰랐던 거 실화?ㅋㅋ\n끝나고 몇 시간 두면 남은 열기랑 습기에 구김이 굳더라\n난 이제 끝나면 바로, 늦어도 30분 안에 꺼내서 털어 개\n너네는 건조기 끝나고 몇 시간 뒤에 꺼내?ㅋㅋ",
+  "subject_en": "household front-load clothes dryer with the door open and warm towels inside",
+  "image_prompt": "A household front-load clothes dryer is clearly in the center of the frame, door open, with a pile of slightly wrinkled towels still inside, in a small apartment laundry room. Casual smartphone photo taken at home, slightly off-center framing, plain flat lighting, a laundry basket on the floor nearby. No people, no text, no logos.",
+  "photo_query": "clothes dryer open towels",
+  "product_keyword": "건조기 빨래 바구니",
+  "benchmark_note": "김치통 글의 의문형 첫 줄과 마지막 질문 방식, 짜장면 글의 셀프 디스 고백 구조를 가져옴",
+  "comment_hook": "건조기 빨래 꺼내기 편하게 해줄 꿀템✨",
+  "products": [
+    {
+      "name": "2세대 매쉬 1초 빨래바구니 이지런드리 더 튼튼해진 건조가 빠른 접이식 세탁바구니 빨래망, 1개, 화이트",
+      "price": 12000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8243440370&itemId=23723166087&vendorItemId=91549029349&traceid=V0-153-c2ced30d2caafdfc&clickBeacon=fa0ba930-fb36-11f1-b78e-df114276b72f%7E3&requestid=20261219080136572108262267&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/aaist0h9ANBaek3-aUaXD8XS9kpMBCEimSOBx5-W8zWlG2JbgGikigGjmWNArfsiwUxwLoRAMrKlzuKKpvEdZ2hpRMQhTPgl3tdAtKPxADywechPnC1cqZGCK2KjnqqYRl7BIM6Z-5XkXtCeBsKfojEygFprzf-SddeB9Diviw1ICjWk42SATqRDKZyJcTO6QoQ1IwSgpGE3dAb-bzIOxnJowcgJ13ffE2JE_lHQcoMWZO7XylG9l5hxSAaVCanRvvWaJbSD2INWT1NOKeyrCT-13jrNVMETFDE8UIY4aVqAerfd-ek9UiG8lpNWPPNlNKgCQY15OXX5l9XOUSS1b2UeihrJFec1vhgRKnhs0GpCkC4tSyOuKKLbPNy_j_RCLokzbt1KqqjIw2cOtNsXws45XmzKgep9KOt6HJy6dDzpvyv72P_78gl1R4HRO3rcgi2t2uaFyTAAn9L5rgdzxLMcsOjo4_h8fHYw2CyKoU9TPNvvNOB6UeLm5JVUjKMTzsp0pE72BGI4Ytc5VvEEKukNRg3lIyU="
+    },
+    {
+      "name": "메비크 초튼튼 초슬림 70리터 대용량 접이식 빨래바구니 건조기 세탁바구니, 코튼 화이트",
+      "price": 22850,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9788799268&itemId=29307988602&vendorItemId=96238906063&traceid=V0-153-72a795258bc55f8e&clickBeacon=fa0ba930-fb36-11f1-b9a7-d8afde46aa47%7E3&requestid=20261219080136572108262267&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Qvv7XZOdK7wt0xs_QoD6E4m8M1p7fhgHjtnCJh5rTocFFVb6RzGE_JyJTYTbgYvGPwPYnbtctJH79AtHa-Ka3DNOTwloSaaQul0qxzy9JdNa6Hn_upqoBtOCpZoEyC4h_qAqib6QifAIbYrqdvAsNVOUE8b6I4N1_5X9368zPwtt3K5B1Q0uG8Z4eK8bUYPhnX5fA_D3LCvlrE5GRQRvQL88xHVHijEMa5Ghosv9WUSJ50bg_rtiohnRcDfLufMUpRt4wGcjOJDWw45wplKGs7ekIAS_rphJdZJH7WG1tyawScfG4ogb-2LG8vExHnG6ZRQG3NKG-iplMroWTGDeqioi8OUam6XCNvCQjfMzcYFQ10HjhwXX-Cy0GPaFngOSveHcPi4cfzJn1clsuxkbRhlpONxDkzprnf29NaUtrfGOglZJGUPtDMMJALA8LN2sK7Pi-iV0byVjcmzL1P1lfYc_ZyYhppxZbeusNxZQiLXt8qn-m73FdS12KaTKmveN6-b6W9bRQ_WL2lmtxnhs2NJuXn9bYf1DDg=="
+    },
+    {
+      "name": "메오 접이식 메쉬 다용도 보관 세탁 바구니",
+      "price": 6890.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9360771709&itemId=28338307705&vendorItemId=90783095280&traceid=V0-153-cd6875e6659f6c31&requestid=20261219080136572108262267&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/AAiDLw2hbS1sE2wvAC2_Rv5Xto73DLxln_7Rmt6FG51B0IQgLAlAyC02uApAvd10PYdwgfsh3Us4RkTXdHJFIXWgKSN2SxM21DXxO107vfF_ZVCiBgDa2-_gsfGrHOmn-KZhexgTxXgLBViJ94xIbNDZHXrzvQa4yk_qfkhAdByKzwXGSE1u62QuZW4cagXIGh_MlIb3rB8-r5o5PWy0WsuhMwOZwY450kO_veuGFZdFLknF80o_-SEIJsS4GB3_TQXCLtP-8Oh7mfE2skxlASReBUrfz4rVSaQ6zlO524cZ7GWiYu0QKLQ6wE95uDWMr34aGkx7rCfzvLnFpaLj8-gYoO4fft8EssaSH4mJbJ9Vr-_dnVeXR3_BAOh4TF-A2TapnF7Rg_s0XfKh2n3NzaX_0dLNwa1Zdx3Ayh2J5LYxIhEF5BiLAekxr0-aJiJvmz7qpDDcZ9y4tXnhyAqfV8-3T3Ut8zegYrzG8uk-_URPz-RTyxnszygEUViniwFU5im_4siV-MqwHnq-ZaFBxs89mVQ9xM5D70XfVQyZJ6aLuJQ="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ⚠️ 검수 불일치: 사진에 '가정용 전면 세탁기(드럼 안에 젖은 수건이 들어 있고 문이 열려 있음)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "link_source": "coupang",
+  "format": "coupang",
+  "message": {
+    "message_id": 686,
+    "has_photo": true
+  }
+}
