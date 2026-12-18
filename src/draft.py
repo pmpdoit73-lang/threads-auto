@@ -837,16 +837,65 @@ def wants_toss(d):
     return d["format"] in ("both", "coupang") and link_source(d) == "toss" and bool(toss_link(d))
 
 
+THREADS_COMMENT_LIMIT = 500  # 쓰레드 댓글 최대 글자 수
+AD_MARK = "[광고]"
+# 레퍼런스(@instead_of_quit) 첫 댓글 스타일의 화살표 구분선 (2026-12-18 gil 요청)
+AD_ARROWS = "⬇️👇⬇️👇⬇️👇⬇️👇⬇️👇⬇️\n👇⬇️"
+DEFAULT_COMMENT_HOOK = "오늘 본문에 딱 맞는 실용 추천템💕"
+# 상품명·카테고리·주제에 이 키워드가 있으면 그 후킹 한 줄을 씀 (위에서부터 먼저 맞는 것)
+COMMENT_HOOK_RULES = (
+    (("주방", "세척", "수세미", "냄비", "설거지"), "설거지·주방 정리 시간 확 줄여줄 꿀템✨"),
+    (("신발", "건조기", "겨울", "보온", "난방"), "올 겨울을 편하고 따뜻하게 만들어줄 핫템💕"),
+    (("청소", "욕실", "곰팡이"), "집안 청소 스트레스 줄여줄 실속템✨"),
+)
+
+
+def _comment_hook_product_name(d):
+    """첫 댓글 링크에 붙는 상품명 (토스 쉐어링크 상품명 또는 고른 쿠팡 상품명)."""
+    if wants_toss(d):
+        return (toss_link(d) or {}).get("name", "")
+    return (chosen_product(d) or {}).get("name", "")
+
+
+def auto_comment_hook(d):
+    """상품명·카테고리·주제 키워드로 첫 댓글 [광고] 아래 후킹 한 줄을 고른다."""
+    text = " ".join(str(x) for x in (_comment_hook_product_name(d), d.get("subject"), d.get("category"),
+                                     d.get("product_keyword"), d.get("issue")) if x)
+    for words, line in COMMENT_HOOK_RULES:
+        if any(w in text for w in words):
+            return line
+    return DEFAULT_COMMENT_HOOK
+
+
+def comment_hook(d):
+    """첫 댓글 [광고] 아래에 들어갈 후킹 한 줄 (직접 넣은 comment_hook > 자동)."""
+    hook = " ".join(str(d.get("comment_hook") or "").split())
+    return hook or auto_comment_hook(d)
+
+
+def _affiliate_comment(url, notice, hook):
+    """레퍼런스 스타일 첫 댓글: [광고] + 후킹 한 줄 + 화살표 + 링크 + 대가성 문구 (500자 안에 맞춤)."""
+    def build(h):
+        return f"{AD_MARK}\n{h}\n{AD_ARROWS}\n{url}\n{notice}"
+    text = build(hook)
+    if len(text) <= THREADS_COMMENT_LIMIT:
+        return text
+    # 후킹 줄이 길면 링크·대가성 문구는 그대로 두고 후킹만 줄여 500자 안에 맞춘다
+    room = THREADS_COMMENT_LIMIT - len(build(""))
+    return build(hook[:max(0, room)].rstrip())
+
+
 def first_comment(d):
     """첫 댓글 문구 (없으면 None). 직접 넣은 affiliate_comment > 토스쇼핑 > 쿠팡."""
     if (d.get("affiliate_comment") or "").strip():
         return d["affiliate_comment"].strip()
+    hook = comment_hook(d)
     if wants_toss(d):
-        return f"{toss_link(d)['url']}\n\n{TOSS_NOTICE}"
+        return _affiliate_comment(toss_link(d)["url"], TOSS_NOTICE, hook)
     if wants_coupang(d):
         product = chosen_product(d)
         if product:
-            return f"{product['url']}\n\n{COUPANG_NOTICE}"
+            return _affiliate_comment(product["url"], COUPANG_NOTICE, hook)
     return None
 
 

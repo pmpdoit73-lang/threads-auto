@@ -41,16 +41,48 @@ def test_toss_comment_uses_share_link_and_notice():
     d = _draft(link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
                products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
     assert draft.wants_toss(d) and not draft.wants_coupang(d)
-    assert draft.first_comment(d) == f"{TOSS_URL}\n\n{draft.TOSS_NOTICE}"
+    c = draft.first_comment(d)
+    # 레퍼런스 스타일: [광고] → 후킹 한 줄 → 화살표 → 링크 → 대가성 문구
+    assert c == (f"[광고]\n설거지·주방 정리 시간 확 줄여줄 꿀템✨\n{draft.AD_ARROWS}\n"
+                 f"{TOSS_URL}\n{draft.TOSS_NOTICE}")
+    assert c.splitlines()[0] == "[광고]"
+    assert c.splitlines()[-1] == draft.TOSS_NOTICE
     assert "토스쇼핑 쉐어링크" in draft.TOSS_NOTICE
+    assert len(c) <= draft.THREADS_COMMENT_LIMIT
 
 
 def test_coupang_comment_still_default():
     import draft
-    d = _draft(products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
+    d = _draft(subject="미지의 물건", category="최근 이슈", product_keyword="잡화",
+               products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
     assert draft.link_source(d) == "coupang"
-    assert draft.first_comment(d).startswith("https://link.coupang.com/x")
-    assert draft.COUPANG_NOTICE in draft.first_comment(d)
+    c = draft.first_comment(d)
+    assert c == (f"[광고]\n{draft.DEFAULT_COMMENT_HOOK}\n{draft.AD_ARROWS}\n"
+                 f"https://link.coupang.com/x\n{draft.COUPANG_NOTICE}")
+    assert len(c) <= draft.THREADS_COMMENT_LIMIT
+
+
+def test_comment_hook_from_explicit_field_or_keywords():
+    import draft
+    d = _draft(link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
+               comment_hook="올 겨울 젖은 운동화 걱정 덜어줄 핫템💕")
+    assert draft.comment_hook(d) == "올 겨울 젖은 운동화 걱정 덜어줄 핫템💕"
+    assert draft.first_comment(d).splitlines()[1] == "올 겨울 젖은 운동화 걱정 덜어줄 핫템💕"
+    shoes = _draft(subject="운동화 건조", category="생활꿀팁", product_keyword="신발 건조기",
+                   products=[{"name": "접이식 신발 건조기", "url": "https://link.coupang.com/y", "price": 100}])
+    assert draft.comment_hook(shoes) == "올 겨울을 편하고 따뜻하게 만들어줄 핫템💕"
+    clean = _draft(subject="욕실 곰팡이", category="청소·세탁·정리", product_keyword="청소",
+                   products=[{"name": "욕실 세제", "url": "https://link.coupang.com/z", "price": 100}])
+    assert draft.comment_hook(clean) == "집안 청소 스트레스 줄여줄 실속템✨"
+
+
+def test_comment_stays_within_500_chars():
+    import draft
+    d = _draft(link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
+               comment_hook="아주 긴 후킹 " * 100)
+    c = draft.first_comment(d)
+    assert len(c) <= draft.THREADS_COMMENT_LIMIT
+    assert TOSS_URL in c and c.endswith(draft.TOSS_NOTICE)
 
 
 def test_text_format_has_no_comment():
@@ -137,8 +169,10 @@ def test_poll_posts_toss_comment_as_first_reply(monkeypatch):
     monkeypatch.setattr(poll.draft, "refresh", lambda d: None)
     d = _draft(status="approved", link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
                products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
+    expected = poll.draft.first_comment(d)
     poll._finish(d, "PID")
-    assert calls == [(f"{TOSS_URL}\n\n{poll.draft.TOSS_NOTICE}", "PID")]
+    assert calls == [(expected, "PID")]
+    assert calls[0][0].startswith(f"[광고]\n") and TOSS_URL in calls[0][0]
     assert d["reply_id"] == "RID" and d["reply_source"] == "toss"
     assert d["status"] == "published" and "error" not in d
 

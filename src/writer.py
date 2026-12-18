@@ -42,9 +42,13 @@ SCHEMA = {
         "product_keyword": {"type": "string", "description": "쿠팡에서 검색할 한국어 상품 키워드"},
         "benchmark_note": {"type": "string",
                            "description": "조회수 높았던 글에서 무엇을 가져왔는지 한 줄 (참고 글이 없으면 빈 문자열)"},
+        "comment_hook": {"type": "string",
+                         "description": "첫 댓글 [광고] 아래에 들어갈 후킹 한 줄. 글·상품과 자연스럽게 이어지는 짧은 문구 + 어울리는 이모지 1개 "
+                                        "(예: '설거지·주방 정리 시간 확 줄여줄 꿀템✨', '올 겨울을 편하고 따뜻하게 만들어줄 핫템💕'). "
+                                        "25자 안팎 한 줄, '최고'·'강추'·가격·브랜드·직접 써 본 척 금지"},
     },
     "required": ["issue", "angle", "category", "subject", "subject_en", "hooks", "text", "image_prompt", "photo_query", "product_keyword",
-                 "benchmark_note"],
+                 "benchmark_note", "comment_hook"],
     "additionalProperties": False,
 }
 
@@ -135,7 +139,8 @@ def write_post(trends, recent_issues=(), benchmarks=None, external=None, used=()
         "   - 안전: 제조사 설명과 다르거나 화재·감전 위험이 있는 방법은 절대 쓰지 마.\n"
         "   - 마지막 줄은 누구나 답할 열린 질문이나 살짝 틀린 추측으로 댓글을 부르게 ('나만 몰랐어?', '너네도 이랬어?ㅋㅋ').\n"
         "4. 쿠팡 상품 검색 키워드는 글에 나온 가전·주방용품이나 팁에 쓰는 물건으로 정해.\n"
-        "5. 글과 어울리는 사진 프롬프트, 사진 검색어도 정해."
+        "5. 글과 어울리는 사진 프롬프트, 사진 검색어도 정해.\n"
+        "6. 첫 댓글에 달 [광고] 링크 안내 위에 들어갈 후킹 한 줄(comment_hook)도 글·상품에 맞게 이모지와 함께 짧게 정해."
         + _external_text(external)
         + _benchmark_text(benchmarks)
         + (VIRAL_RULE if viral else "")
@@ -264,8 +269,8 @@ def rewrite_text(issue, angle, old_text):
 MEDIA_SCHEMA = {
     "type": "object",
     "properties": {k: SCHEMA["properties"][k] for k in
-                   ("issue", "angle", "category", "subject", "hooks", "text", "product_keyword")},
-    "required": ["issue", "angle", "category", "subject", "hooks", "text", "product_keyword"],
+                   ("issue", "angle", "category", "subject", "hooks", "text", "product_keyword", "comment_hook")},
+    "required": ["issue", "angle", "category", "subject", "hooks", "text", "product_keyword", "comment_hook"],
     "additionalProperties": False,
 }
 
@@ -414,9 +419,9 @@ BEST_SCHEMA = {
     "type": "object",
     "properties": {k: SCHEMA["properties"][k] for k in
                    ("issue", "angle", "category", "subject", "subject_en", "hooks", "text",
-                    "image_prompt", "photo_query", "product_keyword")},
+                    "image_prompt", "photo_query", "product_keyword", "comment_hook")},
     "required": ["issue", "angle", "category", "subject", "subject_en", "hooks", "text",
-                 "image_prompt", "photo_query", "product_keyword"],
+                 "image_prompt", "photo_query", "product_keyword", "comment_hook"],
     "additionalProperties": False,
 }
 
