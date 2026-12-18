@@ -1,0 +1,69 @@
+{
+  "id": "20261219-1300x",
+  "created_at": "2026-12-19T01:37:00+09:00",
+  "publish_at": "2026-12-19T13:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "needs_ok": false,
+  "issue": "토요일 점심에 전자레인지로 봉지라면 돌리다 국물이 넘쳐 버린 날 — 1분 돌리고 젓고 다시 1분 돌리는 법과 전용 용기",
+  "angle": "주말 점심 봉지라면을 전자레인지에 돌렸다가 국물이 넘쳐 기계 안이 난리 난 순간을 먼저 고백하고, 1분 돌리고 젓고 다시 1분 돌려야 안 넘친다는 팁과 뚜껑·전용 용기 사용법을 짧게 푼 뒤 '전자레인지 파/냄비 파'로 댓글을 모음",
+  "category": "주방",
+  "subject": "전자레인지 라면",
+  "comment_hook": "주말 점심 라면 넘침 걱정 덜어줄 용기템🍜",
+  "hooks": [
+    "전자레인지에 봉지라면 돌렸다가 국물이 넘쳐 나옴;; (9/10)",
+    "물 넉넉히 넣었더니 용기 밖으로 다 흘러서 난리 (8/10)",
+    "1분 돌리고 젓고 다시 1분 돌려야 안 넘친대 (8/10)",
+    "전자레인지 라면, 다들 뚜껑 덮고 돌려? (7/10)",
+    "주말 점심 라면은 전자레인지로 끓이는 파? 냄비 파? (7/10)"
+  ],
+  "text": "전자레인지에 봉지라면 돌렸다가 국물이 넘쳐 나옴;;\n물 넉넉히 넣었더니 용기 밖으로 다 흘러서 난리\n찾아보니 1분 돌리고 젓고 다시 1분 돌려야 안 넘친대\n난 이제 뚜껑 살짝 얹고 전용 용기에 물 맞춰 돌려\n다들 라면 전자레인지로 끓이는 파야? 냄비 파야?",
+  "subject_en": "ivory microwave-safe plastic ramen bowl filled with cooked curly noodles and red soup inside a white microwave oven with steam on the door glass",
+  "image_prompt": "Candid smartphone photo of an ivory-colored microwave-safe plastic ramen bowl filled with cooked curly noodles and red-brown soup inside a white microwave oven, steam fogging the door glass, wooden chopsticks on the kitchen counter next to the microwave, small kitchen in a Korean apartment, overhead kitchen lamp light, slightly tilted hand-held framing, natural colors, mild phone noise, realistic photo, square 1:1, no text, no logos, no people",
+  "photo_query": "microwave ramen bowl steam",
+  "product_keyword": "전자레인지 라면 용기",
+  "benchmark_note": "@realtips1000 '왜 ~할까요? 👀' 의문형 + 방법을 동작 순서로 3줄 + 두 갈래 질문 마무리 · @softlyongoing '놀람;;' 실사용 후기 톤 · 주말 점심 시간대에 맞춘 라면 이야기",
+  "image_note": "AI 생성(images 명령) · 1024x1024 정사각 · 하얀 전자레인지 안 아이보리 라면 용기 + 김 오른 국물 + 옆에 놓인 젓가락 · 글자·사람·로고 없음 · ✅ 글과 일치 (read_file 육안 검수)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "both",
+  "products": [
+    {
+      "name": "Munjjing 냉동밥 보관용기 전용 내열유리 용기,원형,전자레인지 직사용 가능",
+      "price": 12900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9619404648&itemId=29075797539&vendorItemId=96219261441",
+      "image": ""
+    },
+    {
+      "name": "Munjjing 내열강화유리 햇밥용기 흰색 원형 렌지쿡 전자레인지 냉동밥",
+      "price": 13430,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9443195412&itemId=28087675475&vendorItemId=95674885050",
+      "image": ""
+    },
+    {
+      "name": "네오플램 BPA FREE 내열유리 전자레인지 용기 냉동 밥보관용기 세트 360ML, 10개, 원형 360ml",
+      "price": 39990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9823637083&itemId=29422891838&vendorItemId=86249933910",
+      "image": ""
+    }
+  ],
+  "coupang_note": "쿠팡 파트너스 API 키가 없는 실행 환경이라, 2026-11-24·11-26 초안에서 같은 파트너 태그(AF7859835)로 받아 둔 전자레인지 용기 링크를 재사용 · 세 링크 모두 lptag 유지한 채 302 정상 이동 확인",
+  "link_source": "toss",
+  "toss_links": [
+    {
+      "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 2개 + 뚜껑",
+      "url": "https://toss.shopping/_m/tjmhvQ8D",
+      "keywords": [
+        "전자레인지",
+        "라면",
+        "용기",
+        "주방",
+        "밥솥",
+        "보관"
+      ],
+      "uses": 0
+    }
+  ],
+  "toss_note": "2026-12-17 토스쇼핑 쉐어링크(sharelink.toss.im) 추천 링크 > 주방용품에서 발급한 전자레인지 라면 용기 링크. 전자레인지 라면 글이라 라면 용기 상품 링크를 첫 댓글로 달고, 쿠팡 상품(products)은 버튼으로 되돌릴 수 있게 그대로 둠. 링크 302 정상 이동 확인."
+}
