@@ -1,0 +1,54 @@
+{
+  "id": "20261218-1401",
+  "created_at": "2026-12-18T14:01:40.798625+09:00",
+  "publish_at": "2026-12-18T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "한우 가족 4명 집에서 먹어도 21만원? (계기만 참고) → 집에서 고기 구울 때 쓰는 프라이팬 기름 튐 줄이는 법",
+  "angle": "고기 구울 때 팬에 물기 있는 채로 올려 기름이 사방에 튀고 닦느라 손해 보는 습관",
+  "category": "주방",
+  "subject": "고기",
+  "hooks": [
+    "고기 구울 때 주변이 기름 범벅이 되는 이유 알아?ㅋㅋ (3/10)",
+    "한우 구워 먹다 주방 다 버렸어... 나 뭐 한 거지? (7/10)",
+    "고기 굽기 전에 이거 한 번만 해봐, 기름 안 튀어 (2/10)",
+    "고기 구울 때 기름 튀는 거 팬 탓인 줄 알았는데..? (8/10)",
+    "고기 굽기 전 키친타월 한 장, 나만 안 했어? (5/10)"
+  ],
+  "text": "고기 구울 때 기름 튀는 거 팬 탓인 줄 알았는데..?\n근데 원인이 완전 딴 데 있었어ㅋㅋ\n핏물·물기가 있는 채로 올리면 팬에서 확 튀는 거래\n난 이제 키친타월로 꾹꾹 눌러 닦고 구워, 닦는 시간 10분은 줄었어\n너네는 고기 닦고 구워? 그냥 바로 올려?",
+  "subject_en": "raw beef slices on a paper towel next to a frying pan on a home stovetop",
+  "image_prompt": "Raw beef slices are clearly in the center of the frame, resting on a paper towel on a kitchen counter next to a frying pan on a home stove. Casual photo taken with a phone in an ordinary Korean home kitchen, slightly off-center framing, normal indoor lighting, no people, no text, no logo.",
+  "photo_query": "raw beef paper towel pan",
+  "product_keyword": "키친타월",
+  "benchmark_note": "짜장면 글의 셀프 디스 첫 줄 구조와 김치통 글의 마지막 두 갈래 질문(닦고 구워? 그냥 올려?) 형식을 가져옴",
+  "comment_hook": "고기 구울 때 주방 정리 훨씬 편해져요✨",
+  "products": [
+    {
+      "name": "SOOM 100% 천연펄프 무형광 핸드타올 5000매 키친타올 페이퍼타올, 5000개입, 1개",
+      "price": 21970,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9318808229&itemId=20483887234&vendorItemId=89468456030&traceid=V0-153-8faec837c6df715b&clickBeacon=2daa4180-faa0-11f1-92d6-27318d76447e%7E3&requestid=20261218140209243126868296&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/GY-az0J0koohNaQLGandsoQ7_TIP8ck9khSxH-FnKWTnShFO-c3ih2aI9xarwgFROhWLj7BA15rx0rrrb92wQbJr_6Q8xTCvxK6GLPzfQfvK2_Z9pYObSyP9qeXsxtv4PBeHveTCinLcqPHatEv1EX7XQo-pdH-3iC6QSHOlJCoAvE4_FICP_UCQVotOSG3dMVy-L6WCsCw6EkMy-5iDUGjhbNQjQrNcBua8AUsL6T1PnFDBvK63n41_NglqzjTE-aPOH0qdOhSbGGUR1vPV9tmWSFbyYHtEDHz4AVv4iA7v2B30VamrE2itOb9rM-BzMfWvLqZzkO_fHW0EPtZvv4GXJ-I2qj_7vYQACcfU5d0_XNP-OrPACMedTMCOPBZixmpFc_1hRq-TtFWMC-3uJtAmnwUM5OcWTBuFUNunQIQT6dSRNBuifZOydP3wjRLFFdkFfwi-vIjCEruu8SJH2yfFJujJ2xoTdgJ80Obh5FZsZyej5qikPFSUeVRaSIa2bCSECmkwgEtG-Cfr9wFXur7Hz9tDj9Vb"
+    },
+    {
+      "name": "클리어 천연펄프 핸드타올, 5000매, 1개",
+      "price": 22470,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7550907625&itemId=19871433496&vendorItemId=85831659550&traceid=V0-153-92ae6313532b1c8e&clickBeacon=2daa4180-faa0-11f1-947e-bb8a5ac37af1%7E3&requestid=20261218140209243126868296&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/ueYgitl5z9l3L_bWuS3oJL9p47lqDTl_BpCRsviaSkJsf7zdlw5GtogD5WOfZIxqt4KK9RWap5K32jMDlRSlL9bscww7l3kl2RusDJiA2iogWhw2JxLKFw7i9H1ylNGlCyyyFSbcvec7oF7D2qlTRGc6D9YZ3ePFUPCcmspMMDDS08KXBwp7eFJwiCN4bWibBINwd_USfYZh8a9loyJmEX-g-3Tvm60zcBWTXJDHfXEpWlxn2BVLGgSzvZvj2SBYa6xh0xOVv_RpbH9Uvn_iaJjyLrbeGjIBSUrOraFX9RDkTX5S8JxYkcKDODjaetrUT5fvQH96vRAIXeYIUvzWD_SfuU44YFAMECwlEFt50ggLWxStsTPLSjnqzWWsiauGvtglWJBsTrtUII0zgmIHlyX0fFUGwQ1zjWWPEQ6rh-jTqUNaD_5qZEpmZu8la0XvT_U0l22GTpBbX7KJ4lqxfrdMNRkZglNPbFUEQYk57QCu79CEqZ0_HNJN0T9OEUEwoyooooOfzCS4CnmTcfx8CjUCiuPaPHs="
+    },
+    {
+      "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
+      "price": 6870,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=169280610&itemId=484461411&vendorItemId=4220116848&traceid=V0-153-4ae8b097aa58b84c&requestid=20261218140209243126868296&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/mKUttqoiHmR7EYR4mAd4wzrG8dKOapMvbNxx4oVB22PTcKkpA5vokjGjGeKc1m1EYld5QrnPLiX29YRf9hdcDaEiJLCW9Izwf2dfJzbtAj9zvNH-dXa07VBdinDoQA4GvdNtKbGcTq2M5Au7dZaGU-vVSdxSCrSxpdhVClYsHMSp31QcIRPha3fIPAfkpi3R0oa3ZdttFVq8nR50JyLqkVm1n84qQcx6yOAk_7UHpWYAgLii7VJvXdLhN85SG4Ghgpl0J0MKYpdJCdKbozalrySBOxm5NQiaMM7MvdL15kN-MakxXBkuz9Y4r7S9RnTJi2-JI8eUy_18WTcSKKgx4l2Oxbynez0EeNOgmJVGyB_szrk6_4QtLVywJ_LJg2ftteH4-EVMhraxA-UQCqCO7LUBmeRH32SJ_n3ZnulbERCxe4FXs3Rh-Ngi97A5C2OCdKICgA_lOaq8eNz98Ox6VFZp70qpJNzuLOnSizwBld_9rjEwEgdgQNGSgQLPg-wYBKPHucAff8QA8xouxWNiSA=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 680,
+    "has_photo": true
+  }
+}
