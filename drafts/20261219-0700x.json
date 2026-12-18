@@ -2,7 +2,7 @@
   "id": "20261219-0700x",
   "created_at": "2026-12-19T01:37:00+09:00",
   "publish_at": "2026-12-19T07:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "needs_ok": false,
@@ -49,5 +49,10 @@
     }
   ],
   "coupang_note": "쿠팡 파트너스 API 키가 없는 실행 환경이라, 2026-10-13 겨울 이불 초안에서 같은 파트너 태그(AF7859835)로 받아 둔 상품 링크를 재사용 · 세 링크 모두 lptag 유지한 채 302 정상 이동 확인 · 첫 댓글에 링크 + 대가성 문구 자동 게시",
-  "link_source": "coupang"
+  "link_source": "coupang",
+  "threads_id": "18237048049328881",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhGxyYSFkcy",
+  "reply_id": "18005007315101686",
+  "reply_source": "coupang",
+  "published_at": "2026-12-19T07:01:43.710218+09:00"
 }
