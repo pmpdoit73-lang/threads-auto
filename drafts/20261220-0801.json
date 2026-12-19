@@ -1,0 +1,78 @@
+{
+  "id": "20261220-0801",
+  "created_at": "2026-12-20T08:01:49.216010+09:00",
+  "publish_at": "2026-12-20T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 에어컨 아닌 — 청소기 아닌 → 냉장고 온도 설정을 사 온 날 그대로 두고 쓰는 습관 (세탁기 온도 글 후속편, 냉장 온도·전기요금 각도)",
+  "angle": "냉장고 온도를 설치한 날 설정 그대로 몇 년씩 두고 쓰다가, 계절에 맞춰 한 단계 조절하면 전기요금을 아낄 수 있다는 걸 모르고 손해 보는 점",
+  "category": "살림템·가전",
+  "subject": "냉장고 온도",
+  "hooks": [
+    "냉장고 온도 30년 동안 이렇게 두고 살았어...(8/10)",
+    "냉장고 온도 조절 다이얼 원래 건드리는 거였어?(7/10)",
+    "냉장고 온도 한 번도 안 바꿨다고 말하면 다들 놀라더라ㅋㅋ(8/10)",
+    "얘들아 냉장고 온도 겨울엔 한 칸 내려도 된대(5/10)",
+    "냉장고 온도 다이얼 장식인 줄 알았는데..?(7/10)"
+  ],
+  "text": "냉장고 온도 30년 동안 이렇게 두고 살았어...\n근데 나만 그런 거 아니지?ㅋㅋ\n이사 온 날 맞춘 '중' 그대로 몇 년을 둔 거야\n요즘 겨울이라 난 이제 계절 바뀔 때마다 한 칸씩 봐\n너네는 냉장고 몇 칸에 맞춰놨어?",
+  "subject_en": "household refrigerator temperature control dial inside the fridge (knob with cold level numbers)",
+  "image_prompt": "A household refrigerator temperature control dial inside the main fridge compartment is clearly visible in the center of the frame, a plain plastic knob with number levels, next to a few ordinary food containers and a bottle on the shelf. Shot casually on a phone in a normal Korean home kitchen, slightly tilted angle, ordinary indoor lighting, a bit messy and unstyled, no people, no text, no logos.",
+  "photo_query": "refrigerator temperature dial",
+  "product_keyword": "냉장고 온도계",
+  "benchmark_note": "조회 4.2만 글의 '나 뭐 한 거지?' 셀프 디스 구조와 마지막 줄 경험 질문 방식을 가져옴. 세탁기 온도 글 후속편으로 '사람마다 답이 다른 질문'으로 마무리",
+  "comment_hook": "냉장고 속 온도 한눈에 보는 꿀템✨",
+  "products": [
+    {
+      "name": "투반 내 외부센서 디지털 냉장고 온도계, 네이비, 1개",
+      "price": 8800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9780793487&itemId=29281314880&vendorItemId=96193168494&traceid=V0-153-3d1972859a16985d&clickBeacon=3254e4e0-fc00-11f1-a544-39283787dfcb%7E3&requestid=20261220080159926083813689&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/k5R828TSR3DiWoRck0uPYXPKcaMDpZakcMDnK1qRPiTY8qdH447tvFGsLlIcDX0myq6zv5M6_GWEVr-Jw999QtGM8XzkAjGUdkav1lIu5C6ug_A0wjMKV-L92uARVksuaSjxVCU2cOuLUGz_wlOn3x5GVKdXocDsKN-qykTrhxWTSLvoi-UiD2mvApf8WAgelWy2yroA-VZ9yeGUby4E0HEpzTAX5hni3Ylq5CnS-jMe443ibJQbvHg2PbqlT_FrDRGsN9ibVs0-0lOci3Qgtt8L1Y7MGHyv5lQQvAyBxkjvqvBSVmTfRrLkTkC6vUNN_J2zkmlfMEDhc_sLnhXBll8iVUBZwfA1-B4_tsKN1OzyRLgz5AxITLXLRN35xYywB8gDbMpd38JgZRVXPxDu4JjytZoHNOfAOfjPG5XdAPKLYPZmdYL7DHqy0RxsAdA3vUh_oUsQ4wY5hl3OsOuZzrS3l7lWgw_sW_RWOkl8MtMbyz0Re22wPxe3JREdJWhGJhDpzh50rB2xKY20gU3mDmICwJJp02mE"
+    },
+    {
+      "name": "아날로그 온습도계, 단일 상품, 10개, 1개",
+      "price": 9560,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8410984432&itemId=27156639828&vendorItemId=94124412859&traceid=V0-153-f9eaab1a3f3aed67&clickBeacon=3254e4e0-fc00-11f1-9eca-7868b8655d35%7E3&requestid=20261220080159926083813689&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/mIca38Jx4L6JPb5cmLjETiutWvNgpRk3twdH5nHD9u_hZicHii1ylyonDjP8NFqYSRQXtY4vSK_TVyCOxRAiw9sVqSr6tmv_rNisbDYN6qOgNiIShXRphNTbPrg_Bx8g9liiOSoPKVaTnd5seBmSsJNAUpc5Pm_ZXgSV8F5rk7NRRcsczKdURAWoOEMFL6oybwKwSGXFa23mF4CW_foE3G7xVtEhfySwXloqV_se_POGOjFNG4JyxVrmrFt84pOE2Uf58u6OAOWHEvYDc1ZekX6otv2Rjblis7Gfb6ukMsJ7zgRDxKReDXgd5kthvoZmgPuK2MZLgYMemwlJt5g7ER2c3n4EtNwGLv3fftbmutNrh69YZ75lMWBDHu-cYWi7LN3ONzQPGC88IklhQb0aFHuNhoZFgfC3LEQiPjQ1TeoWX166Mqx03fWZWkUQTFdZ53y-Y7dljRA-MhhKsykhzvhHyBvNe-5vjMmS7nyiUkiuAcjwYSzjECG-xEfEFfNet8vJV_LI3cpFWsjH0mqbS3CN86iWOHH5uA=="
+    },
+    {
+      "name": "랩앤툴스 냉장고 온도계 LT-144",
+      "price": 6410.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9672944951&itemId=28922107643&vendorItemId=95733555217&traceid=V0-153-1a0b3d5c29633016&requestid=20261220080159926083813689&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/rVuQ4QIn_rJ8NU0BrRX9O2rn21LBgP1D1eYbJywbrf7X8wgj-V5EZ5QrYxbRLejFBT6KLfXB3lEguys79ch1wUjNIoR3C4Ked2HQ48GxYdZI09_j-N0UYWHJuXj-G_PkJtP_Vh5lDD_4lvStYlXWOWSPegx0x5YEpbqEGRq9JQJbMODe2qc2MJ-5z7PSOqEBVm6RE2QLdsrWP5QISMLZDU9vC785cDvlNuf8Bfdb5wgrtrOXOe5l0TK569rxjmBAoNnAMLwChwlu59yxboslNj6VjtJB1obGiEiPtXXQ0lMrWD9l54iEyThN0ZhduDz_qQ-XOCV7vptN5b59aWJMiaE47tHY_yw63R1sL1qLwB4BVHNoX-uzZACgHApDk00z-l5dQH8mJ_0bu6QyBuFGIz0s2BYxC8838RVP1sLrM9p-KNejWA_l4BKVHHtq43C9R6zgRiPOELNkZsmVmpCr1O1-8iMzF6CA7mxj5zsOYxaOfUk7VKurESnIspk6a1s5fao4snEIEFrgcqaZJoAUK-_pdWUU"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "toss",
+  "toss_links": [
+    {
+      "name": "수뜰리에 퍼퓸 고체 탈취제, 데이지향, 310g, 2개",
+      "url": "https://toss.shopping/_m/dOSYq7pf",
+      "keywords": [
+        "냄새",
+        "탈취",
+        "방향",
+        "냉장고",
+        "냉동실",
+        "곰팡이",
+        "욕실",
+        "신발",
+        "실내",
+        "세탁기",
+        "건조기",
+        "에어컨",
+        "김치냉장고"
+      ],
+      "uses": 1,
+      "last_used": "2026-12-18T08:02:22+09:00"
+    }
+  ],
+  "format": "both",
+  "message": {
+    "message_id": 689,
+    "has_photo": true
+  }
+}
