@@ -1,0 +1,54 @@
+{
+  "id": "20261219-1401",
+  "created_at": "2026-12-19T14:01:49.613190+09:00",
+  "publish_at": "2026-12-19T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기주전자 물 끓인 뒤 바로 따르지 않고 쓰는 습관 대신 — 전기포트 안쪽 최대 물 눈금(MAX선) 넘겨 채우는 습관",
+  "angle": "전기포트에 물을 MAX선 넘게 채우면 끓어 넘쳐 주둥이로 뜨거운 물이 튀고 화상 위험이 있는데, 눈금이 안전선이라는 걸 모르는 손해",
+  "category": "주방",
+  "subject": "전기포트",
+  "hooks": [
+    "전기포트 물 가득 채우던 나, 뭐 한 거지...? (8/10)",
+    "전기포트 안쪽 눈금 장식인 줄 알았는데..? (8/10)",
+    "얘들아 와, 전기포트 안쪽 선이 이런 거였어? (6/10)",
+    "전기포트 30년 이렇게 쓰고 있었어... (9/10)",
+    "전기포트 끓이다 뚜껑으로 물 튄 적 있어? (5/10)"
+  ],
+  "text": "전기포트 30년 이렇게 쓰고 있었어...\n근데 이유 듣고 좀 소름이야ㅋㅋ\n안쪽 MAX선 넘게 채우면 끓을 때 주둥이로 물이 튄대\n난 이제 선 아래 딱 맞춰서 끓여\n이 선 원래 장식인 줄 알았는데..?",
+  "subject_en": "electric kettle (stainless electric water kettle, inside view showing the MAX water level line)",
+  "image_prompt": "An electric kettle sits front and center on a kitchen counter, lid open, showing the MAX water level line inside. Casual phone snapshot taken at home, slightly crooked framing, ordinary kitchen with a dish rack and a few cups in the background, natural window light, no people, no text, no logo.",
+  "photo_query": "electric kettle max line",
+  "product_keyword": "전기포트",
+  "benchmark_note": "조회 3.5만 글의 첫 줄 의문형 열린 고리와 마지막 줄 질문 구조, 조회 4.2만 글의 '나 뭐 한 거지' 셀프 디스 고백 형식만 가져옴",
+  "comment_hook": "끓일 때마다 마음이 편해지는 주방템☕",
+  "products": [
+    {
+      "name": "5세대 FULL스텐 더블레이어 전기포트 전기 주전자, 독일 프리미엄 전기포트",
+      "price": 46900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8684587053&itemId=25211264441&vendorItemId=96305985603&traceid=V0-153-a9eff5cc62cfa36e&clickBeacon=59402570-fb69-11f1-96e5-6c9e67c77f2f%7E3&requestid=20261219140211202256953820&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/OBF9R4F_V-fqugZROMt9NR8yUox-0nRXqFj9WMTzYpCrepnr2p326bwhcht9JJGL_O7rtQsoMed6ivuRmgqxw5WzdUR7T5Yi0yKd5FpJep5704KWOcn4LWt0OaU-a_qOM47Qo6-0gRd-F9iWbfdSyRwwGagm1Q1-FIopB1Q2fRVwD3NG4xLPfCOpaiL6LbksCfKSpARdwa_en8p3-8Fk-swIdf8MAkrCbRKBc13G7AS3AhD1zVt4eQBp1cctZiNKK6xfH-RoN6fFVVwCGeneLvwuEtB-QfbX7LZGJqVYvjaMKxZW615PCfrc1A-YFOgV2qFjEB35czpoTe3zziGG9Aj63KZTNpY5YHz0YRP3rnJHgMvTww5wX_113c4tIUVuG6iqCPm1OKYOcM-J6xBgYZeGZrV_K_VjtRxKECdI6AWmvya35PwRZr90gxl39U3F5hLEotgcmWw8cRgYucCktvZuzgmwu-5JKNsWo7S5crxpD-iFSJ6x3T7xrzWn7nWt-ZMxwXsBIbKX1vws2hND4M-_X7bt1_l6Yg=="
+    },
+    {
+      "name": "휴빅 전기 유리 포트 분유 커피 티포트 차탕기 전기주전자, HB-EK1800T",
+      "price": 69100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9693440252&itemId=28992701343&vendorItemId=95921388118&traceid=V0-153-df1b56f197d97a29&clickBeacon=59402570-fb69-11f1-b1c1-cbdea3520acc%7E3&requestid=20261219140211202256953820&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/63hkUZ9UuusZG-b06-DtkV_myExTGjqvkgHS9bdXqIC0rPCqdGSxR3UR1OB4AFCmI6MNMVp51eFlXhlzbjwp3zYIuQwiF31qiGP3spQl8R2MWEcQeGFVb2W_BYQ4HbI67KJ87NmtP2j7spAnhMDncm4V1aLB3RZdkXAW9DjlrAc-LA6HlRRRDoo6_kx2FjIX1XlpN_-OowuJk5LH4mgFacSwh2P1jfjLtIZBkFSjjv99qVwS8dtDmEP8Krp3D7DhXh8LFkfBmOUYORNW-lDPQuLQVcLFeNaD8mY53n1rBlZpRNIaEynu7RuAms0juYXaChZNRIvIs93s_rsXtDRmraLWz12e_nJd39VlzmkamloW2c4uQndALP_qgEn9KPrmeaoTGeewOClIWnu3j-iinE8RmutzJ3m5A7HUizx5q9VtgynF_TGotdeLPDAow1sCa-7mDFNhz9fkkoRB7LWMVua_NXRslDhn_ba2qlOSQBrIZ2CropJXFgyDAUpobdVVBPrzWrzgTVhjh5hzDmfw_OrXighPtQ8="
+    },
+    {
+      "name": "필립스 3000 시리즈 무선 전기 주전자",
+      "price": 23310,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=2068932759&itemId=3515436046&vendorItemId=71501561600&traceid=V0-153-4e57f5c60cc75e80&requestid=20261219140211202256953820&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/smOF90O1n_PU0qfRsmJR3jP9_Vmh7GhUw3AIL9mBH-lhQ0HkVtTmMw2v1iFB7YZ6vBx4W3ze_onwfWpFDH5dPafilufIejWDTNiXdqQFuZ-KrsOI-lTsw5PN3YiPjpNBBetCjV7e4TuZ2HQ7_tlmth2qJvaq863X-6Aj9dkEQrcGqNIYZiQVeqc2MKMaeGTGlpIG5MTuz2lDRRRzgbGANrlLwUhxH1DaHCpWrGAxGGmHKVFEsik0YBUbrXKpwB-nWvl-Fbk1C_2YzRBAVGWkoL9fGJpOoIr3w7xhkV1VpfHbJkJeJrRoDUGR9yRfhXXvFr-gnWEXDOCl0Q_3tTCE2y5yS4PAXNEh1z8wP4S08Fwvf7IfKTSh04lO6eVFejVrA-q8ruX70Rxag6pqKGlCSxXWjYatUexoQfxChElcZIsviSSGboIL9al1qtar0lvkJT21Vb04WhOLKs25vubpDDMdY5xev7GnaD5e5Y7GE0gktHOViXhamsXfd8gpQKCAzaCbSj0sNvU94WVh5fejC7sv2jKBug3cvsFheCzQOnA8hNOuku2ZgeyhfdM="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 687,
+    "has_photo": true
+  }
+}
