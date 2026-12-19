@@ -2,7 +2,7 @@
   "id": "20261219-1300x",
   "created_at": "2026-12-19T01:37:00+09:00",
   "publish_at": "2026-12-19T13:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "needs_ok": false,
@@ -65,5 +65,10 @@
       "uses": 0
     }
   ],
-  "toss_note": "2026-12-17 토스쇼핑 쉐어링크(sharelink.toss.im) 추천 링크 > 주방용품에서 발급한 전자레인지 라면 용기 링크. 전자레인지 라면 글이라 라면 용기 상품 링크를 첫 댓글로 달고, 쿠팡 상품(products)은 버튼으로 되돌릴 수 있게 그대로 둠. 링크 302 정상 이동 확인."
+  "toss_note": "2026-12-17 토스쇼핑 쉐어링크(sharelink.toss.im) 추천 링크 > 주방용품에서 발급한 전자레인지 라면 용기 링크. 전자레인지 라면 글이라 라면 용기 상품 링크를 첫 댓글로 달고, 쿠팡 상품(products)은 버튼으로 되돌릴 수 있게 그대로 둠. 링크 302 정상 이동 확인.",
+  "threads_id": "18113519363630414",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhHa-8tDM-E",
+  "reply_id": "18089216957360829",
+  "reply_source": "toss",
+  "published_at": "2026-12-19T13:01:37.980778+09:00"
 }
