@@ -1,0 +1,75 @@
+{
+  "id": "20261220-2000x",
+  "created_at": "2026-12-20T08:21:46+09:00",
+  "publish_at": "2026-12-20T20:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "needs_ok": false,
+  "issue": "일요일 저녁 주방 정리하다가 행주에서 올라온 눅눅한 냄새 — 세제로만 빤 행주에 남는 냄새, 2~3일에 한 번 베이킹소다 넣고 10분 삶아 펴 말리는 법",
+  "angle": "일요일 저녁 주방 정리하다가 행주에서 눅눅한 냄새를 맡고 놀란 순간을 고백하고, 행주는 2~3일에 한 번 베이킹소다 넣고 10분 삶아야 한다는 팁을 짧게 푼 뒤 '삶아 쓰는 파/그냥 빨아 쓰는 파'로 댓글을 모음",
+  "category": "주방",
+  "subject": "행주 냄새",
+  "comment_hook": "주방·욕실 닦을 때 한 장씩, 대용량 물티슈 꿀템✨",
+  "hooks": [
+    "일요일 저녁에 행주에서 눅눅한 냄새가 확 올라옴;; (9/10)",
+    "세제로만 빨아서 널었더니 냄새가 그대로 남았음 (8/10)",
+    "행주는 2~3일에 한 번 베이킹소다 넣고 10분 삶아야 한대 (8/10)",
+    "삶아서 펴 말린 행주는 냄새가 확실히 덜해 (6/10)",
+    "다들 행주 삶아 쓰는 파? 그냥 빨아 쓰는 파? (8/10)"
+  ],
+  "text": "일요일 저녁 주방 정리하다가 행주에서\n눅눅한 냄새가 확 올라와서 놀람;;\n세제로만 빨았더니 냄새가 그대로였어\n행주는 2~3일에 한 번 베이킹소다 넣고 10분 삶아야 한대\n난 삶아서 펴 말린 행주로 닦고 마무리는 물티슈 한 장\n다들 삶아 쓰는 파? 그냥 빨아 쓰는 파?",
+  "subject_en": "a damp thin cotton dishcloth draped over the edge of a kitchen sink next to a small pot in a Korean apartment kitchen in the evening",
+  "image_prompt": "Candid smartphone photo in a Korean apartment kitchen in the evening: a thin damp grey-white dishcloth draped over the edge of the sink next to a small pot, a clean folded dry dishcloth on the counter, warm kitchen ceiling light, slightly tilted hand-held framing, natural colors, mild phone noise, realistic photo, square 1:1, no text, no logos, no people",
+  "photo_query": "damp dishcloth kitchen sink evening",
+  "product_keyword": "주방 행주",
+  "benchmark_note": "@softlyongoing '놀람;;' 실사용 후기 톤 + @realtips1000 생활 정보 구조 · 주방 정리하다 행주 냄새에 놀란 고백 + 2~3일에 한 번 베이킹소다 넣고 삶기 팁 + 마지막 줄 두 갈래 질문",
+  "image_note": "사진 없음(이미지 생성 생략) · 글 + 토스쇼핑 첫 댓글 형식",
+  "has_photo": false,
+  "format": "coupang",
+  "products": [
+    {
+      "name": "초극세사 바둑판 이지타올 유리타월 주방행주 주방용품 손걸레 물걸레",
+      "price": 1700.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6069827594&itemId=11200974255&vendorItemId=78478687616&traceid=V0-153-2da3d1cdd9254584&requestid=20261024220143266323001921&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/gNGubVdprk-PkdGSgG0Vfu2InkRH_DzKH8VU3jPlLOhmMjC0CMtrrlAoXW-QGnN2xqT1C1D1vlxTWMdX7jBsYgcWyuK8KNPa4oznlv52H5tgxwn5E5O1QvA-HKBxyyHYLKzQynTgyzD7xl05NZwQFsPFV3EO51lx8YSdxB43NQPz-tXZw37-jRPfolGfrHpiNNHI3HqWKc6-Vuz50QUF-Ax8pjJtBjFwwZUv7fyEJCgVnHqT6wrNIZTWsrqPn5jILhc6b9b3iudmEpiQyKPr76c-ncg4Ry1H1NOUBeRR8ZJJnjmTn-ZU4MoFDGEeUd8Qk3CnP7eybTVTc4JBwMixaoxg1CYppFWZPhRZCOSVYLjzbE44sON9RrnOgumU-CBSlBp6NFfrcN_908vw_SnJlFiUM2gIZJkIrecMVLds9vp-UowfU56gFDK6tVJG4sdf2TEfzqG4jgP-XSLY8kat9wMjylOJK7DRxCpO1WIyMpJrSTJnCdwuBSin9KmD5Cv24AsUZRxQRcjwVIiZ2gNrIgCChpkwKksZkiZ9miPX8A=="
+    },
+    {
+      "name": "극세사 다용도 경편걸레 1p 40x60 행주 세차 손걸레 미소진",
+      "price": 1380.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6270828503&itemId=12822980469&vendorItemId=80088790332&traceid=V0-153-18e14b718de5f6a5&requestid=20261024220143266323001921&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/OlkjJQpP6jF8Yl1kOtBMLV_dhn5lTAbZF-93mKygIyAiAVmCYGXzuAfhK2b-nou5a6fTDYnD7YeG7sV5O1SR7Or9zYgR7byLXugH3TlXb1mfPqAt3VT-K6tmLNBeQ-olgRzoziLozGJ2ezWmsME9215aZ-16J58m07eIIGTiddEVBHWQLsNZWsMu2FQq_dlcp0u9ofjuE2LxYy0_JApDLV18UDMmyiUr30ioR9avv6R5lYEN0KXercwTeFcPnZp6eyTUMhEqJ5L1G0Ax_6Qc60TVSPyQCpUwDAVw_YP1H7ex8_LcVhB27uxNbjxU1gqJj3T5k84Oa58fF-bczCw4_6ov6l46qYO9FqmPNR3CxqNdtrmrxvfPWqRlzpuz6c2VWTEq0Y0CbNnZ7On0s3EDUJdxVDWe-q75mPvdsx8H__-2CVql1PNy2zVG_NQk3-7XCvoQUopvYS2FkjmPuQ8nptYlOQf7Zazl1ixuRnfZ4tv9ZW2vkTtrbQnqGKaiHaCbG4_-t08-Eatk2KC29UIGluus_zLjb1sjZtkwvMWoJYgzEKvm4zE8IlzbMmW4CSpQGqOhQgbMf9LRLUVICo2EEFzHXg=="
+    },
+    {
+      "name": "코멧 오리지널 유아용 아기물티슈 캡형, 50g, 100매, 10개",
+      "price": 8990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=188227098&itemId=537550763&vendorItemId=4403776090&traceid=V0-153-91fd29a018dd6edb&pt=0&requestid=20261031140132734001393880&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/gApy9PyVU7QNHBlagI8FXDMVPcsat-fNOgz28t5Pu8Vnqw5_mYOVe4FYfuSa0tVfsDUraPhYE1G1Go6NozqzqDmdz8reCiEbAwubEWvJMQicWREgGDRsydxVzlLAbiSwhnsVeValP60ickdj3wwb5fRaHlFipmjxxvmPGH_6VFGS4FJT4SK8-O_phkTJylANj7g4tNut0zN25pfF5hSCwlP5w90zFEOyxmejsc7E3QqfNGue-bhET8uULPDMTa0KfqyxR4rgTgAHlep4HHvr3k-WtED9oX4mtzVc68s_gASLp4sEgptOFf_DQXNV83Jjo5NJzaL3Und1nHT_vVmThVeS8y9E83PH7K6k5HKtJb-U54_VZOKPJFsSORFzMcK72vCXcgJwviVhBe8p5Kvrap1Iq9J_Qpocd1zR2DUPvny-VJvUsxPbEw9cZdebeX1j5FALcWY-nKywO5xoA6uJFCcQgpgIHZTbZVwDoqMN7xUn6cy47Ko6DztQw384izmrDsAQ8vlZAg-DGBC-cpMm"
+    }
+  ],
+  "coupang_note": "쿠팡 파트너스 API 키가 없는 실행 환경이라, 저장소 기존 초안(20261024-2201 행주 상품 2종, 20261031-1401 물티슈 상품)에서 같은 파트너 태그(AF7859835)로 받아 둔 상품 링크를 재사용. 이번 작업에서는 링크 이동을 새로 확인하지 않음.",
+  "link_source": "toss",
+  "toss_links": [
+    {
+      "name": "블루나 본 물티슈 퓨어 캡형 저자극 대용량, 100매, 10팩",
+      "url": "https://toss.shopping/_m/BHsa6fby",
+      "keywords": [
+        "물티슈",
+        "청소",
+        "닦",
+        "먼지",
+        "행주",
+        "주방",
+        "욕실",
+        "곰팡이",
+        "유리",
+        "창문",
+        "수납",
+        "정리",
+        "냉장고"
+      ],
+      "uses": 0
+    }
+  ],
+  "toss_note": "state/toss_links.json의 토스쇼핑 쉐어링크 풀에서 아직 쓰지 않은 '블루나 본 물티슈' 링크를 주제 키워드(행주·주방·닦)로 골라 첫 댓글에 연결. 기존 16:00 쿠팡 글 다음 20:00 글이라 토스로 교대."
+}
