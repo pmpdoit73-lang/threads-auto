@@ -2,7 +2,7 @@
   "id": "20261219-0801",
   "created_at": "2026-12-19T08:01:08.552749+09:00",
   "publish_at": "2026-12-19T11:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": true,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 건조기 건조 후 빨래를 바로 안 꺼내고 한참 두는 습관 (세탁기 온도 글 후속편, 구김·냄새 각도)",
@@ -51,5 +51,10 @@
   "message": {
     "message_id": 686,
     "has_photo": true
-  }
+  },
+  "threads_id": "18029141126942107",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhHNO1EjCx2",
+  "reply_id": "18071846816619760",
+  "reply_source": "coupang",
+  "published_at": "2026-12-19T11:01:30.144898+09:00"
 }
