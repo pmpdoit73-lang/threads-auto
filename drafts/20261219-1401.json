@@ -2,7 +2,7 @@
   "id": "20261219-1401",
   "created_at": "2026-12-19T14:01:49.613190+09:00",
   "publish_at": "2026-12-19T21:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기주전자 물 끓인 뒤 바로 따르지 않고 쓰는 습관 대신 — 전기포트 안쪽 최대 물 눈금(MAX선) 넘겨 채우는 습관",
@@ -50,5 +50,6 @@
   "message": {
     "message_id": 687,
     "has_photo": true
-  }
+  },
+  "error": "쓰레드 API 오류 (me/threads): {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 0, 'fbtrace_id': 'AWcFIdAPjNG0Q4VCzZzakcZ'}"
 }
