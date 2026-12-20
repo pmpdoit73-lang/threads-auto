@@ -1,0 +1,78 @@
+{
+  "id": "20261221-0801",
+  "created_at": "2026-12-21T08:01:05.277519+09:00",
+  "publish_at": "2026-12-21T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 전기밥솥 밥을 다 먹고 내솥을 바로 안 씻고 몇 시간씩 두는 습관 (세탁기 온도 글 후속편, 내솥 코팅·냄새 각도)",
+  "angle": "밥솥 내솥에 밥풀이 눌어붙은 채 두면 코팅이 상하고 냄새가 배는데, 불려서 부드러운 스펀지로 씻으면 편하다는 점",
+  "category": "살림템·가전",
+  "subject": "전기밥솥 내솥",
+  "hooks": [
+    "전기밥솥 내솥 30년 동안 이렇게 씻었어... (8/10)",
+    "전기밥솥 내솥 씻다가 나 뭐 한 거지? (7/10)",
+    "얘들아 전기밥솥 내솥, 밥 먹고 바로 씻으면 손해래 (6/10)",
+    "전기밥솥 내솥에 물 받아 두라는 말, 장식인 줄 알았는데..? (7/10)",
+    "전기밥솥 내솥 밥풀 때문에 30년 고생한 거 실화? (8/10)"
+  ],
+  "text": "전기밥솥 내솥 30년 동안 이렇게 씻었어...\n근데 이유 알고 좀 소름이었어ㅋㅋ\n밥풀 눌어붙은 걸 철수세미로 박박 밀었거든\n코팅 벗겨질 수 있대서 난 이제 따뜻한 물 받아 20분 불렸다가 부드러운 스펀지로 씻어\n너네는 내솥 어떻게 씻어?",
+  "subject_en": "electric rice cooker inner pot (non-stick coated inner cooking pot with rice residue)",
+  "image_prompt": "An electric rice cooker inner pot with a few dried rice grains stuck to the bottom sits in the middle of the frame, in a regular Korean home kitchen sink next to a soft yellow sponge. Casual phone snapshot taken from slightly above, uneven lighting, a little water on the counter, ordinary household feel, no people, no text, no logos.",
+  "photo_query": "rice cooker inner pot sink",
+  "product_keyword": "밥솥 내솥 세척 스펀지",
+  "benchmark_note": "세탁기 온도 글의 '30년 동안 이렇게 ~했어…' 고백 첫 줄과 사람마다 답이 다른 마지막 질문 구조를 가져옴",
+  "comment_hook": "밥솥 내솥 씻는 시간 줄여줄 꿀템✨",
+  "products": [
+    {
+      "name": "메이크업 브러쉬 세척 스펀지 클리너 크리너",
+      "price": 1800,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8565268996&itemId=24808813131&vendorItemId=91816411086&traceid=V0-153-b1db6e3c73ce04f5&clickBeacon=42931ec0-fcc9-11f1-8e47-ebd8cfae8698%7E3&requestid=20261221080115983005140899&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/nL8ITEyUxMhBdb9-nONabGsfkzLkd1AAof0rg2Kh78qfU1KRTxWiZTlLCtr7-vBNrS189uz1dvYcbRMz4L4ynOZ5xHCChNauYgXsU_4bF-gb4Q-zS7PLTwUo60Uxd5R1DvpyoEy-ISP8LQipU5yy_kA96BCcZzaO-UcM406hXXWWFuzhUsjtbHBzcGx-IKmPsaQATK1ySv6g3-uPWHCUtYebUDZRK78jrtgVLC4E_n4gEk6K_YHpZKkxnxhkJnvtDsXK_kIQgEeJmDw9gmTx-gSTY3v-uwgU3w4kdaC2BCq-9pXd7LsmTpj4c-w0GIPtwBiUn0k5wncDpi_SK3hLjyukq04aWoqtyR_MJPzp_D3o_KzahvsgX_5-kGeIBuV8UseSYtpFVC44ekkmuy9moSB6iEBY0Es4_heK_fzLR0slD_eNkcYqsFJfMQ2zzUNaNT9wh1pDazel9HvshIO_7KBsb0jcfYlpQ25upJ4GlDbSb11oL_6ajqqynJd-qX806J2vflhvXJrbENjgojX3XWgfwE7BUiaOh7XieCg3z0wQdfNkyYrFiSlZBTUpa3WaIus33j1ZtVwbUQ=="
+    },
+    {
+      "name": "쿠쿠 10인용 CRP-ST1010FW 분리형 패킹",
+      "price": 12000.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7739563660&itemId=20819346703&vendorItemId=93476543619&traceid=V0-153-b68966af6c8f1602&requestid=20261221080115983005140899&token=31850C%7CMIXED&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/mklNSLXPswdi8PNQmv1Z-A9YVV5vnr5PnZd0zl9EQTMpDtMWxBqcJy1skbQNeKMvUuoSJDvJb3n32rb3ak5vuVSoxbZOHJ3CxRC8Sgu1MLwEdxrf35gMD6RUKiAB15YHDL2hPtGNKPX7tKfIBn4dhrk_fE4OlWqd3SSHd38TBOtsb0nQ3WvqZsIcrBNDqEW9_ljbZ46KHnOuvmmJjtifYJ8tDOSJi9hZ3kb8Cx9ASZu94GMgox-1Daj6NmyLefUALt_Avfaw0YtGIO2NyfIxdPA_VgLy5q6RqXJZZ8lJtBgeGP3D4QRjDD9COc3-pQGk2VnHTKYK0zs6V8Z13IT8BCOIJlvYoZm3NjDg7cXXmqHirAoglxs107BseszJQ8eNDeYyBN0ELqnSSiTGPEqNBpFq3Cr8CjOBu5nFLKwtYsiJ41wMXfnpO6g3PZ97V9zRBbHsjwjv6c1GsvN-puNnJDYfp_CsDOW50jX5zu4IwGyX8F8WWLmeON6jnHwAApIj485x2uYTv6fgRG6LLEum1ZjdHk89M-HEIrNsn2ttCNw-"
+    },
+    {
+      "name": "쿠쿠 정품 CRP-QS1020FGM 분리형 패킹 고무손잡이 세트",
+      "price": 11500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7739578208&itemId=20819438219&vendorItemId=86751882509&traceid=V0-153-885de20f6dc7368e&requestid=20261221080115983005140899&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/WLH4fgWFs7BxKah6WB32jYKysV9lhNSvzAKkp2-bL3jtSKSzeLuEYGu-tv4somKRCFDCOElk4yMfsbcMYIaLWVUywJSteuhoxeO0kAlJ2mj91UDo_DRfBe--dUXjBKhzVpkc0OjIfNj8MWAm0r0Hnkg0SJRLKCzcAxSLXH3ihBaHaYhbAFZvbsJHRJrJ7xX7vkRFwhKKiC_cHaEZHgEl8k8Q9uCkmYKGSqPCEGhGbTFHgcvp3HgANfVu37kMt4yYhnHl_x_vgvbwjd6SA0kpUx4JGFgyAKr7tn1idmtgoRT597kNwP1dAzBzRCfXw73uDU3SSDrTGjdHLWw7XZiE7EGRGCl3h_BomrSKQDen634whl14pKfR0VmximK9S1u5cH3ufXn-MlOTjUMDYEj0YAWrskvKSX-a81oqpZQJR4vCppcdKv9vTK3OUMnDbc5jWMucv98uUivF6_owKjRMAiUnptwC5SpLxWZe4sJoy1CmoTyS9XiwpAqVNlp2tz3p7nYNUOJ70rxLhhnNT0n75vw_3Kzb1Ch0yoHS0eZr1PjsDieW"
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Laxmi laxmi) · ⚠️ 검수 불일치: 사진에 '금속 그릇·양동이·대야 등 주방 집기가 놓인 나무 탁자 (스테인리스 그릇, 플라스틱 대야, 찜기 같은 냄비, 접시 등)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "link_source": "toss",
+  "toss_links": [
+    {
+      "name": "수뜰리에 퍼퓸 고체 탈취제, 데이지향, 310g, 2개",
+      "url": "https://toss.shopping/_m/dOSYq7pf",
+      "keywords": [
+        "냄새",
+        "탈취",
+        "방향",
+        "냉장고",
+        "냉동실",
+        "곰팡이",
+        "욕실",
+        "신발",
+        "실내",
+        "세탁기",
+        "건조기",
+        "에어컨",
+        "김치냉장고"
+      ],
+      "uses": 2,
+      "last_used": "2026-12-20T08:02:14+09:00"
+    }
+  ],
+  "format": "coupang",
+  "message": {
+    "message_id": 712,
+    "has_photo": true
+  }
+}
