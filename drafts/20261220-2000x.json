@@ -2,7 +2,7 @@
   "id": "20261220-2000x",
   "created_at": "2026-12-20T08:21:46+09:00",
   "publish_at": "2026-12-20T20:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "product": 0,
   "viral": false,
   "needs_ok": false,
@@ -71,5 +71,6 @@
       "uses": 0
     }
   ],
-  "toss_note": "state/toss_links.json의 토스쇼핑 쉐어링크 풀에서 아직 쓰지 않은 '블루나 본 물티슈' 링크를 주제 키워드(행주·주방·닦)로 골라 첫 댓글에 연결. 기존 16:00 쿠팡 글 다음 20:00 글이라 토스로 교대."
+  "toss_note": "state/toss_links.json의 토스쇼핑 쉐어링크 풀에서 아직 쓰지 않은 '블루나 본 물티슈' 링크를 주제 키워드(행주·주방·닦)로 골라 첫 댓글에 연결. 기존 16:00 쿠팡 글 다음 20:00 글이라 토스로 교대.",
+  "error": "쓰레드 API 오류 (me/threads): {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 0, 'fbtrace_id': 'APaxzSIpxzHWfadbFlI3pNV'}"
 }
