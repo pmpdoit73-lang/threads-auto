@@ -2,7 +2,7 @@
   "id": "20261220-1401",
   "created_at": "2026-12-20T14:01:07.982323+09:00",
   "publish_at": "2026-12-20T21:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "product": 0,
   "viral": false,
   "issue": "삼성전자, CES서 '비스포크 AI 콤보' 공개 (계기만 참고) → 세탁기·건조기 말고 전기요금 각도로 주방 멀티탭 대기전력 차단",
@@ -50,5 +50,6 @@
   "message": {
     "message_id": 700,
     "has_photo": true
-  }
+  },
+  "error": "쓰레드 API 오류 (me/threads): {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 0, 'fbtrace_id': 'AykPLgZjJAi4nfr5lfPe9r7'}"
 }
