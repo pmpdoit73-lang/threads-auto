@@ -1,0 +1,100 @@
+{
+  "id": "20261220-180103s",
+  "created_at": "2026-12-20T18:01:03.011149+09:00",
+  "publish_at": "2026-12-20T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "하루온 붙이는 핫팩 50g 10개입",
+    "rank": 10,
+    "category": "홈인테리어",
+    "price": 7980.0
+  },
+  "issue": "생활정보: 붙이는 핫팩 포장 글씨, 피부에 직접 붙이지 말고 속옷 위에 붙이라고 적힌 이유",
+  "angle": "붙이는 핫팩을 맨살에 바로 붙였다가 생길 수 있는 저온화상을 모르고 지나치는 점",
+  "category": "날씨·계절·난방",
+  "subject": "붙이는 핫팩",
+  "subject_en": "adhesive body warmer heat pack (stick-on disposable hand/body warmer patch, sold in a pack of 10 gold foil pouches)",
+  "hooks": [
+    "붙이는 핫팩 포장에 빨간 글씨 있는 거 봤어...? (8/10)",
+    "붙이는 핫팩 뒷면 글씨 읽고 소름 돋았어ㅋㅋ (7/10)",
+    "붙이는 핫팩 맨살에 붙이는 줄 알았는데..? (6/10)",
+    "붙이는 핫팩 포장 문구, 장식인 줄 알았지? (7/10)",
+    "붙이는 핫팩 포장 글씨 다들 읽어 봤어? (5/10)"
+  ],
+  "text": "붙이는 핫팩 포장에 빨간 글씨 있는 거 봤어...?\n나 장식 문구인 줄 알았는데ㅋㅋ\n'절대 피부에 직접 붙이지 마십시오'래.\n속옷 위에 붙이라고 적혀 있더라, 오래 닿으면 저온화상 위험이 있대.\n너네는 맨살에 붙여 본 적 있어?",
+  "image_prompt": "A pack of adhesive body warmer heat pack pouches (gold foil packaging with red warning text) sits right in the center of the frame on a wooden living room table, a few pouches fanned out, one opened pouch with the white pad beside it, a folded knit sweater and undershirt next to them. Looks like an ordinary snapshot taken with a phone at home, slightly off-center, soft indoor daylight, no people, no faces, no readable logos.",
+  "photo_query": "adhesive body warmer heat pack",
+  "product_keyword": "붙이는 핫팩 10개입",
+  "comment_hook": "찬바람 부는 날 옷 속 따뜻함 챙겨 줄 아이템🧣",
+  "tone_check": {
+    "ok": true,
+    "reason": "제품 포장 안내를 계기로 한 생활 안전 정보 글이고, 특정 상품 후기나 구매 유도 문구가 없으며 설명서 내용(속옷 위 부착, 저온화상 주의)과 일치함"
+  },
+  "products": [
+    {
+      "name": "하루온 붙이는 핫팩 50g 10개입",
+      "price": 7980.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8391768862&itemId=5160774&vendorItemId=90834888483&traceid=V0-113-97106676b8d12b43&pt=0&slot=10",
+      "image": "https://image9.coupangcdn.com/image/retail/images/2903476371618-464efe5b-95fc-4652-89b6-138bd700732e.jpg",
+      "rank": 10,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "푸르내 프리미엄 핫팩 부착형 50g, 10개",
+      "price": 5000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7735265638&itemId=24477953350&vendorItemId=91186071218&traceid=V0-153-7a2fa5fe6cd2a219&clickBeacon=f21c6bb0-fc53-11f1-9bd7-20dc92ddb1c7%7E3&requestid=20261220180129841103670218&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/p7Avh7U0HWgl6PZEp35JotQdrjkudQMwAK1Xe8LxrLRyR40dw1oWYKptdtZlS3nWwz2NwgvC9sH7a2NGUp0tEjSxowdVU9LO4xHhRVsdhMemFGXroZnZVImaluQW88uN3P8XXp6Rtc2MGS3ujxX9zCfihuNLedT8pJsr4trK0PueWaC6o-PMxxzuCRilEWtr3GswKuS8eAL48GLR9cgQmBXvlPC5QwdSyCjTD7w0h7NJsoXB7oBFZK2zHpAM8XpiUqlDggRHAauZ3ckSF6FXtBUPWdQbjlFaxYpfaTMqbjSRs-2_Uw_iSSfHoCr6K3ttCoGjzeFTesCGXpa96hA0qJWNiazt-5KdTAELSQd2Emwm8wOGrYYWStrDoMLJzaVTUP7OaoT7NkD1XXiZ1zhSmfr9jrcuc3W7NbIe4mHQ2Et1OIY_6nyFjXxnabd9G10bwy--b6cA0hB60zO_I52U-0ApnsmPlWo9qsW9woNo2c9JpJJDmDQrzy73YzNjBhXR"
+    },
+    {
+      "name": "불가마 파스형 붙이는 핫팩, 100개",
+      "price": 18300,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8451290602&itemId=24549145878&vendorItemId=93317300874&traceid=V0-153-ee3c7795facd94fd&clickBeacon=f21c6bb0-fc53-11f1-a296-f71b3aad90da%7E3&requestid=20261220180129841103670218&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/yItfsLL3U0mrAnSIyGQrSRVeH5N9tikQgx3BR-w9o0J8Hl1Zcc8COzFaXI_1DgxRh1srOxlp6qV2yCCHcLNve8w3PAvSou1Bl6taN62Voyry2r1xMXCBDyG94FV00iEtl7PT52mIKSGEELqbVKGqyWSdQR5HL5PBX7C6216vHnP45_wn6FzTA-1UFTBKc-sg05kG3_Ds33-DUmXYB8YsmV2HQU7h8Vqyzo3vEkGFbvDW0rtmEPscneWYU94kaBynS3nXI9w3qzstwLPPWYw6WYPpsP4rE0lKhtSYZUv03zac1xzwf1YU42DbqndqruWa8nSJhq-IKDHgiNriZcjtrCBZOoS3DQzK_z_neqoYjWr9SE-Dw0vOCzycLe2_RVsR3WrVpN-UiXnGFNqDyJ2Q4SM71d-UGoiFL8BlxE8orW5BkbmQvLTAzr4DJRQAJKaVwJPxfvqz-UbsQV723eLwglIbodaoyBRvxCyS5kir1mckBWrP_ayC-IO0rqeTF31-YQ=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHayeZ3ELV6We50C2yaqLSI783U0YAAn8lAAKgikBV8U5B0raJBhw9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치",
+      "장면2: 제미나이 실패",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHayeZ3ELV6We50C2yaqLSI783U0YAAn8lAAKgikBV8U5B0raJBhw9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayeZ3HixC554G9yjOYGIgBQbwqYAAtITaxugikBVI9e8Sgqi-kUBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayeZ3D3ApXchdGXewYNSJrxY4DEAAtQTaxugikBVvTI9htaEilkBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayeZ3OGRxHamM145m0XW2L89wEEAAtMTaxugikBVyJ3qxlQ5ReMBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 706,
+    "has_photo": false
+  }
+}
