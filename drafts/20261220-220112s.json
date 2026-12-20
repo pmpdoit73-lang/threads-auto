@@ -1,0 +1,100 @@
+{
+  "id": "20261220-220112s",
+  "created_at": "2026-12-20T22:01:12.687602+09:00",
+  "publish_at": "2026-12-21T08:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "온종일화롯불 화롯불 포켓형 핫팩 100g",
+    "rank": 19,
+    "category": "홈인테리어",
+    "price": 13500.0
+  },
+  "issue": "생활정보: 주머니 핫팩 뜯자마자 넣었다가 안 따뜻해서 당황할 때, 공기와 만나야 데워지는 원리",
+  "angle": "핫팩을 뜯자마자 주머니에 넣었다가 한참 차가워 당황하는 손해 — 공기와 만나야 발열한다는 걸 몰라 흔들기만 하는 습관",
+  "category": "날씨·계절·난방",
+  "subject": "핫팩",
+  "subject_en": "pocket-type disposable hand warmer packs (air-activated heat pack, red pouch, single-use)",
+  "hooks": [
+    "핫팩 뜯었는데 왜 이렇게 안 따뜻하지...? (8/10)",
+    "핫팩 30년 흔들어 쓴 나, 뭐 한 거지? (7/10)",
+    "핫팩은 왜 뜯고 바로 넣으면 안 될까? 👀 (9/10)",
+    "핫팩 뜯고 주머니에 넣었다가 손 얼었네ㅋㅋ (7/10)",
+    "[속보] 핫팩 뜯자마자 넣은 사람 발견.. (6/10)"
+  ],
+  "text": "핫팩은 왜 뜯고 바로 넣으면 안 될까? 👀\n뜯었는데 한참 미지근해서 당황한 적 있지?\n핫팩은 공기를 만나야 데워지는 거라\n뜯고 몇 분 펼쳐 두면 훨씬 빨리 따뜻해져\n다들 핫팩 흔들어서 써? 그냥 펼쳐 둬?",
+  "image_prompt": "A pocket-type disposable hand warmer pack, red pouch, sits front and center, large and clearly visible, torn open and laid flat on a wooden dining table next to a coat with open pocket. Casual smartphone snapshot taken at home in a living room, slightly crooked framing, plain natural indoor light, ordinary everyday clutter like a mug and keys nearby. No people, no faces, no text, no logos.",
+  "photo_query": "disposable hand warmer pack",
+  "product_keyword": "포켓형 핫팩",
+  "comment_hook": "겨울 주머니 따뜻하게 지켜줄 핫팩🔥",
+  "tone_check": {
+    "ok": false,
+    "reason": "관련 물건이 특정 상품명(온종일화롯불 포켓형 핫팩 100g)이라 광고처럼 읽히고, '당황한 적 있지?'는 직접 겪은 듯한 경험을 지어낸 것이며, 상품 이름을 본문에 쓰면 안 되는 규칙도 어김. 또한 핫팩 사용법 정보의 사실성 검증이 없고 '훨씬 빨리' 같은 효과 주장이 과장될 수 있음."
+  },
+  "products": [
+    {
+      "name": "온종일화롯불 화롯불 포켓형 핫팩 100g",
+      "price": 13500.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9716531366&itemId=29079972051&vendorItemId=96005839410&traceid=V0-113-6baa0fb6c016b943&pt=0&slot=19",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/3808b2b6-b2c4-4feb-b71a-d727edb3e049223542188019510193.png",
+      "rank": 19,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "해피데이 포켓형 핫팩 100g, 100개",
+      "price": 35910,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9032104227&itemId=22585756709&vendorItemId=95714688890&traceid=V0-153-6232e7c7d53f9bbd&clickBeacon=7f12fcc0-fc75-11f1-9b4e-51ff2d9134e9%7E3&requestid=20261220220139780277707630&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/EAWJKUI9783v-6IGEIid6k3b4Gq9_xkhM82_1kObQryceMUYKbFL_s2ERS90K20T5Slm7MdPKWCZHxVZX3Zo6_U1GjIKwRLJnfvbpX9IttjjidtPJvMXULlqfY7ZNH4lXGyjzAL8Uw4SL3ElRaJCgqRBJo_XtmILkC190b335wpSmeXIm-Pw1G_w0M7Xon620j9f-ySolEbRQJe67frVFNRIPEjhs33Th-6ckjd3nOqjsQmUb0HYcTbn_EeoY5RdgdrP_lxQK2FLPi4bNpghBdkZhtkqI62YARZOahLwmcIdYQnDTP34r9bDoRdKchw-LpMLnlOYEoLWwE7v91l7MMiZnI13sMgdzx9AmcWvaRMZQjz5791w7CyB37AmY3c_FFwK-S9QkZ0BCMYZSx1mHrYlc90xDSBtW5PerKjeJxDXnRsmL1NWN6cNxSRRR8XG6mtayLYSVT0JbiGBkfa2cMsJ2I-36t_C2NLyON2FM0_IKD_R3HLtHbsnpfFrZvJI19pPFxOb81l_qA=="
+    },
+    {
+      "name": "해피데이 오늘 그대를 따뜻하게 해드리리라 100g, 60개",
+      "price": 21700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9032104227&itemId=28777526911&vendorItemId=95714688892&traceid=V0-153-6232e7c7d53f9bbd&clickBeacon=7f1323d0-fc75-11f1-9f5c-1db7de3a333a%7E3&requestid=20261220220139780277707630&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/r4K1sKV4UBD7JDAir2biSs7idwBY9TX5nCShyZgzetfSuZS4tj-_1MdGGYbUehGh73utFPJ0GmwJP5K_qjUaQSVi4Da7BMPGroCrVr0d822pNcR7edsf30pOHzn-zXMHZIJdsG7tjzXuk_W9qZNInJJWeClbK5OhRaOaRVd5DGdtg1XQ86wqeWImKpDmJ-JvmyyZtJE14Gt88xsuFrMOb-079g7TsB3OorJsAAQOg0DAvURdNh1Espq_X_HV5CwXrVM1-uQRXWC3CMvHpxZaFu7Agj-aLS1OHCb0szuCIm5gyE9aUPvUNUuQLZGzTHWPHOSOoOO7TIZ6Terh7Q1RRvbcNNjH5mI2jfYM63ms1Sp0uftGqKA9donKJI5LL6pmd67Y7DZGRn67lzlbcCSmdHWn66RsURbmed2xVn-GrDxuX8ZLgK6t8HjZyOmwDk6D7gHlhWZxZwerOIhZgMz7FNSqliGI4LLmDVs0hbkarxXrUari06ybVpUgYvQHYQZUk4VrRDMJ_dpnlQ=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 관련 물건이 특정 상품명(온종일화롯불 포켓형 핫팩 100g)이라 광고처럼 읽히고, '당황한 적 있지?'는 직",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHayfSOWlXATYEq8z-rNPvp71g3R8AAhsmAAKgikBVCzE9deB7Zyg9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHayfSOWlXATYEq8z-rNPvp71g3R8AAhsmAAKgikBVCzE9deB7Zyg9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayfSORDFMFNPWFju5gyXwk_IcxYAAngUaxugikBVY4unMcPJnnEBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayfSOc_Gy5jD9X_wvha4LTT5FwkAAnkUaxugikBVHHvSKM9_I2wBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayfSOSBHMN-42AMb6ASunrJ0s5UAAncUaxugikBVbH11SyCvY7oBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 711,
+    "has_photo": false
+  }
+}
