@@ -2,7 +2,7 @@
   "id": "20261220-0801",
   "created_at": "2026-12-20T08:01:49.216010+09:00",
   "publish_at": "2026-12-20T11:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "product": 0,
   "viral": true,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 에어컨 아닌 — 청소기 아닌 → 냉장고 온도 설정을 사 온 날 그대로 두고 쓰는 습관 (세탁기 온도 글 후속편, 냉장 온도·전기요금 각도)",
@@ -74,5 +74,6 @@
   "message": {
     "message_id": 689,
     "has_photo": true
-  }
+  },
+  "error": "쓰레드 API 오류 (me/threads): {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 0, 'fbtrace_id': 'AI8mVFbLVWbtWVsHQw3Jcy_'}"
 }
