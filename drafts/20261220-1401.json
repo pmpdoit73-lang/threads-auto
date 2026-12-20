@@ -1,0 +1,54 @@
+{
+  "id": "20261220-1401",
+  "created_at": "2026-12-20T14:01:07.982323+09:00",
+  "publish_at": "2026-12-20T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "삼성전자, CES서 '비스포크 AI 콤보' 공개 (계기만 참고) → 세탁기·건조기 말고 전기요금 각도로 주방 멀티탭 대기전력 차단",
+  "angle": "전자제품을 안 쓰는 시간에도 꽂아만 둬서 새는 대기전력을 멀티탭 스위치로 끄는 습관",
+  "category": "살림템·가전",
+  "subject": "멀티탭",
+  "hooks": [
+    "멀티탭 스위치 30년 동안 장식인 줄 알았어...(8/10)",
+    "멀티탭 이렇게 꽂아두고 살았던 거 실화...? (7/10)",
+    "얘들아 와, 멀티탭에 이런 기능이 있었어? (6/10)",
+    "멀티탭 끄면 전기요금 줄어든다는 거 나만 몰랐어? (4/10)",
+    "멀티탭 스위치 원래 안 눌러도 되는 줄 알았는데..? (7/10)"
+  ],
+  "text": "멀티탭 스위치 30년 동안 장식인 줄 알았어...\n근데 이거 알고 나서 좀 놀랐다ㅋㅋ\n전원 꺼도 플러그만 꽂혀 있으면 전기가 조금씩 새고 있었대.\n난 이제 자기 전에 스위치 한 번 딱 눌러.\n너네도 멀티탭 켠 채로 살고 있었어?",
+  "subject_en": "power strip with individual on/off switch (household multi-outlet extension cord with switch)",
+  "image_prompt": "A white household power strip with a red on/off switch lies in the center of the frame on a living room floor next to a TV stand, with a few plugs and cables plugged in. Taken casually with a phone at home, slightly off-center, natural indoor lighting, ordinary and unstyled, no people, no text, no logos.",
+  "photo_query": "power strip switch plugs",
+  "product_keyword": "개별 스위치 멀티탭",
+  "benchmark_note": "조회 42,193 글의 '나 뭐 한 거지?' 셀프 디스 구조와 마지막 경험 질문 형식을 가져옴",
+  "comment_hook": "안 쓰는 플러그 한 번에 끄는 편한 템✨",
+  "products": [
+    {
+      "name": "파워존 자동소화 4000W 고용량 웨이브 개별스위치 과부하차단 6구 멀티탭 50cm 1.5m 3m 5m 7m, 1개, W9ME650WT",
+      "price": 47100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8750736520&itemId=25438919703&vendorItemId=91587286830&traceid=V0-153-7276bb508dcfecfa&clickBeacon=699b8440-fc32-11f1-a8d4-77ed0095ae5a%7E3&requestid=20261220140127436161268181&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/DxIgyVV17J2HN2JoD3ECnzNJvBL2hZ8twXjCH3JhuuYNMBCjlct5dZtpLr02vELPCZG04JMSpFnz39wyQMsRcQk-7bnmfkkeJ88NjSF-PjxonlUCaK5qcHhXS-7-9NTqH29Tpg91MQjefaeKxPZSOsO8FisLMIeg90dxUq_vxsEV-h1pj3loN7pctVQCgXmr2UDNbreZ3_FrT9PBE_1GBVX1KfHejhTCowh51ksrnXe54CB3wrBfWvsr8cijfI5AyKtHPylphz65yhxlH7Waus8zyMEJJQ026T78QJSu4uymyDKlaqmTYAVUehPBVK655iPvPkSwUztb18EuMy2--A-Qr1niXSVapcycQJJ3LF5sqtTOu8fM_G9qcLi0UbH5nIsd2-5242wAaujLce9AS_QSy8xVBWPx-mjjcoTReq6SLRShiZG6zz7T0XzKD7tZQf0kyTARrgak2K2XGmSWw7eZVDd_Dx7FVGS5TuAVPWarvAGev7PRzBNicx8V3yac7FLBxV3Ouu0F12xVqpe400I3cR4CoXW4V6CCkiuX26ozLnBuLFxE_6eWbNnFI5XQbrnxy56qtdPffchQUrfKmeVN2AL7neiePdGlZCdMWZG_67RPegjoo1SH8e4BP-sB1XNTrv8="
+    },
+    {
+      "name": "파워존 자동소화 4000W 고용량 웨이브 개별스위치 과부하차단 6구 멀티탭 50cm 1.5m 3m 5m 7m, 1개, W9ME615BK",
+      "price": 35250,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8750736520&itemId=25438919700&vendorItemId=91587286739&traceid=V0-153-7276bb508dcfecfa&clickBeacon=699b8440-fc32-11f1-b9a8-6cc8079565d1%7E3&requestid=20261220140127436161268181&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/2s9zvCgulu_2aq6s2ukgs2CY5gGgPD5qb2BStrPBRbfISZZUeXxinHitTjcJlDhQF4Eei2ZDk9AHY4PO5ZPrziLei-QNQEkCEtDPFHY2LTkdIn7vyQI0esUBzsp71bFrAB33w6fzULeYW7VP2M3AEWgUplGSQjS_PK_31RRQw_PYfbv2scE5lbDD2KgZ-UHMHP9TkDSCvAl4JhEofdE8i40-j3RmyZUpILnN8cS6P4IB0HbXzTAjv-pj86tfP4Xo-m-EQz_UNA3XgO9_aByZ1fgb1Y4wSxteTMFMx5x-e3ta9xwuUBoutqCC7tKLY6l_3GTVs8CJb1u91BB-WF9bj-OudkcSmKCJjXEoJVRTaxm7jG5f8sTdNSSsN1qCNSbbAjp29yZk9tFc4xJ8ey1vosmitp7RNl_VhzP_EAy2VlKoORhrDFC8zriPOhGon4KC3mgJlxDmyW7teOZRrb5hp9PoPvK_MFTHn-pfjHQ15jlU4N6Wadl5yWld8nUStOpVwimLGInzX5SWoCNNPeEb3a0ZKb0ubwenSPot2rcz9x9i-AiHG3bopdaaJ_KEdn8-RVrKxuT_6cFjVRAf-szremRcHhsNdB-6oIcjDmbia9gLW-VoWi7VxhvUBvd4auROX5334dcS"
+    },
+    {
+      "name": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p",
+      "price": 22100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=19136228&itemId=519950639&vendorItemId=89627290706&traceid=V0-153-de69184e02f550ba&requestid=20261220140127436161268181&token=31850C%7CMIXED&tcsa-1&pt=1&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/hFmmJ7E-CiE5hGP0hDtS577zei2j8mSJOVR1xhEwlZRUc1nYpxKR8XhgUoptJATbCaTY3gK6R2dujZ-6R06a4DjBM5Ru5ghtqoRqIJKOz-i9H1wG4OffLT71xU6X9-bv71Xs4vMpQ_HRgufiRZ0uhj76rhY7WOnLXdW9W11qlViEuOqUHwxPUp6JW4Kx7H4zSYZw8d0O3pI_91dy22l3QeD1fA_5xgBeW-Fw1_PMUURbdccSMoTn9tDxtlChhxgP47L0tUuh8Z4mbgnzs3LWuxZ-7dJTxMRNBus6U3W8_r9Wv1xodzYHjxyHm6RAtFPHBxKGBv9GqFWUUsoeVGcPRmLpYuWfkRopjBW8oqJcaNPqzOBtfKu9ZzuhqoAEftGSG9wkMvj_Y_k8Ft40MGGXn95hjZ2akCRNhRuOf1SuvqTpkPdQ39oq5cQCe0WzHgESTYJcVVT-bQsrZYUgWCbB9q2kx0IagXC8f7wv9LPYxJl5adGBmKKp94y0h2O_0yfDfnugDVPa7LH9oELp9pDtVBI5H9OYSAdGikT9nyC-8e_X7hTfscKr1_gvMnuOjcDtMGiZyOHwUDYJMWZyLg=="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Kristina  Snowasp) · ⚠️ 검수 불일치: 사진에 '벽에 붙은 2구 벽면 스위치(전등 스위치)와 문고리, 문틀이 보이는 사진'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 700,
+    "has_photo": true
+  }
+}
