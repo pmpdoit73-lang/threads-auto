@@ -2,7 +2,7 @@
   "id": "20261220-1800x",
   "created_at": "2026-12-20T08:21:46+09:00",
   "publish_at": "2026-12-20T18:00:00+09:00",
-  "status": "pending",
+  "status": "failed",
   "product": 0,
   "viral": false,
   "needs_ok": false,
@@ -25,5 +25,6 @@
   "link_source": "none",
   "products": [],
   "toss_links": [],
-  "affiliate_comment": ""
+  "affiliate_comment": "",
+  "error": "쓰레드 API 오류 (me/threads): {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 0, 'fbtrace_id': 'AErF_0B4-HMiPlzDm2zs0Z1'}"
 }
