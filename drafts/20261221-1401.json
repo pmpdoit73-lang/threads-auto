@@ -2,7 +2,7 @@
   "id": "20261221-1401",
   "created_at": "2026-12-21T14:01:17.180823+09:00",
   "publish_at": "2026-12-21T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지 (계기만 참고) → 전기요금 각도로 전기포트 보온 습관",
@@ -50,5 +50,9 @@
   "message": {
     "message_id": 714,
     "has_photo": true
-  }
+  },
+  "threads_id": "18112638341247706",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhNdzgAmxQS",
+  "reply_id": "18097079981226783",
+  "published_at": "2026-12-21T21:21:41.500511+09:00"
 }
