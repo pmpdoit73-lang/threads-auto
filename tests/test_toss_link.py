@@ -38,7 +38,8 @@ def _draft(**kw):
 
 def test_toss_comment_uses_share_link_and_notice():
     import draft
-    d = _draft(link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
+    d = _draft(subject="수세미", product_keyword="수세미", link_source="toss",
+               toss_links=[{"name": "수세미", "url": TOSS_URL}],
                products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
     assert draft.wants_toss(d) and not draft.wants_coupang(d)
     c = draft.first_comment(d)
@@ -54,7 +55,7 @@ def test_toss_comment_uses_share_link_and_notice():
 def test_coupang_comment_still_default():
     import draft
     d = _draft(subject="미지의 물건", category="최근 이슈", product_keyword="잡화",
-               products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
+               products=[{"name": "미지의 물건 쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
     assert draft.link_source(d) == "coupang"
     c = draft.first_comment(d)
     assert c == (f"[광고]\n{draft.DEFAULT_COMMENT_HOOK}\n{draft.AD_ARROWS}\n"
@@ -64,7 +65,8 @@ def test_coupang_comment_still_default():
 
 def test_comment_hook_from_explicit_field_or_keywords():
     import draft
-    d = _draft(link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
+    d = _draft(subject="수세미", product_keyword="수세미", link_source="toss",
+               toss_links=[{"name": "수세미", "url": TOSS_URL}],
                comment_hook="올 겨울 젖은 운동화 걱정 덜어줄 핫템💕")
     assert draft.comment_hook(d) == "올 겨울 젖은 운동화 걱정 덜어줄 핫템💕"
     assert draft.first_comment(d).splitlines()[1] == "올 겨울 젖은 운동화 걱정 덜어줄 핫템💕"
@@ -78,7 +80,8 @@ def test_comment_hook_from_explicit_field_or_keywords():
 
 def test_comment_stays_within_500_chars():
     import draft
-    d = _draft(link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
+    d = _draft(subject="수세미", product_keyword="수세미", link_source="toss",
+               toss_links=[{"name": "수세미", "url": TOSS_URL}],
                comment_hook="아주 긴 후킹 " * 100)
     c = draft.first_comment(d)
     assert len(c) <= draft.THREADS_COMMENT_LIMIT
@@ -128,7 +131,8 @@ def test_link_turn_ignores_skipped_and_future(tmp_drafts):
 def test_assign_link_toss_on_turn_with_matching_product(tmp_drafts):
     import draft
     _save(tmp_drafts, id="a", publish_at="2026-12-18T07:00:00+09:00", link_source="coupang", status="published")
-    d = _draft(products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
+    d = _draft(subject="수세미", product_keyword="수세미",
+               products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
     draft.assign_link(d)
     assert d["link_source"] == "toss" and d["toss_links"][0]["url"] == TOSS_URL
 
@@ -152,7 +156,8 @@ def test_assign_link_generic_post_uses_zone_fallback(tmp_drafts):
 
 def test_flip_link_source(tmp_drafts):
     import draft
-    d = _draft(products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
+    d = _draft(subject="수세미", product_keyword="수세미",
+               products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
     assert "토스" in draft.flip_link_source(d) and draft.wants_toss(d)
     assert "쿠팡" in draft.flip_link_source(d) and draft.wants_coupang(d)
 
@@ -167,7 +172,8 @@ def test_poll_posts_toss_comment_as_first_reply(monkeypatch):
                         lambda text, reply_to_id=None, **k: calls.append((text, reply_to_id)) or "RID")
     monkeypatch.setattr(poll.draft, "save", lambda d: None)
     monkeypatch.setattr(poll.draft, "refresh", lambda d: None)
-    d = _draft(status="approved", link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}],
+    d = _draft(subject="수세미", product_keyword="수세미", status="approved", link_source="toss",
+               toss_links=[{"name": "수세미", "url": TOSS_URL}],
                products=[{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}])
     expected = poll.draft.first_comment(d)
     poll._finish(d, "PID")
@@ -185,7 +191,8 @@ def test_poll_comment_failure_keeps_post_published(monkeypatch):
     monkeypatch.setattr(poll.threads_api, "post", boom)
     monkeypatch.setattr(poll.draft, "save", lambda d: None)
     monkeypatch.setattr(poll.draft, "refresh", lambda d: None)
-    d = _draft(status="approved", link_source="toss", toss_links=[{"name": "수세미", "url": TOSS_URL}])
+    d = _draft(subject="수세미", product_keyword="수세미", status="approved", link_source="toss",
+               toss_links=[{"name": "수세미", "url": TOSS_URL}])
     poll._finish(d, "PID")
     assert d["status"] == "published"
     assert "토스쇼핑 쉐어링크" in d["error"]

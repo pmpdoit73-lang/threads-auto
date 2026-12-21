@@ -8,6 +8,7 @@ status: pending(선택 대기) → approved(승인) → published(게시 완료)
 import contextlib
 import hashlib
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -832,6 +833,154 @@ def toss_link(d):
     return links[d.get("product", 0) % len(links)] if links else None
 
 
+# ---------- 토스 상품 엄격 매칭 (2026-12-21 gil) ----------
+# 2026-12-21 '지퍼백' 글(냉장고 냄새)이 물티슈 keywords의 '냉장고' 하나만 걸려
+# 블루나 본 물티슈가 첫 댓글에 붙는 오매칭이 있었다.
+# 토스 상품은 글의 subject·product_keyword 핵심 품목이 실제 상품명(name)에 직접 있거나
+# 같은 품목군일 때만 통과시키고, 장소·상황 보조어만 겹치면 절대 붙이지 않는다.
+
+# 보조 장소·상황 단어: 이것만 겹쳐서는 토스 상품을 붙이지 않는다.
+TOSS_AUX_WORDS = frozenset({
+    "냉장고", "냉동실", "김치냉장고", "주방", "욕실", "화장실", "청소", "정리", "정돈", "수납",
+    "거실", "방", "집", "냄새", "세탁", "세탁기", "먼지", "닦", "닦기", "설거지", "세척", "세정",
+    "기름", "곰팡이", "곰팡", "유리", "창문", "실내", "야외", "현관", "베란다", "주방용",
+    "살림", "생활", "꿀팁", "관리", "보관", "사용", "활용", "방법", "습관", "해결", "문제", "팁",
+    "탈취", "방향", "제거", "오염", "찌든때", "묵은때", "물때", "기름때", "얼룩", "성에",
+    "김서림", "습기",
+})
+# 상품명에 흔히 따라붙는 수식어: 이것만 겹쳐도 맞는다고 보지 않는다.
+TOSS_GENERIC_WORDS = frozenset({
+    "더블", "중형", "대형", "소형", "미니", "대용량", "세트", "프리미엄", "무선", "보온",
+    "캡형", "저자극", "퓨어", "그레이", "아이보리", "스텐", "스테인리스", "스테인레스",
+    "철", "플라스틱", "실리콘", "면", "무지개", "표준", "코스", "온도", "온도조절",
+    "1l", "2l", "1개", "2개", "10팩", "100매", "50매", "6팩", "1세트", "포켓형", "붙이는",
+    "개별", "스위치", "겨울", "여름", "가을", "봄", "아기", "유아", "신생아", "용기",
+})
+# 상품명에 다른 말로 적혀도 같은 품목으로 봐 주는 말들 (공백·기호 뺀 소문자 기준).
+TOSS_ITEM_GROUPS = (
+    ("전기포트", "전기주전자", "무선주전자", "커피포트", "전기커피포트", "보온포트", "주전자"),
+    ("전기밥솥", "밥솥", "보온밥솥", "압력밥솥"),
+    ("지퍼백", "냉동백", "크린백", "비닐지퍼백", "위생백"),
+    ("물티슈", "아기물티슈", "휴대용물티슈"),
+    ("수세미", "수세미패드", "스크러버", "수세미스펀지"),
+    ("위생장갑", "고무장갑", "일회용장갑", "비닐장갑", "주방장갑", "실리콘장갑", "니트릴장갑"),
+    ("탈취제", "방향제", "냉장고탈취제", "실내탈취제", "고체탈취제", "탈취스프레이"),
+    ("전자레인지용기", "라면용기", "전자레인지라면용기"),
+    ("냄비", "스텐냄비", "양수냄비", "편수냄비", "냄비세트"),
+    ("프라이팬", "후라이팬"),
+    ("세제", "주방세제", "세탁세제", "세척제", "세정제", "클리너"),
+    ("휴지", "화장지", "두루마리휴지", "롤휴지", "미용휴지"),
+    ("키친타월", "키친타올", "주방타월"),
+    ("보온병", "보온컵", "진공보온병", "텀블러"),
+    ("핫팩", "손난로", "발열팩"),
+    ("밀폐용기", "반찬통", "보관용기"),
+    ("이불", "극세사이불", "차렵이불"),
+    ("빨래바구니", "세탁바구니", "런드리바구니"),
+    ("세탁망", "빨래망"),
+    ("턱받이", "아기턱받이"),
+    ("청소기", "진공청소기", "무선청소기"),
+    ("인덕션매트", "인덕션보호매트"),
+    ("체", "채망", "채반", "밀가루망"),
+)
+_TOSS_GROUP_INDEX = {}
+for _group in TOSS_ITEM_GROUPS:
+    for _word in _group:
+        _TOSS_GROUP_INDEX.setdefault(_word, set()).update(_group)
+
+
+def _norm_item_text(text):
+    """상품명 비교용: 소문자로 바꾸고 공백·기호를 뺀다."""
+    return re.sub(r"[^0-9a-z가-힣]+", "", str(text or "").lower())
+
+
+def _core_subject_terms(d):
+    """초안의 subject·product_keyword에서 뽑은 핵심 품목 말 (보조 상황어·수식어 제외)."""
+    terms = []
+    for key in ("subject", "product_keyword"):
+        for part in re.split(r"[\s,/·+&()\[\]\-]+", str(d.get(key) or "")):
+            term = _norm_item_text(part)
+            if not term or term in TOSS_AUX_WORDS or term in TOSS_GENERIC_WORDS:
+                continue
+            if len(term) < 2 and term not in _TOSS_GROUP_INDEX:
+                continue  # 한 글자 보조어(방·집 등)는 품목군에 있는 것만 (예: 체)
+            if term not in terms:
+                terms.append(term)
+    return terms
+
+
+def _term_matches_name(term, name_norm):
+    if len(term) >= 2 and term in name_norm:
+        return True
+    group = _TOSS_GROUP_INDEX.get(term)
+    return bool(group and any(len(word) >= 2 and word in name_norm for word in group))
+
+
+def _name_matches_subject(d, name):
+    """상품명이 글의 핵심 품목과 같은 품목(또는 같은 품목군)인가. 품목을 못 알아내면 None."""
+    terms = _core_subject_terms(d)
+    if not terms:
+        return None
+    name_norm = _norm_item_text(name)
+    if not name_norm:
+        return False
+    return any(_term_matches_name(term, name_norm) for term in terms)
+
+
+def toss_match_ok(d, item):
+    """토스 상품이 이 글과 맞는가 — 상품명(name)에 핵심 품목이 직접 있거나 같은 품목군일 때만."""
+    return bool(item and _name_matches_subject(d, item.get("name")))
+
+
+def _is_zone_toss_item(item):
+    """토스 지면 링크(쇼핑 홈·선착순특가)인가 — 특정 상품이 아니라서 품목 검사 대상이 아니다."""
+    if not item:
+        return False
+    if item.get("zone"):
+        return True
+    url = item.get("url")
+    return any(x.get("url") == url for x in toss_pool()["fallback"]) if url else False
+
+
+def _block_comment_link(d, msg):
+    """오매칭 링크 댓글은 달지 않게 링크만 빼고 사진 글로 되돌린다."""
+    print(f"[draft] ⚠️ 첫 댓글 링크 차단 ({d.get('id', '?')}): {msg}")
+    d["link_warning"] = msg
+    d.pop("toss_links", None)
+    if d.get("format") == "both":
+        d["format"] = "photo"
+    elif d.get("format") == "coupang":
+        d["format"] = "text"
+
+
+def ensure_comment_link(d):
+    """첫 댓글 제휴 링크 안전장치 (게시 직전·표시 직전에 부른다).
+
+    1) 토스 상품명이 글의 핵심 품목과 다르면 경고를 남기고 쿠팡 상품으로 폴백한다.
+       쿠팡 상품도 없으면 링크 댓글을 아예 달지 않는다.
+    2) 쿠팡 상품명이 글의 핵심 품목과 아예 동떨어져 확실하면 경고를 남기고 링크 댓글을 막는다.
+    """
+    if d.get("affiliate_comment") or d.get("format") not in ("both", "coupang"):
+        return d
+    if link_source(d) == "toss":
+        item = toss_link(d)
+        if item and not _is_zone_toss_item(item) and not toss_match_ok(d, item):
+            terms = "/".join(_core_subject_terms(d)) or "핵심 품목 없음"
+            msg = f"토스 상품 '{str(item.get('name', ''))[:40]}'이(가) 글 품목({terms})과 달라 매칭 차단"
+            if d.get("products"):
+                print(f"[draft] ⚠️ {d.get('id', '?')} {msg} → 쿠팡 상품으로 폴백")
+                d["link_warning"] = msg + " → 쿠팡 폴백"
+                d["link_source"] = "coupang"
+                d.pop("toss_links", None)
+            else:
+                _block_comment_link(d, msg)
+                return d
+    if link_source(d) == "coupang" and d.get("products"):
+        product = chosen_product(d) or {}
+        if _name_matches_subject(d, product.get("name", "")) is False:
+            _block_comment_link(d, f"쿠팡 상품 '{str(product.get('name', ''))[:40]}'이(가) 글 품목과 아예 동떨어져 링크 차단")
+    return d
+
+
 def wants_toss(d):
     """첫 댓글에 토스쇼핑 쉐어링크를 다는 초안인가 (형태가 '글만'이 아니고 링크가 있어야)."""
     return d["format"] in ("both", "coupang") and link_source(d) == "toss" and bool(toss_link(d))
@@ -889,6 +1038,7 @@ def first_comment(d):
     """첫 댓글 문구 (없으면 None). 직접 넣은 affiliate_comment > 토스쇼핑 > 쿠팡."""
     if (d.get("affiliate_comment") or "").strip():
         return d["affiliate_comment"].strip()
+    ensure_comment_link(d)  # 게시 직전 안전장치: 품목과 동떨어진 링크는 막거나 쿠팡으로 폴백
     hook = comment_hook(d)
     if wants_toss(d):
         return _affiliate_comment(toss_link(d)["url"], TOSS_NOTICE, hook)
@@ -920,10 +1070,17 @@ def flip_link_source(d):
         d["link_source"] = "coupang"
         msg = "첫 댓글을 쿠팡 파트너스로 바꿨어요"
     else:
-        item = toss_link(d) or pick_toss_link(d, allow_zone=True)
+        existing = toss_link(d)
+        item = existing if (existing and (_is_zone_toss_item(existing) or toss_match_ok(d, existing))) else None
         if not item:
+            # 쿠팡 상품이 있는 글이면 맞는 토스 상품이 있을 때만 전환, 없으면 쿠팡 링크 유지
+            item = pick_toss_link(d, allow_zone=not d.get("products"))
+        if not item:
+            if d.get("products"):
+                print(f"[draft] 토스 전환 차단 ({d.get('id', '?')}: {d.get('subject')}) — 맞는 토스 상품 없음")
+                return "이 글과 맞는 토스 상품이 없어요. 쿠팡 상품 링크를 그대로 둘게요"
             return "토스쇼핑 링크 풀이 비어 있어요 (state/toss_links.json)"
-        if not toss_links(d):
+        if not (existing and existing.get("url") == item.get("url")):
             d["toss_links"] = [item]
             _mark_toss_used(item["url"])
         d["link_source"] = "toss"
@@ -970,29 +1127,30 @@ def _mark_toss_used(url):
         _save_toss_pool(pool)
 
 
-def _topic_text(d):
-    return " ".join(str(d.get(k) or "") for k in ("subject", "product_keyword", "category", "issue"))
-
-
 def pick_toss_link(d, allow_zone=True):
     """이 글에 붙일 토스쇼핑 링크 하나.
 
-    글의 주제(상품·분류·이슈)와 키워드가 겹치는 상품 링크를 먼저 고르고(덜 쓴 것부터),
-    맞는 상품이 없으면 지면(쇼핑 홈·선착순특가) 링크로 대신한다.
+    글의 subject·product_keyword 핵심 품목이 상품명(name)에 직접 있거나 같은 품목군인 상품만 고른다.
+    보조 장소·상황 단어(냉장고·주방·청소…)만 겹치는 상품은 고르지 않는다.
+    맞는 상품이 없으면 지면(쇼핑 홈·선착순특가) 링크로 대신하고(allow_zone), 지면 링크도 없으면 None.
     allow_zone=False(상품 영상 글처럼 특정 상품을 다루는 글)면 지면 링크를 쓰지 않는다.
     """
     pool = toss_pool()
-    text = _topic_text(d)
+    terms = _core_subject_terms(d)
     scored = []
     for item in pool["links"]:
-        hit = sum(1 for k in (item.get("keywords") or []) if k and k in text)
-        if hit:
-            scored.append((hit, -int(item.get("uses") or 0), item))
+        if not toss_match_ok(d, item):
+            continue
+        name_norm = _norm_item_text(item.get("name"))
+        hits = sum(1 for term in terms if _term_matches_name(term, name_norm))
+        scored.append((hits, -int(item.get("uses") or 0), item))
     if scored:
         scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
         return dict(scored[0][2])
     if allow_zone and pool["fallback"]:
-        return dict(sorted(pool["fallback"], key=lambda x: int(x.get("uses") or 0))[0])
+        zone = dict(sorted(pool["fallback"], key=lambda x: int(x.get("uses") or 0))[0])
+        zone["zone"] = True
+        return zone
     return None
 
 
@@ -1028,7 +1186,10 @@ def link_turn(slot):
 def assign_link(d):
     """새 초안에 첫 댓글 링크를 정해 넣는다 (쿠팡·토스 번갈아).
 
-    상품 영상 글(best_of)은 특정 상품을 다루니 그 상품과 맞는 토스 링크가 없으면 쿠팡 그대로 둔다.
+    토스 차례라도 이 글과 맞는 토스 상품이 없으면 억지로 붙이지 않는다.
+    쿠팡 상품이 있으면 쿠팡 상품으로 자동 폴백(reply_source 'coupang'),
+    상품 없는 일반 글만 토스 지면(쇼핑 홈·선착순특가) 링크를 쓰고,
+    상품 영상 글(best_of)은 지면 링크도 쓰지 않는다.
     """
     if not (d.get("products") or toss_pool()["links"]):
         d.pop("link_source", None)
@@ -1038,12 +1199,17 @@ def assign_link(d):
         d.pop("toss_links", None)
         return
     if link_turn(publish_time(d)) == "toss":
-        item = pick_toss_link(d, allow_zone=not d.get("best_of"))
+        allow_zone = not d.get("products") and not d.get("best_of")
+        item = pick_toss_link(d, allow_zone=allow_zone)
         if item:
             d["link_source"] = "toss"
             d["toss_links"] = [item]
             _mark_toss_used(item["url"])
             return
+        if d.get("products"):
+            print(f"[draft] 토스 맞는 상품 없음 → 쿠팡 상품 폴백 ({d.get('id', '?')}: {d.get('subject')})")
+        else:
+            print(f"[draft] 토스 맞는 상품 없음 → 링크 없이 ({d.get('id', '?')}: {d.get('subject')})")
     d["link_source"] = "coupang"
     d.pop("toss_links", None)
 
@@ -1073,6 +1239,7 @@ def chosen_product(d):
 
 
 def caption(d):
+    ensure_comment_link(d)  # 오매칭 링크가 메시지에 보이지 않게 표시 직전에도 검사
     when = publish_time(d)
     lines = [
         f"📝 {when:%m/%d} {when:%H:%M} 게시 예정",

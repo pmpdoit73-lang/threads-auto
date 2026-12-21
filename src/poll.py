@@ -151,6 +151,7 @@ def album_urls(d, files=None):
 
 def try_publish(d):
     d.pop("error", None)
+    draft.ensure_comment_link(d)  # 게시 직전 첫 댓글 링크 안전장치 (오매칭이면 쿠팡 폴백·차단)
     try:
         publish(d)
         print(f"[poll] {d['id']} 게시 완료: {d.get('permalink')}")

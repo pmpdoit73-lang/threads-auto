@@ -52,7 +52,7 @@ def test_day_alternates_coupang_and_toss(tmp_drafts):
             continue
         d = {"id": f"d{slot:%H%M}", "text": "글", "format": "both", "status": "pending",
              "publish_at": slot.isoformat(), "product": 0,
-             "subject": "스텐 냄비 무지개 물때", "category": "주방", "product_keyword": "스텐 냄비",
+             "subject": "수세미", "category": "주방", "product_keyword": "수세미",
              "products": [{"name": "쿠팡 상품", "url": "https://link.coupang.com/x", "price": 100}]}
         draft.assign_link(d)
         d["format"] = draft.default_format(d)
