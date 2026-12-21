@@ -1,12 +1,13 @@
 """Claude로 이슈를 고르고, 2초 후킹으로 시작하는 살림 고수 글을 쓴다."""
 
-import base64
 import json
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import anthropic
+
+from image_shrink import image_block  # Claude로 보내는 사진 사본 축소 (10MB 초과 400 오류 방지)
 
 # 모델 나눠 쓰기 (2026-11-24 gil 요청: 낮은 모델로 돼도 되는 건 바꾸기)
 # 2026-12-08 gil 요청 "API를 적게 쓰는 방식으로" — 글쓰기까지 Sonnet으로 내리고(Opus는 같은 토큰에 몇 배 비쌈),
@@ -322,10 +323,7 @@ def _write_for_photo(topic, used_text, external, images, videos=0):
     )
     content = user_msg
     if images:
-        content = [{"type": "image", "source": {"type": "base64",
-                                                "media_type": "image/png" if img[:4] == b"\x89PNG" else "image/jpeg",
-                                                "data": base64.b64encode(img).decode()}}
-                   for img in images[:10]] + [{"type": "text", "text": user_msg}]
+        content = [image_block(img) for img in images[:10]] + [{"type": "text", "text": user_msg}]
     post = _ask(content, MEDIA_SCHEMA, task="사진 글")
     if not _subject_ok(post):
         retry = "\n\n주의: 첫 두 줄에 물건 이름이 빠졌어. 첫 줄에 subject를 그대로 넣어서 다시 써."
@@ -449,10 +447,7 @@ def write_for_best(product, used=(), external=None, image=None, fix=""):
     )
     content = user_msg
     if image:
-        content = [{"type": "image", "source": {"type": "base64",
-                                                "media_type": "image/png" if image[:4] == b"\x89PNG" else "image/jpeg",
-                                                "data": base64.b64encode(image).decode()}},
-                   {"type": "text", "text": user_msg}]
+        content = [image_block(image), {"type": "text", "text": user_msg}]
     return _ask(content, BEST_SCHEMA, task="생활정보 글")
 
 
@@ -538,14 +533,12 @@ SNAP_SCHEMA = {
 
 def read_snapshot(image_bytes, note=""):
     """쓰레드 인기글 스냅샷(사진)을 읽어 글·숫자·잘된 이유를 뽑는다."""
-    media = "image/png" if image_bytes[:4] == b"\x89PNG" else "image/jpeg"
     client = anthropic.Anthropic()
     response = client.beta.messages.create(
         model=LIGHT_MODEL,
         max_tokens=8000,
         messages=[{"role": "user", "content": [
-            {"type": "image", "source": {"type": "base64", "media_type": media,
-                                         "data": base64.b64encode(image_bytes).decode()}},
+            image_block(image_bytes),
             {"type": "text", "text": "이건 벤치마킹할 쓰레드 인기글 스냅샷이야. 화면에 보이는 대로 읽고 분석해 줘."
                                      + (f"\n보낸 사람 메모: {note}" if note else "")},
         ]}],
@@ -584,16 +577,12 @@ CHECK_SCHEMA = {
 
 def check_photo(image_bytes, subject, subject_en="", text=""):
     """사진이 글의 물건과 맞는지 Claude가 눈으로 확인한다. {seen, match, reason, fix}"""
-    head = image_bytes[:12]
-    media = ("image/png" if head[:4] == b"\x89PNG" else "image/webp" if head[8:12] == b"WEBP"
-             else "image/gif" if head[:3] == b"GIF" else "image/jpeg")
     client = anthropic.Anthropic()
     response = client.beta.messages.create(
         model=LIGHT_MODEL,
         max_tokens=4000,
         messages=[{"role": "user", "content": [
-            {"type": "image", "source": {"type": "base64", "media_type": media,
-                                         "data": base64.b64encode(image_bytes).decode()}},
+            image_block(image_bytes),
             {"type": "text", "text": (
                 "이 사진은 아래 쓰레드 글에 붙일 사진이야. 사진이 글과 맞는지 깐깐하게 검수해 줘.\n"
                 f"글의 물건(subject): {subject}" + (f" ({subject_en})" if subject_en else "") + "\n"
