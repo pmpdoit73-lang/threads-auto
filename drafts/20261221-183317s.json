@@ -2,7 +2,7 @@
   "id": "20261221-183317s",
   "created_at": "2026-12-21T18:33:17.977064+09:00",
   "publish_at": "2026-12-21T18:38:00+09:00",
-  "status": "approved",
+  "status": "published",
   "product": 0,
   "extra": true,
   "best_of": {
@@ -118,5 +118,10 @@
   "message": {
     "message_id": 722,
     "has_photo": false
-  }
+  },
+  "threads_id": "17982180762148260",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhNLSU5mI_-",
+  "reply_id": "18446691880183303",
+  "reply_source": "toss",
+  "published_at": "2026-12-21T18:39:48.765707+09:00"
 }
