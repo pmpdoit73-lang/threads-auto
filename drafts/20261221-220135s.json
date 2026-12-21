@@ -1,0 +1,100 @@
+{
+  "id": "20261221-220135s",
+  "created_at": "2026-12-21T22:01:35.047308+09:00",
+  "publish_at": "2026-12-22T08:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "쟈니베어 군인핫팩 특대형 180g",
+    "rank": 14,
+    "category": "홈인테리어",
+    "price": 15220.0
+  },
+  "issue": "생활정보: 핫팩 포장 뒤쪽 g 숫자, 무게가 클수록 오래 가는 이유",
+  "angle": "핫팩 포장에 적힌 g 숫자를 안 보고 고르다 금방 식어서 곤란했던 불편 — 같은 종류면 g이 클수록 발열 재료가 많아 오래 간다는 일반 정보",
+  "category": "날씨·계절·난방",
+  "subject": "핫팩",
+  "subject_en": "large disposable iron-powder hand warmer pack (air-activated heat pack, sealed in a plastic pouch with weight printed on the back)",
+  "hooks": [
+    "핫팩 뒤에 적힌 숫자 본 적 있어..? (8/10)",
+    "핫팩 포장 뒤쪽에 이 숫자가 있었네...? (9/10)",
+    "핫팩이 금방 식는 이유 알아냈어 (3/10)",
+    "핫팩 흔들면 오래 가는 줄 알았는데..ㅋㅋ (6/10)",
+    "핫팩 고를 때 나만 몰랐어? (5/10)"
+  ],
+  "text": "핫팩 포장 뒤쪽에 적힌 숫자 본 적 있어..?\n나 그냥 크기만 보고 골랐거든ㅋㅋ\n그게 g, 그러니까 안에 든 무게더라\n같은 종류면 g이 클수록 발열 재료가 많아서 더 오래 가\n나만 몰랐던 거 실화?",
+  "image_prompt": "A large disposable hand warmer pack sits right in the center of the frame, lying on a wooden shelf by the shoe cabinet in a Korean apartment entryway, with the plastic pouch and printed weight number on the back clearly visible, next to a pair of gloves and a winter coat on a hook. Shot casually on a phone, slightly tilted, ordinary indoor lighting, no people, no text overlays, no logos.",
+  "photo_query": "disposable hand warmer pack",
+  "product_keyword": "핫팩 대용량",
+  "comment_hook": "겨울 외출 전에 챙기기 좋은 따뜻한 아이템🔥",
+  "tone_check": {
+    "ok": false,
+    "reason": "나 그냥 크기만 보고 골랐거든이라는 구매 경험이 지어낸 개인 경험이라 직접 써 본 척하는 후기에 해당함. 정보 자체(g은 내용물 무게, 같은 종류면 g이 클수록 발열 재료가 많음)는 대체로 맞음."
+  },
+  "products": [
+    {
+      "name": "쟈니베어 군인핫팩 특대형 180g",
+      "price": 15220.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9254396859&itemId=27375280888&vendorItemId=94341183135&traceid=V0-113-0581197e77a3c478&pt=0&slot=14",
+      "image": "https://img5c.coupangcdn.com/image/retail/images/84260456228561-aa7bbef2-e031-4324-9be4-6b2f2fd243a2.jpg",
+      "rank": 14,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "손일병 군용 핫팩 180g, 50개",
+      "price": 35000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=4501290760&itemId=29333725422&vendorItemId=72714917849&traceid=V0-153-94218d5f516c2049&clickBeacon=ba417e10-fd3e-11f1-beb6-f2162f05d4eb%7E3&requestid=20261221220207902204083332&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/SWNWyjvTM6d2GfI0SXNiehfqCrhD2ahrHbgGAryNfjvhL9KvxAtqMpMvd2_vpRrjTwaS9EOMGts2aCQgObqvp6WoF_Im1LGOC0Xe0f3Q0EQkVF9jTgeaQGCNrH2ONckW4_0N21taN83kw2pgUuGZJ93XTzvqjpXJROqFshDPdD-WFW9Qf_rIhzlBwMKEBttV_E2Khj2BwnKNeIh3GT1SdRvrX2Wg_Qj63s8TQ-RbM0blfJ5K_-nQ-TLvb79EJ3MQBWJDgJ7qxO6o04QCZasCUaNxGQ_cXq79tNPhtYyFLTSbooD_Dgjod65N3yiIVlCmknCkpmHxACooQpHzRx4P5zxMEnrGXSGmboqVM6yCGfCsINxEo4-B9Q4JrYuyDI6pvHL1lvEz4uzHQRjTnNMiHaeTu3Yffd0ZGUgTrPC2s4QM9unbewliqAxxRt1pe-Jhm4CqkzYLCPWYnTKr3JyczjtheTZfcsgOT5TWS93sZasUatNH3FBZs2L6YoGooMCBHD8yMYDPYxznaUPWInA3qlhfEgqCQdfxeZCxTDxW3moCseM8UDVyYqkH3d8D4-ATshXg9VBLzJdpu9H2kmq1sdoIKw=="
+    },
+    {
+      "name": "해피데이 포켓형 핫팩 100g, 100개",
+      "price": 35910,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9032104227&itemId=22585756709&vendorItemId=95714688890&traceid=V0-153-6232e7c7d53f9bbd&clickBeacon=ba417e10-fd3e-11f1-8eaf-e5e4853b3432%7E3&requestid=20261221220207902204083332&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/aPU4-k9rV3CJaY0iaFumo2EXwRbsvfJGAjNm-0WsG8fqI_Lo4ruXxbrt7jGE-7zXlxgd01mIGNXiuinN9RLGuuCrIgu9u3SSDhg_vFNrdVjag7CAOKCMSW_P2xk6azOrZ-HbEKGFzR5wWd4n7Fot8ptPH1yt7v1H6N9aV7c-TEctVPZTJLa5po7lhtAgZEyxpxW2JZW4KT4qyKTpiJMlJY7mSnM0WMRFTO_Nd7qeTwfLysRkEgBPPCykgqEZAuo5j2vUZcp1EiPsUPfRtWUWY8WFntUNHimC39DWQXu49AkntJq8Udk5plb1EJo3DbDwG2MBg-HKtzQPcAt1xNE__Lvsoq83L_wpoh4Et9cnH7-Qe_mbU89gGbKirzRjMnYe6JrPNAectWAqWLQbuRbafzNf2-BSwuDQEVWZpC_yeYyNZ01ysJmvFzddnMxLfI9lJUu0XxmhZxXJVpYlDlv_xkVz8ul9fUaTrxNS5cf2yQKn_8J7oAgPhLw72plJ3PodLAIljAaaKERu6sPNNlGTiSOFxwQWMnLzWhVB5lIFNtxs8lyFUpbOrMM5S5Bwdtmfvowae6st"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 나 그냥 크기만 보고 골랐거든이라는 구매 경험이 지어낸 개인 경험이라 직접 써 본 척하는 후기에 해당함. 정",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaykj7ac7Rt8d_0F-9R1Khy643FQAAmAkAALClklVc1l-euPfjmg9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaykj7ac7Rt8d_0F-9R1Khy643FQAAmAkAALClklVc1l-euPfjmg9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaykj7eduXO_jTJeGPqYz2Vs_9jYAAjwUaxvClklVouzrUXTl7yIBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaykj7aUNHboPRGaJ_d5cW37JwiwAAjsUaxvClklVtxj-AAEij3P7AQADAgADeQADPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaykj7XEBuHhRMlWiP9b-lI8FCd0AAjoUaxvClklV48_ep10KMyIBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 728,
+    "has_photo": false
+  }
+}
