@@ -1,0 +1,55 @@
+{
+  "id": "20261222-0801",
+  "created_at": "2026-12-22T08:01:22.394056+09:00",
+  "publish_at": "2026-12-22T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 식기세척기에 그릇을 헹궈서 넣는 습관 (세탁기 온도 글 후속편, 물·전기 각도)",
+  "angle": "식기세척기 쓰기 전에 그릇을 미리 물로 헹궈 넣어 물과 시간을 이중으로 낭비하는 손해",
+  "category": "살림템·가전",
+  "subject": "식기세척기",
+  "hooks": [
+    "식기세척기 30년 동안 이렇게 돌렸어... (8/10)",
+    "식기세척기 돌리기 전에 나 뭐 한 거지? (7/10)",
+    "식기세척기 넣기 전에 꼭 하던 짓이 있었어..? (9/10)",
+    "얘들아 식기세척기에 넣기 전에 이거 하면 손해래 (4/10)",
+    "식기세척기는 원래 헹궈서 넣는 건 줄 알았는데..? (7/10)"
+  ],
+  "text": "식기세척기 넣기 전에 나 꼭 하던 짓이 있었어...\n근데 이게 물이랑 시간을 두 번 쓰는 거래ㅋㅋ\n큰 찌꺼기만 휴지로 닦아 내고 바로 넣으면 충분하대\n난 이제 헹구는 5분을 그냥 아껴\n너네는 식기세척기 넣기 전에 얼마나 헹궈?ㅋㅋ",
+  "subject_en": "built-in front-loading household dishwasher with the door open and the dish rack pulled out, loaded with dirty plates and bowls",
+  "image_prompt": "A household dishwasher with its door open stands front and center in the frame, its lower rack pulled out and loaded with dirty plates, bowls and a few cups with leftover food bits. Ordinary home kitchen photographed on a phone, slightly tilted framing, flat indoor lighting, a bit of countertop clutter and a dish towel nearby. Casual snapshot look, no people, no text, no logos.",
+  "photo_query": "dishwasher loaded dirty dishes",
+  "product_keyword": "식기세척기 세제",
+  "benchmark_note": "질문형 첫 줄과 짧은 줄 나눔, 끝에 사람마다 답이 다른 질문(얼마나 헹궈?)을 붙이는 방식, 내 쓰레드의 '~인 줄 알았지..?' 말투를 가져옴",
+  "comment_hook": "설거지 시간 쏙 줄여줄 꿀템✨",
+  "products": [
+    {
+      "name": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입",
+      "price": 12200,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5274574072&itemId=18917659939&vendorItemId=88356717269&traceid=V0-153-9c63f17ce67595b0&requestid=20261222080151528121205432&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/qe6YrbVEuU48Mxf4qXBxbWRtuH_lE_b7MCdNWvJtvJcYTDXtac34TSMDGJL0SbLsOqEdeKEXZYjodNDjVQictAZqwvndmJ1qAr-Vd9hcOw200lJRmHPWDaTGCjhSOAPPAlcHkwJNFTi7Mxc1Z5DTnCOgSCDbu5pOYdu0ZYqBTcVUbU137rZjH-2pGhbcA6dIU43wwsPEuinN_yabOyl5lsFYgivrv3htEiFSVFLJFvj7BySsLH5P1pT_fkBpkvLUijRYLOgYY970ZhFYIkcAu-6C2yadU7Lx3L0FdUXVKPqRA3IuTEkMPFr9ieBqXtkDDjaK3zthd9UKrAxcwRj6OC_D4ZeryphdO7UmYwVWbSNTrciHIXuoDWWJGf4dHb9_6vw-oib2AyeNur-VWXMU2wxQCjTX0tc-KWuSiG_EhPMnt3GNcjuGiR3e1p1Q-uvB6fIII7uOaPVRmJQZ9-Vz5NuSn3_O8Qw6EHWfJndcJRiy3yibOm7RCjyF2KPsuyVCxi0-vYkECPQh9_Z9MlCCnwlfNpI="
+    },
+    {
+      "name": "공간케어 대용량 업소용 프리미엄 식기세척기 세제, 1개, 18.75L",
+      "price": 14990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8374497927&itemId=24199765401&vendorItemId=91217369577&traceid=V0-153-b6b01e848b2bfe17&clickBeacon=8228a3b0-fd92-11f1-a12a-926ea0d60795%7E3&requestid=20261222080151528121205432&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/Iq3DEAfh5WQAFXWcIlvfptOTBHco0RlCLHZ3Gi5i5clHP6hQhY-nvRmTvP3E0FZ5qPGdVrFqG_5d1Zz2m8QOLAnKoOUAvTkURtCmarVa6iT8yj3impO9DauIAFeoHqg9_o6ltcFzWUt-AtJ8ELdsoc9OxCiO6duihLO3NXYLNFMwCuGSi-6nl7zPrRD79ScLBbCtV75a06PBwjLj2HDA5CR2FVnyciNkK8LsfmehAxs20qZoa13a-o04b4pqZZBcKHL6js62SldnaUQDsI49elm4PGeDsutmrsFC9aVvXMstFAI-SWtOlnLkz3E_WALsmc12Wyw1J8uGnXNDS5ViFWkQlGJHjpD3T0JFt8syPV7qhcZlfVwdQ-IKqs7fclDAfQJnVx9Kl4_50p-rab322-T9CHBtmox8dSNy3Htcdllu6I6G7gZZAcyOnYHjicqzDJ1yuYNBH8s1xF6gZcuk-n9HEwzmxYPqByRy-Kpn0lINxokp6cMLaHr3-tpT4pjVE06ZsLhr55ybYD4CCjlD0lSnluYJb-U="
+    },
+    {
+      "name": "프로쉬 그린레몬 식기세척기 세제 미니",
+      "price": 27760,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8591416884&itemId=24180491536&vendorItemId=93145575217&traceid=V0-153-631d1931d0713a94&requestid=20261222080151528121205432&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/1SfNUYiE0ocCpdeX1UHzM44N34B7piGuHgXFKu3O94_DkFKWDbjUT02bDfWzTH-RHZ9RZ49dV5s-_otg52CDL7H48W5_VOfBBBKcVcGkbYx0YMPGj7FhRiJToAt3yE2pusCGhW7wOm82WfMid7LpiqKVGvRPd-EJ9xu1vEU-RmcdKwZgJp1AVaLLCrrhe4agikd89UxOgVmqCTK4jKulsV1kVwDGZul0cFiqWYuyvLTGAmPIlZpyuFevgtCqemWO0Xww_t4aucyPVONq34242Ccr0_pmv5m_ANbQ7gHybnOsJjt70M9G5IbLEzmG3nZs21mheSjQUOo0oT9DNGI2o7PTpSHzbESQ9OqH8uHu-jQLfpbp1jQ9ad8CYi3qJO-DhwG-ZWB2lcSx076MQd3qn2Ex9eyFULQmvsCUfzJOxzMuNX_RflTgBxU0TEIDI16jWxdaakvtsCyYoXwJWYTCIegLb6oqEJGjWRVZKW9XvWqF-_txWELHOTHGStURDMI2CtqW72xb5G2sk_b736GGKW3zMGY="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "coupang",
+  "format": "both",
+  "message": {
+    "message_id": 729,
+    "has_photo": true
+  }
+}
