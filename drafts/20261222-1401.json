@@ -1,0 +1,54 @@
+{
+  "id": "20261222-1401",
+  "created_at": "2026-12-22T14:01:02.832222+09:00",
+  "publish_at": "2026-12-22T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기레인지·인덕션 말고 — 에어프라이어 바스켓 아닌, 냉장고 문 아닌 → 가스레인지 '냄비 받침 오해' 대신 → 계량 습관: 주방 저울 아닌 '쌀 씻는 첫 물' 습관",
+  "angle": "쌀 씻을 때 첫 물을 바로 버리지 않고 오래 담가 두면 쌀이 냄새와 겨를 도로 빨아들이는 손해 습관",
+  "category": "주방",
+  "subject": "쌀",
+  "hooks": [
+    "쌀 씻을 때 첫 물에 쌀 오래 담가뒀어...(8/10)",
+    "쌀 씻다가 나 30년째 뭘 한 거지?(9/10)",
+    "쌀 첫 물은 몇 초 만에 버려야 해(2/10)",
+    "얘들아 와, 쌀 첫 물에 이런 사연이 있었어?(7/10)",
+    "쌀 첫 물 천천히 버리는 거 맞지..?(6/10)"
+  ],
+  "text": "쌀 씻다가 나 30년째 뭘 한 거지?ㅋㅋ\n첫 물 받아놓고 한참 딴짓했거든...\n근데 쌀은 첫 물을 제일 빨리 빨아들인대\n난 이제 물 붓고 바로 휘저어서 5초 안에 버려\n너네도 첫 물 오래 담가뒀어? 나만 그랬어?",
+  "subject_en": "uncooked white rice being rinsed in a stainless steel bowl with cloudy water (first rinse of rice washing)",
+  "image_prompt": "A stainless steel bowl of uncooked white rice with cloudy rinse water is clearly in the center of the frame, sitting in a home kitchen sink. Taken casually with a phone, slightly off-center, plain everyday kitchen with a dish rack and faucet in the background, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "rinsing rice bowl cloudy water",
+  "product_keyword": "쌀 씻기 스텐 볼 채반 세트",
+  "benchmark_note": "조회 4만 김치통 글의 형식을 가져옴: 의문·자조형 첫 줄, 겪어 본 상황 공감, 동작 순서로 짧게 방법 공개, 두 갈래 질문 마무리. 조회 4만대 짜장면 글처럼 '나 뭐 한 거지?' 셀프 디스 구조 사용",
+  "comment_hook": "쌀 씻는 시간 쏙 줄여줄 주방템🍚",
+  "products": [
+    {
+      "name": "다오 스텐 304 채반+믹싱볼 2종 세트 스텐채반 쌀씻는볼 다라이 쌀세척볼 양푼 베이킹볼 매쉬, 1개, 채반+믹싱볼",
+      "price": 21530,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9629551843&itemId=28761443612&vendorItemId=95816014044&traceid=V0-153-f2a53a3c38fd79c0&clickBeacon=bcf890e0-fdc4-11f1-8a3d-6049068021ae%7E3&requestid=20261222140125038216006123&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/qGxL7Ic6yx5j6bm6qDHanbHZHvfSpXdAHoAI4ptt1sZDTdyEBh9BgPQIRjc5EcgREqqyRIEr8nuXCK84Zu0rrc3qLYpE9z0MUMYPUxahMdG6RQzzepDyKeREZpHSRKdpYI8ZPLVuZPU6kd7jLRdk3B_Ec8OCowa2gsQGa-eheEFzTR_ctmrK7XdlSn9uENo8Tnuzze8oEGwGuTG2MTbH_r2a1xtMPtZoNzWY52GjIu8owlTlOUzIgvf7r1EAeLt4gvM5gazjnOGhbGjz5tVfH-qPIJPByJzEHN9YMtbcYD19VOorIJL1EbIUDjhk4GNMJCYbAUr9iHkBWYUeNfBueiIsrZ-4dAEg05Sv_TAga5-DUQOTJ4ZJToqloK5g81LDOZ2ziYbzEbyvKzezwKXfi5x0oE5pzDlkK-3lPISskm5KrNHngxrDk2bmN522z4NpBmB_RLCpvfLEM6tM0HHCeM00dqSX-b0bkm2VTtBYn6yC76L3t9U8o5v-BhcmeiJSYGMehCgZJ4SOyKj0U2BLV2ggcHvT8ANNlw=="
+    },
+    {
+      "name": "히어블 손잡이 스텐볼 스테인리스 스틸 믹싱볼 채반 세트, 1세트, 채반 + 세척볼",
+      "price": 13990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9743213339&itemId=29164366087&vendorItemId=96086314995&traceid=V0-153-dfabef3002bc4d44&clickBeacon=bcf890e0-fdc4-11f1-aed7-ded93e1608da%7E3&requestid=20261222140125038216006123&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/1hcEWSsCLSMmpesN1mvUEosFmxrhO-nHnDN_JWOpoLD0_3-P02BPQjKTRfwQslWBBmY1biRlV-8qPnT5Y5CEvj16iWyo3rO0y5PIXfeMur31cM-WHgLlycB0tkXDwlf8Fmc8u3bTXM7ReTdyT1mKIVPSK_DCyiYr0VEypc5euolz6rKLSjQU_hLx-8XNycMtE-XymyC4pqKhqiDm0xy7XNEKTzhor7Yz1H1wRLCQX94pc_4beUYFOkwPctLfweLLS9kor_9zUzQpHIVHWJFJ1zCPeaszzchn5Ymw6tKPghEXg_Dy6sZspbHCOr-MYdZGUVKGSGLbZ7-Yj7XU7uvfpn80dVCxXcMC9wbCPnLYLQLiqBZW4-BvhIv9saraqTfwC5oaWwXXuzTnhJKmrC78m4zABRxsD6BpGNlAw64IkTC78biT_1L2PdJYp2jfUp-ElSX4jxntKzYPv5fsHz74yvTOYWf_36MHSoD_Li7yAHPVO-RL7agbSkiB1T_r_ZBJZaOqWv4Lgdj9r-6DXYJrDTeAcgAUIPw="
+    },
+    {
+      "name": "존글로벌 스텐 쌀세척볼",
+      "price": 5990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8089974482&itemId=27501077455&vendorItemId=94103684703&traceid=V0-153-f723da01be1248b1&requestid=20261222140125038216006123&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/8n3OjCu4UCvJDYBs8ggf16ifj8Z6aJ2cSpPwxtYD083xanft0rwqODotp_J4ImqieXlUo2I3NyupA9UgYAgGmX4IFUGBB7FtbsvI5_0L2yqWpApuVsGh8w75iUlb7ElKkPRZLvgeK0ZzSU76NZ1S70a9DBaXRUoPLttQCQYbWGo4JHJi7wMbjhIsrT5RpsOe2kiUMr-T0D85_wfJolEJ1Hr4shXhBfTRg4J8uLmGKzpgFL36DWTnXf4bHJ5WhQbcN065K_QVaECIjWXpSFsI3cvr6ANPRoS1_uv-QyNPvhPSQHsULRlXKaF3EddrhGXEueqXGHJ_MNqo810thM3_o_MNZKfG5f4ksjZBhq0gxwVs3rt0G41vZZDMDBB6o-kAwAPTi38dBbBQtPwEOEjybuAZE1UC0ty11Rf2nLSzNtR_1fzkAAA480UQH5wutk6Iav4EbPaMX_mlFb6lEKp7SfqPwZ5PAoOwCvRtZfBMow1u90SwqVzjO7IDbgEfDt7x4jIL7LVFbykgONlmWqHuBmTv"
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Jay Abrantes) · ⚠️ 검수 불일치: 사진에 '볶음밥(잡곡 볶음밥)이 그릇에 담겨 젓가락으로 집어 올려진 모습'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 731,
+    "has_photo": true
+  }
+}
