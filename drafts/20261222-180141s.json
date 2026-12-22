@@ -1,0 +1,100 @@
+{
+  "id": "20261222-180141s",
+  "created_at": "2026-12-22T18:01:41.554475+09:00",
+  "publish_at": "2026-12-22T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "해피데이 따뜻해 포켓용 핫팩 100g",
+    "rank": 19,
+    "category": "홈인테리어",
+    "price": 14090.0
+  },
+  "issue": "생활정보: 포켓용 핫팩, 뜯자마자 따뜻하지 않아서 나가서 한참 추운 이유와 미리 뜯어 두는 타이밍",
+  "angle": "핫팩을 밖에서 뜯으면 열이 올라올 때까지 몇 분 걸려 그동안 손이 시린데, 나가기 전에 미리 뜯어 두면 좋다는 걸 모르는 점",
+  "category": "날씨·계절·난방",
+  "subject": "포켓용 핫팩",
+  "subject_en": "disposable air-activated pocket hand warmer packet (single-use heat pack, peach-pink pouch)",
+  "hooks": [
+    "포켓용 핫팩 뜯었는데 안 따뜻해서 당황한 적 있어..? (8/10)",
+    "포켓용 핫팩 밖에서 뜯으면 손 한참 시린 이유 알아? (7/10)",
+    "핫팩 뜯자마자 따뜻할 줄 알았는데 나만 그랬어ㅋㅋ (7/10)",
+    "포켓용 핫팩 언제 뜯는 게 맞는지 모르는 사람 많대 (6/10)",
+    "추운 날 포켓용 핫팩, 뜯는 타이밍이 따로 있대 (5/10)"
+  ],
+  "text": "포켓용 핫팩 뜯었는데 안 따뜻해서 당황한 적 있어..?\n밖에서 뜯으면 한참 손이 시리대ㅋㅋ\n공기랑 만나야 열이 나는 거라 몇 분은 걸려서\n나가기 전에 미리 뜯어 두면 좋대\n너네는 핫팩 언제 뜯어?",
+  "image_prompt": "A disposable air-activated pocket hand warmer packet (single-use heat pack, peach-pink pouch) lying in the center of the frame on a shoe cabinet by the front door of an ordinary Korean apartment, next to a knit glove and a scarf, winter coat hanging nearby, casual smartphone snapshot, slightly tilted framing, natural indoor light, no people, no text, no logo",
+  "photo_query": "disposable pocket hand warmer",
+  "product_keyword": "포켓용 핫팩",
+  "comment_hook": "나가기 전 주머니 든든하게 챙겨 두는 따뜻템🔥",
+  "tone_check": {
+    "ok": true,
+    "reason": "브랜드명 없이 종류만 쓰고, 직접 써 본 후기 표현도 없어 광고나 지어낸 경험으로 읽히지 않음. 다만 글자 수가 100자에 살짝 못 미치고 숫자 정보가 없음."
+  },
+  "products": [
+    {
+      "name": "해피데이 따뜻해 포켓용 핫팩 100g",
+      "price": 14090.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9032104227&itemId=26845004064&vendorItemId=95714688891&traceid=V0-113-6232e7c7d53f9bbd&pt=0&slot=19",
+      "image": "https://image1.coupangcdn.com/image/retail/images/d11f9f7f-4216-4710-a45e-acd86d44ed1317502957424220094032.png",
+      "rank": 19,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "해피데이 포켓형 핫팩 100g, 100개",
+      "price": 35210,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9032104227&itemId=22585756709&vendorItemId=95714688890&traceid=V0-153-6232e7c7d53f9bbd&clickBeacon=5edd68b0-fde6-11f1-97ee-2e7ca64fe1f0%7E3&requestid=20261222180210039156588454&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/yLeM4h3lSWeCA3MEyKGX5PMNPcO1AbSKfMQUTo-asqnrkd2hXez5yh97d_Dt3DYgZSIiv1IhmgkTO3FqcxB3HKnTjSCSpN99kjpL3PHgnzNt7W9JD0Jnw89KX8W7WCyRIARmuW2N35n34uZHWKK8e7ZaK95626xHXxyE5K-HtZDViQpERB3iTTpom7gkSVSnleSjV8S5D6Be359VnimpwKjmmqRUtbNpmPTm9dJnpzSLOmjETq7Lsrw5ll1Sg4qZA4603LkJqSDOB_nMN8tPlXOIdryr6xaaAb5OWfElBBR7-b40nwhNflUOSf_fMAErKeZwEN82sniFIFwpQ7HIVeksKjwuMaquv_yJ70t1uM5uVRauuAe4VoU6W9Dj_rbTqSMV3QMo5lMKaglkwvsmpodLKbN2HrGQalsGL4VBpuxSqemRiHl5ie8nAmv1Ho9-QaT-ktDFdA-mpSJODlDduCrRax94jASQ1hHdBR6-6OaOZenXOgGkk7Y1_X0aTPodc2G25gWjwMKB7Q=="
+    },
+    {
+      "name": "해피데이 따뜻해 포켓용 핫팩 100g, 80개",
+      "price": 28170,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9032104227&itemId=28777526947&vendorItemId=95714688944&traceid=V0-153-6232e7c7d53f9bbd&clickBeacon=5edd68b0-fde6-11f1-997a-693f08129775%7E3&requestid=20261222180210039156588454&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/wl9HPQeK50CHfBDQwtStJXzUt1ZShw9hgkdqC-rtS6YnnTS_oN681kH41nZzVRTooOTiao4KxdcMF3-A0Xyj7q850ix0lxwZLKV-j1AARUoWDn76PnZomO9gZpiQy80ZRygxESl83IAGJXTBBG7gfFDHHST7agTt6NV3b9tsCrlflXrSZfTRcO6RzD2rjmdzfc9DLqdCzuYyKEfAcp-C7RCEf2zqzXJaGsu2X0Cfa4NDVOrHiA1PeIdu9JOavCklxZnl_JY7j0XHq1_BW1o8kxUrugUfw0h2w0e_JEZtYWeAK0js7x-bajpPyj6qFyBH5lT64lDfZR2YVxpyB-m5a-K07OFF-vchBsvPAGeEqhjtdSNNmbWlWxnhM07m_Cyg3hwD_Qf60_z8OMrzRkM1bp7_-5VNCDz0f4RXkqGmlNLTlFLPKBrjFItfHxXnAT01jN_MAFRz5eJ_RBtwpuoTrBWxSLUyc8fr4IuNg6eKFrLe_I5qikSjTPFecZ1rnT1kedC3CooJtQXVoPk="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHayo9IXqzlSDVP2kEiaszu2rNXV8AAygAApkDWFWLN2khniwwbj0E",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 실패",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면3: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHayo9IXqzlSDVP2kEiaszu2rNXV8AAygAApkDWFWLN2khniwwbj0E"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayo9IQABl1fL268ncAv14lHkgB4_AAJPFGsbmQNYVX3sg9HjLiGpAQADAgADeQADPQQ"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayo9ISLDaPMQv5GNavHPwSpFkLwAAk4UaxuZA1hVgMwEAfWAX9oBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHayo9IceZGDfaWs0WpmRGgW0GxpoAAlAUaxuZA1hV0-_GqX-YV8cBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 737,
+    "has_photo": false
+  }
+}
