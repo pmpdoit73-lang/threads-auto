@@ -2,7 +2,7 @@
   "id": "20261222-1401",
   "created_at": "2026-12-22T14:01:02.832222+09:00",
   "publish_at": "2026-12-22T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 숨은 기능: 전기레인지·인덕션 말고 — 에어프라이어 바스켓 아닌, 냉장고 문 아닌 → 가스레인지 '냄비 받침 오해' 대신 → 계량 습관: 주방 저울 아닌 '쌀 씻는 첫 물' 습관",
@@ -50,5 +50,9 @@
   "message": {
     "message_id": 731,
     "has_photo": true
-  }
+  },
+  "threads_id": "18135812405491381",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhQASEsG0cd",
+  "reply_id": "18123366674518678",
+  "published_at": "2026-12-22T21:01:23.918187+09:00"
 }
