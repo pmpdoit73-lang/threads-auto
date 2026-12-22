@@ -1,0 +1,100 @@
+{
+  "id": "20261223-080237s",
+  "created_at": "2026-12-23T08:02:37.086396+09:00",
+  "publish_at": "2026-12-23T13:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "신일테이프 박스테이프 경포장 부틸아크릴 80m",
+    "rank": 19,
+    "category": "홈인테리어",
+    "price": 10900.0
+  },
+  "issue": "생활정보: 택배 박스 테이프를 얇게 한 줄만 붙였다가 배송 중 박스 바닥이 벌어지는 이유와 'H자' 붙이는 법",
+  "angle": "박스 바닥을 테이프 한 줄로만 붙이면 무게에 벌어져 물건이 쏟아질 수 있다는 걸 모르고 지나치는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "박스테이프",
+  "subject_en": "roll of clear yellowish packing box tape, wide 48mm bulk 80m rolls, bundle of ten rolls with a black and orange cardboard core",
+  "hooks": [
+    "박스테이프 한 줄이면 충분한 줄 알았는데...? (7/10)",
+    "택배 박스 바닥이 열려서 왔다는 얘기 들었어? (6/10)",
+    "박스테이프 붙이다가 나 뭐 한 거지...? (8/10)",
+    "박스 바닥 테이프, 나만 한 줄 붙였어? (7/10)",
+    "박스테이프 이렇게 붙이면 중고거래 망한대 (5/10)"
+  ],
+  "text": "박스테이프 붙이다가 나 뭐 한 거지...?\n중고거래 박스 바닥에 딱 한 줄 붙였거든\n근데 H자로 세 줄 붙여야 무게를 버텨\n이음새 한 줄, 양쪽 가장자리 두 줄 이렇게\n너네는 박스 바닥 몇 줄 붙여?ㅋㅋ",
+  "image_prompt": "A bundle of ten rolls of clear yellowish packing box tape sits right in the middle of the frame, with a black and orange cardboard core, lying on a worn living room floor next to a half-sealed brown cardboard box. Casual phone snapshot taken at home, slightly crooked framing, ordinary room lighting, a pair of scissors and some crumpled newspaper nearby, no people, no text, no logo.",
+  "photo_query": "packing tape cardboard box sealing",
+  "product_keyword": "박스테이프 80m 경포장",
+  "comment_hook": "택배 보낼 일 많을 때 손 덜 가게 해줄 포장템 📦",
+  "tone_check": {
+    "ok": true,
+    "reason": "광고 문구나 상품명·브랜드 노출 없이 생활 팁 위주이고, '나 뭐 한 거지' 셀프 디스 고백으로 직접 써 본 후기처럼 읽히지 않는다. 다만 '중고거래 박스 바닥에 붙였다'는 개인 경험 서술이 있고 H자 테이프 붙이기는 일반 요령이라 사실성 확인이 필요하다."
+  },
+  "products": [
+    {
+      "name": "신일테이프 박스테이프 경포장 부틸아크릴 80m",
+      "price": 10900.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1276717101&itemId=15281995163&vendorItemId=92270587233&traceid=V0-113-c30897d93fe75adc&pt=0&slot=19",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/960861559897166-ac237c9b-4af6-4c5a-b8b2-1db5463ca5bc.jpg",
+      "rank": 19,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "원준테이프 opp 투명 박스테이프 더블경포장 80M 57mic, 50개",
+      "price": 34900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9480784992&itemId=28577730351&vendorItemId=90435998914&traceid=V0-153-0ec09b73d2e2d0eb&clickBeacon=d168ee70-fe5b-11f1-a164-06f9864acc4b%7E3&requestid=20261223080253212197930218&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/UhVqvF_VCu4PmGxqUmryx39CMA3yBJZXUKI2Rtt3q1K3lfx4GgvyQoWZAd7lAi4u9PkmAUNESZmlsEuKuskUGAFCltL30yEe6S82RMHe50BXVYh1aUNuukOXVsJjyWFbFJ_JptstlXaC7-dhQV3dQ-5PIEcr7LtIrcaEebsCYSacgRQcZ6UtXfHBIbdZySsC2FK2t880UInL0rc3wjyV-hPBs7CYcJiKt5jgYyvDQ7sXRzQrE-tv69N55r381AAJGxLxbeagZ-y9P7QfFlmoHM0mSY0GB0Qk2dO0kAYHDbhYGmpCgWh7DQEOQAEHmD0f0zo7XJAGnP2M0yvAVFmicTNbG4T1qLY1veC54le2FrPLLdqRXzqwNU_XS3h_li5zUUzztHSFxxi_cyZscAmBGGdjgQyWcf-afvTlKqbUBWUy4UIuIpB7XSHGQ81FPDJoKYM_yUJ2ap9KtrUom-i458LZyxpcuVKKp2g_NlAVT9QhQLEzU8RWsSnhC1iAYKRBjtIMEjFyUQUJhLdEEcrm5bz2qcwkfzs46A=="
+    },
+    {
+      "name": "신흥 박스테이프 더블경포장 황색 80M, 50개",
+      "price": 44900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8337876537&itemId=19976765967&vendorItemId=82107735558&traceid=V0-153-b45d7f815bc8415b&clickBeacon=d168ee70-fe5b-11f1-8af6-21954e39e51d%7E3&requestid=20261223080253212197930218&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/ifVfy5YICuGD7Th5ifRodrHSRkzQdSJG0rLKSqL-DPsgNgwI4lWU0bMhleqAqP5LK8uGkAsMh0hfSUEPBiDlpyuS05yUtnFg382j4WgGhdKPgCxSNritiSKNVeTa86Dnt0b4FL0YxPmPd_-vYz3ZppbQLn4MhKS5ZV509qX66bEoCHGEnphKiaDTJsxBrpKYZJj-rrKhixGhmOvJjbsL8FI61113U9cmA9R4xt7sca1d9xLAy2yeT5V2dvkdsj-AaLN54IR1rhr8sC1Ha29uMod0uE75FoW_WGDLAzs7o3XuFOUjlRItOQH8oFv4U0zI2Acvd5Rk8DZENbJyiT9ohOFo21bwAYoddNaWNyoYbLjU9iCJI0RLhOedP2oI1uKY88ev5wAHtWiHFZ73TjPGlwIXQs9nNcuipM8UxdSgULBJn9XRPE_idre1MFca4QNaZ5_x1EKRjY58p-E21ZTiDY8hSXnfcboIQuOq62uPeSkNfndnTu9EaVG741UKg-InGMIWmrhXjfb_feRTcz9kOFQwPVKYZlE4cA=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHaysCN77I5ncTqHzYk6MIzcYdjz0AAigqAAKZA1hVAox5Tk5tHrY9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHaysCN77I5ncTqHzYk6MIzcYdjz0AAigqAAKZA1hVAox5Tk5tHrY9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaysCNkHTR7swIrIOUvw4xIpc64IAAqEVaxuZA1hV33RKp2k8--4BAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaysCNqZuRVOM70QgBTAON_rvqVYAAqIVaxuZA1hVviaCdJCQylYBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHaysCNuDckUpDT2odUTlkAzCu7xYAAqMVaxuZA1hV3F47Ip5_zVUBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 744,
+    "has_photo": false
+  }
+}

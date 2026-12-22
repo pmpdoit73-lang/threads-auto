@@ -1,0 +1,55 @@
+{
+  "id": "20261223-0801",
+  "created_at": "2026-12-23T08:01:42.631896+09:00",
+  "publish_at": "2026-12-23T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 가스레인지·전기레인지 말고 — 전기장판 아닌 → 에어컨 아닌 → 전기오븐 아닌 → 에어프라이어 예열 없이 바로 음식 넣는 습관",
+  "angle": "에어프라이어 예열을 건너뛰고 바로 넣어 겉은 덜 바삭하고 속은 안 익어 시간을 더 쓰던 손해",
+  "category": "살림템·가전",
+  "subject": "에어프라이어",
+  "hooks": [
+    "에어프라이어 30년 동안 이렇게 돌렸어... (7/10)",
+    "에어프라이어 돌리다 나 뭐 한 거지? (6/10)",
+    "얘들아 에어프라이어에 이런 게 있었어? (6/10)",
+    "에어프라이어 바삭이 영 별로였던 이유 듣고 소름... (8/10)",
+    "에어프라이어 예열은 원래 장식 버튼인 줄 알았는데..? (7/10)"
+  ],
+  "text": "에어프라이어 바삭하게 안 되던 이유 알았어...\n근데 나만 몰랐던 거 실화?ㅋㅋ\n냉동만두를 찬 통에 바로 넣고 돌렸거든\n이제 180도로 3분 먼저 돌리고 넣어\n겉이 훨씬 바삭해졌어\n너네는 예열 해?ㅋㅋ",
+  "subject_en": "household air fryer with pull-out basket on a kitchen counter",
+  "image_prompt": "A household air fryer with a pull-out basket sits front and center on a kitchen counter, basket slightly open with frozen dumplings inside. Casual phone snapshot taken at home, slightly crooked framing, ordinary kitchen lighting, a dish towel and a bottle of oil nearby. No people, no text, no logos.",
+  "photo_query": "air fryer basket kitchen",
+  "product_keyword": "에어프라이어",
+  "benchmark_note": "조회 4만 글의 열린 고리 첫 줄과 마지막 'A? B?' 두 갈래 질문, 조회 9.9만 공식의 '30년 실수담 고백' 형식만 가져옴",
+  "comment_hook": "바삭한 간식 시간 늘려줄 주방템✨",
+  "products": [
+    {
+      "name": "리빙웰 스텐 에어프라이어 대용량 16리터 AF16, 블랙, AF16",
+      "price": 149000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1730725229&itemId=2946066162&vendorItemId=70934600852&traceid=V0-153-eb73d93fbaa819c7&clickBeacon=bb49c8d0-fe5b-11f1-94cd-2d0d280f5a9a%7E3&requestid=20261223080216263190801350&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/ua-a8RktQVLg-ri-uWXWXbnOVTPUz-mhkVEuaWGfm2hyUiUrgDrsCDg_okLcdNl41OaynOJn5zccoWMfq2Z23A5VzN8GP2YjeXfVsRyxOARyLLrBGJQzIkFbNsi9gYflseeTwfclHEsezymYw8IAQz11AaVHqBYMc_SSipFth8QjiFHiho35vg4Tl4DMRSmExITqEJ2zziC28fC5rW1_ovLu6U_UFydiXGq2voh7-3Zkcgr36rpEwVed_KK8xS8Hz416F4R9qIb3Od83LK_gOKIp9-J52aEjPrEr03wA1gMY622qapbUgkmNUl7zMTvM1fh1gsWyTsBt8qIbL_kGAGIXLfPDoc7KD2PqtpzaZsfc5fDXTC6GZQePz_ZH6bjD9MeJ7r_TVfBO6v1IfVty3Ya1z9FnkUIyHTaaR6ZiDNg3oGJwZTC2aBofpnTkqZoZrJgmALbjQPjzDPDzpehXyDfhb8mEYXdpiMlSPJlU7VjcGnW-4G-7ovBQYqai0oD4UD2c2i4mkLZn2apWizhj3sBFL_fSXW1vPZo-ihwhxvsMB9n9oaIbLhuKuIpaFiNc6vcOprlYLiO5"
+    },
+    {
+      "name": "리빙웰 스텐 에어프라이어 대용량 16리터 AF16, 화이트, AF16",
+      "price": 147700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1730725229&itemId=2946066163&vendorItemId=70934600865&traceid=V0-153-eb73d93fbaa819c7&clickBeacon=bb49c8d0-fe5b-11f1-a906-f8a4f65924ec%7E3&requestid=20261223080216263190801350&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/EODpSGvnvOKHMBIMEAqx2zUihQOufAsCqwVYOc4q5DnVDjXfRCxeELIlFk6nDhZrsm6EkdB1hDkcw9_iv30GyvzEYTFRx7ra_Sg5rb596ymlOG6yOc5lP8nj3OzPUoySutwjORGNall6N-PfXD5ul5SnWLU-qSK93J0f4T9LRyJZdZvzhyJHkGzJFAi1kYrzsrLEYPcFvzFFXa53nIUW-2lF0Wrw_1VtUibDgPJf-ZM6CRlJQBuNvKtXHppSM9bhzCE-j_EEj1XKIsfMqw08kbBVZWCxdh1iiLpkTc0MHagH1c4LkI2-2Jjze3Viovhuz1-K7u06DSBgeOuIDXBcYqTldlgc0-pOAp3w_n2MwergMyuMGkFa-tUMhIp4g09aJkQZQ9wIZ1ih_Ptb-FyTqPYc0QNtvzx5F0W6bMy6fhjbDqyoItauou8moNzeer8EPmw6BXBJmEqPx3JIZOkZS-vTOzRG4x54yZgp6jM9ZM_lP_F-gN5CfHrnL48tFuaBN8BeDJ-W9Elxz3eZnxSoo3rcpNAoTKoI4w=="
+    },
+    {
+      "name": "홈플래닛 에어프라이어 5L",
+      "price": 39990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8923990954&itemId=26080921799&vendorItemId=93061833009&traceid=V0-153-2b23ac9b09b11477&requestid=20261223080216263190801350&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/zn9Xs8RjXQOlH_hazjjUmMD3kvCLmRSCRCF4zhzLpQliLZbIq3DbnzJWjaijj54mO1Xg0LIbqzj29DdWlLIz5YVqFArYhXrkiuDibnDdC_y36cIDbXRqV2YuVMmX-MAvTuQoMTQ_ffrxifPjcGZiddtxKlb8mwiLYF5erpHlbr0TEpPJoUf-YtTc8mS3WD4xWU1d0I8JwD_DXS8zosg9JJxSygcLH--S4vSC-2H8MGX4hm4L9cGBWXBc6K9kGWlmT77wkCJc_L7fSCgNj8I-UvOZ1efmlqh9YVRK94N8SWM8EJ839UrG7n04OVVziKf2wSTZPDLvfwA7iDQy3abzxroM7Y1Vl4BHnLqZXol3wmheTMtJMNsL0VmdslhPrV1AnyTejJwPGFzLpPR5Id8TrpIB1y7riP5aSrIQ57iVIK2pt_KSj7fxMz5k_22d0bkjYf1rsSPZi12PIoOQyWRaakoEZByK6_Pl6RekL_ciPDuuzgourvwQn0xjpQ8zrqOGv31uA2dHKG8pANxG9ilWTHNLig=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "coupang",
+  "format": "both",
+  "message": {
+    "message_id": 739,
+    "has_photo": true
+  }
+}
