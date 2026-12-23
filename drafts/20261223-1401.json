@@ -2,7 +2,7 @@
   "id": "20261223-1401",
   "created_at": "2026-12-23T14:01:58.416098+09:00",
   "publish_at": "2026-12-23T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 전기장판·보일러 말고 — 쌀통 아닌 → 도시락·반찬통 뜨거운 음식 바로 뚜껑 닫는 습관",
@@ -50,5 +50,9 @@
   "message": {
     "message_id": 745,
     "has_photo": true
-  }
+  },
+  "threads_id": "18007195968019808",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhSlGykFR8X",
+  "reply_id": "18142102762791322",
+  "published_at": "2026-12-23T21:01:41.922506+09:00"
 }
