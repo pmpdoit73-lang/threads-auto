@@ -1,0 +1,55 @@
+{
+  "id": "20261224-0801",
+  "created_at": "2026-12-24T08:01:03.700969+09:00",
+  "publish_at": "2026-12-24T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 청소기 먼지통을 가득 찰 때까지 비우지 않고 쓰는 습관 (세탁기 온도 글 후속편, 흡입력 각도)",
+  "angle": "무선청소기 먼지통을 꽉 찰 때까지 비우지 않고 쓰다가 흡입력이 떨어진다고 오해하는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "무선청소기 먼지통",
+  "hooks": [
+    "무선청소기 먼지통 30년 동안 이렇게 비웠어… (8/10)",
+    "무선청소기 흡입력 약해졌다고 새로 살 뻔했어… (9/10)",
+    "무선청소기 먼지통 나 왜 이러고 있었지? (6/10)",
+    "얘들아 무선청소기 먼지통에 선이 있었어? (7/10)",
+    "무선청소기 먼지통 꽉 차야 비우는 거 아니었어..? (7/10)"
+  ],
+  "text": "무선청소기 흡입력 약해졌다고 새로 살 뻔했어...\n근데 이유 듣고 나 소름ㅋㅋ\n먼지통이 꽉 차면 공기가 덜 지나가서 힘이 빠진대\n난 이제 최대선 절반쯤 차면 바로 비워\n너네는 먼지통 언제 비워?ㅋㅋ",
+  "subject_en": "cordless stick vacuum cleaner dust bin (removable dustbin full of dust and hair)",
+  "image_prompt": "A cordless stick vacuum cleaner dust bin full of gray dust and hair is clearly the main subject, centered in the frame, held over a kitchen trash can in an ordinary Korean apartment living room. Casual phone snapshot, slightly uneven angle, natural indoor light, the vacuum body resting on the floor beside it, no people, no text, no logos.",
+  "photo_query": "cordless vacuum dust bin",
+  "product_keyword": "무선청소기 먼지통",
+  "benchmark_note": "조회 4만 글의 의문형 첫 줄과 마지막 열린 질문, 4만·9.9만 글의 고백 후 정답 늦게 공개하는 구조를 가져옴",
+  "comment_hook": "청소기 관리 한결 가볍게 해줄 꿀템✨",
+  "products": [
+    {
+      "name": "2세대 ROMIN 무선 미니 청소기 에어건 진공 핸드청소기 소형 저렴한 원룸 머리카락 핸디, [2세대] ROMIN 미니청소기, 단일색상",
+      "price": 33450,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7580934094&itemId=20011872601&vendorItemId=88560568555&traceid=V0-153-ce7281f03eb35dbd&clickBeacon=c95ae980-ff24-11f1-a132-aa8f835b9c56%7E3&requestid=20261224080128623147298182&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/qhTCti_0CxtKS9acqrPzbtISpWLjIRHDtrsxy9TI217VdTEjnoVAnaiudZK55y5NjBqvYjgYnmWzAHMuHROJU6aW5sQbJlcMZmAZsYx-Y-PUhNhSibkobYkrfrePS6yJNeARD0P8ot1EvdygS8DSTTcxC1x5zg0Dl55JmSEcZ4bVL_mRdoZHYBKbaAfUqbbtrGEH808QG3JSz5ysb11MjZfZPNZrVoJ_kz_AHPuEob9wYWfOtq1I3AWXtAIWv-WX5yri4n5iwGVLY8RFRsFz8MVRUzAnv7OGF-Sq1B01GVykx-WD7nWGO9J3dEW5Qtx6mErK0GCHKJ3JcAoorcEoiXIchIg68Xc6AwIWClCZSbIFF4ldXm8uy3-InUU2pxL1CcoWS9M9HAj5nIWRQn0mTesd8sLKn9Dm9LL1mEtGADrf3oVU82kOlwXFWQzLm7WsOUBiGn6WRyf12ckzJ-26dyoqZWcoAN08-_nDNyH3WxvH1G0i0r_XtjOI2Rn00Ia8HFpUU0I8BkU8Zxm7evctwcEooszfrmCHaqiAAbXgx3o="
+    },
+    {
+      "name": "Bonjour 무선 청소기 1인실 걷기 최고의 가성비 청소기 +벽걸이부품 ZGXCQ-001, Bonjour ZGXCQ-001, 흰색",
+      "price": 44900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8328742287&itemId=24045143757&vendorItemId=95988411035&traceid=V0-153-cd552d91a3d3bd4f&clickBeacon=c95b1090-ff24-11f1-923c-ad2b897e9382%7E3&requestid=20261224080128623147298182&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/r1S7TXi4P_BKB2zHr54i6W-BqzdDGlvPUqQ-YP_pLQIbjrbhE1Z-fn8mqhKxjsfdR4AUff6RGlrUOE6KZZhWMyz7r70sT2qd1lFCl3SVTUp6wQXJIPpp-7PUrKWlFaAL3-xNAFxG-CtwFRhFjAObMiDv8oC59q1mhWeK-u10oMQt0O3lmS4JtugtPrw_Bqz2w06zEggawJIV4X0qzMr2KibAVBnIxfCLmgAm9tmvROGH3CJSiXq4QGnAK-yPy4keqrOB6BxlhjFMc5znJlkblBVLGcs7cZztXhuDAZjVy6HTlhdkjsqG-U3G9brOS7CS36tR0GgjoCSD_4Hag7GShC9-zUPJAOlUIpdBtR9rZcoxHZrPZGIzIKjdF8cFPwh3Qw9SdpKTOiJP-on1-f3aNjV5tID5in7IwMlIozTpocmCgg7XUbzbg1uMo_ZKwbteROqH9MPWu_B30J7LJx1Es7v3W03zBnw3unEwwc4xLOU9yInpMzo9WePo-OdhYA0g9V02zlNMj9Ri6IwDxcJxJcYmQyrBNe4="
+    },
+    {
+      "name": "클래파 무선 핸디 청소기 BVC-H10 전용 먼지통",
+      "price": 13900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8615694273&itemId=24992558538&vendorItemId=91997875064&traceid=V0-153-577c7cae0553806c&requestid=20261224080128623147298182&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/A_mvTkg9otHVllK_A8PNf0gAkPprV3TvXzcArArjOFPe--CtK1wuRUcB2lzZp1cScAXxavXplu8N6NQmaI2pJjytl8ovR0DK5XrNN6eottG7RVD5jc4gM1_Di3lIS4hkevNCjmu9_sZUYmIUfRKZaYO7DbS0p2wlsmCQrSfqzot3qB1Tv5X_8QxcLz9RAyAyD8Cx8xenyzekDUzibM_jcO3VDeHdcEaAmg3drg4V1d6XJv9PucNPXVLbdWdxk5Q2SJQyvnAfplgYaFBZmWIvUDmJ0C28JWWn0d3BhLMFj0e7BT3Mxuys89zySlxyxI3YgMYh59Dfzo8xAmvSzP4Uk1KoJySIEw-sFvqXxXQNqePb5k7N23eYeqDxGqM9Dd8hZyT-GfDw4sd3uWtZCB0VwZwOicjzXz6yab_66K8WwudWkycwgwPQ3RFgRCgEjvct6NoqDQgttFqLHA5N53GU9OzFHYv8DIYeZF4UaCSqjjSuMjZLZjdU-mi3Av55Mvq0cR7OUoBZ1KlXzaHu9Ep4sjt1Z-SohEDhHQdjRBqS6Pu7TYw="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Fabiano Junior) · ⚠️ 검수 불일치: 사진에 '회색 타일 벽 건물 1층 창문 앞에 붙은 쓰레기통 5개(분리수거용 원형 뚜껑 쓰레기통)'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "link_source": "coupang",
+  "format": "coupang",
+  "message": {
+    "message_id": 752,
+    "has_photo": true
+  }
+}
