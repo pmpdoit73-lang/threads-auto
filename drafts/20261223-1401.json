@@ -1,0 +1,54 @@
+{
+  "id": "20261223-1401",
+  "created_at": "2026-12-23T14:01:58.416098+09:00",
+  "publish_at": "2026-12-23T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 전기장판·보일러 말고 — 쌀통 아닌 → 도시락·반찬통 뜨거운 음식 바로 뚜껑 닫는 습관",
+  "angle": "뜨거운 국·반찬을 식히지 않고 바로 밀폐용기 뚜껑 닫아 냉장고에 넣어 맛과 보관이 손해 보는 점",
+  "category": "주방",
+  "subject": "밀폐용기",
+  "hooks": [
+    "밀폐용기 뚜껑 닫을 때 나 뭐 한 거지...? (8/10)",
+    "밀폐용기에 뜨거운 국 바로 담아 닫았더니 이런 일이..? (7/10)",
+    "얘들아 밀폐용기 뚜껑 안쪽에 물방울 맺히는 거 나만 그래? (6/10)",
+    "밀폐용기 30년 쓰고도 이걸 몰랐다니 실화냐 (7/10)",
+    "밀폐용기 뚜껑 원래 바로 닫는 거 아니었어..? (9/10)"
+  ],
+  "text": "밀폐용기 뚜껑 원래 바로 닫는 거 아니었어..?\n근데 나 30년 동안 이러고 있었네ㅋㅋ\n뜨거운 반찬 바로 닫으면 김이 갇혀서 물방울이 맺혀\n그럼 금방 시큼해져서 난 이제 10분쯤 식혀서 닫아\n너네도 막 담아서 바로 닫아?",
+  "subject_en": "plastic food storage container with snap-lock lid (airtight meal prep container)",
+  "image_prompt": "A plastic airtight food storage container with a snap-lock lid sits in the center of the frame on a kitchen counter, filled with side dishes and a few water droplets inside the lid. Casual phone photo taken at home, ordinary kitchen background with a sink edge, slightly off-center framing, natural indoor lighting, no people, no text, no logos.",
+  "photo_query": "plastic food storage container lid",
+  "product_keyword": "밀폐용기 세트",
+  "benchmark_note": "질문형 첫 줄과 짧은 줄 나눔, 마지막 줄 열린 질문 형식만 가져옴 (김치통 글의 의문형+동작 순서 구조)",
+  "comment_hook": "반찬 보관 한결 편해지는 꿀템🍱",
+  "products": [
+    {
+      "name": "prepara 브루클린 트라이탄 밀폐용기 세트, 1개, 밀폐용기 11p",
+      "price": 143700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8161091422&itemId=23267237479&vendorItemId=90299596687&traceid=V0-153-172e5becad041e53&clickBeacon=06f47050-fe8e-11f1-be50-5d49b28b80a8%7E3&requestid=20261223140217988289141705&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/CBl-3ZAQF789gphBCI0qC49CF4ZPrq6H0m7pYfjZ98aCs78JQrZ3sZ8jbQ8D-bbqbPpcf5klPf9rdlAqNxwuT0fSvCNOI3yzk5XafF6RIWdHhMuRXOYWDLB0AgRE6g8DTN1RvHTFC8v2uBaIHBaPvjecLz9lx7k8OnFjpuEVW3ruU-Ad9N0u9U5nDKcfZUGDaAII2zDm5XxlEuqQWkKK28ib7sJsutZ9XHw9V_AzKpy4ljSPn3DCeMKnu3-dyxe5Kk2Amwf0CoXbAnCgJbon6tuFGmAGxI2_jYVs4FPcoFckglquzmqEwXrc1csTSVu1sRf5s-vmSEBYZ_-j1dfsH_hLRW180ed7b404Ydixw4VEaRq6m6Py3sPALtoQW6tYO-rZORnvh_p1BdpP4r_lIcSDN8aYv_ug3UvYyk-1s7qCcRGkaEhKdRfSLQpkWwgTNN2y-Xhcyemr0GTaQafpb1Gx8vegR0gBY5Zw0JWOEBm7IMbgEKH-Yj6tBGvOW_ps0jNCn2QaawQD7dWVFQTMCvkj-31tIY8="
+    },
+    {
+      "name": "창신리빙 스카이락 밀폐 반찬용기 12종 세트, 1세트, 460ml(4P) + 980ml(2P) + 240ml(4P) + 650ml(2P)",
+      "price": 25900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7180443057&itemId=23757798053&vendorItemId=87563498161&traceid=V0-153-8363f68a61154b58&clickBeacon=06f47050-fe8e-11f1-b804-2f365b978bb1%7E3&requestid=20261223140217988289141705&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/iA6LOyF-R566LtgfiBt7zDIowUzmyudYVIikVizP3ftRu1X_0YYktPuRuCPTDm6gNVWzjdbVWFGL0RE_ejDVG-rMV6byLrnnn-PDGLjspydu-LAlQrOA3OHrcrD7CLquoFGdR9uMsqzMF6lZpICxRFSBj-Xo2yHuOQGItgE0YDOEoWcsGI82cfbMZjyOdcRO5uHWed1EL8s8_gEsR-N-WxEKr1FadMnhWW842a76mMjHe29t_YNMEo6MGiCrvHMiesapNJA-PheQ4AoZd46Ryzs4FL-3QlHVB47UkPhI6ONwq4dL25hRUk2UXtT_7A6lNmlP8CPQqShPKaCLztpOFihybAWBXxy7ecL8lkgMw5xW8FGTduY63hMST3-9Sf16blELivo14ilZirIcus5bE8lcW6ptbIUC1dMV7mgqj--Rby1F0CntRGTCUhPnFQ0Ztf4o9Bdjw0d7KkFlQ1oUAN-EioAvocMb5b4JOQQFzA-DH9dCbwmhqL1JaturtwAnpQqwPrevt_8ugpE_cvG1cs0KKdV6IeAy2XhKISC-s6Mv"
+    },
+    {
+      "name": "락앤락 인디고 글라스 밀폐용기 7p",
+      "price": 36000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9165309964&itemId=27003701671&vendorItemId=89232762933&traceid=V0-153-194cb80b517763f2&requestid=20261223140217988289141705&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/Iu972yMbCYtFBYjZIoqA4I29lkxX2es2N33uN-f-HJFArl17d5ZCwUZQRdCPseEhubCV796DsA1mODc2nxcssjBwrC35NsMy_LWMMoyiGtgoFwxvH6eNqVZXTj1Kzwl4XY9uwVKFAQ1iTxTZFQRTno5w1tFABkP5-W4XOI68lJgNf9w_57Fa75dlJu96r39vF7R5qpN19hqYk6QScBVsH_-7NdmViJ54uOBpfoF6G7vr5Kn5ea6E4tvj7LtubUW3iqJvIZDZvZwhw3BYabA5nVtRIz72u8IsGuH6XJXqEIp8PWRqpJyijctWTuJRHcoCU9Xe2G41wqvHQpZfi9r6SIvJE4LTD8W7Nbj7mQ7rwMKNVdVe0vOSvJ7b2Kr3899ANaD90Y6Ww-OzQxy_wn6XsdZGt9Dz0MQVn_rIR9SG_UlJGLGWPBIoDn2acTMxIOuf52l7JkpTSzPXOnLNrhtwgx6ECBA0A2dltMP7BBgSmh8JFpDkNCnejnbXk29SMh_alEHVV2Sb-KsiOALdSSbq-jI="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 745,
+    "has_photo": true
+  }
+}
