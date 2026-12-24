@@ -1,0 +1,54 @@
+{
+  "id": "20261224-1402",
+  "created_at": "2026-12-24T14:02:00.892674+09:00",
+  "publish_at": "2026-12-24T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 전기주전자에 물을 남겨 두고 다시 끓이는 습관",
+  "angle": "전기주전자에 남은 물을 버리지 않고 계속 덧붙여 끓이다 보면 물때가 생기는데, 그 전에 물을 비우는 습관을 모르고 손해 보는 점",
+  "category": "주방",
+  "subject": "전기주전자",
+  "hooks": [
+    "전기주전자에 물 남겨두고 또 끓였더니...? (7/10)",
+    "전기주전자 30년 이렇게 썼는데 나 뭐 한 거지? (8/10)",
+    "전기주전자 안쪽 하얀 거 그냥 두면 안 되는 거였어..? (7/10)",
+    "전기주전자 물 남은 채로 자꾸 끓이면 생기는 일... (8/10)",
+    "얘들아 전기주전자 물 이렇게 쓰고 있었어? (6/10)"
+  ],
+  "text": "전기주전자 물 남겨두고 또 끓였더니...\n나 뭐 한 거지 싶었어ㅋㅋ\n남은 물에 새 물 붓고 끓이면 하루 이틀 새 안쪽에 하얀 물때가 올라와\n난 이제 쓸 만큼만 담고 다 쓰면 비워 둬\n너네도 남은 물 그냥 뒀어?",
+  "subject_en": "stainless steel electric kettle (cordless electric water kettle on power base)",
+  "image_prompt": "A stainless steel electric kettle sits in the center of the frame on a kitchen counter next to a stovetop, with a little water residue visible near the spout. Casual photo taken with a phone at home, ordinary lighting, slightly off-center framing, no people, no text, no logos.",
+  "photo_query": "stainless electric kettle kitchen",
+  "product_keyword": "전기주전자",
+  "benchmark_note": "조회 4만 김치통 글의 의문형 첫 줄과 마지막 질문 방식, 조회 4만 짜장면 글의 '나 뭐 한 거지?' 셀프 디스 구조를 형식만 가져옴",
+  "comment_hook": "주방 물때 걱정 덜어줄 살림템✨",
+  "products": [
+    {
+      "name": "셰프라인 그리스 글라스포트 1.8리터, DEK-D6508",
+      "price": 17500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8844770601&itemId=25780682666&vendorItemId=92768594397&traceid=V0-153-9f86a68dbb10258e&clickBeacon=36dff2c0-ff57-11f1-950c-c4a68976acfc%7E3&requestid=20261224140227237305057682&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/k9gPfYjp26LmYdHik6mdCMHtHv31ERNYd86cvRpj9qzOMjYaJv1a3NCA3E7hX0GcuofyFvrTAAtFmnBzpWg7-rq7oaS1PDKBuOv2myjGZv-WhpE9AjOFeYRpMcU81-gGRVS49TIh-e0bP77vJ1JrqetJef7YGkGMK3P7bff14djSyiC1HhQLCgQwUlrOx6X71P8-Sbth1mN51vj6PZ2gBJvW11xVDw6GHj0PU8KrTHY3AVRZjI-PtbdyMVgP9NyVDexLbxZfswgZJhogNqxZcqw_S1WIT0aycypV_wqn8Ta97wZNTb01GnnlPykkeISBk_evXeXaxfIYwWeA9OO6ojLwrCio4N2wpR9c6Fp8FiLpGMwgaB_z-I2700sFhZ1x-UnXuOcw0_whzwa0cwiFlOwxxBoB5EWTMX_QnS_FcXRpWS0xychq7ODYqStOfU7pMQTZglqMA_3VrnlkJXOkdICRAzcLpLB75-gyjYlRgkx9PEcXX65s-aizFd-OYrZbCDNj5rhHig=="
+    },
+    {
+      "name": "다룸 온도조절 멜로우 보온 전기포트 퓨어 바닐라 1L, (ZT-10DW95)",
+      "price": 45900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8248083200&itemId=23741920672&vendorItemId=95032659204&traceid=V0-153-eb009dbf7d48bf9b&clickBeacon=36e019d0-ff57-11f1-9ee8-229a8ace2523%7E3&requestid=20261224140227237305057682&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/uT8Yehb_6OtcjCqnuQ-wDjRkSNcwm6ugY2_rk-0FEk-RKdV0RPkr-NFUt_VUwsV4AFcWIFsB_uFu8X5-BAo1pxKpcrT51Q1EmCR3lWBjiqlYg_vrblBkarzczgPDZoiKnekyl1QCIBwO5E7_AOiWtQTR1fGj126lwZBsI7Zc3ybdiD1cr_N24IYBwhgl_YV3r8UywHsCbeSyGAPbb5YJ7-_i6sz2E4TWowEBpdsqrPKKpjv1eIPPQTFXXQ8lD3JnJjG1KNbwnPwYo9lUN2Y_xHUA3o7kX0I-BFlt9xu1zdivUaQfFSHKTzC0a9eJ71BheoU9CZjiYWpIxbIsyG1clwvYlP8uMb3PKZelSGFIKt298B_zj3W3HnPldMIJ3-eEkm7nDTJzJnFnE-3iBx4r-N1EkVVIugUaCFcQEwFWlp-wpWDjvfQ-KkKbFzJYluYL7c0kP7UHXi6Zmqk1CMqGgYx_hAXwkz_H8MednNWQFcUX6dX19izE5fgMw38zMSgOtkHc9kf7yxs="
+    },
+    {
+      "name": "필립스 3000 시리즈 무선 전기 주전자",
+      "price": 23710,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=2068932759&itemId=3515436046&vendorItemId=71501561600&traceid=V0-153-4e57f5c60cc75e80&requestid=20261224140227237305057682&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/_57kKppXdvyo0kfA_3aSErs1zpXu2WMGWLiEbjahqZm3XcO2A8j05he7B-eKtHkb_s8FY-qT2K0wTU8VGcfEc8UsR9ukj5AM4GXDOlGnZc4VTzT6LIzrDbPR5BI9YP1xAS8rY3ndG5zlrUK1z9OXdpnLx30uuSvhspBNrhZmS-ldJZJxNbr5HXzh0oy_fJ6un1Bcj2nlXVWhToKUwlj_fC_5Oxh5TTexJglnau-zCGv1n1fVQmmO3d1LkkVD1iiG2Tatcu6vik8x0HTnwkHb_74GlUFcmfyovdR628wzcIQksdGwzq6r2zdgGdCROmVDNSVdEpxMHYIBnX4y9-82GexZjTmpFzPTIUxvtTsA5KLvco8ZWz0d-p6bYkDCd7e06PqzY2Gd2jFWgOPhwr9sBhhqISjo4TM66NTUclZOgabqzNV-1Tz6z4zDkBxeflviZWO6p9Gjo5IlV0yk_S_Dz8HW6LEgGehXhlMhksVXzS3c8KjS0Fxh-m1pt3O4KBhNdsbGeQ5I1tfeho-9BWBDWb15TRUEJ6l6CNUbpP6exz-f4LAnSA66PgAGBQ=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 754,
+    "has_photo": true
+  }
+}
