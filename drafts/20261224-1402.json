@@ -2,7 +2,7 @@
   "id": "20261224-1402",
   "created_at": "2026-12-24T14:02:00.892674+09:00",
   "publish_at": "2026-12-24T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 뉴스엔 가전 소식이 없어 '이거 몰랐네' 흔한 사용 실수: 전기주전자에 물을 남겨 두고 다시 끓이는 습관",
@@ -50,5 +50,9 @@
   "message": {
     "message_id": 754,
     "has_photo": true
-  }
+  },
+  "threads_id": "18140671270679017",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhVJ4-pIOLa",
+  "reply_id": "18087193304370724",
+  "published_at": "2026-12-24T21:01:36.717529+09:00"
 }
