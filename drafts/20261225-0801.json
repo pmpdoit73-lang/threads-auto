@@ -1,0 +1,55 @@
+{
+  "id": "20261225-0801",
+  "created_at": "2026-12-25T08:01:48.526643+09:00",
+  "publish_at": "2026-12-25T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "세탁기 '찬물 세탁' 설정 — 세탁기 온도 글 후속편 (오늘 가전 뉴스 없음)",
+  "angle": "세탁기를 늘 '온수'로 돌려 전기요금을 더 쓰는 습관, 일상 빨래는 찬물·30도로도 충분한 경우가 많다는 점",
+  "category": "살림템·가전",
+  "subject": "세탁기 온수 코스",
+  "hooks": [
+    "세탁기 온수 코스 30년 동안 이렇게 돌렸어… (8/10)",
+    "세탁기 온수 버튼, 나 뭐 한 거지...? (7/10)",
+    "얘들아 와, 세탁기 온도 표시에 이런 뜻이 있었어? (6/10)",
+    "세탁기 온수 코스 원래 기본인 줄 알았는데..? (7/10)",
+    "세탁기 온수 빨래 한 번에 전기 얼마 먹는지 알아? (6/10)"
+  ],
+  "text": "세탁기 온수 코스 30년 동안 이렇게 돌렸어…\n근데 이유 알고 나 좀 놀랐어ㅋㅋ\n온수는 물 데우는 데 전기를 제일 많이 써서\n평소 빨래는 30도로만 돌려도 충분하대\n난 이제 수건 빼고는 30도로 돌려\n너네는 몇 도로 빨아?",
+  "subject_en": "front-loading washing machine control panel with temperature dial (water temperature setting)",
+  "image_prompt": "A front-loading washing machine with its control panel and temperature dial clearly in the center of the frame, in a small apartment laundry room. Shot casually on a phone from standing height, slightly crooked angle, a laundry basket with towels on the floor beside it, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "washing machine temperature dial",
+  "product_keyword": "드럼세탁기 세제",
+  "benchmark_note": "조회 높았던 글의 '30년 동안 이렇게 했어…' 실수담 첫 줄과 '너네는 ~해?' 각자 답하는 질문 마무리, 5~6줄 짧은 구어체 형식을 가져옴",
+  "comment_hook": "빨래할 때 손이 덜 가게 해줄 살림템🧺",
+  "products": [
+    {
+      "name": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
+      "price": 27690,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8687771994&itemId=25222807980&vendorItemId=92219139301&traceid=V0-153-d66fe0e72ec57049&clickBeacon=11d07710-ffee-11f1-8cb3-b8079fef63e6%7E3&requestid=20261225080219079203956369&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/RIRV4RbjVfGU5xU_RKSTGQ5sgfYa93wUIG6U5Jwgq6a4AlghGLN-ARHhiMIaC1zPVMyLiRk9SdwM1SYrwp-9gZRjkdnUqKQ8vTlJC2SAHSDi4jy1t9cHGEv7M__pOa2a9YBqZWSnUu6fg5Pn_12kh4_vPE_1T4A65CP0WIoBZzmPkEt9WIDtUPdkDQVJzQFPGhTOzUFLloPf_gOczc42Jo-GB0_f9KGyhSX110cNvlaGaXQG3Qf5spMmb7uy4gGutmH_2FhX44QS-B-7jehpbzmDZ8rUMd4nppBTI_4UTJj1Pl59qJwFDSJV89-BAttApAZF0Z7Oq0QAA5sB72013fYAKlPA9ARatjy5PTPpkdPPStDUGMwt4c_Qg5PytASmxMsRF-rd2ccKBuxISu8UU9FoAXroio81iuodtI3Ne5ah2F59dEUalEQ5d9S4RRFuEKTYkR15mgV0QvAUFLeUsJ_bKQqR6-NkRwVEthErS2G2ZQtDxzZcCUVbPpVmboyCXq9O_94cGoF75ZbA9f4C0RlBJA=="
+    },
+    {
+      "name": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향, 1개, 100개입",
+      "price": 16300,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8687771994&itemId=25222807981&vendorItemId=92219139295&traceid=V0-153-d66fe0e72ec57049&clickBeacon=11d07710-ffee-11f1-bbe9-94daa6f792da%7E3&requestid=20261225080219079203956369&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/_tw0X7rJToQvIe8O_j9SRAmH3Nt0ofTGVVmcE3v9ueeDwL_3uavOKXRyBiQc99zwLR7EQNZ4bSSuX4K7_z1FVz19KQxURxGR2mHSYQQRA6jx-yVWYCpR-FP1DqeibvyfsCOLHsUboZYIAM7GsRp53PT6SGpM_ejanq4j7phuNwKJkLLh_6TuK5tzuuqX0CKxw7WjfbKVsf_GtB_PkMg20Ksh_Su_gJ5eJ_om2o4iJSimEV0xVZ5kZvEfXSn2CwYNtUYu8YavzrSlxSBsamwwn6dqLKpNIagjCKMy5rNnI-sQuEjHuHU-tOEZX3WYEokkc3oT3ZovRTn5Q1PqZlDDUioexXawE6idKdnx5m-S4fpe4gGzyQouknlJ6sF9_1MHnPlkslq1Wo17HPGvGp3TXso_BT2IhI64-m8qRhzWqP1r8Zu1yCCdcNViTqspdtI9SFSw-OTgsuGym5dYOUznVY6rvcNloYkZxJFhjq_RedLoD9FtKqkAX3T9SMUOgZqsjLy4Wbmcwz_AdqskIcTQYt-2CaMlMHRumA=="
+    },
+    {
+      "name": "액츠 퍼펙트 실내건조 드럼용 프레시 플로럴향 액상세제 본품",
+      "price": 10900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9744236856&itemId=29058637349&vendorItemId=84182349361&traceid=V0-153-96121a1c63f6c893&requestid=20261225080219079203956369&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/1cSOrmTg1qkIedZq1chUo2rJ0g4hG8mghXJB8jyiW-UFM_1CNVygYYJ12WXU0___FyiiHhwqno18L8yDW8_KMk1FNbQymDQa3CIz9hkm02Uyvy1ysH5MU88mAuDL7q46CKYbl5oyFlmYISUq23Im7PeeLWKe7pyZ5UnVYSxPHMNlzL0KukqvuWUfSbB0RJE1AAGYzfbEMocn6uduIm2qlIm2HtZN0CUdCTl0qgpB97Wu1qf9sYmK_f2taOKqffzEHsmBa4ia8qeUKWm06Y4snXJdGkRN-OGkJ_H375T-_mNMmB8ENr6O5x7nLVIE3z7RxkrW3U3RyYWwXpZWgsWhb43qhaPJLh8OeOfmBNwNSonWWJqxPpdkunkDx0ZVveosDSQwPbTVT1BRmluCkNpprZ1Pe4Rf0GHqeIn8FIybvZ6alfark06y1Qx7m_V2-89Msw6KW-QdfRj7L5lcw03zIMXQ4FqSIW_C7jF4ZxJA0-622wIrp4F9P1-LMYyNWr0pL2MvKdJDRzMgkLQ-ARmAZyc="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "coupang",
+  "format": "both",
+  "message": {
+    "message_id": 758,
+    "has_photo": true
+  }
+}

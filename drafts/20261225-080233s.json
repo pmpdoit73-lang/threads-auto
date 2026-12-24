@@ -1,0 +1,96 @@
+{
+  "id": "20261225-080233s",
+  "created_at": "2026-12-25T08:02:33.531680+09:00",
+  "publish_at": "2026-12-25T13:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "코카콜라",
+    "rank": 6,
+    "category": "홈인테리어",
+    "price": 20780.0
+  },
+  "issue": "생활정보: 캔 음료 흔들면 기포가 차서 뿜는 이유와 흘린 음료 부엌 닦는 법",
+  "angle": "캔 콜라를 흔든 뒤 바로 따면 거품이 뿜어져 주방 바닥·싱크대에 끈적이게 묻는 손해, 그리고 당분 묻은 곳을 방치하면 끈적임이 남는 점",
+  "category": "청소·세탁·정리",
+  "subject": "캔 콜라",
+  "subject_en": "small 215ml red Coca-Cola Original Taste aluminum soda can, single can in front of a stack of identical cans",
+  "hooks": [
+    "캔 콜라 따다가 싱크대가 난리 나는 이유가...? (7/10)",
+    "캔 콜라 뿜은 자리 물로만 닦으면 왜 끈적일까? 👀 (8/10)",
+    "캔 콜라 따기 전에 이거 한 번만 하면 되는데... (7/10)",
+    "캔 콜라 흔들었더니 부엌이 이 꼴이 됐네ㅋㅋ (5/10)",
+    "캔 콜라, 따기 전에 톡톡 치면 된다는 얘기 들어봤어? (6/10)"
+  ],
+  "text": "캔 콜라 뿜은 자리 물로만 닦으면 왜 끈적일까? 👀\n흔든 캔은 안에 기포가 가득 차서 따면 확 뿜어.\n따기 전에 캔 옆면을 톡톡 치고 잠깐 기다려 봐.\n이미 흘렸으면 따뜻한 물 적신 행주로 두 번 닦아.\n너네는 콜라 뿜으면 바로 닦아? 나중에 닦아?ㅋㅋ",
+  "image_prompt": "A small red 215ml Coca-Cola Original Taste aluminum can stands in the middle of the frame on a slightly wet kitchen counter next to the sink, with a few cola droplets and a damp dishcloth beside it, more cans of the same kind lined up behind it. Casual phone snapshot taken at home, ordinary kitchen lighting, slightly off-center framing, no people, no text overlays.",
+  "photo_query": "Coca-Cola can kitchen counter",
+  "product_keyword": "코카콜라 215ml 미니캔",
+  "comment_hook": "캔 음료 뿜어도 걱정 없는 주방 필수템🧽",
+  "tone_check": {
+    "ok": false,
+    "reason": "살림 정보 계정 톤에는 맞지만 '코카콜라'라는 브랜드를 본문에 노출하고 있어 규칙 위반이며, 사실 정보도 부정확함: 따뜻한 물로 닦으면 끈적임이 잘 안 빠지는 이유 설명 부족, 캔을 톡톡 치는 방법은 근거가 약하고 '따뜻한 물 행주 두 번 닦기'도 설명 없음. 또 첫 줄이 질문형 열린 고리는 있으나 가전 이름이 아니라 물건 종류 자체라 규칙에 어긋나지는 않지만 정보 근거가 약함."
+  },
+  "products": [
+    {
+      "name": "코카콜라",
+      "price": 20780.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9371774&itemId=29321667772&vendorItemId=96520582666&traceid=V0-113-90293e766f4ba76f&pt=0&slot=6",
+      "image": "https://image4.coupangcdn.com/image/vendor_inventory/705d/8ace179fb5ef0520f401b71af6cd02d9ce2c7d8c7875ec73187672f7c529.png",
+      "rank": 6,
+      "category": "홈인테리어",
+      "rocket": false
+    },
+    {
+      "name": "코카콜라 오리지널 탄산음료",
+      "price": 17300,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9371774&itemId=17294650326&vendorItemId=96075693558&traceid=V0-153-90293e766f4ba76f&requestid=20261225080302219267931395&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/71POwD0G53UTO2vn75yDJIgdyC1_fF1X-1Wj12z8bLADo0coiGvoAS3YmWOQVVGJdhHU--AVz_50hwgcfr9-SblT2-5Cfod11rIoC1I6uZC2IOhFU37gOXKpsAHniXxTBQb0ll0mVE7CbCLVfKM9DjHlrwGLIcTj73qdzzFM5sYRf5_4mHtvyclCR9QbrIyJz9QrSKUQiWKt7fiXjMnr-96D-MFqVAi_XdP60gUQqLicRABYphxmbtzLOEw7hyjATwMhlOoAprN52ht-fs2uUqAMIJ3Ot4er_gjrp8Qe5GaQp21cGwlgQYIqNcB3f9_hGvSw6DzDUXPqlhicMXGyOBG-ih7STPQ0ksFwCqO8uxg-yJk_mCzJmaqGTxsLtd0Iy4AKigZ_9kE7xf2VSDThzu-aJg8-3CwbU4q9ovU4EvlLtGhVU_pV0-XHSPAv2p4z4tm0DOZ1U6V5QhW5tuTpfoCTMVi5SifNBPTkpGcWnbA6PT4nWUHrUkMegjsYKw4lCQ5LNs0qSTLeda2B"
+    },
+    {
+      "name": "코카콜라 오리지널",
+      "price": 7980,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9371774&itemId=24431505382&vendorItemId=96075693499&traceid=V0-153-90293e766f4ba76f&requestid=20261225080302219267931395&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/bhIgkAMRzcttwhBibmNtssox2LqEAL_fSH3juN4to3ToT4uec5Ikc_uO8Egj5E92E6QVazc9S48PqsJtkk4DCZMbL7PoTKfDkIVwCN-8Qn2-lPnRiyKXJ2B2KHsLm_Az2ylvXXEk3W4I6Vm56ODyd2Xu2S4-ui6Aoa1z__Z5LcL3djeX-NtHQ0INCsgITvQ2EHw5Kjw-KRnRoThUPLzMj0vXKm8LF0LSAq43WZNL1Sb_TyN-phtmbEqddY06Pg1KWVaDq7haqjqEQihpp97lOWcinzMBCSuvvIuVCm95mWcQ_PX0cqWJGeXSaXo130rDbeDqWMyyPcCIjEQXPwJUruhxb8B4ih54_vLxNoeGoQaYitVaO6Oj373OTmYsZlqSbNgi-jzaWtYK2Er-lXAw2p0V_W9xuFdScV7oSEwMTNOFeY2LE-lNjNopFDhmvIpWfX0FUx1uO6Je5VA1m87a7cvi5RyH8TgWR5T6XKi6b1LgGRHx7gECSZ6p0r8xQIkJC1aPAKwwoP0Rnpg="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 살림 정보 계정 톤에는 맞지만 '코카콜라'라는 브랜드를 본문에 노출하고 있어 규칙 위반이며, 사실 정보도 부",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHay2lDGd9vDTCwWrbI8RtZfFKmYEAAmAhAALjy2lVZX0dA1EOsyg9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면2: 제미나이 실패",
+      "장면4: Cloudflare 사진 불일치 (하얀 면 행주(구겨진 천 조각)가 싱크대 옆 대리석 조)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHay2lDGd9vDTCwWrbI8RtZfFKmYEAAmAhAALjy2lVZX0dA1EOsyg9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHay2lDBQIAYSxMb5Hya4pmIqpdU0AAqcbaxvjy2lVOI_3ulso_gwBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHay2lDNzzVfpkIlPy2qkmYZx19b4AAqYbaxvjy2lVXhujtXcCGsIBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 762,
+    "has_photo": false
+  }
+}
