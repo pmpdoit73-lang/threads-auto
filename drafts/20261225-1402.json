@@ -2,7 +2,7 @@
   "id": "20261225-1402",
   "created_at": "2026-12-25T14:02:05.555705+09:00",
   "publish_at": "2026-12-25T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 가전 뉴스 없음 → '이거 몰랐네' 숨은 기능: 전기밥솥 뚜껑 말고, 쌀 씻을 때 쓰는 소쿠리(채반) 대신 '냄비 뚜껑 손잡이 옆 작은 구멍' 용도",
@@ -50,5 +50,9 @@
   "message": {
     "message_id": 768,
     "has_photo": true
-  }
+  },
+  "threads_id": "17996137257073152",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhXusczm4Bu",
+  "reply_id": "18109658699456450",
+  "published_at": "2026-12-25T21:01:40.314089+09:00"
 }
