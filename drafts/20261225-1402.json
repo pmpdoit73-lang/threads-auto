@@ -1,0 +1,54 @@
+{
+  "id": "20261225-1402",
+  "created_at": "2026-12-25T14:02:05.555705+09:00",
+  "publish_at": "2026-12-25T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 가전 뉴스 없음 → '이거 몰랐네' 숨은 기능: 전기밥솥 뚜껑 말고, 쌀 씻을 때 쓰는 소쿠리(채반) 대신 '냄비 뚜껑 손잡이 옆 작은 구멍' 용도",
+  "angle": "냄비 뚜껑 옆 작은 구멍을 장식·김 빼는 구멍으로만 알고 있다가 모르고 지나치는 쓰임새",
+  "category": "주방",
+  "subject": "냄비 뚜껑 구멍",
+  "hooks": [
+    "냄비 뚜껑에 작은 구멍 왜 뚫려 있는지 알아..? (8/10)",
+    "30년 살림했는데 냄비 뚜껑 구멍을 이제 알았네... (9/10)",
+    "얘들아 냄비 뚜껑 구멍에 이런 쓰임이 있었어? (7/10)",
+    "냄비 뚜껑 구멍 그냥 장식인 줄 알았는데..? (8/10)",
+    "냄비 뚜껑 구멍, 나 지금까지 뭐 한 거지? (7/10)"
+  ],
+  "text": "30년 살림했는데 냄비 뚜껑 구멍을 이제 알았네...\n그냥 장식인 줄 알았거든ㅋㅋ\n근데 이거 막고 끓이면 김이 안 빠져서 넘치기 쉽대\n난 이제 구멍을 열어 두고 중불로 줄여서 끓여\n너네는 이 구멍 용도 알고 있었어?",
+  "subject_en": "stainless steel cooking pot lid with a small steam vent hole near the handle",
+  "image_prompt": "A stainless steel cooking pot lid with a small steam vent hole near the handle sits front and center on a home kitchen stove, with a little steam rising. Taken casually with a phone in an ordinary Korean home kitchen, slightly uneven framing, natural indoor light, no people, no text, no logos.",
+  "photo_query": "pot lid steam vent",
+  "product_keyword": "스테인리스 냄비 뚜껑 김구멍",
+  "benchmark_note": "첫 줄 열린 고리+말줄임표, 짧게 끊은 줄 나눔, 마지막 'A 알고 있었어?' 열린 질문 형식과 '장식인 줄 알았다'는 틀린 추측 방식만 가져옴",
+  "comment_hook": "냄비 요리할 때 은근 편해지는 소소한 꿀템✨",
+  "products": [
+    {
+      "name": "코멧 코팅 논슬립 옷걸이",
+      "price": 7890,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=256738242&itemId=1073330934&vendorItemId=5565470969&traceid=V0-153-483818bee851b7f1&requestid=20261225140228843074772254&token=31850C%7CGM&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/6nm9wcBw_2M3PHOI6juN8wWbBSF-j71JVArLdj1ZXY0GFOOuUwllPJAzduVQUzRRcAdMYgCm0bXJ8SROjtNO2o2ebJkxdz4SWUGH2BdkVWdfviwCo-ae02ymHMRQuBvCBHtZgJgiQj-BRP6e_hUou7OlqlKU3uzi3fFLXKqqC5bIiE2OuqbNEX-hgei23dXQGJzjaqoghyibIpiNMccLe7Cx85xsOTqLgdLlEV8qMMoifcB54BLy8e2aCBeE50sXmIvOj-IutJjGCRczryS19umzj2qPbIYXmPboHMIfdAnJHsYWzFw78_V6IbP-BY9YBs85dE6qlM88lGeRW9ynlwmOG4BXX1k2t79ubjiS3y7jp7nNvtbYT1LTqmn_ZOOHAI8LbUzt4zp1BBKqx4JLWI3e8-Dj5lZv8V3axvsjo-BD9GLgbb9LPe3vmVZiWpQY0FRDWqfO8KsvyOrPlVmJwvTAcyxSBxtJxEdy5VXbEWBJcy68qmPwe16LXEytWnI_P0esSqsmi7QP_mos"
+    },
+    {
+      "name": "라라밤 프리미엄 스텐 304 설거지 통 8.5L",
+      "price": 32900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9508015532&itemId=28331719940&vendorItemId=95600696526&traceid=V0-153-aed28ad1dc67c868&requestid=20261225140228843074772254&token=31850C%7CGM&pt=0&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/vWp6UPUGKpJmHlktvYG7WurlEflRgqrxozR9u9PzVcWQ68-bMCJgDFbU4JpBGLTbhImkEzuV-inIMHqmqdyLp3uKm9vmkdtw7PPawXMr8w8VqqedYyHljtIHr9rE37Yrnj6NCGVQEsYhlXn1zk90r2PLZeHMaptXP43zyVytQe0VtnvTWCZ7GI_DfA3Da6klYQR8evrEbGpaqM9lpXhpEnJEkS7TggnSpTgjT7XEzxf2DGAtePQ_oGlYhh79i2i3coZtDi_ybmrQTTFL8Pbix3Cd-MPOIFkP8mfu6cU4_mtIW8Ia0pAaOakFslVspTheisDYNpdgiOlSpjpvp3NhT2Dv-6VVckY3sX-YeWWhQTik7XPrESV2M9dKB2-qCSRbaq7qN55u8wZDoPkkJ7G-9IGDqaLZ43ZdXTydgq28gjAHYwaeicpTncuwX6X1a_zdX2BCenB9jiep0Vf113Qn9ZvPsuddGoyNMUslHBS9yarlUmehFks0yjz65SmEU3ai1jWyykNjatr14UWkJm6poyvcrxwo1Kf4ZwbSUgi1lXdE"
+    },
+    {
+      "name": "유리뚜껑 단품 스텐 테두리 냄비 덮개 삼중 인덕션 뚝배기 가마솥용 김빠짐 구멍 본체 별도",
+      "price": 10610,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9867625090&itemId=29558596429&vendorItemId=96231220864&traceid=V0-153-bc1a5523e372e47e&requestid=20261225140228843074772254&token=31850C%7CGM&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/NdbcOKoiJPvZVOK0Nd7RbAZ05T41GJryau4KGMVMWQcuyh5Tm08JKkObKWyBz7TH_vGH1ClHt8F_ctJ-BchtWRG2yoOHN574XyzVIgUDYa5Vqklu8bzIQtJCVjAOx3zntnfE1zkVu_ebJ2sl1rG5KPH56f1MGZ9CnAjwGK4nwChUljtI4HGIMPMNSHad-QW5D42N5cMSti1gCKZENgLET8WbL_XtumhU0sBflXr-q6AoV8pVYPO72v49hNKbjGlO9ZHUNEm6tF0Nj5g8V2xT93MGRKWyvShXYVK7SS2t5aP6wAurJnOexRZL_ZYKO0TE_IKvPlb0I3ipkxARBH0mWMSEt241vsZg33tuKhWACtdauPDYZD1piUwKZgH-2I3m_Crog7YabysX8Q4cELhCMBbBI_PPwItTHb4KRZYDFeZUzSe6yBS--oC8sOTb0nasdbcTsuFiR7Hss8w1NJNwevlzuzX_I7FSoX1BXafeOMXwqg06C4aIGCh2Q-nm9BOyQ6xpCr1RSjxPZDcMjHOfeg8y6-TrCTgIpyU4Pv8xL60="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: TapeWorm) · ⚠️ 검수 불일치: 사진에 '크림색 법랑 냄비(꽃무늬 장식, 스테인리스 테두리 뚜껑 없는 냄비)에서 김이 올라오는 모습'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 768,
+    "has_photo": true
+  }
+}
