@@ -1,0 +1,56 @@
+{
+  "id": "20261226-0802",
+  "created_at": "2026-12-26T08:02:40.742431+09:00",
+  "publish_at": "2026-12-26T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 냉장고 냉동실을 꽉 채워 두는 습관 (세탁기 온도 글 후속편, 냉동실 채움 각도)",
+  "angle": "냉동실은 꽉 채울수록 좋은 줄 알고 가득 넣었다가 냉기가 안 돌아 얼음·성에가 생기고 꺼내기 힘들어지는 손해",
+  "category": "살림템·가전",
+  "subject": "냉동실",
+  "hooks": [
+    "냉동실 30년 동안 이렇게 채웠어... (8/10)",
+    "냉동실 꽉 채우면 좋은 줄 알았는데..? (8/10)",
+    "냉동실 문 열 때마다 나 뭐 한 거지? (6/10)",
+    "얘들아 냉동실 칸마다 채우는 양이 달랐어? (6/10)",
+    "냉동실은 빈 칸 없이 꽉 채워야 전기 아끼는 줄 알았지..? (7/10)"
+  ],
+  "text": "냉동실 30년 동안 이렇게 채웠어...\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n냉동실은 꽉 채워도 좋지만 칸을 막으면\n냉기가 안 돌아서 안쪽이 덜 언대\n난 이제 7~8할만 채우고 앞쪽은 비워 둬\n너네 냉동실은 얼마나 차 있어?ㅋㅋ",
+  "subject_en": "open freezer compartment of a home refrigerator packed with frozen food bags and containers",
+  "image_prompt": "A home refrigerator freezer compartment with the door open, packed tightly with frozen food bags and containers, clearly visible in the center of the frame. Taken casually with a phone in a normal Korean kitchen, slightly crooked angle, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "packed home freezer drawer",
+  "product_keyword": "냉동실 정리 바구니",
+  "benchmark_note": "짜장면 글의 셀프 디스 첫 줄과 말줄임표, 김치통 글의 짧은 동작 순서 문장, 마지막 줄의 사람마다 답이 다른 질문 형식만 가져옴",
+  "comment_hook": "냉동실 정리가 훨씬 편해질 살림템✨",
+  "products": [
+    {
+      "name": "하코리 냉장고 정리 대형 다용도 트레이, 4개, 투명",
+      "price": 18500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8819129406&itemId=28548294711&vendorItemId=95493092119&traceid=V0-153-545c5fa08a441d7a&clickBeacon=56596120-00b7-11f2-b953-63e07f2bd266%7E3&requestid=20261226080302831203951355&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/Q8ds5_qEqJeZX3I4Q_SgHRqq_QESy_8lU0oWwNfFiR6RSgzRdnNhLVvnCmFnLHu4_ShjC-f1_frX1tDvqfODNgPQUZrTuqqgFLcaoaLe5eI8k8azeBtRiIwKOlOdhV817JTJ4wh-Co6Y_K_JZ_n_Aps3m_EvmbP8jvVsesF6O7UusBtJZI64oi2iiy5b-7ipJ8rXiBRWgTEwVZWI7MZpOymSuqx7WPXB5sfexmXGYOMOohDUiqMt-E_Jxb35rnfYOAX6GSrJcN_gFfgTQ8JL2gWphjHaEqXYh5km_T0-EvXO1C0R1eZhzmd1DL5fxTlzeIOZPUvf5__O5M_2LpnOgT8eCXLwDjl0ybfImeJUfNc7VYDMMdMfcZBwUxSUFM1MzV7HuNaSngzv2_7nl-BNjXWQGRNyX6HvFMnMmN-0FQ6VYBssY_IqzaD6bnUlfzqjm1oo7TuF__JnZobJjONbOJODtsuLg9AZxLtKYblgJ_lsT9-8oED7TJ8jvmNIHDqwDy46VDNKGJkGcZ6Fy2pStqLMesqR3chQ"
+    },
+    {
+      "name": "존글로벌 다용도 보관함, 4개, 투명",
+      "price": 7990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9174369730&itemId=27631955826&vendorItemId=94044785569&traceid=V0-153-2bcadb510196d7ad&clickBeacon=56596120-00b7-11f2-bf58-a1bdfa8c1273%7E3&requestid=20261226080302831203951355&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/AM2LNGzwaiom7I6lAKncWpKR2OnzYqdE1PA6DTKEf05V77umV50uVOWE4pr09gVH-57og4AK5SSYgCIYmMai4RgMFgsTjl7pWtWXQXaXl4xRiiyovZAC92P70S4iPmeCrLl5wb1gh0lHflIkl8ijzUWUqGx1wA8E8gm0d_fsuiy4aGmGZwG3HX-2YGO6MwgaJz-QMGw0yx1JNKyhE3NVZLudQA7ZspPG1ZRpFTq3vssarmxJAumshBAi1cbodpkSSqZaA8Oh6TEXqy5slFVY1uNB7qyO-1sBNy9jIX5CFKEYUY-61FmzQ90T82vrelHjMkv6criaf2L9QHCaZ91rfsUj5e0ovZyokKvNH9k5nAp4V-7x0P2XN3kAqbg_u9sG7EK7Uk5R0gH6vFtGheU9mMrcD4s_VSvk0bZHRx-eYHtF2TWcSQJICVoK3AZYM5S37PH8yoZ0xxOdqybE9hZrCan2OqG9L22XAZkoh2WasPEUC-GZFfaUwCY9PCXtNiGdosydYPcY1kA="
+    },
+    {
+      "name": "냉동실 정리 바구니 아이스크림 수납 냉동고 바스켓 표준형 초강력 하중 길이 31CM",
+      "price": 15900.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9565957118&itemId=28549129715&vendorItemId=95671934773&traceid=V0-153-1096f662665ef822&requestid=20261226080302831203951355&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/c8jcu8vtP-5HAetDc4WkFT61SBSWHOALbFoHx9epC7dmv7dX_VjsHPSX93dWm99fdwQaxksJhMvDKbV0fkUCo5jKZnU6obajhi9WACGPx0svi4iG-5qd3B94ohOxegjfXgEihKRNpJEDqkt985snmeQ0EXG7ayi-ULPdHplt76Cn6WryhQJsKALA1pux1TZZcJxRrb_dg3FYAGAww447azIfLPXbh0v3bFCd20oH6v3Gypu0qB5r7PVSrEtxgPpcfc-9S5FYErhD2bcqKPNtjZazDQAPWT5ywfyASCHfO7o3lFSsLp0mrIGHUFczyUtrkkF_8YQEOHDELGgX2KL51eafXTpPfg3encU_X35Sa9jj2GyZe8A11Nzcd8kMpgH1FW_Qj98DA-JRgO9R24fxyXL1xL2fWs51-pIY7J2zxUBffxq9A85zYJBSi6LZLLkY13CpDfbEIT4oRhNPwIK4vIvQKiLjnR5WMMYHtZ7n8tyhdKz61O8Dj55GUmVxA72mr6AJ84ZYrDhXWrbh2bmdTLvPKkV6KxYWcHhg79z1NaMTYTw="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: thAnh nguyễn) · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "coupang",
+  "format": "photo",
+  "link_warning": "쿠팡 상품 '하코리 냉장고 정리 대형 다용도 트레이, 4개, 투명'이(가) 글 품목과 아예 동떨어져 링크 차단",
+  "message": {
+    "message_id": 775,
+    "has_photo": true
+  }
+}
