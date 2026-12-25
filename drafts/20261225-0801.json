@@ -2,7 +2,7 @@
   "id": "20261225-0801",
   "created_at": "2026-12-25T08:01:48.526643+09:00",
   "publish_at": "2026-12-25T11:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": true,
   "issue": "세탁기 '찬물 세탁' 설정 — 세탁기 온도 글 후속편 (오늘 가전 뉴스 없음)",
@@ -51,5 +51,10 @@
   "message": {
     "message_id": 758,
     "has_photo": true
-  }
+  },
+  "threads_id": "18362635285265683",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhWqAtDICZU",
+  "reply_id": "18390872761228569",
+  "reply_source": "coupang",
+  "published_at": "2026-12-25T11:01:36.031105+09:00"
 }
