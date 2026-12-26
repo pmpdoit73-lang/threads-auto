@@ -1,0 +1,54 @@
+{
+  "id": "20261226-1401",
+  "created_at": "2026-12-26T14:01:06.428641+09:00",
+  "publish_at": "2026-12-26T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 가전 뉴스 없음 → '이거 몰랐네' 흔한 사용 실수: 도마 말고 — 국수·채소 삶은 뒤 뜨거운 스텐 냄비를 찬물에 바로 담그는 습관 대신, 스텐 텀블러 뚜껑 고무패킹을 빼서 닦지 않는 습관",
+  "angle": "스텐 텀블러 뚜껑 고무패킹을 빼 보지 않고 몇 달씩 쓰면 그 틈에 음료 찌꺼기·냄새가 낀다는 걸 모르는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "텀블러 뚜껑",
+  "hooks": [
+    "텀블러 뚜껑 안쪽 이 동그란 거 빠지는 거였어...? (9/10)",
+    "텀블러 3년 썼는데 나 뭐 한 거지? (8/10)",
+    "얘들아 와, 텀블러 뚜껑에 이런 게 있었어? (7/10)",
+    "텀블러 뚜껑 고무 원래 안 빼는 줄 알았는데..? (8/10)",
+    "텀블러 뚜껑 냄새, 씻어도 안 가는 이유 (6/10)"
+  ],
+  "text": "텀블러 뚜껑 안쪽 동그란 고무, 빠지는 거였어...?\n3년 쓰고 처음 알았네 나 뭐 한 거지ㅋㅋ\n씻어도 쿰쿰했던 게 그 틈에 낀 찌꺼기 때문이래\n난 이제 일주일에 한 번 빼서 따로 닦고 말려\n이거 원래 장식인 줄 알았는데 나만 몰랐어?",
+  "subject_en": "stainless steel tumbler lid with removable silicone sealing gasket ring",
+  "image_prompt": "A stainless steel tumbler lid with a removable silicone sealing gasket ring pulled out and lying beside it, clearly in the center of the frame, on a kitchen counter next to a sink with a dish towel. Looks like a casual smartphone photo taken at home, slightly off-center, natural indoor lighting, no people, no text, no logos.",
+  "photo_query": "tumbler lid silicone gasket",
+  "product_keyword": "텀블러 뚜껑 패킹 세척 솔",
+  "benchmark_note": "짜장면 글의 '나 뭐 한 거지?' 셀프 디스 첫 줄과, 틀린 추측('장식인 줄 알았는데')으로 끝내 정정 댓글을 부르는 방식을 가져옴",
+  "comment_hook": "텀블러 틈새 냄새 잡는 데 도움될 템✨",
+  "products": [
+    {
+      "name": "오에누 텀블러 뚜껑 틈새 물병 컵 패킹 세척솔 다용도 3in1 2개입, 1세트, 화이트+오렌지",
+      "price": 7500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9695890513&itemId=29001480653&vendorItemId=95929934736&traceid=V0-153-0bf27b18e0ec5f4e&clickBeacon=6a50b200-00e9-11f2-95c8-bfa4cd53e9e7%7E3&requestid=20261226140131224203958241&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/YCsfS75dnNTYObXyYJAU-e6wRmBHtlZJq43TbDiXhMk70ONHSccZTgRVlUX8UaHbSkCEbXN6limkx6UjBjCiUee7fzF714PCwvxBfKNzSH2n9zHFSf6_oewWh4nOPIIndx_wCNBpgB_yHDnOudqrvLs22G51tXlUcnExUjzgmp2u3nA8xUqdZ7mHZBKR2nHfmSyE55B331PIA8x9x3W_hpPxYLdDA8FkpNnhbhFSPn0vUZrF2--CrKjAvjWR_O8_nxuLKaAJHF_NsfCXIEHekilifStNMRd8EkR2Pj7V9GyizxGdfDjZBDA8mLSKofO5f7ar7qwc1nDV_0_teegpYT9qHgNx7jx8srHzqhbAK8q5teSI2w34z6t0DKX2yzubn2v9LytZOuiXAx6aY5myrOJeBQdP09A8_n3dUqLke0IgXya0UpP4NJZBVNN1HMj65LRz2dOT10yskpNCi64hfVitvFwZVI3Vm1TKlJoeb4MWOAQNDUjcjUeYUjKlcY3H5OdhwKfgSSp4agSL4NH7mXCPVBZ1eAoeuwOC27XBKft8082JM9nCWxKctb4="
+    },
+    {
+      "name": "다온 4in1 접이식 다용도 물병 세척솔 텀블러 빨대 컵뚜껑 패킹 틈새 청소 브러시, 화이트, 1개",
+      "price": 9900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9782908018&itemId=29288535703&vendorItemId=96168967261&traceid=V0-153-47a11fad03caa6b8&clickBeacon=6a50b200-00e9-11f2-a625-c2a6fdb4e789%7E3&requestid=20261226140131224203958241&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/8zzkSqpf2tdkSwRT8zfAU93qFb4JMVymxiq6gw4toJ3GSKeSzFrYNRes2QZ10M6AI_I61eY8ep01iZSPvsTp9lODxUbburuLTBbDmjW6vBi1ybedrLktH9osUGoNUfK3wQ81ihBp8TOCkx9thiXw06_fLd1VmYlco0oFuHDiZxM_FyMEsXjxZn763WG6usc80HSYDOEiRAbZgQOn5nnvEpx-JpLSJ3ioXuntK6wWppXT2xuf7S-0ClMub2fcV4yIcPefRgyxKrepscdh2PRFOL223vfMbi7JgO0_NdBwc0mYbAfbD_aIxlsP1ptES2zH34CC4rlPEn22EtDrpCI5re2WhCMeEPvGXxEnVIA51w2KvyO5fH24evqhhxjBuwrNcjibZbu1u6SP09JWmwW7j45xQho6LucejcQjSbxMA4splLv8ldX0VWaEHoiDO2cgRik-wCIAPFegz9BXVdhoSS6pSmm7RDCmLogrYp3lsx3N0UIcJ8tHcYYXpxv7zEDjCkEmncMYSNZOAem9yqoheVj2_GOALsKwzkE="
+    },
+    {
+      "name": "물병 세척솔 4 in 1 접이식 다용도 텀블러 컵뚜껑 고무패킹 틈새 청소솔",
+      "price": 23800.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9877100884&itemId=29591824876&vendorItemId=96495650347&traceid=V0-153-df6b17b6b622660e&requestid=20261226140131224203958241&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/1mz3xdSzO-DrVyMZ1r8IqDskfLt9V9H9dvBHoqNgB4c0Fb3RjJTw0TRLRpvWmuMTkY5E8xzzhVYuIUW3cLmSybevwqJjM9LbhpLiNySjc5iGwblhL0StQGWWJY28tw2xFvT94iXyh-LeVOrCmyORj9Z3cerLFQas_Y220Jk5gXJzrR8aqRAxm7bbvfoZYOa6shs5tjSYphoIwlbeC4OYfKF1JMBmpgSqe0GNSammp2NStT5AyoIe3qivJfZFXcRH6iFoa9_RZmLDyO__t6vpdk9ZczV1DEOxME9uy85bjpvH7887dchKugEvbLfnAaI4h9vhEXZtPh1BbYxEDiSogb99YjFLJ8ESAPoM7L-5lV1bxaBlR2XhrshB5g6A6W4vzQcQrTWzZLNJZTfhoAaLQdaC_ECSncZF87H7nADP2A-IDZAg_QzhHHc2qEiMzz4lsjW_RhwDBNZl7g236r2XptMj6hxcUvmEFEfFh_gVUflTiElaHb4E9yIwiu59c3Tx9PzinsGdP7gTNPBh7mpzlAaTMcwK_Zdo_YBEXtQPFKUgB0Qn"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 777,
+    "has_photo": true
+  }
+}
