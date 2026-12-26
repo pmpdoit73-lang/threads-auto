@@ -1,0 +1,55 @@
+{
+  "id": "20261227-0801",
+  "created_at": "2026-12-27T08:01:08.168602+09:00",
+  "publish_at": "2026-12-27T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 에어컨 아닌 — 밥솥 '보온' 상태로 밥을 하루 종일 두는 습관 (세탁기 온도 글 후속편, 보온 시간 각도)",
+  "angle": "전기밥솥 보온을 하루 종일 켜 두면 밥이 누렇게 변하고 전기도 계속 쓰는 손해",
+  "category": "주방",
+  "subject": "전기밥솥",
+  "hooks": [
+    "전기밥솥 보온 30년 동안 이렇게 눌러 뒀어…(9/10)",
+    "전기밥솥 밥이 왜 누래지지? 나만 그래?(6/10)",
+    "전기밥솥 보온 버튼 장식인 줄 알았는데..?(6/10)",
+    "30년 살림했는데 전기밥솥 보온을 이러고 있었네...(8/10)",
+    "와 전기밥솥에 밥 얼려두는 이유가 있었어?(5/10)"
+  ],
+  "text": "전기밥솥 보온 30년 동안 이렇게 눌러 뒀어…\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n보온으로 반나절 넘게 두면 밥이 누렇게 마르고 전기도 계속 먹는대\n난 이제 먹을 만큼만 덜고 나머지는 식혀서 소분해 냉동해\n너네는 밥 한 번 하면 보온 몇 시간 둬?ㅋㅋ",
+  "subject_en": "electric rice cooker in keep-warm mode with cooked rice inside (home countertop rice cooker)",
+  "image_prompt": "An electric rice cooker is clearly visible in the center of the frame with its lid open, showing cooked rice slightly yellowed at the edges, on a kitchen counter at home. Casual phone snapshot, slightly off-center framing, normal indoor kitchen lighting, a rice scoop resting beside it, no people, no text, no logos.",
+  "photo_query": "electric rice cooker rice",
+  "product_keyword": "밥 소분 냉동 용기",
+  "benchmark_note": "내 계정 고조회 대박 공식(세탁기 온도 글)의 '물건+버튼 30년 동안 이렇게…' 실수담 첫 줄과 '너네는 ~해?ㅋㅋ' 각자 답하는 마지막 질문 형식을 가져옴",
+  "comment_hook": "남은 밥 소분해 두면 편한 살림템🍚",
+  "products": [
+    {
+      "name": "하늬홈 간편한끼 전자레인지 냉동밥 용기, 320ml, 10개",
+      "price": 31900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9743071260&itemId=29163805085&vendorItemId=96085850539&traceid=V0-153-c9f826b6e5e43800&clickBeacon=47a89960-0180-11f2-bd6c-27851c8e5b44%7E3&requestid=20261227080127042204056926&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/37LeYGGx9JWw8y5f345WbD-cyi5XtCyF_rgqv_6qUdA9ReBUo7_Mei-wbf6Qr-ZJxYy5Lru7tbEgtcySCm4lanPtzpAofDKj1OtEph4sMhGhPTWw8RrTgQWUiM54ysIuwoRvJax_uh2KklGGLGNaFqs4yA53pelDhPtsDtdrh2qnYdXbgI8gsqxdP5GrIyzgudzgtdX0EW9KyP5KOvDgRqGm-yV0CFQEyg2UWeHb_8XK5jE4L2uNLG0iiAqrPUhPZOIsK51eM-4HUvmwPEn05_5HKAc3IlhyK1RIp1ntHnHA92ckCEo-FfpCsiUl_YKDk8aR_ZJ3Dk07uDx7RsxxuWE2IGEIiw6PFLEPwGswx1DOVnsrlU50x9MS0n-AioHVSYciseJRzcsone9nO75tZOR9j5Fqc52BU2-H0x2A0_6_QJI8Pwu6O5LHeawdvWYg5HpqbQvVwPQauhbP1tT4aByBsbliO_TS0gvYN0q84L74qazyNIzEEE4hGctShqPYgItadEkZy-8g1adg2YfXtaZAOjsfeTxoBA=="
+    },
+    {
+      "name": "오컴멀 국내산 갓반 전자렌지 용기 환경호르몬 불검출 젖병소재 냉동밥, 10개, 갓반세트",
+      "price": 13900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9288768123&itemId=27508428066&vendorItemId=94473674152&traceid=V0-153-be96fdda5bcb76a3&clickBeacon=47a8c070-0180-11f2-86cc-7720f0787e60%7E3&requestid=20261227080127042204056926&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/vID3qU460WHpt9OlvJjXmB8CoPYFKSCNoztrO9sWXQdHXffZORQVEfae57MjGD3uUvVc6fNoUGRKIQIo80s-KkZPTJCBy9nmZHDsBGrTHKuaa5t7UkFW31SvgraC9kvPEufBNZk76eDkyS5qTRgR9UZIZNdwhpB_5dR90oLW-upWd6FiyMd0blw0hqctEQz5LcReYidYvADC44GF5OWZCrH7GYQJ3Py8j6LbH7jqoKVO7qxGuvwkl7iT5ExjIXCQNLu7CNMtFrnrRS40e7S1Tg5rH-RWqHpyUs7-VZOIh100lHjUlVWlS_aog3xbadQBQQd2D7sSpg4fu9cE2rHXSrILYmOjG2YrqlyqKC4uKR7hpfrwureQmtj-otgrOpfuujetLBAhdBqiho1FbWS3SPYl686aZQA-ZECg9IU-KDZ_EBhGy265MQYfj0Ew_AptNx7ltuxi1SX8otVAZfgvukX7ZUVXE2gQMz47hBh_d6yRJTJnpzH7NBju3cQcMteHxGjaStOwd_ipiCL4UlTs14g3RuxFRMt5"
+    },
+    {
+      "name": "락앤락 바로한끼 밥용기 세트 라이트",
+      "price": 21000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8080894932&itemId=22930196101&vendorItemId=89964573287&traceid=V0-153-d4333a3796384b21&requestid=20261227080127042204056926&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/uZxufZblhuH06c-LuTh3O7U-fsCGS8toFzvzCSwoeIiMbwXfjkig9NeMKI61Sy5zTP_81h4pdmHoyQk9wJ_fLm1rsN3EanOQCat3F3xw0gJFZszu9CdXBYSoWPjFkrKW358inCLSVKv-eelQX0CtSxHfZNtm9hwiWlSGtblk43aXtBY5WQDdy67aPhzkLDDk00mYAEN-ZwMJx6GfTtWOT4kEP1LAxcHqvdXG79zrXoLhydoTUe44eoCq9_C7xyM2LpciU25_9wlAlucxZ35OvyD7lCKYipYIxFOGSykreId9_c6eK2V6WrvZTlA4fvYof3BTHcgVAqfdG2FdCDsztvqHjtuorqkcUvXeZ-7tAqvITeruwTieay3S0-d0FqvOKoukzXurtYsSXeCS9ym-WlIc9HxCd7T622IWjkZEpZ5Q5ymfDiYgrksZQCZDTLMzZf-S64SNuZ-ZKSdvM9Vq09xTPAb9EdJZrN-IgIwPdtuhmTEuwgRhe7JPqbvwMZtfuimYYJWI5NfTvs8wU3ts5a8T1w=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "coupang",
+  "format": "both",
+  "message": {
+    "message_id": 781,
+    "has_photo": true
+  }
+}
