@@ -2,7 +2,7 @@
   "id": "20261226-1401",
   "created_at": "2026-12-26T14:01:06.428641+09:00",
   "publish_at": "2026-12-26T21:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 가전 뉴스 없음 → '이거 몰랐네' 흔한 사용 실수: 도마 말고 — 국수·채소 삶은 뒤 뜨거운 스텐 냄비를 찬물에 바로 담그는 습관 대신, 스텐 텀블러 뚜껑 고무패킹을 빼서 닦지 않는 습관",
@@ -50,5 +50,9 @@
   "message": {
     "message_id": 777,
     "has_photo": true
-  }
+  },
+  "threads_id": "18108501320454689",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhaTeWmleQn",
+  "reply_id": "17917144650570377",
+  "published_at": "2026-12-26T21:01:33.898323+09:00"
 }
