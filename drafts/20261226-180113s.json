@@ -1,0 +1,87 @@
+{
+  "id": "20261226-180113s",
+  "created_at": "2026-12-26T18:01:13.928468+09:00",
+  "publish_at": "2026-12-26T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "스카치브라이트 베이직 제로 스크래치 스펀지 수세미",
+    "rank": 19,
+    "category": "주방용품",
+    "price": 10100.0
+  },
+  "issue": "생활정보: 설거지 수세미 거품이 안 나고 그릇에 미세한 긁힘 자국이 남을 때, 코팅·유리·스텐 그릇엔 부드러운 면 스펀지로 구분해 쓰기",
+  "angle": "거친 면 수세미로 코팅팬·유리컵을 문질러 흠집이 생기는데도 모르고 쓰는 손해",
+  "category": "청소·세탁·정리",
+  "subject": "설거지 수세미",
+  "subject_en": "two-layer kitchen dish sponge with soft cyan foam on one side and dark blue non-scratch scouring pad on the other, in a green package of 8",
+  "hooks": [
+    "설거지 수세미 이 면으로 코팅팬 닦았더니..? (7/10)",
+    "설거지 수세미 파란 면 어디까지 문질러 봤어? (7/10)",
+    "30년 설거지했는데 수세미 한 면이 따로 있었네... (8/10)",
+    "수세미 뒷면 색이 다른 이유, 나만 몰랐어? (6/10)",
+    "설거지 수세미 때문에 팬이 하얗게 긁혔네... (8/10)"
+  ],
+  "text": "30년 설거지했는데 수세미 한 면이 따로 있었네...\n근데 그릇이 왜 뿌옇게 변했나 했거든\n코팅팬이랑 유리컵은 파란 거친 면 말고\n부드러운 면으로만 살살 닦으면 흠집이 덜해\n수세미 면 구분 없이 막 쓰는 사람 나만 아니지?ㅋㅋ",
+  "image_prompt": "A two-layer kitchen dish sponge with a cyan soft foam side and a dark blue scouring pad side sits in the middle of the frame, lying on the edge of a home kitchen sink next to a non-stick frying pan and a drinking glass with some soap suds. Ordinary casual phone snapshot taken at home, slightly off-center framing, normal indoor kitchen lighting, no people, no text, no logos.",
+  "photo_query": "dish sponge kitchen sink",
+  "product_keyword": "스카치브라이트 제로 스크래치 스펀지 수세미",
+  "comment_hook": "설거지 수세미 면 구분해서 쓰기 편해지는 템🧽",
+  "tone_check": {
+    "ok": true,
+    "reason": "광고 문구나 구매 유도 없이 살림 정보 위주이고, 셀프 디스 고백과 열린 질문으로 끝나 계정 성격에 맞다. 다만 '30년 설거지'는 프로필 캐릭터 설정이라 허용 범위지만, 파란 면과 부드러운 면을 구분하는 내용은 제품 설명서 수준의 사실 정보라 과장 없이 쓰였다."
+  },
+  "products": [
+    {
+      "name": "스카치브라이트 베이직 제로 스크래치 스펀지 수세미",
+      "price": 10100.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=2140167813&itemId=3634663228&vendorItemId=71620215807&traceid=V0-113-40431b1b2f9f1a99&pt=0&slot=19",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/374857959409947-07e13cd2-bf10-4480-81b1-e7c748917fa7.jpg",
+      "rank": 19,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "스카치브라이트 베이직 제로 스크래치 스펀지 수세미",
+      "price": 10100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=2140167813&itemId=3634663228&vendorItemId=71620215807&traceid=V0-153-40431b1b2f9f1a99&requestid=20261226180127550037991153&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/bIQzFXI8o78TV4pBbNdQfAq3LfSpyIAAQWcXM8Za53SZsqQInAcXMY8gbhfNNt8uOY28v8mRUU4QqDIKJPE_gVrXaCSpWaeLTQzIfnQD6Srb7dtZAG-3oHvkpdcqCXJ4BZMwDFMNzfle5eSnBBXqfWKWbqdkcFyX_x0TZEiH_FbB7-sCvAXu2xPMr6S7N9mKuKh8GSbMEeifkCbqngpMzP2oMOmu7iRnEDb-5MhmmINjz6XWk_jb6mwsEiSVuq0bIP7VagzXMK9XQhJXRKmwq2fDQR_mW0g0qk_bLMbW7CQBoufvbJyCsXQf8ZLRpRQA6fgl53WEJJVSp-oeUsAfemBKVWRQXKmtBHDYvdwAyw-fSWPPlKbKyG1MHp1Zcpmlko2IIWq7w8nC7TL2dt8djwdYgeDTfxpvY_tRM7QU_Z2VxeR-NJpIh7tf0xRs0cBKi1-EAYRmXnnJx3J3MPmhgklkgBaQnjrwPbtaRFYOQCIjnZTGmRL8E0gao_1isV3Q8AOvJ_jZLAwMe3caQ6C9p4LBzQ=="
+    },
+    {
+      "name": "[3M] 음식물이 끼지않는 제로스크래치 도트수세미 2+1입, 2개, 3개입",
+      "price": 7610,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=1642707644&itemId=8940035456&vendorItemId=76226594203&traceid=V0-153-c66a4bea17cb01f5&clickBeacon=ef3008b0-010a-11f2-a3e2-2ee3fb06cd54%7E3&requestid=20261226180127550037991153&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/-itGOldsW5ICGVyl-sAabeEJA9c1eqQH2EkSeIOTMxx3E7A_WqW1reEqGlzH65-oFF_bV83mOCMq7ZQRZZxq4A82giir8tJ42A1SNV4EwFNPm3blTCCSeKJ1J8FI6IHtOX69b-N_x6gMniN5Kim8L0N4EREZ5vZg8uZW8jsvYVeoqTZkcluFynVXZTR_rOAlQZ8jds2zfim2kzHINo5RPgI81JuThebpCcAfs_VAp-SiIa7tzdOAfHT-In7tUVyBoT0UpuC7OF-l_xpn-JzQ20dphMLdym6h_Gfs1M5uHbLDNu5KR97u0bjIc5nVoR9l14OQ_oKqPe5p9vYImzEHSVgKeaZLDrIBe73PDvT25lDoB4pPGVIqaAKsYOfgHnC_68hhfTIp_WfnDhYVwOJfOk2g1KwGg451g774kN1Z7-7LUA8PcOA9zq8yyFOWeklwKm07ofazxTLJS6RAwvZSkDyciTkgxBW254PwE_B82XdYzN6jU0eKlRH7yuvy9GKLpm9BuHGBsG1PSJou5eNu3LWcpopGlkt2l72uvjv7BYj1h6i-NSNcndo9bfVKmQMWpOm6c5YRjHv5-w=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ✅ 통과",
+  "link_source": "toss",
+  "toss_links": [
+    {
+      "name": "디어커스 원데이 수세미 에코컷, 그레이, 100매, 6팩",
+      "url": "https://toss.shopping/_m/VObsJ99t",
+      "keywords": [
+        "수세미",
+        "설거지",
+        "냄비",
+        "스텐",
+        "주방",
+        "세척",
+        "기름",
+        "프라이팬",
+        "식기"
+      ],
+      "uses": 0
+    }
+  ],
+  "format": "both",
+  "error": "상품 영상은 실패해서 사진 글로 올라가요: ('Connection aborted.', TimeoutError('The write operation timed out'))",
+  "message": {
+    "message_id": 779,
+    "has_photo": true
+  }
+}
