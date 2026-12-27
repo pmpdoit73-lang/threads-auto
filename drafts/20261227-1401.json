@@ -1,0 +1,54 @@
+{
+  "id": "20261227-1401",
+  "created_at": "2026-12-27T14:01:06.904224+09:00",
+  "publish_at": "2026-12-27T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시 (계기만 참고) → 생활정보: 전기 주전자·냄비 말고 '전자레인지 회전판 없이 돌려도 되나' 대신, 주방 '계량스푼' 한 스푼 용량",
+  "angle": "계량스푼 큰술·작은술 용량 몰라서 눈대중으로 간 맞추다 짜게 만드는 손해",
+  "category": "주방",
+  "subject": "계량스푼",
+  "hooks": [
+    "계량스푼 큰 거 작은 거 나 거꾸로 쓰고 있었네...(8/10)",
+    "계량스푼 안 쓰고 30년 눈대중 했는데 이게 맞아..?(7/10)",
+    "계량스푼 큰술이 몇 ml인지 아는 사람?(8/10)",
+    "얘들아 와, 계량스푼에 이런 용량 차이가 있었어?(7/10)",
+    "계량스푼 큰술이랑 작은술 같은 건 줄 알았는데..?(9/10)"
+  ],
+  "text": "계량스푼 큰술이랑 작은술 같은 건 줄 알았는데..?\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n큰술은 15ml, 작은술은 5ml라 3배 차이래\n난 이제 간장 한 큰술 넣을 땐 큰 쪽으로 딱 맞춰\n너네는 아직도 밥숟가락으로 재?ㅋㅋ",
+  "subject_en": "stainless steel measuring spoon set (tablespoon and teaspoon) lying on a kitchen counter",
+  "image_prompt": "A stainless steel measuring spoon set with a larger tablespoon and a smaller teaspoon is clearly visible in the center of the frame, lying on a home kitchen counter next to a small bottle of soy sauce. Casual snapshot taken with a phone at home, slightly crooked angle, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "measuring spoons tablespoon teaspoon",
+  "product_keyword": "계량스푼 세트",
+  "benchmark_note": "조회 3.5만 김치통 글의 의문형 첫 줄과 동작 순서 나열, 두 갈래 질문 마무리 + 내 글 높은 글의 '근데 이유 듣고 놀랐어ㅋㅋ' 둘째 줄 흐름만 가져옴",
+  "comment_hook": "간 맞추기 실패 줄여줄 주방 꿀템✨",
+  "products": [
+    {
+      "name": "인글로우 스테인리스 주방 베이킹 계량 스푼 5종 세트, 1개",
+      "price": 5400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8705839203&itemId=25282352513&vendorItemId=92277909192&traceid=V0-153-d6c42f90e6c643b2&clickBeacon=9aaca980-01b2-11f2-a741-df8f397e6080%7E3&requestid=20261227140141180112957777&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/coSRoCCGpGb2yUxNcqUXEpTgDqd_9p7KO348ndmpOEp2Eswu17ByLRO7GmdMIixbCm78rC69TEyWKnmy2pCuCglFBtf__6yJpau4h85463nrmMZawvurqSU8rdksEQbaMMZEkd0UfpXrYUf-9aI_0Ed_dbez9GVWn0MuGGj1Ym_qetUyuzByI5lvwzDS1kKAzp4l8NBNhxRI_KCqXhNFeggjN8llE2DRW4YjrkA_UmtH3TAZ79he8j1Gwnj2Yvd4x_-UqtnEk1BBK5ShJiVqirMmeKIuVpagZ2QAHbeNxrXYi6E-CbkavWys13iv2yixKCRpsALcrFqAtJTahNFW8vbjDSS7NLGKskbt_4LCjhXUYVBmmVOBfa0mp0f2hN5P0U-hy8fbLUjpL8V5YwfFduRpqVGoaUV5i6PCyGdKuYaJbZUNuzPuE5oZGQc--UsTkDHrPLg-bcZj_lQFUHhBzZrsHKXB-rLQjTBOpY9OXVZizntcXQbIf356xhPjoEoFiHuDoe5T-pcr"
+    },
+    {
+      "name": "인글로우 스테인리스 주방 베이킹 계량 스푼 세트, 1세트",
+      "price": 6500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8686543673&itemId=25217661600&vendorItemId=92214071764&traceid=V0-153-4f52b83c8b14c6ce&clickBeacon=9aaca980-01b2-11f2-ab29-08eddc231fae%7E3&requestid=20261227140141180112957777&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/l30AHt2eX4xm2Sgyl4LAMHYOSVzI7I0enST_joSzOAAs4HDrd1Xr60ZYqiIV65sk4oLuPM7EmL1gUNuhMer4EJUHgB0o7tydzmJ5aUxwHStaJ4ghH4tY47wcpsXtKwO--98kV4315lWNHY3o2P9qMakSglvdFz7xfUXSKJLmepNqQ0hfmhhsXf0DndkMGVZX-VcO8GBfE_vqiCZ9t53ZlcWIWWMeuFa5Mp4frZbWO3of1GFgnw_nHBv3eHzTYTJIxSfpJd1ITyU7ASVgvl24AA0kuLHkGcD8QVg6gN4LnAPfPPcNJcezEJ5U5oKnJZOhyqfiuBlkmrvArONY-0VEh5tbyaOfQo4D6boQeScde9s8X7igdCw6BbRbfJOP9F6bfkEjE7nthATOHH6HF4Ws6A8BDKpAyv3__nXphRcvDOQkAbxZFRiggVdGNjpGe-_u0SdS8PEegfBiYVuLQ6gkz5ekw1brrxnnFkjZoKaP3fwBEEe_FJGDBIGMKqwnp0xxO_IZhF6DciQ="
+    },
+    {
+      "name": "이홈베이킹 스텐 계량 스푼 4종 세트",
+      "price": 3550,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=5387722235&itemId=8024252938&vendorItemId=75312944289&traceid=V0-153-b7472c0187a29b6f&requestid=20261227140141180112957777&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/Ohk4FZrHdYf7fly6Ov9KBzi_dix26RUsJCbHcrrPgMUIg0fMIGoe402lAeJK96JpDgFuluGznTuhhcPG8PwsiVt9aWYelWZ71abOawDHgI4x3WHzsXYugtzmyBvnpnKQfI5oxKwO5VBcgFsinLBfDZtX3IjeyBB8shnCISI1D-c4z1FYpcOrZ-3EjGmTJ2c-tmYUBr1NsN1AL4UEssQ2ntRDGwNNxhX8l-KYyvnX51prsDItAFqvRvgovORe6rzj9dK3mgRaXvLDNWZcj8ASQ3uA9pVvKk4oYfmkbEv1KTWl-WmT1uU_6a3DwNAHGkLVu0eXbfooUPaPmAZ4tH73FDg4a4JBJe1HGGeODD0VxBP2mQrnezarfBgzTJUVjOx6GoRFM2tWgOxQtD8VManoK7mkKqBKxXgItudb1Qh-KPaUByONNWeofei1cvysBxFneVdCkdYs_peE6RLwGJpwKyjHCQQ6uobRpUKAzQoCR0_HL4M-DTnz7DXfpWb0eYEOj73rKKLIsU773v6voIxkAq7gaTIgnhAyBN3TjgGBWGebOA=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 784,
+    "has_photo": true
+  }
+}
