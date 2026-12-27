@@ -1,0 +1,55 @@
+{
+  "id": "20261228-0801",
+  "created_at": "2026-12-28T08:01:07.925374+09:00",
+  "publish_at": "2026-12-28T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "오늘 뉴스엔 가전 소식이 없어 '대박 공식' 글: 가습기 대신 빨래 건조대 아닌 — 에어컨 제습 아닌 → 드럼세탁기 고무패킹 아닌 '전기요금' 각도로 멀티탭 항상 켜 두는 습관",
+  "angle": "집집마다 있는 멀티탭 스위치를 늘 켜 둔 채 쓰다가 안 쓰는 가전 대기전력으로 전기요금이 새는 걸 몰랐던 점",
+  "category": "살림템·가전",
+  "subject": "멀티탭",
+  "hooks": [
+    "멀티탭 스위치 30년 동안 이렇게 썼어…(9/10)",
+    "멀티탭 불빛 늘 켜져 있는데 나만 그랬어?(6/10)",
+    "멀티탭 스위치 원래 장식인 줄 알았는데..?(7/10)",
+    "멀티탭 끄고 나갔더니 전기요금이 달라졌대ㅋㅋ(5/10)",
+    "얘들아 와, 멀티탭에 이런 스위치가 있었어?(6/10)"
+  ],
+  "text": "멀티탭 스위치 30년 동안 이렇게 썼어…\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n꽂아만 둬도 전기가 조금씩 새는 가전이 많대\n난 이제 TV·셋톱박스 쓴 뒤 멀티탭 스위치를 꺼\n너네는 멀티탭 스위치 켜 둬, 꺼 둬?ㅋㅋ",
+  "subject_en": "power strip with individual on/off switch (household surge protector extension cord) plugged in behind a TV",
+  "image_prompt": "A household power strip with a lit red switch is clearly visible in the center of the frame, lying on a living room floor behind a TV stand, with a few plugs and cables plugged in and a bit of dust around it. Taken casually with a phone at home, slightly crooked angle, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "power strip switch plugs",
+  "product_keyword": "개별 스위치 멀티탭",
+  "benchmark_note": "첫 줄 '30년 동안 이렇게 ~했어…' 실수담 고백, 둘째 줄 궁금증 키우기, 마지막을 사람마다 답이 다른 두 갈래 질문('켜 둬, 꺼 둬?')으로 닫는 형식만 가져옴",
+  "comment_hook": "TV 뒤 콘센트 정리 한결 편해져요🔌",
+  "products": [
+    {
+      "name": "써지오 개별 멀티탭 6구 DH-1668-MT + 안전커버 2p 랜덤 발송, 5m, 단일 색상, 10개",
+      "price": 181250,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7046278942&itemId=29569536401&vendorItemId=96474263296&traceid=V0-153-de76539a29a873c4&clickBeacon=72b8d290-0249-11f2-a97a-b80b83cc102f%7E3&requestid=20261228080128154064725133&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/4Xmjf-8PTWMr8QIX4akuZ6mX6hy-anV-N_CQ0DciP7VPhgSiDVkT3nqwXOFapQySQsDb7MIzN2bwjdgG9n_8vc1YZqfkKoNJ7BNLsIcTKKiyaY3VCLV3JO1kvmaDfoeMW6qNVDh_Y97p07k5kwXIfEOiz-J2fGKPU8m4jvE7i511JXckyQr9wOeeBFlhvh-nsghsiUzqMwZEQ96XzU9aqbrsCaOrs7nsuvnlHhIqkvHG-zKdodG6_HxW-Oz__1CfHBSeilbkh1IxNJeYdtdoPC5eOI51BdVGUZ-mruT4OrKFXGhsJ97_DasNZJVt5yOEtC_OeRzaJFGeQiJcMyinHP0aNhK6Mv3GYzGxEIVzi8zRB1XdKhRHnaNsBw0m1ztze68CYmRBS1R2al5zcqx_GopgxCHN1-c3s3qo21t5_WbHF2a3rKQe-33Xw_0dquJxz5l0tp5A13np5qaEckcCa8Li-UUcsAzj6obYDmHKiZlbPu894iCq2-WO33ExigaDcBGG5e-em3Hbw9w="
+    },
+    {
+      "name": "써지오 개별 멀티탭 6구 DH-1668-MT + 안전커버 2p 랜덤 발송, 3m, 단일 색상, 10개",
+      "price": 169000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7046278942&itemId=29193892253&vendorItemId=96114609174&traceid=V0-153-de76539a29a873c4&clickBeacon=72b8f9a0-0249-11f2-8f65-5ea4ee107414%7E3&requestid=20261228080128154064725133&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/zS2YbbQrfpO1bGIEzVfJXJwdm2oYtn4BoXEgshYIfq_lqJTHjzxeMOhjMRD-N-ygC1BSEajuRi4UKOD5-CkRYJIdBmAbX03jVYQ94hr548yd2KYOY8pBpXPVZ4ySw3FAZBokj76VF6_F3HMnHirfztj9YNPf3-I5qy0t1ugHiGCbtpUYA99nRxQQIK8z58P9f3v_lFKbn-qFnPsbtYIKP5NJnB8H4bqhToOvbwemTsF2-l_hX8DRDriqD0B-J2xx9p55Er4pheMhP0rp_ggI6EPVHYCZzHIXjFIzzYX_AQhsyhNnpQOqXEQjFjk5JnqwrNq2QGBoRNtyYBRradi1DLWJsHFRwBeidUnmk1eCQUFjN11Ul-rFaJ7oZIdqem-3V1stDVWiogKQ3nkzRjeIosZ7S37seqVoj4tWOrQMsUI9qiBf4Z-dGrfeYBCixJtB6MAlAiupVftuY2cFru4n9hZBWa_BIfvjcf3EsT55Va1kzm2Fyebk_u2UXb7ITyisr4K8flTPWZsDlI8="
+    },
+    {
+      "name": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p",
+      "price": 9300,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=19136228&itemId=15675464183&vendorItemId=82890936808&traceid=V0-153-de69184e02f550ba&requestid=20261228080128154064725133&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/AMb1goaYDaE3tw42AJgNgft9-SsSM8Kfo75PXxfO_t9UcaUmdbzWojHqgaoo3leinwfSmJ2iumdwlZzRe-dsxuAh5oLJNswMg6-Y-gJyhlYa9ZZctRsiAFdJFPWq69XdjJFJa0qXDigKyBv3ryic2gKTeVGXPHQQAQrplFjmPU_IOH3j1K1h7J0_8OOiY6bZf6W39DGJPl3bpSP-qX2XzjRYQYq2gYxuzovgjA0kIldROVXKg31FgL_RroGjsu7alVEQ3ZzQFwd3QbQhTZUvhyUJjYXIrss4SJiWiD-rnlzBHNgoK5OxKzxC7UThS7sUiEZE8-DM7-OTIQh__1sBSpvaoMzp_To0Syf5ZlXfJV6xVy9wG0Fk6IY0e97HpkPxtqY26tksofBWoPdLjiuWpDdjMkpfwDxO5qDOBWtHErwIWaZyCb4159Mq70VlfSamP030GAaDqmKSIvbP9_PEVpfCbvyjgr3HUimvlsBgfr_TeRzjhKlvVeSW0Yj5awXTjY6_ywgNciswRPrthKP496LXSlmDRefcOfMUseP8Pag="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "coupang",
+  "format": "both",
+  "message": {
+    "message_id": 788,
+    "has_photo": true
+  }
+}
