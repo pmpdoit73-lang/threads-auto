@@ -1,0 +1,54 @@
+{
+  "id": "20261228-1401",
+  "created_at": "2026-12-28T14:01:35.314982+09:00",
+  "publish_at": "2026-12-28T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "생활정보: 감자·양파를 같이 보관하면 감자에 싹이 빨리 나는 이유와 따로 두는 법",
+  "angle": "감자와 양파를 한 바구니에 같이 두는 습관 때문에 감자가 빨리 상해 버려지는 손해",
+  "category": "주방",
+  "subject": "감자",
+  "hooks": [
+    "감자 싹이 왜 이렇게 빨리 나나 했더니...(8/10)",
+    "30년 살림했는데 감자를 양파랑 한 바구니에 담고 있었네...(9/10)",
+    "얘들아 와, 감자 보관에 이런 게 있었어? 3주 갈 걸 1주에 버렸어(7/10)",
+    "감자는 양파랑 같이 두면 안 되는 거 알았어?(5/10)",
+    "감자 보관 원래 이렇게 하는 거 아니었어..?(6/10)"
+  ],
+  "text": "30년 살림했는데 감자를 이러고 두고 있었네...\n싹이 자꾸 나서 몇 개씩 버렸거든ㅋㅋ\n근데 이유 듣고 소름 돋았어\n양파랑 한 바구니에 두면 습기랑 가스 때문에 서로 빨리 상한대\n난 이제 따로따로 두고 감자는 어두운 데 둬\n너네는 감자 양파 같이 둬? 나만 그랬어?",
+  "subject_en": "potatoes and onions stored together in a plastic basket on a kitchen floor",
+  "image_prompt": "A pile of potatoes with a few small sprouts mixed with brown onions together in a plastic basket, clearly visible in the center of the frame, on a kitchen floor next to a sink cabinet. Casual phone snapshot taken at home, slightly off-center, ordinary indoor lighting, no people, no text, no logo.",
+  "photo_query": "potatoes onions basket kitchen",
+  "product_keyword": "감자 양파 보관 바구니",
+  "benchmark_note": "김치통 글의 '왜 ~할까' 의문형 첫 줄과 동작 순서 나열, 짜장면 글의 셀프 디스 고백 구조, 마지막 'A? B?' 두 갈래 질문 형식을 가져옴",
+  "comment_hook": "감자 양파 따로 두기 편해지는 바구니템🥔",
+  "products": [
+    {
+      "name": "식품보관 황마 가방 2P  감자 고구마 양파 보관 굴리스모트 이케아",
+      "price": 10890.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8253363116&itemId=23764445371&vendorItemId=96116314835&traceid=V0-153-5e3acb25670aaf27&requestid=20261228140200206087108536&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/kg9Ab5F9yH_elsOxkg9UVLSovOUDNoI8yN4zgz2l-eGgwuh2NIH_nkFYkDr9afm9LiY5Lh8-1Ck0xIwX81yLxdXSZnqeDNCzmruY1qSud52PPrnjN3thrPFtXTzUqXN3OnhGF7s1WG4MtpUKnZLqqKqNVbWzPFhWBS-IjHbrABA5HlAalSjUVl6aTvMjFbJyVGLJVgit8pxfdYoJ_mofJVmgBpVCFRMw-fom6C_EPBLIr7k3wvPAsESpVt8m43DqV3VDi0bPQvjImO9t3KQ5U7IaIB1KIHIJ2td34Z4fIHFDpUDy_hRsFWr42tUc3IWNdsnvJRUkm2krVFma2VE6g30PFwHl0d3ktmn_bBK4PnF7P8AW2mGbyS_NV2bRsTfa0l7hfreDD7j9VFmMFzYIfMXpnb6AXVPy0U9_eKx31uwNzRzYNdSuW1JoSPxgNk6tzHjRu0jbsX9PtwdN3PbyotNfCsXHE8gm4X-JwH4JV0T0C93LvVBNyhuv0s8Px_S8u01GHrTASQsUWcx5KCeaUQz8eMxkbFnD25rPN3DmbsQuLzU="
+    },
+    {
+      "name": "지니홀딩스 고급 다용도 메쉬망 3P 야채보관망 양파망 마늘망 감자망 물놀이망 목욕장난감 걸이, 3개",
+      "price": 7900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7578612711&itemId=20001327602&vendorItemId=87098433775&traceid=V0-153-9498d46a624efc2e&clickBeacon=d06b42b0-027b-11f2-8542-db617da7188c%7E3&requestid=20261228140200206087108536&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/WCyS7b_Gws5YFDWsWCb-WdW_p_fA4jJPsOpPjG2hm2Ndwe7VkjxdhcgwtSXg83c9DDVGs0UCbZCgh1fhcz69AcHqtpIZ-3-7mBpAOgJKoNCsMpA7S7DGw03_mI8NmeiuBsrklcmN5Xfu-4w36gkmoM2wNp6FicsKGR96cjgvGyoFajf1byCZbBFvkyQIit5UZdVmD-kgNfuRD8kguslOxdJMq1GI8T2DwkotspfOLpPCmIlDszaeKq2HxgahjZd4oxQj2iKP4GrHLNvaZN65FQRk-tHHYLZhn7y4H9gMSoH1v0dMZqDxp7KygmfT-Ey4u5plhXJs1PJcy7MYJIdu95RQzh9rQqLdPMmIJWZ9DhixGu8QDPg0d02LCuqJdmz0cbPL-nBeIMXl4FlD0v4QKQK9lRHtQj9YLUsC6Hag5u0rlCHkDg0TFeawF28GdpD0yg8_G6xfFlwiVo8JQDPkwsDBGvsP_VAotdiLPGd_DFOBCSgPi4i3nOxjBE-vbP-8kjfwj6jDKiwX9hrwXUbkqfyHMrIsQJtctQ=="
+    },
+    {
+      "name": "선반 과일바구니 다용도 간식 바구니 정리함 3단 철제 보관함",
+      "price": 14770.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8789141565&itemId=25532760102&vendorItemId=92860471364&traceid=V0-153-033ca6049d0944e5&requestid=20261228140200206087108536&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/cyBb2XwCh34mhvgWc-UAKrrtz94VGcnrgnFALzpmfN9jn66q6SPnkEd-V5Tz3lTrU5vhxN6aXY5psuxT-4EDHTbXNGqWZkZNo2G34S8z4bhWT9Ai5s85i-P8RQY49lOKsulMfWDhHnnMTC1u5xy-GyDPrVKv9aUZcSprcTlLP3EQ0cL7z3M06Fncncr9m4kQhO6jtQVWyOqionuzXDCczXXVB9vf9IH6wN1cGhcPuKU9JlELKg1SVjwaI74HQR-Mvew-PiGn89Em0DFVqVdD4LgVfgrE_s2qvExybqtp5E-ojTc73Z-aU8em7cVcgW4Y0nHoSV5GmzzIYsC_2j55qNhZ5b_ui_Jk61PxsJCIg8sE2DLSBbPaYsmTNaUAgnacngwidPyl5nF3NRvZDAXsG5YEsD3EhEjQr3-SvfRz-qEaP-Aq59oNv8-krDAJznumCPvNolV9fnV37k9DoQBUtvx32FWxilHRqfAYQ4C0hlIIOBwaNii2Gu-X-ExpoWpmRpCgJQlUPtkGbW7xAIIvk3m6qfpK38-zV9VuU5vSAB_aeQ=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 791,
+    "has_photo": true
+  }
+}

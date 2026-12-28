@@ -1,0 +1,69 @@
+{
+  "id": "20261228-140210s",
+  "created_at": "2026-12-28T14:02:10.266246+09:00",
+  "publish_at": "2026-12-28T16:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "불곰하사 깔창핫팩 260mm",
+    "rank": 19,
+    "category": "홈인테리어",
+    "price": 18990.0
+  },
+  "issue": "생활정보: 깔창핫팩, 신발 신고 나서야 뜯어서 발이 한참 시린 이유와 미리 뜯어 두는 타이밍",
+  "angle": "깔창핫팩을 신발에 넣자마자 따뜻할 줄 알고 현관에서 뜯었다가 발이 한참 시린 손해를 짚음",
+  "category": "날씨·계절·난방",
+  "subject": "깔창핫팩",
+  "subject_en": "adhesive-free hot insole warmer packet (disposable shoe insole foot warmer, orange fabric insole inside a green packaging pouch)",
+  "hooks": [
+    "깔창핫팩 뜯었는데 발이 계속 시려...? (8/10)",
+    "깔창핫팩 신발에 넣었는데 왜 안 따뜻하지? (7/10)",
+    "깔창핫팩 뜯는 타이밍 나만 몰랐어? (7/10)",
+    "깔창핫팩, 현관에서 뜯으면 손해라던데... (9/10)",
+    "깔창핫팩 넣고 나갔다가 발 얼었네ㅋㅋ (6/10)"
+  ],
+  "text": "깔창핫팩 현관에서 뜯으면 손해라던데...\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n핫팩은 공기를 만나야 열이 오르는 거라\n뜯고 나서 한참 지나야 따뜻해진대\n그래서 난 이제 나가기 10~20분 전에 뜯어 둬\n너네는 신발에 바로 넣고 나가?",
+  "image_prompt": "A pair of orange disposable hot insole warmers with a green packaging pouch sits right in the center of the frame on a shoe rack by the entrance of an ordinary Korean apartment, next to a pair of sneakers. Casual phone snapshot, slightly off-center framing, natural indoor light, no people, no text, no logos.",
+  "photo_query": "hot insole warmer shoe",
+  "product_keyword": "깔창핫팩 260",
+  "comment_hook": "겨울 발 시린 날 챙겨 두면 좋은 살림템🧦",
+  "tone_check": {
+    "ok": false,
+    "reason": "상품명(불곰하사 깔창핫팩 260mm)을 특정 브랜드·제품 그대로 다루고 있어 광고처럼 읽히며, '난 이제 나가기 10~20분 전에 뜯어 둬'는 직접 써 본 듯한 지어낸 경험이라 기만 광고 소지가 있음. 또한 '공기를 만나야 열이 오른다'는 정보도 검증되지 않은 채 단정적으로 씀."
+  },
+  "products": [
+    {
+      "name": "불곰하사 깔창핫팩 260mm",
+      "price": 18990.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9244208141&itemId=26946560640&vendorItemId=74617433585&traceid=V0-113-ba2ec0b8ee96e4d7&pt=0&slot=19",
+      "image": "https://image10.coupangcdn.com/image/retail/images/912300961130-e1b70424-5691-491f-beac-388c4a99ccd4.png",
+      "rank": 19,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "불곰하사 깔창핫팩 260mm",
+      "price": 18990,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9244208141&itemId=26946560640&vendorItemId=74617433585&traceid=V0-153-ba2ec0b8ee96e4d7&requestid=20261228140234308324636146&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/88etiAGzpOFXc4SZ868W23Oy69wWMQIkn8Xs7vSOPet69V-0z96t1gSJOExWn_87CZItpmacq2cZD3TlAG1RzX55sTfsmSUCWAQkrPvZrgENTNB3D2rbX3T_i5KuqZH79JyDXZKGzLZdoBsF3q2gfhqwclpll-poxuPjvJr_fLNqDi8ojUaXjYT_yIRI6dX2zNmW7PWPIHqVPgC3McDjYu1nSCbcBB7IJlCV1K6lhAZkigN03uFNJE4Y7x_ceXIPeW2LsSjGDe5JOjWltvRa7WRN16EeZKIXVQQJPtrfu2omz9WtL1f8lI8UuN02KyScQQ7KCCZE_ouBV6ucIbaOACnFNE466XSXABfD6AwdcB7AWjOjylbtikerqpEDMiD7dNldNnDdsu4F0rwSlrETOj53Y277fCiQywgOeI9FDT4y6IEraXJ8aEn838NB8CmxquhXZJ5-JPdVpU76SmWO_SCJG3voVr7jPpAr0lpZkjw9qUwKDrYdVJW2s6WviWvqyRNURxkaDQbHask3oKEIeA=="
+    },
+    {
+      "name": "조클빈 남성 여성 겨울 오래가는 발 깔창 핫팩 12시간 지속, 10개",
+      "price": 16000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9838237303&itemId=29469400770&vendorItemId=96378024924&traceid=V0-153-2e7bfe44fc27824e&clickBeacon=e4c14110-027b-11f2-8149-676123850553%7E3&requestid=20261228140234308324636146&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/TKccCzMfz63qa87ZTDAPmVawLak-cY2NZKhuVAX3F6fb1Up6zcOPF0SjItlvZ3IZkduRdKjlmP_xddQLqRgXnxTbtlxBKZQ_SagtdqOyc8CsjLv7VLKYKUtkZ7yv1umDIMtEGmdgzhppPv37ht7KZVsNR-9ElfHD02grlNVCbaSKHrMbRDJcylqblDCporXSbIBNxhJ6SK1HfA0A74V7WeDq22EIYuDZCa8uc7trIVXiXDgzObCH5Ak5ZgVP9jJ4eEO2-Bk7cb_AJ7VSxed6HgMHT4XwkhaXAAgET9A1Xphv25sYxxv00QSZ4gv2uUzZkYf0RaPN-7jkLiPh85EBpT_CMOYNU8lw4-pctBNic0qdFckIDtvm4mMh4zcVXn-JYCKeC_e6SuqF-lCSBURZJ7grGdMC6odBw97t9GTOPaDRhwAWiEt-VmkEZrW8mWF5jDeJcjEfvjRPngQ93ZkBZLnzWihM92QmsUSO8yQHMGYkHNr84FTYpgwRD-olGnDLlLP7-dtebaAKPpASRbJb21X-SL1BlhJj"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성",
+  "has_photo": true,
+  "photo_ok": null,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 상품명(불곰하사 깔창핫팩 260mm)을 특정 브랜드·제품 그대로 다루고 있어 광고처럼 읽히며, '난 이제 나",
+  "link_source": "coupang",
+  "format": "both",
+  "error": "상품 영상은 실패해서 사진 글로 올라가요: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+  "message": {
+    "message_id": 792,
+    "has_photo": true
+  }
+}
