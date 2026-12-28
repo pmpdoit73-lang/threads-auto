@@ -1322,3 +1322,4 @@
 {"t": "2026-12-28 08:02", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 3261, "out": 821, "cache_r": 0}
 {"t": "2026-12-28 08:02", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2468, "out": 365, "cache_r": 0}
 {"t": "2026-12-28 08:02", "task": "사진 검수", "model": "claude-haiku-5-5", "in": 2468, "out": 211, "cache_r": 0}
+{"t": "2026-12-28 09:20", "task": "댓글 답글", "model": "claude-haiku-5-5", "in": 4563, "out": 127, "cache_r": 0}
