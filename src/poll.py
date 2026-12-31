@@ -11,6 +11,7 @@ import benchmarks
 import draft
 import hosting
 import media
+import pc_images
 import replies
 import telegram
 import threads_api
@@ -527,6 +528,19 @@ def process_schedule():
         try_publish(d)
 
 
+def process_pc_images(before):
+    """PC 제미나이 그림: 게시 전에 도착한 그림 넣기, 게시 후 남은 '그림 필요' 목록 쓰기. 실패해도 게시는 계속."""
+    if not pc_images.ON:
+        return
+    try:
+        if before:
+            pc_images.apply_ready()
+        else:
+            pc_images.write_queue()
+    except Exception as e:
+        print(f"[poll] PC 그림 처리 실패: {e}")
+
+
 REPLIES_ON = True  # 댓글 답글 기능 전체 (끄려면 False). 자동/승인 모드는 replies.AUTO_MODE
 
 
@@ -546,7 +560,9 @@ if __name__ == "__main__":
             resend_open_drafts()
             write_offset(0)
         process_buttons()
+        process_pc_images(before=True)
         process_schedule()
+        process_pc_images(before=False)
         process_replies()
     except Exception as e:
         print(f"[poll] 실패: {e}")

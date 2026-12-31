@@ -70,7 +70,7 @@ jobs:
         run: |
           git config user.name "threads-auto-bot"
           git config user.email "threads-auto-bot@users.noreply.github.com"
-          git add -A drafts/ state/ 2>/dev/null || true
+          git add -A drafts/ state/ pc_images/ 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "버튼 확인 및 게시 $(date -u +%Y%m%d-%H%M)"
           git pull --rebase origin main
