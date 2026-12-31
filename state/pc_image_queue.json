@@ -1,4 +1,11 @@
 {
-  "updated_at": "2026-12-31T15:43:33+09:00",
-  "items": []
+  "updated_at": "2026-12-31T18:20:56+09:00",
+  "items": [
+    {
+      "id": "20261231-1801",
+      "publish_at": "2026-12-31T21:00:00+09:00",
+      "subject": "전자레인지 회전판",
+      "prompt": "이미지 생성: Vertical 4:5 portrait photo (not square). A candid, unedited smartphone snapshot taken by an ordinary Korean person at home (shot on a Galaxy/iPhone main camera). Must look like a real photo, NOT AI art, NOT a render, NOT an illustration, NOT a stock or studio product photo. Natural everyday indoor light or window light. Careless one-handed framing: the camera is visibly tilted about 5-15 degrees, the subject is off-center and partly cropped at an edge, shot from a casual high angle as if looking down while standing, mild phone-camera noise and true-to-life colors, a clean ordinary Korean apartment, realistic textures and small imperfections. No dramatic lighting, no bokeh-heavy look, no oversaturation, no perfect symmetry. no text, no logos, no watermarks, no human faces. ABSOLUTELY NO TEXT anywhere in the image: no letters, no Korean or English characters, no numbers, no labels, no stickers or tags with writing, no brand names, no printed packaging text, no signs, no screens or displays showing text. Every box, bottle, label and product surface must be plain and blank. THE MAIN OBJECT, clearly visible and easy to recognize, MUST be exactly: microwave oven glass turntable plate with roller ring support inside the cavity. Do NOT replace it with a similar-looking but different object. Subject: A microwave oven glass turntable plate with its roller ring sits in the middle of the frame, taken on a kitchen counter at home. The microwave door is open, a bowl of rice is on the plate, a bit of kitchen clutter nearby. Casual amateur smartphone photo, slightly crooked angle, ordinary indoor lighting, no people, no text, no logos."
+    }
+  ]
 }
