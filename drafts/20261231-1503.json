@@ -1,0 +1,54 @@
+{
+  "id": "20261231-1503",
+  "created_at": "2026-12-31T15:03:54.875259+09:00",
+  "publish_at": "2026-12-31T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "오늘 가전 소식 없음 → 생활정보: 쌀·밀가루 같은 가루류를 비닐째 두다 생기는 쌀벌레·눅눅함, 밀폐용기 대신 지퍼백+냉장 보관",
+  "angle": "쌀을 포대째 실온에 두면 여름 아닌 겨울에도 쌀벌레가 생길 수 있어, 소분해 냉장 보관하면 손해를 줄임",
+  "category": "주방",
+  "subject": "쌀 포대",
+  "hooks": [
+    "쌀 포대 30년 동안 이렇게 두고 먹었네...(8/10)",
+    "쌀 포대 열었다가 나 뭐 한 거지?ㅋㅋ(7/10)",
+    "얘들아 쌀 포대에 이런 사정이 있었어?(6/10)",
+    "쌀 포대는 베란다에 두는 게 원래 정석인 줄 알았는데..?(7/10)",
+    "쌀 포대 사놓고 이거 안 해서 손해 본 적 있어?(5/10)"
+  ],
+  "text": "쌀 포대 30년 동안 이렇게 두고 먹었네...\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n실온에 포대째 두면 눅눅해지고 쌀벌레가 생기기 쉽대\n난 이제 2kg씩 지퍼백에 나눠 냉장 칸에 넣어 둬\n너네는 쌀 어디에 두고 먹어?ㅋㅋ",
+  "subject_en": "20kg rice sack (paper or woven bag of white rice) opened at home",
+  "image_prompt": "A 20kg bag of white rice sits in the center of the frame, opened at the top, on a kitchen floor next to a sink cabinet. A plastic measuring cup and a few zipper bags are beside it. Taken casually with a phone in a normal Korean apartment kitchen, slightly crooked angle, ordinary indoor lighting, no people, no text, no logo.",
+  "photo_query": "rice bag kitchen",
+  "product_keyword": "쌀 보관 지퍼백 냉장 소분",
+  "benchmark_note": "김치통 글의 '공감 상황+동작 순서 방법+두 갈래 질문' 구조와 내 글의 '30년 ~했네... 이유 듣고 놀랐어' 흐름을 가져옴",
+  "comment_hook": "쌀 소분할 때 편해지는 살림템✨",
+  "products": [
+    {
+      "name": "나홈 다용도 지퍼 소분 보관 파우치 투명, 60개, 1개입",
+      "price": 15200,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9842459847&itemId=29528295591&vendorItemId=96434714830&traceid=V0-153-8a58d7f9babee7bb&clickBeacon=00f3f4c0-04e0-11f2-8562-824803b03fdf%7E3&requestid=20261231150413640177593772&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/RBpOSCrSlbw9IE3hREFb3erurNmlZH0FfCKN8L_078eIvAl-VZexJqMMKH7LlkF1FUgTJ5yUrwMc7lXqIrnkOS649WriZ8RED6jIpd4naryYK-ZTt-08NmtFlxPcfYOnmB8lbmGyY0obE1Cc0c7Ndj5rR4dOC_X4IFpTIZXgR4Q1cmIgjD0Yb7VaYnzwXPvNeZwyYzBaCCjjbgIa53jK83VQ-MtK081dzMyD6dacV2XCQNOfkKeXmPbPc8hklV8PxqX0m-SbRtSTr2vYfP9bvqRceDtn0nDK38zXWQ7DYEWcv684YpQkROXCZnUifZpVnSRsSYmoGq0NxI9qUTBpvsoseM8T6SMDDdMbybGOLKw4eiIbolALy14vvVY1UCeFVCIc79ezlVCLDVq-7JM88hLbOkK-Y4X-nJhhcGj3b7oZ75SAPH2WPLrUsKgxqRd4Rv501GcWdMB8dLZreEunODWowYwXlbMWvq8SnhRHCCQ5zfS55oy25z5ZiZbsnXApSv0QWT0zffFqnA=="
+    },
+    {
+      "name": "사료소분 세트 (산소흡수제+습기제거제+은박스탠드봉투), 20개, 380g",
+      "price": 15500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9856301969&itemId=29521225615&vendorItemId=96427945352&traceid=V0-153-038ea9dcc249d897&clickBeacon=00f3f4c0-04e0-11f2-9f00-2e51b2551fcb%7E3&requestid=20261231150413640177593772&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/wsBOztLJ1gDmc60SwsDmpxAPoZRoy38NvfjK9qRC0bg3JoPsNbg3zzx4bTCeFlXnpN4K8IGVp9Le1VyvdCWrcbw3fqWqARU5Lo3-RsWZLF085JVHNNEk_R5husvFA88V8jFMZsbM-d5VKMtBGjZQkOytt090dRYG2kcHWSL8ciJ9PCNOke-2rLCy4VKRygsRoRYMTzKmdGuLsUMuo3sC8LWgtWTk9VFfb3d1qXLMmPnb9AzYhNesa8WSWAZs1cWur--zMyrpj6bRQePXaAmlsJDlKDl6GTWa4-aPm6oQsnpKb0T5fkAtr09uNE3JhXeTfZRo_YH52Td1I1ZjT81ETTLd5w9AYHUZpOssOrvogth1UbyaePMYB0m0c5P6QP5vx2SqbTsyZoPI893gRTtihCAoweN6tIIZSqw4p8HmbbMK4tDIikZSCwAJmitxwDBEUDb7Eb_qaMUS5E3BAGC7fa0_rpZJxqPIypfv8T7M743IGUiV8dYkLRkXIQQV7IZST9jniyoT0XWyAAOzq4pmfWOWeWAMNBKz"
+    },
+    {
+      "name": "(국내생산)실리카겔 1.5g-50개 습기제거제 방습제 음식습기제거  견과류 건어물 음식습기방지 탈취제 신발장냄새제거 의류 가방 곰팡이방지 뽀송뽀송 쿠키 케익 빵 눅눅함방지",
+      "price": 5480,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9391404101&itemId=27889444239&vendorItemId=94790339279&traceid=V0-153-ec97ae0e62daa961&requestid=20261231150413640177593772&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/O4JqCEzyZ_0RR62EOzyT6T3lig6nTMc2PFua_YRaEj6o7U_dAdhNYUevBMt2MWL6xakJWPsCHcKrRVsdFvOime9-sVhJ-1XRojC0O3E-x9hEQGZUvWTJVZ2xmn1fxRnmAYlvseLiPG0Mb1EjjUPpC1oj3qSkQaISavDibXjpcdi8nq8A3iaDr3gm635x-YFSvAKOPw7Ddz_2A1ALOMXHCvsQlqvYs06RFVcCJ1F3Npnjjk_7M9AatyDu0GfEjCcxPV39TZSpMFwhIupfOPEEhWETmLSqT8AfJAJ8IQk9u4Brd8O2VFS2nf2VuPgR78wOWCXklFUR0BUrfzVzd_RMJKjnjFx1DGggvqUn2cTiK3DOuO17KRbLBIxJvvk7diZ3Kv6qNj4RR9sPO-B7aWqr6r7yNTry7i8fIBXJ9rvkTE17kE7BD9dXSQJk_gkOwn_gpTJFJnvuinFdpMuDfBe0sS4m5LmfHZc32nVzjW56-mlZuviBaesNDRAeEufEt3aQe4V4zc7whw08PNgxiLB30gFgmbnASJ5gvyC73VRu-1YHTQ=="
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Jean-Philippe Canto) · ⚠️ 검수 불일치: 사진에 '빨간 접시에 담긴 밥(볶음밥 비슷한 음식), 흰 그릇의 비트 조각, 당근 채 무침, 유리병 소금, 후추 병'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 806,
+    "has_photo": true
+  }
+}
