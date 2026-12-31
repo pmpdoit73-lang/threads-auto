@@ -1,0 +1,54 @@
+{
+  "id": "20261231-1801",
+  "created_at": "2026-12-31T18:01:48.746613+09:00",
+  "publish_at": "2026-12-31T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "생활정보: 전자레인지 회전판 없이 돌렸더니 한쪽만 식는 이유와 유리 접시 올려 데우는 법",
+  "angle": "전자레인지 안에 그릇을 놓을 때 회전판 링과 접시를 빼고 돌리면 한쪽만 뜨겁고 한쪽은 차가운 채로 남는 손해",
+  "category": "살림템·가전",
+  "subject": "전자레인지 회전판",
+  "hooks": [
+    "전자레인지 회전판 빼고 30년 돌렸나봐... (7/10)",
+    "전자레인지 밥이 가운데만 차가운 이유 알았어... (8/10)",
+    "나 전자레인지 접시 왜 빼놨지? 나 뭐 한 거지? (8/10)",
+    "얘들아 와, 전자레인지 회전판에 이런 역할이 있었어? (6/10)",
+    "전자레인지 회전판 원래 장식인 줄 알았는데..? (7/10)"
+  ],
+  "text": "전자레인지 회전판 빼놓고 30년 돌렸네...\n나 뭐 한 거지ㅋㅋ\n설거지하다 빼놓고 그냥 쓴 거야\n근데 안 돌면 전자파가 한쪽에 몰려서\n밥이 가장자리만 뜨겁고 가운데는 차가워\n난 이제 꼭 끼우고 2분 데워\n너네도 빼놓고 쓴 적 있어?ㅋㅋ",
+  "subject_en": "microwave oven glass turntable plate with roller ring support inside the cavity",
+  "image_prompt": "A microwave oven glass turntable plate with its roller ring sits in the middle of the frame, taken on a kitchen counter at home. The microwave door is open, a bowl of rice is on the plate, a bit of kitchen clutter nearby. Casual amateur smartphone photo, slightly crooked angle, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "microwave glass turntable plate",
+  "product_keyword": "전자레인지 회전판 유리접시",
+  "benchmark_note": "조회 4만 글의 '나 뭐 한 거지?' 셀프 디스 구조와 마지막 'ㅋㅋ' 경험 질문, 말줄임표로 끝나는 첫 줄 형식만 가져옴",
+  "comment_hook": "전자레인지 데우기 편해질 아이템✨",
+  "products": [
+    {
+      "name": "에버마켓 전자레인지 유리 회전접시 회전판 받침대 삼성 전자레인지 36cm 호환, 단일상품, 1개",
+      "price": 24500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9710353693&itemId=29052862766&vendorItemId=95979590812&traceid=V0-153-a1b0197d9a3ab508&clickBeacon=e3cf4980-04f8-11f2-83da-af7c84557094%7E3&requestid=20261231180222140054665194&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/K4Xr8gEyysHOoXJ-K6RvXh9OCiSl13Fjrf-XQ77JIGBzp4o1koqL4F9K7LSeRNEbyqJJWaUwhQbm7FM6iIzU3F1WuWuRiri02-IBxctWMFppbU2rz4BJdhKriEn-0a9Rq-Iw7z-dJ9_RGq8lPfIgMQ3DHDDxh1D56Gc19jnNGBQb3J7pJC81DuSq_0Y4JXlsMRs6F4CsoSpWjOtZxmAEGK5w6hTRQre0JT-echbmsqIsvxLvSj03htKZRoCmepO6v6HK3A1ENFt9jGrRUMOywf1oZyD_1tUqR6YvdYOGlVhyHdiulkRoAECvVto9xEpCD3NXsuKD-kr_sGeV-POeeUgWGkR9MICN1CprrfATO4NBCQerVKq7u38CJza3AKcLEkrWPT5wUapjSCrqIhPlX-gbfwGDULZVFtmmavjDcWmk2CpjgK0R-Hk-ei1DufGDILIjTrPjqv12Sf8Um64CCAMmYkuNXym71kQrSvAuR_HJZQsYVLmMfFf-p2DgCo9M_peOkygXVamKhMfh11to2mgsWqExxeu_"
+    },
+    {
+      "name": "에버마켓 회전접시 삼성전자 전자렌지 교체용 회전접시 회전판 유리판 호환, 28.5cm",
+      "price": 10100,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9699737503&itemId=29015464967&vendorItemId=3051431191&traceid=V0-153-3cbb1ed13698081c&clickBeacon=e3cf4980-04f8-11f2-826e-b3f8c9964a1a%7E3&requestid=20261231180222140054665194&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/ubzV3jJxGrN2yzMfuZaHhS-TDwO2gQVfCArK5qONgxrvIF7LtW_WOgAMsRFkFBjZKTo83azx_I-k8-omZxiYjFJSDiIMHNqXfT3jjbZEFBWLgnRCCUEvxN-sBb1pVE-BO22E4PiHAhHxnjM5dsMbrxbInvs2zWLwnSkRz987IaWHUUnjMgc9zmTIS2Wn2SR_tCLPzA1CbgrBJ58OPEu7pxMVNFjYRIs1s0Fc54JyVOgTQHlPYo9-dP7HFieQFbqmtSB_Jphar6xUjxFP1xC6_9xcMqT31HjMzX-d-LcN2pXRh6SZNWRn2znbd5koH9OK6kz8tlWKholgvwFKRCFJ8S3SvBg7z83Lg99fGP2fJwiHq_fZpyrO8DoLVHrGvykJMbM8Pm9BCkNMTXVtZeYOrY-b0q_yDdmuXyt6vW-KOHaVvkkpSsEz57RoVGe2rDFvKFgsOSUfe8PYP6MwexmyFjsF988t6GjNEGw0LGb55BNXKxxEOMsuu1QsPXYLyqW4nN1BhqxKix6TU2F2Z4JH6CIVMYc="
+    },
+    {
+      "name": "미디어 MW1800WH 전용 전자레인지 회전판 유리접시 회전유리판A 호환품",
+      "price": 13800.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9483313362&itemId=28237477489&vendorItemId=95977182728&traceid=V0-153-1777cb2cdf28370f&requestid=20261231180222140054665194&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/q4FMb13s37x28YWAq-KDGbZYyrhsQJWOm7FAbCMlVlB88MHzB3wnBc2ImRaD-lnC5TOUq_SCVFt-a4NyWDd8DdW2KMvBg0oxWkiMqYgNiFBrpqdms4qUzy5npqZXr73Yrm8vtYOTlQLiTPAqkzFFGBd66CHKdhTQ3HCdYgs1_06e5p3TT7xSE5rav2t7eTh9xMhjyVWU4NCGcCiFr-truKIa6ZKDSqpxZnJcWG4EJqqcNmTmhkso9mBW1HLKZzQDf49RgwdA0kSew7cyzv0FZVOXm_WPoB-jKqozNfoxTdhacse08cXyAEwc3MguLjrS7kU7AoHpbc_55xYQ9LLDxHMQHlN1QioRQVBipCoYYoAxtSOW-mnuCVvIST49nx_dZT-_HDU72kQfAkioie8xXjUsU9NXprcr_kRaHT-hKTZ18aLhd6pjNheYlqvXWYnvT29sy6H3BccajDZR6hWYlHwDzan_lm3bRr9ndV5ct_MnrT0rv4GS1FUPSzUyJx413ADPrdvPGAUfAu-hL_tvpV7gHSc33Nhhg_zGYeaklGyBZt43"
+    }
+  ],
+  "image_note": "Pexels 무료 사진 (작가: Hakim  Santoso) · ⚠️ 검수 불일치: 사진에 '주방 벽 붙박이 상부장과 그 아래 선반형 전자레인지(은색 패널, 도어 손잡이), 가스레인지, 냄비, 도마, 나무 주걱, 칼꽂이, 냉장고 등이 보이는 주방 사진'이(가) 보여요",
+  "has_photo": true,
+  "photo_ok": false,
+  "format": "text",
+  "message": {
+    "message_id": 813,
+    "has_photo": true
+  }
+}

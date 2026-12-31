@@ -1,0 +1,100 @@
+{
+  "id": "20261231-180234s",
+  "created_at": "2026-12-31T18:02:34.069291+09:00",
+  "publish_at": "2026-12-31T19:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "마이핫 보온대 + 파우치",
+    "rank": 15,
+    "category": "홈인테리어",
+    "price": 22500.0
+  },
+  "issue": "생활정보: 핫팩·보온대를 옷에 직접 붙여 쓰다 생기는 저온화상 위험과 안전하게 쓰는 법",
+  "angle": "핫팩을 피부나 속옷에 바로 붙이고 오래 두면 저온화상이 생길 수 있다는 점을 모르는 집이 많음 (제조사 안내: 얇은 옷 한 겹 위에 두기)",
+  "category": "날씨·계절·난방",
+  "subject": "보온대",
+  "subject_en": "disposable self-heating body warmer pack (large 160g stick-on style heat pack in a green military-pattern package)",
+  "hooks": [
+    "보온대 붙이고 자다가 큰일 날 뻔한 사람 있대... (8/10)",
+    "보온대 한 장에 피부가 빨개졌다는 얘기 들었어..? (7/10)",
+    "보온대 살에 바로 붙였더니 나 뭐 한 거지? (9/10)",
+    "보온대 포장지 뒤에 적힌 이 한 줄 읽어봤어? (7/10)",
+    "보온대가 따뜻하다고 마냥 믿으면 안 되는 이유 (6/10)"
+  ],
+  "text": "보온대 살에 바로 붙이고 다녔네...\n나 뭐 한 거지?ㅋㅋ\n\n이거 평균 64도, 최고 70도까지 올라간대.\n포장지에도 옷 위에 쓰라고 적혀 있더라.\n\n그래서 난 이제 얇은 옷 한 겹 위에 둬.\n너네도 살에 바로 붙여봤어?",
+  "image_prompt": "A disposable self-heating body warmer pack in a green military-pattern package sits right in the center of the frame, lying on a wooden living room table next to a folded gray knit sweater. Casual phone snapshot taken at home in the evening, slightly crooked angle, soft indoor lighting, a mug and a TV remote in the background, no people, no text overlay, ordinary and unstyled.",
+  "photo_query": "disposable body warmer pack",
+  "product_keyword": "마이핫 보온대 160g",
+  "comment_hook": "겨울 외출 길에 챙겨 두면 든든한 아이템🔥",
+  "tone_check": {
+    "ok": false,
+    "reason": "살에 바로 붙여 다녔다는 고백은 지어낸 사용 경험이라 기만 광고 소지가 크고, 특정 제품 스펙(64~70도)을 중심으로 써서 광고처럼 읽힘. 제조사 권장 사용법(옷 위 사용) 안내 자체는 안전 정보로 유효함."
+  },
+  "products": [
+    {
+      "name": "마이핫 보온대 + 파우치",
+      "price": 22500.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=143905596&itemId=29074500252&vendorItemId=95786464731&traceid=V0-113-37d1410cbcc6728d&pt=0&slot=15",
+      "image": "https://img5a.coupangcdn.com/image/vendor_inventory/f212/49fdd2839223ee325e2b3fcf4ef1bb50590c0c2a316a2624d458ab899209.jpg",
+      "rank": 15,
+      "category": "홈인테리어",
+      "rocket": true
+    },
+    {
+      "name": "다봉산업 마이핫 보온대 핫팩 160g + 온열 안대, 50개",
+      "price": 37500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9728326376&itemId=29112051520&vendorItemId=96036723259&traceid=V0-153-2880d01be6fe52a4&clickBeacon=fb1b7d70-04f8-11f2-93bb-ddec51913376%7E3&requestid=20261231180301267023128739&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/520sH0A8X9Xax_Bq59Dn20EEoXRpXeS-JLE_JdSoWmLkc2ROG1Tjcl4meWiO-hT_RumqsNCqJzzZd8iVeW2sZt_PWLIOjmTMNf3LF3idJfhb_xlEX5IiGos6Kv1gURYRO29a3mMyFdXYEieCVwxLlV49L498P2YCHbsVCnMEK6SET8xrjcGykAP8ZQYWtW7dfDMDRx6asqtbqmBfQbG1UF9nAn1MwOK7jv66bC06itDm9TOl_RG6wfTkpORJw6dCc0h3SGC-JuOZ6858PewN5mgXP3rHqqU5VMq8CLXSIsHzyEZCgEBoc9R10XFkFUNSniytlrvap9PEf_e22Y0Tsic6pRXfes5Ok_seZMslvG2eR4T_smOYoU3Svv-a4yxUq-0XGcdTmnYOmPhdWU0zpDXLzieabuPw2KaSCTQTA4zdD-_77KmS-uRO8FUOPB4XNfu4rAqz4xOBcGouDH-9mwk8iqVxCiutiEmAEYkl-8hOneZaSqEKVYMnR3Wozif0fxM5XiGwc200R83yTeFn2-ZNz10vunMKM1gPm9zdFO44GCwcanuk27J9trShM8_ij6_Gki_YdJP3xO-JUHW_8NZy208="
+    },
+    {
+      "name": "핫타임 핫팩 핫 보온대 160g, 120개",
+      "price": 68000,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=341516332&itemId=5101069541&vendorItemId=91463573041&traceid=V0-153-e8f518c979f740d1&clickBeacon=fb1b7d70-04f8-11f2-87a3-9502671b0013%7E3&requestid=20261231180301267023128739&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/sMx7duMuPj0dwUY-sLD_dddtEJjxXRlirpKflSC8zRtcF9CnhkP67QzqeFrHvnRX3K1t0AvStyRwjsIXOS_I2JPoD5vp8cPpliOSEoVZAPsnqWijp81pQfQ1UXUDm_BMxQjPuK-BmPcHIP5mj7shSUaiggEZukKi3toWqt1SEX3BePSFWpNaz8JGCOKzbs7sZ5nBx2xDyhy0p9bNnjphMJZ1MlDtBFfMMIGiXJrJVigHt3yPra_qXc6QGqOSdy6NKsmm2u8ObSfCj-DGLaY3nu25_WMvlwOEsxCe_1alJUEUI_e-hdESUEtIpkVbbE4kaa0pmKW0wVcXPx6kZYxBYszdfaQxKE5nu74dae4FP-oTvriPp-XIJ330qLgcVic4iZ4JdBPdstogHs0CsZE_OrRpSP1pTmkzVbpaOXnN2wNWgJdb5anBR6zMHv05S6uWFkmEovQ5VxlGPFGatDzdkJjU_8JZnhRQBRvAH_jkNfv0UnMO-WC-dnGg3HFKHc_Q_qvECc2RCASnvm4vbTM7TDWHBbACEwz5WHGlfF2TeU7MfJDKppbDpUP7kttBOXKk8lZWNcMD40eKGWa_Cnfci9t-CA=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 살에 바로 붙여 다녔다는 고백은 지어낸 사용 경험이라 기만 광고 소지가 크고, 특정 제품 스펙(64~70도)",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHazYasXHa-x8mEu0jlF15KiGLIEwAAgImAAIdGrFVbF4ZgUjNFvQ9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 실패",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치 (글자 살짝 흐림)"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHazYasXHa-x8mEu0jlF15KiGLIEwAAgImAAIdGrFVbF4ZgUjNFvQ9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHazYasYmNa7JyTddXzLUMHoUipPwAAv4XaxsdGrFVMa6hfvP2w2gBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHazYasRe2nYLh1hllBSErJBFcB0sAAv8XaxsdGrFVNuqsQJ8JC1wBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHazYasc_f7WjPzfE-N4n3yQzXyeQAAxhrGx0asVUHkH4o26CsIAEAAwIAA3kAAz0E"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 818,
+    "has_photo": false
+  }
+}
