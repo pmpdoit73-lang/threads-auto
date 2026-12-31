@@ -2,7 +2,7 @@
   "id": "20261231-1503",
   "created_at": "2026-12-31T15:03:54.875259+09:00",
   "publish_at": "2026-12-31T15:40:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "issue": "오늘 가전 소식 없음 → 생활정보: 쌀·밀가루 같은 가루류를 비닐째 두다 생기는 쌀벌레·눅눅함, 밀폐용기 대신 지퍼백+냉장 보관",
@@ -43,12 +43,18 @@
       "image": "https://ads-partners.coupang.com/image1/O4JqCEzyZ_0RR62EOzyT6T3lig6nTMc2PFua_YRaEj6o7U_dAdhNYUevBMt2MWL6xakJWPsCHcKrRVsdFvOime9-sVhJ-1XRojC0O3E-x9hEQGZUvWTJVZ2xmn1fxRnmAYlvseLiPG0Mb1EjjUPpC1oj3qSkQaISavDibXjpcdi8nq8A3iaDr3gm635x-YFSvAKOPw7Ddz_2A1ALOMXHCvsQlqvYs06RFVcCJ1F3Npnjjk_7M9AatyDu0GfEjCcxPV39TZSpMFwhIupfOPEEhWETmLSqT8AfJAJ8IQk9u4Brd8O2VFS2nf2VuPgR78wOWCXklFUR0BUrfzVzd_RMJKjnjFx1DGggvqUn2cTiK3DOuO17KRbLBIxJvvk7diZ3Kv6qNj4RR9sPO-B7aWqr6r7yNTry7i8fIBXJ9rvkTE17kE7BD9dXSQJk_gkOwn_gpTJFJnvuinFdpMuDfBe0sS4m5LmfHZc32nVzjW56-mlZuviBaesNDRAeEufEt3aQe4V4zc7whw08PNgxiLB30gFgmbnASJ5gvyC73VRu-1YHTQ=="
     }
   ],
-  "image_note": "Pexels 무료 사진 (작가: Jean-Philippe Canto) · ⚠️ 검수 불일치: 사진에 '빨간 접시에 담긴 밥(볶음밥 비슷한 음식), 흰 그릇의 비트 조각, 당근 채 무침, 유리병 소금, 후추 병'이(가) 보여요",
+  "image_note": "제미나이 앱(PC) 생성",
   "has_photo": true,
-  "photo_ok": false,
-  "format": "text",
+  "photo_ok": true,
+  "format": "both",
   "message": {
     "message_id": 806,
     "has_photo": true
-  }
+  },
+  "pc_image": "done",
+  "threads_id": "18444879811180820",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhmnDOolkdl",
+  "reply_id": "17899373361439839",
+  "reply_source": "coupang",
+  "published_at": "2026-12-31T15:43:32.814121+09:00"
 }
