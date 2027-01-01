@@ -1,0 +1,54 @@
+{
+  "id": "20270101-1401",
+  "created_at": "2027-01-01T14:01:08.165188+09:00",
+  "publish_at": "2027-01-01T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "생활정보: 주방 가위를 쓰고 물에만 헹궈 보관하다 날 사이에 낀 음식물·녹이 생기는 습관, 분리해서 닦는 법",
+  "angle": "가위를 물에만 헹궈 두면 날 사이 이물이 남아 냄새와 녹이 생기는데 몰랐던 점",
+  "category": "주방",
+  "subject": "주방 가위",
+  "hooks": [
+    "주방 가위 30년 이렇게 씻고 있었네...(8/10)",
+    "주방 가위 닦다가 나 뭐 한 거지?(7/10)",
+    "주방 가위 날 사이에 뭐가 끼어 있었는지 알아?(7/10)",
+    "주방 가위 물에만 헹궈 두면 안 되는 거였어?(5/10)",
+    "얘들아 와, 주방 가위가 분리되는 거 알았어?(6/10)"
+  ],
+  "text": "주방 가위 30년 이렇게 씻고 있었네...\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n물에만 헹구면 날 사이에 고기 기름이 남아서 냄새랑 녹이 생기기 쉽대\n난 이제 분리되는 가위는 떼서 세제로 닦고 물기 닦아 둬\n너네 가위 분리되는 거 알았어?ㅋㅋ",
+  "subject_en": "kitchen scissors with detachable blades (stainless steel kitchen shears) on a counter",
+  "image_prompt": "A pair of stainless steel kitchen scissors with detachable blades sits right in the center of the frame on a home kitchen counter next to a sink, a little water and a dish sponge nearby. Casual phone snapshot taken at home, slightly crooked angle, everyday lighting, no people, no text, no logo.",
+  "photo_query": "kitchen scissors detachable blades",
+  "product_keyword": "분리형 주방가위",
+  "benchmark_note": "김치통 글의 의문형 첫 줄과 '~할 때 있지?' 공감, 마지막 두 갈래 질문 형식을 가져옴. 낮았던 냉동실 글처럼 밋밋한 질문 마무리는 피함",
+  "comment_hook": "설거지할 때 손이 덜 가게 해줄 꿀템✨",
+  "products": [
+    {
+      "name": "깨끗한나라 데일리 천연펄프 키친타월",
+      "price": 7490.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7660554607&itemId=24566083969&vendorItemId=3000140916&traceid=V0-153-5e26579bbfb2861f&pt=0&requestid=20270101140153845261084037&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/vhHn--O6_wA_hHNgvv9E2Cwx9QzMnYRPb02_1Za_dDgA64u-gvaB5Jjqyt2gQ7AeKYDyy5JxpJTvqVsafTWKGFYA7ha41h4hyOl_1S2ffL5ZYFAKcUQ2pj8IMCB_hbblU4SOpomgcxCJtvqXNMmXEl2tAkYRleO4b8PY_GhVSUvbGNgYHemGNFaCvrHSU0qr0xEGLTwHyVWpsXBHxizu1hq0vWfs434XnD63BhuHEmeihe9S84FOLerRbQgMtP8ersz-hm9faKNw0cdLI9b2AvkYRu6h8gUplZw4sXW4wbRcwrMhP_gC4AeLwQLuRGaoxUqh8s_iX2RRQ8nm3nhQYhPVBMcywa4g6aSW8kB3CQgaD6tNXGcjgT9py225izd4oIIyvMEnlgGLdE4uKLjTDiyMJqQH5KrVz4P1ERXWFRXxMY6bS4au7AzMlFnYLxLpO6aTnf7eppHvf58K4GtXEzgzYCfEfQDqjLlph4AWqeL33SI40fQgtJdYToL8uOvEqBPST46H7nZmwaohbBSXsobVxLvlEvGKrdsOqICdnusZhmL6NOe126pfKpUxToXsJ13tPVj99Eq-8XQUKf3n9_yPc3ZxxLokRZQ4Og=="
+    },
+    {
+      "name": "코카콜라 오리지널",
+      "price": 15790.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9371774&itemId=21184770164&vendorItemId=88377301422&traceid=V0-153-90293e766f4ba76f&pt=0&requestid=20270101140153845261084037&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/yykqCpgzXS_bmEKPyyzD9WEg0bYobB724AK-IS_hA2jyF6pxCC3nomf0xcBvsH1_7eDl1guCk4d5fdelqM__u7WfaMdFgYbIu8jTWCubz9Tya3DxScpoC8zlHH3c1EG1VFZqJeLL7FVNZx6E0iTfIo9aSztd5oL_3WYMldfqYJdI5dKrCCZJ7nU67Mdray66zJ9kLoxVSRH7U86uZeoXwpxldCNJyYxZM4ee2I6cT-iisAGpNFqOSh5oaCgHxk5xh2PHxXB-i14_bGXuxHwj8zB8AirtmUBUr1BW0RIC-HFmdCmug0L0RqkkynZ1WtRylraPOe9lE-x7z4tqy2An5qgpMuYtEHdxfv9QHXSM7j_ufef9HdjYGWQTktq9IVnWqfV6UTUWkPa2bVaZ6n8DzB61jYPCywTv--ixbn4v9Z69XbtUzOpdvaznCRwZIn_i9bPmmbjAx_atc4VbBwDUNVb6Qq-2d7qyeeD6XXjouM6rFFey7OP4YaAOdSAFXCZgV24NZRIQBmaiWm42_THNXIxxSGMNlYi1jXK4Vp0cagoZCc6wGEuWs0qOnJH1dVUy_JyHCtHVjP6W"
+    },
+    {
+      "name": "바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이",
+      "price": 109800.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8266336555&itemId=23819134979&vendorItemId=86952821688&traceid=V0-153-4245c592e535ffd8&pt=0&requestid=20270101140153845261084037&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/jBXWbo8EDkMCV0jFjDmccOezZ-GaQH5y5OEVMcMiNecWye5OaPBLb-yGLqg7p0CE864bHhbz8o3zRMKNMfMkACjiCnTLkj92qXq6wbVRj4gedGrq0fz_NK30RMA_SIjmYtwxxlZwQmZH87JgctMTqU-S7wRJWZAg9b_bfD_QQL9FPB2u9jO_llvaBndlSMfAnzlDU8G1gFIif7eOITF4a7qULr1XwCZWM5AjmJI06J_SWjQGp6ljsDdILSAqfAEPbxJKVWC-wBKh9Z_GTvCDIIoLeK51toSU7tNgjxyDx0JBUQKl1LO0I2uijJtakX1gfmlInCoH9TfUlsAvBcJU8CTEHQ7zSsjH4DwN7jgwwW9IC51rW7TfgFzMQejix5oR_-pKNLSogZPf_8d-efCgFzArejWNbcTh-DGSLZFTLdBvM_r_VyOKpjEDHPMah9u_ykg-PggsRl-ChRFoJ88kL25qXxx__4vkpP4e9e7jmWSlwnfKlYWRszhZMDqt2iRelPI-G7IP3GzTjERZgWUUgZppWQy-fIqOefXJ4Pg3X7iioTJaaoTKEc5igkp766BcUsNlozK8eN8uhK3yoA=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 823,
+    "has_photo": true
+  }
+}
