@@ -2,7 +2,7 @@
   "id": "20270101-1000x",
   "created_at": "2027-01-01T09:33:00+09:00",
   "publish_at": "2027-01-01T10:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "needs_ok": false,
@@ -25,5 +25,8 @@
   "link_source": "none",
   "products": [],
   "toss_links": [],
-  "affiliate_comment": ""
+  "affiliate_comment": "",
+  "threads_id": "17927510439531767",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhokslDlrOb",
+  "published_at": "2027-01-01T10:01:10.460245+09:00"
 }
