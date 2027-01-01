@@ -413,10 +413,12 @@
    "reply": "ㅋㅋ 맞아 가운데 찬 거 그거 회전판 때문이었어. 꼭 끼우고 돌리면 골고루 데워져서 진짜 편해.",
    "suggest_skip": false,
    "reason": "",
-   "status": "auto",
+   "status": "sent",
    "created_at": "2027-01-01T09:01:07.469833+09:00",
    "auto_ok": true,
-   "message_id": 822
+   "message_id": 822,
+   "reply_id": "17922591390659506",
+   "sent_at": "2027-01-01T09:20:58.832946+09:00"
   }
  }
 }
