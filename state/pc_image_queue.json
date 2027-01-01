@@ -1,4 +1,11 @@
 {
-  "updated_at": "2027-01-01T21:01:28+09:00",
-  "items": []
+  "updated_at": "2027-01-02T08:20:44+09:00",
+  "items": [
+    {
+      "id": "20270102-0800",
+      "publish_at": "2027-01-02T11:00:00+09:00",
+      "subject": "식빵",
+      "prompt": "이미지 생성: Vertical 4:5 portrait photo (not square). A candid, unedited smartphone snapshot taken by an ordinary Korean person at home (shot on a Galaxy/iPhone main camera). Must look like a real photo, NOT AI art, NOT a render, NOT an illustration, NOT a stock or studio product photo. Natural everyday indoor light or window light. Careless one-handed framing: the camera is visibly tilted about 5-15 degrees, the subject is off-center and partly cropped at an edge, shot from a casual high angle as if looking down while standing, mild phone-camera noise and true-to-life colors, a clean ordinary Korean apartment, realistic textures and small imperfections. No dramatic lighting, no bokeh-heavy look, no oversaturation, no perfect symmetry. no text, no logos, no watermarks, no human faces. ABSOLUTELY NO TEXT anywhere in the image: no letters, no Korean or English characters, no numbers, no labels, no stickers or tags with writing, no brand names, no printed packaging text, no signs, no screens or displays showing text. Every box, bottle, label and product surface must be plain and blank. THE MAIN OBJECT, clearly visible and easy to recognize, MUST be exactly: sliced white sandwich bread loaf in a plastic bag (Korean-style sliced bread). Do NOT replace it with a similar-looking but different object. Subject: A sliced white sandwich bread loaf in its plastic bag sits front and center on a kitchen counter, with a few slices and a zipper freezer bag next to it. Casual phone photo taken at home, slightly crooked framing, ordinary indoor lighting, no people, no text, no logos."
+    }
+  ]
 }
