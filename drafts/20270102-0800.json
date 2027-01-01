@@ -1,0 +1,55 @@
+{
+  "id": "20270102-0800",
+  "created_at": "2027-01-02T08:00:59.141064+09:00",
+  "publish_at": "2027-01-02T11:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": true,
+  "issue": "김밥 한 줄 4000원 육박, 칼국수도 1만원 돌파…외식 물가 '비상' (계기만 참고) → 집밥 살림 각도로 식빵 보관",
+  "angle": "식빵을 실온에 봉지째 두다 곰팡이 나서 버리는 돈 손해, 소분해 냉동하면 오래 먹는 법",
+  "category": "주방",
+  "subject": "식빵",
+  "hooks": [
+    "식빵 30년 동안 이렇게 보관했네...(9/10)",
+    "식빵 곰팡이 나서 또 버렸는데 나 뭐 한 거지?(7/10)",
+    "얘들아 식빵 냉동하면 이렇게 되는 거 알았어?(6/10)",
+    "식빵은 실온에 두면 사흘은 가는 줄 알았는데..?(7/10)",
+    "외식비 오르는데 식빵 버리는 집 나만 그랬어?(5/10)"
+  ],
+  "text": "식빵 30년 동안 이렇게 보관했네...\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n봉지째 실온에 두면 곰팡이가 슬고 냉장은 더 퍼석해진대\n난 이제 2장씩 나눠 지퍼백에 담아 냉동해 둬\n너네는 식빵 어디에 두고 먹어?ㅋㅋ",
+  "subject_en": "sliced white sandwich bread loaf in a plastic bag (Korean-style sliced bread)",
+  "image_prompt": "A sliced white sandwich bread loaf in its plastic bag sits front and center on a kitchen counter, with a few slices and a zipper freezer bag next to it. Casual phone photo taken at home, slightly crooked framing, ordinary indoor lighting, no people, no text, no logos.",
+  "photo_query": "sliced white bread loaf",
+  "product_keyword": "냉동 지퍼백",
+  "benchmark_note": "내 계정 고조회 글의 '30년 동안 이렇게 했네...' 고백형 첫 줄과 '너네는 ~해?ㅋㅋ' 마무리 질문 형식만 가져옴",
+  "comment_hook": "빵 오래 먹는 소분 꿀템✨",
+  "products": [
+    {
+      "name": "EZn이지엔 더블지퍼백 냉장 냉동 겸용, 중(M), 400개입, 1개",
+      "price": 22700,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7987059630&itemId=20532239678&vendorItemId=88186388953&traceid=V0-153-767862c370c6a441&clickBeacon=422510c0-0637-11f2-8c8b-94740a07059f%7E3&requestid=20270102080120382263682710&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/tuz7vf61i47uBE1etrhRt0zYN732FIgfserdjT4NX9Lf8HCOpOdEQBk6d5JnXKDMaWFWTyRYK0E2jAqJDQtpUpevHTae1hCiNisCCtJt42fWWL2Z0wLxN-xbJQkMy4XHQxl-ox7uXvY6NjHAsBft0fW5r18k9OboSESKz9c2kTEsZcXm6Yh5JrupHu6WM8AagKM-2WQnxWGILmTM5b8JCMhjfa_0vU62WO9MJUQr3TPDxLoI5t2-ctq6jgE909G44HNuOrZlUcrCK6j-2AHe_owaFGjTNdi8-15EcJ2PjymAn-2RK7wToKkWlIRt_mD5XPfd4Vr3uWLMmM-4AnRb16OvFEMt3ZFGpG91E3ThsMqUKw8nSpLCJN7WYeRFhAaLK7lPT6qjQPCAZsclmM6zMHugCPjEM7dztUgPEWV2VCKbg6lBknRaaDIiA2BJalYGGmWUG9qPBmeA6O5V-un1wAdK1qNsh-VozIU6fbgCJ5t6Y06ObqMnLWZXqjPxNmrlXfLZ7xqiI5Q="
+    },
+    {
+      "name": "EZn이지엔 더블지퍼백 냉장 냉동 겸용, 대(L), 210개입, 1개",
+      "price": 22790,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7987059630&itemId=21131618567&vendorItemId=88193340495&traceid=V0-153-767862c370c6a441&clickBeacon=422510c0-0637-11f2-be3b-62dfbf9c3952%7E3&requestid=20270102080120382263682710&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/k9lMTF2urXS85yCFk-iyi16tiOW7zaoO1I6vgwf0f_SJ-Xnogr6ATgcIxKQH_X5SvE1d79xuT1gS-sqXiTdQqKkKqQTgJJjLUpnM2wlrOlDqys0s1APEawQ2MCF-rQ_j6HqUqcPSn-8bG18FmDFnx3AbUMSsDewpJ7iOYoUTmi786CYoUBu6IxTyoQHaNqi-RX9lxCAR4rDe4E9vRxmHBjJyeWaG-KQr0JsXX3CB65ak_GDI-TYkja9_4ZP4wIbuRs1iFm_rifbrobPNRGrFwGcE3X0E2Ap7M84SC--_tqbvVK1j_ZJNhZSXe4OtnHo6QRjcLNJnG1lcoEzoaHwQPBc5_aVYlYQpZpASje_hg6YMWzQB33F9c2Txl2Egsw1vA-jr-vj_TZOlzgGXURQz0ndqJuOqK17uJW8LCOCvyo6WZU5LKzSDqSox2Ib1ln_uo48yRQG-rUAQtJFKP4DWeWiwKWzZeTTDjyfNxEu1YPGLeE6YX6WIfgZijjzsKIUF_wHINBM3RQ=="
+    },
+    {
+      "name": "지퍼락 그립앤실 냉동용 지퍼백 중형 + 대형 세트",
+      "price": 20400,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=230371848&itemId=14225046627&vendorItemId=88333349230&traceid=V0-153-4149659972ff03b0&requestid=20270102080120382263682710&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/LwZQ3R-jaR-EiS9iLzH648lSawUvT1xWkaWF7xid0pMeVqZQMZapru6Ri4sCtBQqfmXJeoemOcsayFeQk3BmRIeTXOgVulSVO0m3_HbEjuw7MN-PX3Z8_CMHXNaiOVHYjJCFMA_E4Fsazbsh0UY6oYuReMVwvVrwjICIS9vRX8uvhf5x-Z9rZGWuDRdp7NIgZ2s75it6D-p9MpjlDOZlkHyz03Ck6CSrsg4sCGJIArhraabUJPJswLHIGMzPLVKV_LF7SPulijH3GhNXWin7bPRw6FNIuyqkU4PV-QcMnSjjgEpQNCe2vLunG9cgs0njKRLZsUaDmqsxtxrs1r4mOiVHBzg2ElIuyHA4dRu5trRYLQ0xD8oq6GYpWprnMd0xcadOO4jqCqz2QTWyyhHjdPx0kK_jI1cXgWZf21uSuyC7RqNGqOPo03cFwFidEUxv_TDdE7uhDurmCnSUtXUDz17GH8Q18HKU-qfYj0dL-OsSCZClj2zbfu2guypD5-DPYG2VycSUB99RE-lcDS26gTU08GwTxrYEoE8YAytYbBRvXfp7bcn7I2nrRA=="
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "link_source": "coupang",
+  "format": "both",
+  "message": {
+    "message_id": 827,
+    "has_photo": true
+  }
+}

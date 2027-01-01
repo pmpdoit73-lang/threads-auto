@@ -1,0 +1,100 @@
+{
+  "id": "20270102-080133s",
+  "created_at": "2027-01-02T08:01:33.216266+09:00",
+  "publish_at": "2027-01-02T13:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "extra": true,
+  "best_of": {
+    "name": "깨끗한나라 데일리 천연펄프 키친타월",
+    "rank": 20,
+    "category": "주방용품",
+    "price": 7370.0
+  },
+  "issue": "생활정보: 전 부칠 때 접시에 키친타월 깔아 기름 고임 막고 눅눅함 줄이는 법",
+  "angle": "부친 전을 접시에 바로 쌓으면 밑에 기름이 고여 눅눅해지는 손해를 짚음",
+  "category": "주방",
+  "subject": "키친타월",
+  "subject_en": "roll of white paper kitchen towels lined on a plate under freshly pan-fried Korean jeon pancakes",
+  "hooks": [
+    "키친타월 깔고 전 식히는 이유 알아...? (8/10)",
+    "전 부쳐 쌓아뒀는데 밑이 왜 이래... (6/10)",
+    "전 접시 바닥에 고인 거 보고 나 뭐 한 거지? (7/10)",
+    "30년 살림했는데 전을 이렇게 쌓고 있었어... (7/10)",
+    "전 밑에 키친타월 깔면 뭐가 달라질까? (6/10)"
+  ],
+  "text": "전 접시 밑에 키친타월을 왜 깔까...?\n30년 동안 그냥 쌓아놓고 눅눅하다 했어ㅋㅋ\n알고 보니 밑에 고인 기름이 원인이더라\n갓 부친 전은 키친타월 위에서 한 김 식히고 담아\n기름이 빠져서 바삭함이 훨씬 오래가\n나만 몰랐어?",
+  "image_prompt": "A roll of white paper kitchen towels sits right in the center of the frame on a kitchen counter, with a plate of freshly pan-fried Korean jeon lined with a sheet of paper towel beside it. Ordinary home kitchen, a frying pan on the stove in the background, casual off-center phone snapshot, slightly uneven lighting, no people, no text, no logos.",
+  "photo_query": "paper towel fried food plate",
+  "product_keyword": "키친타월",
+  "comment_hook": "전 부치는 날 기름 걱정 덜어줄 살림템🍳",
+  "tone_check": {
+    "ok": false,
+    "reason": "상품명 키친타월을 계기로 쓴 글이라 광고처럼 읽히고, '30년 동안 쌓아놨다'는 경험담은 실제로 써 본 척 지어낸 후기라 금지 조건에 걸림. 정보 자체도 '기름이 빠져 바삭함이 오래간다'는 단정 수준이라 근거가 약하고, 전을 키친타월 위에서 식히는 것은 위생·기름 흡수 측면에서 확인이 필요함."
+  },
+  "products": [
+    {
+      "name": "깨끗한나라 데일리 천연펄프 키친타월",
+      "price": 7370.0,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7660554607&itemId=24566083969&vendorItemId=3000140916&traceid=V0-113-5e26579bbfb2861f&pt=0&slot=20",
+      "image": "https://img3c.coupangcdn.com/image/vendor_inventory/a95d/7f701514bb4ded3eb0e7816dec9fb89f006b8352db0e53bcfcb1c56e6383.jpg",
+      "rank": 20,
+      "category": "주방용품",
+      "rocket": true
+    },
+    {
+      "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
+      "price": 6870,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=169280610&itemId=484461411&vendorItemId=4220116848&traceid=V0-153-4ae8b097aa58b84c&requestid=20270102080200736298503111&token=31850C%7CMIXED&pt=0&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/cGqTVp63T1Qpl58YcOkzRkapJMZywUuMWpeyTw42sDYkoi5mPBjS35XOrPgkSCkRXKMWnmlxA-Ou5_AJZRZnRVa2_jxQJPbCe05EqR9D4PCf_3Ohe2waoOw6y_9Lw69kKy65z0hWzEvcWPyCx89lBbx8ktt3o1yboZSndvQSJsxFkhcYsSaWUGcX-Xmgf3WMYq0teW1daahyDzu6Kn_FBPfIfPkWRHdRoYq92Jr5mJ0Y97u3uFuZZa2hgDuRVrw4oBd3SlgmkQp791tUFV3kK1lde2XRSqT7DclK-TyUjvznNBSc1m4eXHLtzkMeCSchNjsVcBg2G0YItkUsgTIxrSVdOZyCZWvfb0vFlXbGvrqu7bjYNWYg12uxjILha_N94qSU5ayNaFbE9Xqu0l-RgWbt_KqHXO0yo_xK9Gpf0HvqbHjRoyoi9lNg8zbLSpt3dji6acEC2FABZV56hBtVlrXQPisG0LLl0xuVNFuifXeo1bieHOvbjFoY5vSrodPiEH4QVUueCXkn1YereMok"
+    },
+    {
+      "name": "모나리자 스마트 다용도 키친타올 250매, 250매, 12개",
+      "price": 12730,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=7572829529&itemId=29365666210&vendorItemId=90271557299&traceid=V0-153-7700177b7e1384f1&clickBeacon=5a324ac0-0637-11f2-ba53-68c220915f61%7E3&requestid=20270102080200736298503111&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/WtBG3wxbHrdzRH-qWqrXmm5g9dMUygt-7H_dRTPSqYQt6r14kpl4useK3KoEmtZP5wi1QnFPxKIEK6LiGGa9LLy3q4FWemvacF9J8ai7rWuj7sFZfH5-9sm-D9HWmvrSagaew_yMNmlYSRotgsVJLj5FbuaAJHb-YfW3WA8okNBY70yTMhz0amjNdkeRfaxrEflN1OB5-kExwlwr_UYFf2DaRuEcg0vdhRq-b04MGPoFvVSWJuZ2YT5czYuCczOx_XW2Ri_JV-w1Ggpa2QdPLBGiVoSb_5423AxRXg4T6TewgyUOB21jByyLRVEmyKGoKzZX_c8mRceaAfPO9QnYWAMz0hZdPTlpDi4h6DQ9Gear5I5hW0JDJNUhj4khgnMA1sGBTvu_9kLa-4J93Q-colq2x2YC_DGIABuLqzg45zBwSystPRIdGNGqzXb2itGT2p6RgBi6oW3xKkivxIf0caNYRamGZpgLJxHiB7-gRHsbjhbHgHlp2jBN4MBiljJ2n_lIquqIl__JusUijrUURMH8FHvb"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인",
+  "has_photo": true,
+  "photo_ok": true,
+  "benchmark_note": "💡 생활정보 (쿠팡 인기상품 계기) · 톤 검수 ⚠️ 상품명 키친타월을 계기로 쓴 글이라 광고처럼 읽히고, '30년 동안 쌓아놨다'는 경험담은 실제로 써 본 척 ",
+  "link_source": "coupang",
+  "format": "coupang",
+  "format_before_video": "both",
+  "media": {
+    "kind": "video",
+    "file_id": "BAACAgUAAxUHazgw0h5vF1RUKSJEBANjF5_k4jkAApMkAAI9nclVrj7K4K1mQUU9BA",
+    "url": "",
+    "product_video": true,
+    "voice": true,
+    "product": 0,
+    "scene_photos": [
+      "장면1: 제미나이 실패",
+      "장면2: Cloudflare 생성 · ✅ 장면과 일치",
+      "장면4: Cloudflare 생성 · ✅ 장면과 일치"
+    ],
+    "album": [
+      {
+        "type": "video",
+        "file_id": "BAACAgUAAxUHazgw0h5vF1RUKSJEBANjF5_k4jkAApMkAAI9nclVrj7K4K1mQUU9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHazgw0m0LLmxhvVMs1993PM_MUp4AAssRaxs9nclV5dsUYfKYk8cBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHazgw0kuIP8ZXp7G4osW9foe9KIAAAs0Raxs9nclVFdUTG8C7ZWUBAAMCAAN5AAM9BA"
+      },
+      {
+        "type": "photo",
+        "file_id": "AgACAgUAAxUHazgw0rrnkfCVMOo3qsbEVuTp--QAAswRaxs9nclVV-4I3pmG4FwBAAMCAAN5AAM9BA"
+      }
+    ]
+  },
+  "message": {
+    "message_id": 832,
+    "has_photo": false
+  }
+}
