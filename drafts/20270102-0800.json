@@ -2,7 +2,7 @@
   "id": "20270102-0800",
   "created_at": "2027-01-02T08:00:59.141064+09:00",
   "publish_at": "2027-01-02T11:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": true,
   "issue": "김밥 한 줄 4000원 육박, 칼국수도 1만원 돌파…외식 물가 '비상' (계기만 참고) → 집밥 살림 각도로 식빵 보관",
@@ -51,5 +51,10 @@
   "message": {
     "message_id": 827,
     "has_photo": true
-  }
+  },
+  "threads_id": "18134650672855301",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/DhrQYMlFenj",
+  "reply_id": "18047549378839376",
+  "reply_source": "coupang",
+  "published_at": "2027-01-02T11:01:38.232049+09:00"
 }
