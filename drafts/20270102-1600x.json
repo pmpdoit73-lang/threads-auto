@@ -2,7 +2,7 @@
   "id": "20270102-1600x",
   "created_at": "2027-01-02T01:36:00+09:00",
   "publish_at": "2027-01-02T16:00:00+09:00",
-  "status": "pending",
+  "status": "published",
   "product": 0,
   "viral": false,
   "needs_ok": false,
@@ -25,5 +25,8 @@
   "link_source": "none",
   "products": [],
   "toss_links": [],
-  "affiliate_comment": ""
+  "affiliate_comment": "",
+  "threads_id": "18023057897989352",
+  "permalink": "https://www.threads.com/@salim.kkultip/post/Dhryr00kSw2",
+  "published_at": "2027-01-02T16:01:09.238449+09:00"
 }
