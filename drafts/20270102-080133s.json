@@ -2,7 +2,7 @@
   "id": "20270102-080133s",
   "created_at": "2027-01-02T08:01:33.216266+09:00",
   "publish_at": "2027-01-02T13:00:00+09:00",
-  "status": "pending",
+  "status": "skipped",
   "product": 0,
   "extra": true,
   "best_of": {
