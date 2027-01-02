@@ -1,0 +1,54 @@
+{
+  "id": "20270102-1401",
+  "created_at": "2027-01-02T14:01:24.438898+09:00",
+  "publish_at": "2027-01-02T21:00:00+09:00",
+  "status": "pending",
+  "product": 0,
+  "viral": false,
+  "issue": "생활정보: 국·찌개 끓인 냄비를 식히려고 뚜껑 덮어 실온에 오래 두다 상하는 습관과 나눠 담아 식히는 법",
+  "angle": "끓인 국을 한 냄비째 실온에 오래 두면 상하기 쉬운데 모르고 넘어가는 손해",
+  "category": "주방",
+  "subject": "국 냄비",
+  "hooks": [
+    "국 끓인 냄비 밤새 이렇게 뒀었네...(8/10)",
+    "나 국 냄비 보고 뭐 한 거지? 싶었던 아침(6/10)",
+    "얘들아 국 식히는 데 이런 시간 기준이 있었어?(7/10)",
+    "국 냄비 뚜껑 덮어 식히면 괜찮은 줄 알았는데..?(7/10)",
+    "국 냄비 30년째 식을 때까지 그냥 뒀네...(9/10)"
+  ],
+  "text": "국 냄비 30년째 식을 때까지 그냥 뒀네...\n근데 이유 듣고 좀 놀랐어ㅋㅋ\n큰 냄비째 두면 속이 안 식어서 상하기 쉽대\n난 이제 2시간 안에 작은 통에 나눠 담아 냉장고에 넣어\n너네는 국 어떻게 식혀?ㅋㅋ",
+  "subject_en": "large stainless steel soup pot with lid full of cooked soup on a kitchen stove",
+  "image_prompt": "A large stainless steel soup pot with a lid sits in the center of the frame on a home gas stove, with a ladle resting beside it and a few empty plastic food containers on the counter. Ordinary Korean apartment kitchen, taken casually with a phone, slightly off-center, soft indoor lighting, no people, no text, no logos.",
+  "photo_query": "soup pot stove kitchen",
+  "product_keyword": "국 보관 용기 소분",
+  "benchmark_note": "내 높은 글의 '30년 이렇게 했네... 근데 이유 듣고 놀랐어' 구조와 마지막 질문 끝맺음을 가져오고, 벤치마크의 일상 실수담 첫 줄 방식을 참고",
+  "comment_hook": "국·찌개 남았을 때 딱 좋은 소분템🍲",
+  "products": [
+    {
+      "name": "오컴멀 국내산 갓반 전자렌지 용기 환경호르몬 불검출 젖병소재 냉동밥, 10개, 갓반세트",
+      "price": 13900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=9288768123&itemId=27508428066&vendorItemId=94473674152&traceid=V0-153-be96fdda5bcb76a3&clickBeacon=9c808db0-0669-11f2-96e0-59839900a645%7E3&requestid=20270102140146787048590594&token=31850C%7CMIXED&pt=1&slot=1",
+      "image": "https://ads-partners.coupang.com/image1/OxaPN9s8Dxv5kXEGO9KoJV8LP6uhfQtphUqMLtUEuZ0_5QtfMaBaiwVXZwJuGjiAezpFmF3rSHTqeYTxZDXHGRfsvCziqnTtdka1-Uwz0NrpBcbC_xrd2xYY-ggVF5kGPNAkT1bFQPUBRYF_uZYFzi1Af7j4_Jof2yfVhBPEgBPcsmpn1J1PZHIuB_R4klVJboKFvThRSJYTlNRWPu5GQK9ZCK0RUHdXutebRaY0bBqPUwDpE1Ixss6y165Zc_56YXqcKkJwwG3SsbZaR5tZsEd5f_uhGjzabuCb6RgmqV68j4gMbjAEOrK9bAEjafXeayii3dknifLinXC9u6V6RmkRH7Dp1xMT_JrgPtpbeCvHYHXp7yJCF3ydFWJoV60_w1TdCzmlgH770BbpbRUSyc9d15y_j441P3UCGyZwQe4sy3nKuR6Pm1Rq-afJ-sitfRX48gbEg_yMGk3ePJT3uLyot4oenXhZZToJpKDNlJ8n9GDNPKSGi6J04ZtTllexoyfnI0yg1aA1k0sbU_jxDnUPX8AvCvv29Q=="
+    },
+    {
+      "name": "킷테이 국산 증기배출 전자레인지용기 냉동밥 국 소분 반찬통 환경호르몬 불검출 500ml, 그레이, 10개",
+      "price": 17900,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=8754293462&itemId=25438182823&vendorItemId=96094842211&traceid=V0-153-80cc5a68a62cccdf&clickBeacon=9c80b4c0-0669-11f2-88db-99558e3c96c4%7E3&requestid=20270102140146787048590594&token=31850C%7CMIXED&pt=1&slot=2",
+      "image": "https://ads-partners.coupang.com/image1/ONVt49gNoVXVlebnOMzKDzHi0YoL9RXq_nZvS6Xk3FiqhYoCM4auw-aDAAa4lNQY1m1qGe5UL_-zbwjQxH3l-LEsLHbLEJbG3cvwsss-pXWb4cw2-kA4_0F9V4_EQaK13Lvd0BuUV8wawbbb98eVTkciJ62-IS65a3kqNqKM886HXiNJ7RPmCqcMFUIBMMVIKVH3Z5uwnl18Th1akpDJnSygpXbBzWRxLxeyXXtC09HGvPZPfxoeeTd5w3bYI2v-tYUf4m_uMtwBjsnm9n_TooEAN6wJwsnEpaCwgYAqepywYA-N0JgAjvkN-QxuA1EaZfOaXV33V2Q5o63cLspPY3mlmhwU8FC0JoabVVFQr_wuD-E_5tWHl8pv-S_nUh2IIVD-YNV52ne3YGfSDWOtAmyPb-O1qm3ejl1meCWreAo9eyUdUHIVc6wEu5OlLyCyIl2rGtopZagnzAL6ZFXuCTtPNHmxDKnv5JerV3I-w2yIlPH5s2CZdQx0VDigJoa22f7jjNeaD-65yfu2_B_96rs-KLyLzVAK"
+    },
+    {
+      "name": "삼대오백 프리미엄 쉐이커 보틀",
+      "price": 2500,
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7859835&pageKey=6778285606&itemId=15932747073&vendorItemId=83139731614&traceid=V0-153-b25b7dd631ce5ed3&requestid=20270102140146787048590594&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "https://ads-partners.coupang.com/image1/lEySaG-2JfiYbhLolL_dFcDHRc7hF0QlIlvEGz0Mu09mFTSAPj7_ndUdxCdMwQRJnWkZrTi9I4AOGQBi3yhUWTFfVc14ms9Ju1MlvYuEt7btDmS_8pEN24jhwTOv4b2jY84Rf62wM79HrfUUyTS691pKg7VQCU8Ln8grZPjYiib4lohuSc546IcCpPzid4o3ztbUKK6a5ZsXa5sFqh-6lb8aiNF3a3s4nrFpuYwn-qnRnDv-3ZQmgAiQ7eH5AnVWwjy9_VJ4Pei9o27HfRkWc8AHfkSx_ncEPw-tsC9pNAHM5gm1gMF7hOHOnByHjd-vwDEIoac5WJPaBmQBo_p7nGmCVLGqJHG-xK3e6bLgu2rv2IIcqNyaCORKOZK8zgcc_WpcgsPNBhl9xGBrJGYo84Gh2Ht3svdWP-dWIBWwIjgjXiRfTp1l6JyMOcBFk2MnmocSBRaYHjrn4jbGmXqElvMepXzD55hNyRo4adkaOPNvp6n_TGjmQHzoTjChZmCHrahVWfNXRQZbHf-GeGeTagQr"
+    }
+  ],
+  "image_note": "Cloudflare FLUX.1 schnell 생성 · ✅ 글과 일치 확인 (글자 살짝 흐림)",
+  "has_photo": true,
+  "photo_ok": true,
+  "format": "photo",
+  "message": {
+    "message_id": 833,
+    "has_photo": true
+  }
+}
